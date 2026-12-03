@@ -61,7 +61,7 @@ jobs:
             --allow-unauthenticated --min-instances 0 --max-instances "${{ vars.MAX_INSTANCES || '5' }}" \
             --concurrency 80 --cpu 1 --memory 512Mi --cpu-boost --port 8787 --timeout 60 --execution-environment gen2 \
             --set-secrets "$SECRETS" \
-            --set-env-vars "^@^NODE_ENV=production@PUBLIC_URL=https://$DOMAIN@CORS_ORIGINS=https://$DOMAIN,https://www.$DOMAIN@DB_POOL=5@CANONICAL_HOST=${{ vars.CANONICAL_HOST }}@EMAIL_FROM=${{ vars.EMAIL_FROM || 'Tara Bolo <hello@tarabolo.com>' }}" \
+            --set-env-vars "^;^NODE_ENV=production;PUBLIC_URL=https://$DOMAIN;CORS_ORIGINS=https://$DOMAIN,https://www.$DOMAIN;DB_POOL=5;CANONICAL_HOST=${{ vars.CANONICAL_HOST }};EMAIL_FROM=${{ vars.EMAIL_FROM || 'Tara Bolo <hello@tarabolo.com>' }}" \
             --labels "app=tarabolo,commit=${SHA::12}" --quiet
           echo "URL=$(gcloud run services describe "$SERVICE" --region "$REGION" --format 'value(status.url)')" >> "$GITHUB_ENV"
 

@@ -67,7 +67,7 @@ gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --allow-unauthe
   --min-instances 0 --max-instances "$MAX_INSTANCES" --concurrency 80 --cpu 1 --memory 512Mi --cpu-boost \
   --port 8787 --timeout 60 --execution-environment gen2 \
   --set-secrets "$SECRETS" \
-  --set-env-vars "^@^NODE_ENV=production@PUBLIC_URL=https://$DOMAIN@CORS_ORIGINS=https://$DOMAIN,https://www.$DOMAIN@DB_POOL=5"
+  --set-env-vars "^;^NODE_ENV=production;PUBLIC_URL=https://$DOMAIN;CORS_ORIGINS=https://$DOMAIN,https://www.$DOMAIN;DB_POOL=5"
 
 URL=$(gcloud run services describe "$SERVICE" --region "$REGION" --format 'value(status.url)')
 echo "Live at $URL  (check: curl $URL/health)"
