@@ -114,13 +114,28 @@ export interface AppDeps {
   paymentConfig?: PaymentConfig;
   /** HTTP client for provider APIs (replaced in tests). */
   http?: Http;
+  /** The one public address (e.g. tarabolo.com). When set, page visits on the platform's default
+   *  addresses (*.web.app, *.firebaseapp.com, *.run.app, *.onrender.com) are redirected here. */
+  canonicalHost?: string;
   config?: MonetizationConfig;
 }
 
 export function createApp({ store, llm = null, payments = mockPayments, config = DEFAULT_MONETIZATION, otp = null, devOtp = false,
   translations = new TranslationStore(null), catalog = [], cipher = new FieldCipher(null), strictAuth = false, corsOrigins = '*',
-  limiter = new RateLimiter(), allowMockPayments = !strictAuth, paymentConfig = {}, http = fetch as unknown as Http }: AppDeps) {
+  limiter = new RateLimiter(), allowMockPayments = !strictAuth, paymentConfig = {}, http = fetch as unknown as Http, canonicalHost = '' }: AppDeps) {
   const app = new Hono();
+  // One public address: send visitors on default platform hosts to the real domain. Only page loads (GET/HEAD)
+  // are moved; API calls, webhooks and health checks keep working on every address.
+  const DEFAULT_HOSTS = /\.(web\.app|firebaseapp\.com|run\.app|onrender\.com)$/i;
+  if (canonicalHost) app.use('*', async (c, next) => {
+    const host = (c.req.header('x-forwarded-host') ?? c.req.header('host') ?? '').split(',')[0].trim().toLowerCase().replace(/:\d+$/, '');
+    const p = c.req.path;
+    if ((c.req.method === 'GET' || c.req.method === 'HEAD') && DEFAULT_HOSTS.test(host) && !p.startsWith('/api/') && p !== '/health') {
+      const u = new URL(c.req.url);
+      return c.redirect(`https://${canonicalHost}${u.pathname}${u.search}`, 301);
+    }
+    await next();
+  });
   app.use('*', secureHeaders({ strictTransportSecurity: 'max-age=63072000; includeSubDomains; preload', xFrameOptions: 'DENY', referrerPolicy: 'no-referrer' }));
   app.use('*', cors({ origin: corsOrigins === '*' ? '*' : corsOrigins, allowHeaders: ['content-type', 'authorization', 'x-user-id', 'x-region'], allowMethods: ['GET', 'POST', 'PUT', 'DELETE'], maxAge: 600 }));
   // Request size limits: floor-plan images and synced data may be large; everything else is small.

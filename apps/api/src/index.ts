@@ -35,7 +35,8 @@ const corsOrigins = process.env.CORS_ORIGINS ? process.env.CORS_ORIGINS.split(',
 const paymentConfig = paymentConfigFromEnv();
 for (const k of [paymentConfig.razorpay?.keyId, paymentConfig.stripe?.secretKey]) if (k && !isLiveKey(k)) console.warn('Payments are in TEST mode (test keys). No real money moves.');
 
-const app = createApp({ store, llm, otp: null, devOtp, translations, catalog, cipher, strictAuth: production, corsOrigins, paymentConfig, allowMockPayments: !production });
+const app = createApp({ store, llm, otp: null, devOtp, translations, catalog, cipher, strictAuth: production, corsOrigins, paymentConfig, allowMockPayments: !production,
+  canonicalHost: process.env.CANONICAL_HOST ?? '' });
 // Website and web app on the same origin (built by `npm run site`)
 if (process.env.SITE_DIR) mountSite(app, process.env.SITE_DIR);
 // When the server has been idle for a minute, translate the next chunk of app text and store it.
