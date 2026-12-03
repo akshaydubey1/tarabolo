@@ -15,9 +15,15 @@
     "ci": "npm run typecheck && npm test",
     "site": "npm run build:all -w @tarabolo/site",
     "site:build": "npm run build -w @tarabolo/site",
-    "site:start": "SITE_DIR=apps/site/dist npm run start -w @tarabolo/api"
+    "site:start": "SITE_DIR=apps/site/dist npm run start -w @tarabolo/api",
+    "db:check": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --import tsx apps/api/scripts/db-check.ts",
+    "build": "npm run typecheck && npm run site:build"
   },
   "engines": {
     "node": ">=22"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.16",
+    "@neon/env": "^2.1.19"
   }
 }

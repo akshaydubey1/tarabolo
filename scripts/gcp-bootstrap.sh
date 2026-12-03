@@ -3,7 +3,9 @@
 # already signed in to your account:
 #
 #   git clone https://github.com/akshaydubey1/tarabolo && cd tarabolo
-#   PROJECT=your-project-id ./scripts/gcp-bootstrap.sh
+#   npx neon@latest login && npx neon@latest env pull    # writes DATABASE_URL to .env.local
+#   npm ci && npm run db:check                           # proves the database works
+#   PROJECT=your-project-id REGION=us-east4 ./scripts/gcp-bootstrap.sh
 #
 # It creates: the container registry, two service accounts (one runs the app, one deploys it), keyless
 # GitHub → Google sign-in limited to this repo's main branch, the secrets, and Firebase on the project.
@@ -67,9 +69,14 @@ if ! gcloud secrets describe DATA_KEY >/dev/null 2>&1; then
   echo "  DATA_KEY encrypts personal data. Never delete it. Copy it somewhere offline:"
   echo "    gcloud secrets versions access latest --secret DATA_KEY"
 fi
+# `neon env pull` writes DATABASE_URL to .env.local: use it when present, so nothing has to be pasted.
+if [ -z "${DATABASE_URL:-}" ] && [ -f .env.local ]; then
+  DATABASE_URL="$(grep -E '^DATABASE_URL=' .env.local | head -1 | cut -d= -f2- | sed -e 's/^["'"'"']//' -e 's/["'"'"']$//')"
+  [ -n "$DATABASE_URL" ] && echo "  using DATABASE_URL from .env.local"
+fi
 ask_secret() { # name prompt required
   gcloud secrets describe "$1" >/dev/null 2>&1 && { echo "  $1 already stored"; return; }
-  local v; read -rsp "  $2: " v; echo
+  local v="${!1:-}"; [ -z "$v" ] && { read -rsp "  $2: " v; echo; }
   if [ -n "$v" ]; then new_secret "$1" "$v"; elif [ "$3" = required ]; then echo "  $1 is required."; exit 1; fi
 }
 ask_secret DATABASE_URL "Neon POOLED connection string (input hidden)" required

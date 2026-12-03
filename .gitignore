@@ -16,3 +16,4 @@ play-service-account.json
 google-services.json
 GoogleService-Info.plist
 .firebase/
+.neon
