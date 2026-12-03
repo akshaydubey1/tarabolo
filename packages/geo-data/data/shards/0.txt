@@ -1,0 +1,129 @@
+'s-Hertogenbosch|bois-le-duc;bolduque;boscoducale;de bosk;den bosch;hertogenbosch;herzogenbusch;khertogenbos;oeteldonk;silva ducis|1k0|NL|51.699|5.304|8a|2vso
+‘Ajlūn|adjlun;adzhlun;ajloun|1i|JO|32.333|35.753|5i|2ovp
+‘Ibrī|ibri|i|OM|23.226|56.516|6s|26fc
+‘Amrān||2|YE|15.659|43.944|5g|1y20
+'Ali Sabieh|aii;ali sabie;ali sabieh;ali sabiet;ali sabih|2v|DJ|11.156|42.712|i|16fs
+‘Ayn al ‘Arab|aarab peunar;ain el aarab;ajn-ehl'-arab;arab peunar;ein-al-arab|2s|SY|36.891|38.353|5z|12kw
+‘Afrīn|aafrine;afrin;afrine|2s|SY|36.512|36.870|5z|11kl
+’Aïn el Turk|ain-et-turk;aine et turk;ajn-ehl'-terk|1n0|DZ|35.744|-0.769|3|yyz
+‘Aïn el Hadjel|ain el hadjel;aine el hadjel;selamate|19r|DZ|35.670|3.882|3|wtb
+‘Irbīn|aarbil;arbine;irbin;irbine|1v9|SY|33.537|36.366|5z|wru
+’Aïn el Melh|ain melah;ain melh;ain mellah;aine melah;ajn-ehl'-mel'kh|19r|DZ|34.841|4.164|3|upi
+‘Izbat al Burj|ezbet el-burg|jo|EG|31.508|31.841|c|ta9
+’Aïn Deheb|el ousseukh;el ousseukhr;el ousseukr;la fontaine|29l|DZ|34.842|1.547|3|rw2
+’Aïn Merane|aine merane;rabelais|1uj|DZ|36.163|0.970|3|qjx
+’Aïn el Bell|ain el ibel;ajn-ehl'-bella;fontaine des chameaux|l6|DZ|34.344|3.225|3|omk
+’Aïn Benian|ain berrian;bou ismail;castiglione;cuyotville;guyotville|29t|DZ|36.803|2.922|3|nzy
+‘Ajab Shīr|ajabshahr;aajabshahr|mf|IR|37.478|45.894|7e|mwb
+’Aïn Abid|aine abid|ic|DZ|36.232|6.943|3|mr2
+’Aïn el Hammam|ain el hamman;ain-el-hamam;aine el hammam;ajn-ehl'-khammam;michelet|29y|DZ|36.565|4.306|3|lml
+‘Anah|ana;ar rayhanah;ar rihanah;rayhanah;alryhant|1t|IQ|34.369|41.982|5o|ku0
+‘Aqrah||1j6|IQ|36.760|43.894|5o|hqw
+‘Izrā||10e|JO|31.159|35.693|5i|hk4
+‘Ewa Gentry|ewa gentry|u7|US|21.340|-158.030|an|hia
+‘Afak|afag;afak;afaq;sok el afej|2h|IQ|32.064|45.247|5o|gw0
+‘Anat al Qadīmah|ana;anah|1t|IQ|34.469|41.942|5o|f7r
+‘Alī al Gharbī|ali gharbi;ali el gharbi;ali-ehl'-garbi;imam ali gherbi|1d0|IQ|32.462|46.688|5o|f7j
+'s-Gravenzande||24g|NL|52.002|4.165|8a|et2
+‘Abasān al Kabīrah|abasan;abasan kabera;abasan al kabir;abasan al-kabera;abasan alkabir|0|PS|31.319|34.340|65|e0j
+‘Anjarah||1i|JO|32.307|35.754|5i|dlu
+’Aïn el Berd|oued imbert|22e|DZ|35.364|-0.513|3|cro
+‘Ewa Beach|ewa beach|u7|US|21.316|-158.007|an|bjf
+’Aïn el Hadjar|aine el hadjar|20u|DZ|34.758|0.145|3|a10
+’Aïn Boucif|aine boucif;bordj ain boucif|1gn|DZ|35.891|3.159|3|991
+‘Anātā||0|PS|31.809|35.259|66|97u
+‘Attīl||0|PS|32.369|35.072|66|7sk
+'s-Gravenland||24g|NL|51.923|4.553|8a|7ps
+‘Arrābah|arabeh|0|PS|32.405|35.202|66|7hj
+‘Ayn Jannā||1i|JO|32.335|35.764|5i|7ea
+‘Aiea|aiae;aiea|u7|US|21.382|-157.934|an|77e
+‘Alāqahdārī Dīshū|dishu|uf|AF|30.432|63.298|6e|73g
+‘Āhuimanu|ahuimanu|u7|US|21.445|-157.838|an|6sq
+Чучер - Сандево|chucher - sandevo;chucher;cucer;cucer-sandevo|2k1|MK|42.104|21.382|9i|6o6
+1 Decembrie|copaceni-carada;copacenii de sus;regele ferdinand|wa|RO|44.291|26.058|8i|615
+‘Azzūn||0|PS|32.175|35.058|66|5yn
+‘Aqrabā||0|PS|32.125|35.345|66|5y3
+‘Aşīrah ash Shamālīyah|as sira ash shamaliyah;asira ash shamaliya|0|PS|32.251|35.267|66|5rn
+‘Ayy|aiy|10e|JO|31.134|35.644|5i|5nw
+‘Anabtā||0|PS|32.308|35.117|66|5he
+‘Illār||0|PS|32.370|35.107|66|55l
+‘Ewa Villages|ewa villages|u7|US|21.341|-158.040|an|4po
+‘Abasān al Jadīdah||0|PS|31.342|34.346|65|4m8
+‘Awartā||0|PS|32.161|35.284|66|4aj
+‘Ajjah||0|PS|32.361|35.196|66|3ur
+'s-Heerenberg|s-heerenberg;s-kherenberg|q5|NL|51.877|6.259|8a|3n4
+28 de Noviembre|veintiocho de noviembre|1zw|AR|-51.584|-72.214|1r|3m6
+‘Eilabun||1kw|IL|32.837|35.400|6d|3e8
+2da. Sección de Medio Monte||go|MX|14.882|-92.184|40|386
+‘Anīn||0|PS|32.503|35.167|66|2tb
+'t Hofke||1k0|NL|51.449|5.519|8a|2oj
+‘Ibwayn||0|PS|32.031|35.200|66|2dh
+‘Ayn Yabrūd|yabrud|0|PS|31.949|35.251|66|2a7
+‘Ūrīf||0|PS|32.159|35.222|66|28a
+23 August|domnita elena;tatlageac mare|id|RO|43.917|28.583|8i|275
+‘Azmūţ||0|PS|32.223|35.310|66|20u
+‘Uzeir|uzeir|1kw|IL|32.792|35.330|6d|1zz
+'t Zand|zand|1kc|NL|52.837|4.756|8a|1x1
+‘Ele‘ele|eleele;ellie|u7|US|21.907|-159.583|an|1ue
+‘Aşīrah al Qiblīyah|hatserot;kiblie;kibliyeh|0|PS|32.178|35.216|66|1t1
+'s Gravenmoer||1k0|NL|51.656|4.941|8a|1sb
+‘Aynabūs||0|PS|32.147|35.245|66|1sb
+‘Aţārah||0|PS|32.001|35.205|66|1q8
+‘Ābūd||0|PS|32.016|35.068|66|1l4
+100 Mile House|one hundred mile house|br|CA|51.650|-121.286|58|1j0
+‘Arrānah||0|PS|32.497|35.323|66|1is
+‘Anzah||0|PS|32.359|35.220|66|1ff
+25 de Mayo|isla mala;veinticinco de mayo|ou|UY|-34.189|-56.339|44|1f3
+25 de Agosto|veinticinco de agosto|ou|UY|-34.412|-56.402|44|1dz
+‘Ayn ‘Arīk||0|PS|31.906|35.143|66|16y
+’Elb el Jmel||bd|MR|17.011|-13.971|19|15o
+31 de Octubre||23v|MX|27.296|-110.037|36|140
+‘Arab ar Rashāydah||0|PS|31.571|35.232|66|13v
+‘En Boqeq|ehjn-bokek;en bokek;enbokeko|24p|IL|31.199|35.363|6d|12w
+1ra. Sección de Izapa|izapa|go|MX|14.921|-92.171|40|10x
+‘Ōma‘o|omao|u7|US|21.926|-159.488|an|105
+‘Ohonua||2lj|TO|-21.333|-174.950|b6|yh
+‘Ajjūl||0|PS|32.022|35.180|66|xw
+‘Ayn al Bayḑā||0|PS|32.381|35.508|66|vt
+10 de Abril||sh|MX|16.829|-99.741|40|t7
+18 de Marzo||1sb|MX|18.969|-98.160|40|sl
+‘Alāqahdārī Shāh Jōy|alakadari-shakhdzhoy;alaqadari sahjoy;sahjoy;sha joi;shah joy|2i7|AF|32.522|67.413|6e|0
+‘Alāqahdārī Gēlān|alakadari-gelan;gelan;gilan;janda|qd|AF|32.727|67.637|6e|0
+‘Alāqahdārī Aṯghar|alakadari-atgar;arghar;ataghar;atghar;atghr|2i7|AF|31.735|67.357|6e|0
+’Unābah|anava;anawa;anawah;anawh|1oe|AF|35.233|69.377|6e|0
+‘Alāqahdārī-ye Almār|alaqadari-i-almar;almar;almar bazar|ob|AF|35.846|64.531|6e|0
+‘Alī Shēr ‘Alāqahdārī|aliser 'alaqadari;alishahr;alisheralakadari|125|AF|33.436|70.067|6e|0
+‘Alī Khēl|alikheyl'|1o6|AF|33.943|69.719|6e|0
+‘Alāqahdārī Yōsuf Khēl|alakadari-yusufkheyl';yosuf khel|1o7|AF|33.052|68.650|6e|0
+‘Alāqahdārī Saṟōbī|alakadari-sarobi;sarobi|1o7|AF|32.793|69.087|6e|0
+‘Ayn Tamr|shetata;shetateh;shifatha;shifathah;shifatheh|10i|IQ|32.567|43.488|5o|0
+‘Aynkāwah|ainkawa;ankawa|nj|IQ|36.231|43.994|5o|0
+‘Anbarābād|ambarabad|11l|IR|28.476|57.848|7e|0
+‘Abbāsābād|varaak;varsak|1d1|IR|36.728|51.106|7e|0
+‘Irjān|irjan|1i|JO|32.394|35.733|5i|0
+‘Ayn al Bāshā|ein al basha|71|JO|32.057|35.831|5i|0
+‘Allān||71|JO|32.118|35.744|5i|0
+‘Ayn Ḩalāqīm|ain halaqim|tj|SY|34.940|36.322|5z|0
+‘Arīqah|arika|57|SY|32.890|36.483|5z|0
+‘Uqayribāt|aaqerbate;aquerbate;uzeribat|tj|SY|35.043|37.464|5z|0
+‘Ayn ‘Īsá|ain aissa|2i|SY|36.386|38.862|5z|0
+‘Ayn at Tīnah|ain tin;ain ett tine|16p|SY|35.564|36.101|5z|0
+‘Ayn Shiqāq|ain ech cheqaq|16p|SY|35.394|36.030|5z|0
+‘Ayn ash Sharqīyah|ain ech charqiye;ain ech charuiye|16p|SY|35.332|36.100|5z|0
+‘Ayn al Fījah|ain figeh;ain fije;ain el fije|1v9|SY|33.615|36.183|5z|0
+‘Ayn al Bayḑā|ain el beida;ein el-bayda|16p|SY|35.656|35.889|5z|0
+‘Awaj|aaouaj;aavadzh;aouaj|tj|SY|34.907|36.404|5z|0
+‘Assāl al Ward|aassal el ouard;assal el ouard;assal el ward|1v9|SY|33.865|36.414|5z|0
+‘Arīshah||2f|SY|36.232|40.772|5z|0
+‘Ayn an Nasr||uz|SY|34.841|36.928|5z|0
+‘Usaylān||21k|YE|15.032|45.828|5g|0
+‘Ubāl|abal;obal|20|YE|14.988|43.544|5g|0
+‘Amd||t9|YE|15.300|47.983|5g|0
+10th of Ramadan||21u|EG|30.299|31.614|c|0
+12th Street||2h1|JM|18.211|-78.136|3h|0
+‘Ayn Jannah||1i|JO|32.335|35.764|5i|0
+`Ajmiyah||26|SA|24.217|38.500|74|0
+`Alya'||26|SA|23.824|38.883|74|0
+`Ushash||26|SA|23.500|38.917|74|0
+`Ushayrah||26|SA|24.019|39.673|74|0
+‘Ans||kn|YE|14.436|44.389|5g|0

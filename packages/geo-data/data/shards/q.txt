@@ -1,0 +1,1703 @@
+Guangzhou|can;cantao;canton;fan-yu;guanchjou;guanchzhou;guanczou;guand'ou;guandzhou;guandzou;guangdzou;guangdzov;guangjow;guangzhou shi;guanzhou;guong-ciu;gvangjcouh;kanton;kantono;kng-chiu-chhi;kong-chu-su;kouan'nktsoou;kouang-chou;kuang-chou;kuang-chou-shih;kwang-chowfu;kwangchow;kwangtsjou;p'an-yu;puyun;quancheum;quancjou;quang chau;shengcheng;ghwanzw;gu'angazu;guang zhou;guang zhou shi;guanjou|s8|CN|23.117|113.250|78|6lark
+Kinshasa|fih;kincasa;kinchasa;kinchassa;kinsas;kinsasa;kinsaso;kinshase;kinsjasa;kinszasa;kinxasa;leopoldstad;leopoldville;quinxassa;jin sha sa;jin xia sha;kin cha sa;kinasasa;kinsaca;kinsyasa;knshasa;kynshasa|12o|CD|-4.328|15.314|t|4mvot
+Cairo|al qahirah;cai;caire;cairo - alqahrt;cairu;cairus;el caire;el cairo;el kahira;el kahirah;el-qahira;il cairo;kaherah;kahira;kahirae;kahire;kair;kaira;kairas;kairo;kajro;kayro;le caire;lo cayiro;lungsod ng cairo;masr;misr;alqahrt;kai luo;kailo;keyro;khiro;qahrh;qhyr|df|EG|30.063|31.250|c|4ls2e
+Kolkata|ccu;calcuta;calcutta;caligardamana;kaelkuettae;kal'kuta;kal'kutta;kal'kuttae;kalikata;kalkata;kalkota;kalkouta;kalkueta;kalkuta;kalkutta;kolkat;kolkate;kolkato;sealdah;jia er ge da;jia li ji da;kalakata;kalakatta;klkta;klkth;klkwth;ko l ka ta;kolakata;kolkatta;korukata;kwlkata;qwlqth|2gd|IN|22.563|88.363|6j|2r9ls
+Chennai|cenaj;cenajo;cenajus;cenay;cennai;cennaj;chehnai;chenaj;chennai - cennai;chennaj;csennai;maa;maderaspatanum;madras;tamizhagam;tamulinadu;tsennai;cen ni;cena'i;cenna'i;chen'nai;chenai;chnay;chnayy;chynay;chynayy;jin nai;qing nai;tshynay|27z|IN|13.088|80.278|6j|2krjz
+Kunming|con minh;gvwnhmingz;k'un-ming-hsien;k'un-ming-shih;kmg;kchun-ming;khun-beng-chhi;kong-ming;kounmink;kuenming;kun'min;kun'min shaary;kun'min';kunmin;kunmina;kunming shi;kunmingas;kunmingo;yun-nan;yunnanfu;kanamiga;khunh ming;kun ming;kun ming shi;kunaminga;kunming si;kunminga;kwnmng;kwnmyng;kwnmyngh;qwnmyng|2i4|CN|25.039|102.718|78|2amsy
+Qingdao|cching-tao;ch'ing-tao;ch'ing-tao-shih;chheng-to-chhi;chindao;ching-do;cindao;cingdao;cjindao;csingtao;qingdao shi;sindao;tao;thanh gjao;tsin'nktao;tsingtao;tsingtau;ching tea;chingdao si;chyngdaw;cingada'o;kigada'o;kuyintavo;qing dao;qing dao shi;tshynghdaw|21q|CN|36.065|120.380|78|27pgz
+Kano|byen kano;cano;kan;kanas;ka nuo;kanw;kanw nyjryh;qnw|105|NG|12.000|8.517|u|25pw4
+Casablanca|ad dar al bayda;ad dar al bayda';anafi;anfa;cas;casa branca;casabranca;dar-el-beida;dar-uel-beyda;darul baidha;ed dar el baida;kasablank;kasablanka;kasablankae;kazablanka;kazablanko;kazamplan'ka;tigemmi tamellalt;white house;daralbyda;ka sa bu lan ka;ka sab l xng ka;kacapilanka;kasabalanka;kasabeullangka;kasaburanka;qzblnqh|ep|MA|33.588|-7.611|d|1veml
+Quezon City|keson-siti;quezon|1dk|PH|14.649|121.051|6r|1n6yg
+Queens|borough of queens|1ik|US|40.681|-73.837|47|1cpoj
+Curitiba|cwb;corityba;curityba;curytiba;kouritiba;kouritimpa;kuritib;kuritiba;kuritibae;kuritibo;kuritiwa;kuritiyba;kuriytyva;kuryciba;kurytyba;gu li ti ba;ku li qi ba;ku ri ti ba;kulichiba;kurichiba;kuritcibas;kuritipe;kwrytyba;qwrytybh|1om|BR|-25.428|-49.273|4u|10txx
+Kaduna|kad;kadun;kaduno;ka du na;kadwna;qdwnh|z2|NG|10.526|7.439|u|xwra
+Philadelphia|coaquannock;fi-sang;filadehl'fija;filadel'fi;filadel'fij;filadel'fija;filadelfi;filadelfia;filadelfiae;filadelfie;filadelfii;filadelfija;filadelfijo;filadelfio;filadelfiya;filadelfiye;ga-na-ta-jen-go-na;phl;philadelpheia;philadelphie;philly;quequenakee;fei cheng;fi la delfeiy;filadailafi'a;firaderufia;fyladlfya;fyladlfya pnsylwanya;philadelaphiya;philadelphiya;piladelpia;pilatelpiya;pilladelpia;pyldlpyh|1pc|US|39.952|-75.164|47|xlg2
+Kobe|kobe-chhi;kobe-shi;kobeh;kompe;lungsod ng kobe;gobe si;kaube;kho bea;kope;koubeshi;kwbh;qwbh;shen hu;shen hu shi|vi|JP|34.691|135.183|7g|wrdq
+Daejeon|daejeon-si;daejon;daiden;qtw;taejon;taiden;tehdzhon;tetyan;thai-tyen;da tian guang yu shi;daejeongwang-yeogsi;daejeonsi|jk|KR|36.349|127.385|77|vmad
+Kyoto|kejuots;kijota;kiotas;kioto;kjoto;kyoto-shi;kyotu;kyotum;lungsod ng kyoto;quioto;uky;gyoto si;jing dou;jing dou shi;kheiyw toa;ki'oto;kiyoto;kiyotto;kyeattea;kyoutoshi;kywtw;qywtw|159|JP|35.021|135.754|7g|va9k
+Karaj|heredi;karadj;karadje;karadsch;karadz;karadzs;karag;karatz;karej;kerec;keredi;keredzas;keredzh;kerezh;leredi;pyk;qkc;qasabeh-e karaj;ka la ji;kairaija;kalaji;karaji;kha rac;krj;kyaraji;qasabihi karaj|2r|IR|35.833|50.992|7e|v1cb
+Kathmandu|catmandu;catmandum;ktm;kantipur;kantipura;katemandu;kathmandau;kathmandou;katmando;katmandoe;katmandou;katmandu;katmanduo;katmantou;khatmandu;jia de man dou;kateumandu;kath manthu;kathamadaum;kathamadaum mahanagarapalika;kathamadu;kathamandu;katmandw;katmandww;katmantu;katomanzu;qtmndw;yem jilla|fj|NP|27.702|85.321|6h|uwv3
+Córdoba|cor;ciudad de cordoba;cordoba i argentina;cordova;corduba;kordava;kordoba;kordobo;kordov;kordova;kordova khot;kordovae;kuorduoba;vila de cordoba;kardwba;ke er duo wa;koleudoba;korudoba;kwrdwba;kwrdwba arzhantyn;kxr do ba;qwrdwbh|ja|AR|-31.413|-64.181|1n|um0m
+Gwangju|gouanjou;gwangju kong-hek-chhi;gwangju-si;kwj;koshu;kosyu;kuandzhu;kuangju;kuangjuo;kvandzhu;kvandzu;kvangdzsu;kvangdzu;kvanju;kvanzhe;kwang-choo;kwang-dschu;kwangdzu;kwangju;quansua;ghwanghjw;guang zhou;guang zhou guang yu shi;guang zhou shi;gvangaju;gwang jw;gwangjugwang-yeogsi;gwangjusi;gwangjw;kh wang cu|st|KR|35.155|126.916|77|udbe
+Quito|kita;kitas;kito;kitu;kuito;quitu;quitum;san francisco de quito;uio;ji duo;ki to;kitto;kvirrea;kvito;kwytw;kytw;qytw|1q4|EC|-0.230|-78.525|32|u03q
+Barranquilla|baq;barankil'ja;barankila;barankilija;barankilja;barran'kigia;barrancas de san nicolas;barrankil'ja;barrankilya;barranquilha;killa;la arenosa;quilla;ba lan ji ya;ba leng ji ye;balangkiya;bar rang ki ya;baranakiya;barankija;barankwla;barankwyla;brnqyyh;byarenkvila|5l|CO|10.969|-74.781|27|tl55
+Kampala|campala;ikampala;kla;kaempaala;kambaala;kampal;kampalo;kanpala;kam pa la;kambala;kampalla;kan pa la;kanpara;kapala;kmpala;qmplh|fj|UG|0.316|32.582|q|t04l
+Faridabad|faridabadas;qnf;faridabado;pharidabada|tt|IN|28.411|77.313|6j|q5j9
+Guiyang|goi-iong;guejang;guejjan;guijangas;guijango;guiyang shi;gujjan;guyan;guyyan;gveiyangz;kwe;kuei-chu;kuei-yang;kuei-yang-shih;kuej-jang;kui-iong-chhi;kweichu;kweiyang;kweiyangfu;queiyanga;quy duong;ghwyyangh;gu'iyanga;gu-iyang si;gui yang;gui yang shi;gwyyang;kuy hyang|sj|CN|26.583|106.717|78|p41d
+Guarulhos|gru;guarul'jus;qcv|26v|BR|-23.463|-46.533|4u|p2g9
+Kazan|casanum;caza;kzn;kaasan;kasa;kasan;kazan';kazan' osh;kazana;kazane;kazani;kazanj;kazano;khuazan;khusan;kozan';kuazan;kuzon;qazan;qozon;ka shan;kajan;kajhana;kha san|1uv|RU|55.789|49.122|96|nof6
+Goyang-si|goyang;qyk;goyangsi|su|KR|37.656|126.835|77|mzzh
+Gaziantep|aintab;antep;ayintap;dilok;gzt;gazi-ayintap;gaziantepa;gaziantepas;gazijantehp;gazijantep;guaziantep;nkaziantep;qazianteb;qaziantep;gaji'antepa;gajiantepeu;gaziantepi;jia ji an tai pu;ka si xan tep|q0|TR|37.059|37.383|8s|muif
+Calgary|calgaria;kalgari;kalgario;kalgaris;kalgary;kalnkari;kalqari;kelgery;yyc;ka er jia li;ka jia li;kaelgeoli;kailagari;kalghary;kalgry;kalkari;karugari;kelgari;klgry;kyalgari;kylgry;qlgry|2q|CA|51.050|-114.085|2q|luzq
+Cartagena|ctg;caratagena de indias;cartagena das indias;cartagena de indias;cartaxena de indias;carthagene;carthagene des indes;kartachena;kartageno;kartakhena;kartakhena de indijas;ka ta he na;kaleutahena;kartagyna;kartajyna;karutahena;qrtajnt kwlwmbya;qrthnh|am|CO|10.400|-75.514|27|kel4
+Chiba|chiba-shi;chibashi;ciba;qcb;tiba;jiba si;qian ye;qian ye shi;tshyba|gq|JP|35.600|140.117|7g|jpo1
+Cochabamba|cbb;ciudad cochabamba;kocabamb;kocabamba;kochabamba;kuchawampa;quchapampa;ke qia ban ba;ko cha bam ba;kochabanba;kwchabamba;kwtshabamba;qwzbmbh|hu|BO|-17.390|-66.157|3m|jari
+Qom|dakbayan sa qom;ghom;homo;kom;kum;kum shaary;kumas;qum;gomu;koma;ku mu;kuvom;qm;qwm|1t3|IR|34.640|50.876|7e|jag0
+Aba|aba i nigeria;qax;a ba;aba abya|6|NG|5.107|7.367|u|j8k8
+Qiqihar|ca-ca-hak-i;ch'i-ch'i-ha-erh;ch'i-ch'i-ha-erh-shih;chhe-chhe-ha-ngi-su;ciciharas;ciciharo;cicikar;cicikhar;lung-chiang;lung-chiang-hsien;lungkiang;ndg;qiqiha'er;qiqiha'er shi;qiqihaer;qiqihar shi;qiqihar-chhi;te te cap nhi;tsitsihar;zizikar;chichi har;chichiha-eol si;chichiharu;chichiharu shi;chychyhar;qi qi ha er;qi qi ha er shi|ud|CN|47.341|123.960|78|iwu4
+Konya|conia;iconio;iconium;ikonio;ikoniow;kya;ko'niya;kon'ja;koni;konia;konieh;konija;konja;konjao;kuniyah;kuon'ja;qonia;qonya;qonye;ke ni ya;kean'ya;kon'ya;qwnyh;qwnyt|13i|TR|37.871|32.485|8s|irka
+Columbus|cmh;columbopolis;columbus i ohio;franklin;franklinton;kalumbus;kolambus;kolompous;kolumbas;kolumbs;kolumbu;kolumbus;kolumbusa;kulumbus;ge lun bu;kalabasa;kalambasa;kholambas;klmbws awhayw;kolambas;kolambasa;kolampas;kolleombeoseu;koronbasu;kwlwmbws;qwlwmbws|1mg|US|39.961|-82.999|47|i7y2
+Duque de Caxias|caxias;duke de kashijas;duke de kasijasas;duki di kashias;duki di kasias;duki-di-kashias;qdq;duki ci ka cheiy s;dukijikasiaseu;dukuye de kaksa'iyasa;dwky dy kashys ryw dw zhanyrw;dwq dy kaksyas;ka xi ya si gong jue cheng|1vd|BR|-22.786|-43.312|4u|hjfd
+Jos|dzhos;dzos;joseu;josu;jws;jws nayjyrya;qiao si|1qg|NG|9.928|8.892|u|hi9k
+Chihuahua|altepetl chihuahuah;byen chihuahua;cuu;chihuahua city;chihuahua by;chiuaua;chiuauae;chivava;cihuahua;ciuaua;dakbayan sa chihuahua;tsiouaoua;chiwawa;chyywaywa. chyywaywa;qi wa wa shi;zhi hua hua shi|gs|MX|28.635|-106.089|2g|hceo
+Zarqa|az zarqa';ehz-zarka;kalaat el zerka;qza;qal'at az zarqa';zarka;zerka;jaleuka;zaruka;zha er ka|2iv|JO|32.073|36.088|5i|gzmh
+Jalandhar|dzalandar;dzalandhar;dzhalandkhar;dzsalandhar;galangar;jalandar;jullundur;jullundur city;qju;gu lang da er;jaladhara;jalandhara;jalandhari;jalantar;jallandaleu;jarandaru;jlndr|1sf|IN|31.326|75.579|6j|gtui
+Cotonou|appi;coo;catonou;cotonu;katanu;kotonou;kotonu;kotonuo;kutonu;ji da nu;ke tuo nu;kottonau;kwtwnw;qwtwnw|17z|BJ|6.365|2.418|1b|gpuo
+Homs|choms;emesa;hims;himsa;homsas;homsz;houmousse;hums;humus;kh'oms;khiums;khoms;qhs;h xms;himasa;hms;homsa;homseu;homsi;homusu;huo mu si;hwms;mdynt hms|uz|SY|34.727|36.723|5z|gmb0
+Qinhuangdao|bpe;cchin-chuang-tao;ch'in-huang-tao;ch'in-huang-tao-shih;chin-hong-to-chhi;ching wang tao;chinwangtao;chinxuangdaw shehiri;cin'khuandao;cing-huong-do;cinhuangdao;cinhuangdauo;cinkhuandao;cinkhuangdao;cjinhuandao;shp;tan hoang gjao;chinhwangdao si;kynghwangdaw;qin huang dao;qin huang dao shi;tshnhwanghdaw|ub|CN|39.932|119.588|78|ga7a
+Kraków|carcovia;cracau;cracovia;cracovie;cracow;krk;kraka;krakau;krakiv;krakko;krakobia;krakov;krakova;krakovi;krakovia;krakovija;krakovja;krakovo;krakowo;krakuw;krokuva;ke la ke fu;keulakupeu;kraku f;krakupha;krakwf;kurakufu;qrqwb|175|PL|50.061|19.937|9u|g6lm
+São Bernardo do Campo|qsb;sbc;sbcampo;san-bernardo-du-kampu;sao bernardo|26v|BR|-23.694|-46.565|4u|fxl8
+Quetta|ketta;kotah;kueta;kveta;kvetta;kwatah;kweta;shal;shalkot;uet;khewt ta;ko'ita;koyeta;kuetta;kui da;kuvetta;kverra;kwyth|70|PK|30.184|67.001|6g|fq3v
+Jeonju|chn;chenju;chondzhu;chongju;chonju;chunju;condzu;dzondzu;jenchu;tjyen-tjyou;tschon-dschu;tsiuentcheou;tyondyu;jeonjusi;jonju;jwnjw;jywnjw;quan zhou;quan zhou shi|1ke|KR|35.822|127.149|77|f8xs
+Denver|den;dehnver;denber;denvr;denver county;denvera;denveres;denveris;denverium;denvero;denwer;mile-high city;ntenver;queen city of the plains;saint charles;the mexican diggings;the spanish diggings;dainavara;dan fu;denabhara;denabhara ka'unti;denavara;denba;denbeo;denbhara;denvar;denveri;denvhara;denwexr;dnfr;dnwr;dnwr klradw;dnwwr;tenvar|i2|US|39.739|-104.985|2n|emnl
+Osasco|osasku;qoc|26v|BR|-23.532|-46.792|4u|ej1c
+Kryvyi Rih|kwg;krivi rih;krivi rog;krivii rih;krivij rig;krivij rih;krivijriha;kriviy rig;krivoi rog;krivoj rog;krivojroga;krivoy rog;krivoy roq;krivyj rig;kriwoi rog;krovoi rig;kruevuey rih;kryvy rig;kryvy rih;kryvy rog;kryvyj rih;kryvyj rihas;kryvyy rih;krywyj rih;krzywy rog;ke lei wei li ge;ke li wo luo ge;keulibiliheu;kh ri wi rikh;kryfy ryh;kryfyy ryh;qryby ryh|l8|UA|47.910|33.380|8v|dzdo
+Krasnodar|ekaterinodar;krr;krasnodara;novorosyisk;yekaterinodar;ke la si nuo da er;keulaseunodaleu;kurasunodaru;qrsnwdr|145|RU|45.045|38.976|96|dxff
+Guilin|garadskaja akruga gujlin';guejlin;guilin shi;gujlin;gujlin';gveilinz;kwl;kuei-lin;kuei-lin-shih;kuej-lin;kui-lim-su;kweilin;kweilin-hsien;lin-kuei;lin-kuei-hsien;lin-kwei;ling-ch'uan;que lam;gu'ilina;gu-ilin si;gui lin;gui lin shi;kuy hlin|s9|CN|25.282|110.286|78|dx1k
+Colombo|cmb;columbo;columbum;kalomba;kolombas;kolombo;kolompo;kolonbo;ge lin bao;kalambo;kalombo;ke lun po;kealambea;kholambo;klmbw;kolabo;kolambo;kollombo;kolumpu;kolunbu;koronbo;kwlmbw;kwlwmbw;qwlwmbw|2gx|LK|6.935|79.849|5y|dw0y
+Chisinau|kiv;kischinew;kiscinev;kishinef;kishinehu;kishinev;kishiniv;kishinjov;kisinaou;kisinev;kisineva;kisinevo;kisiniovas;kisinjev;kisinov;kisinyov;kisyneu;kiszyniow;cisina'u;cisinau;ji xi ne wu;kishinau;kisineou;kyshynaw;qysynb|h1|MD|47.006|28.858|8l|dmqi
+Cancún|cun;ciudad cancun;kan'koun;kankun;kankuna;kankunas;gang guan;kan kun;kang kun;kangkun;kankwn;kankwn. kyntana rw;qnqwn|1tf|MX|21.174|-86.847|2b|dgsy
+Santiago de Querétaro|ciudad queretaro;kepetapo;keretaro;qro;queretaro;queretaro city;queretarum;sant'jago-de-keretaro;santiago tlachco;santiago nte keretaro;santiagu di queretaro;santijago de keretaro;santjago de keretaras;santjago de keretaro;ke lei ta luo;keletalo;kere ta ro;krtarw krtarw;kwartarw kwartarw;qrtrw;santiyago de keretaro|1ta|MX|20.588|-100.388|40|dfen
+Kermanshah|bahtaran;bakhtaran;ksh;kermansah;kermansaho;kermanschah;kermanshahan;kermanshakh;kirmansah;kirmasan;province de kermanshah;provincia de kermanshah;provinco kermansah;qahremanshahr;astan krmanshah;ke er man sha he;kerumansha;krmanshah|11m|IR|34.314|47.065|7e|db8s
+Cochin|british cochin;cok;cochim;fort cochin;kochi;kochin;koczin;kuchi bandar;malabar;ke zhi;keacci;kocci;koci;qwzy|11j|IN|9.940|76.260|6j|cyl4
+Abeokuta|qat;a bei ao ku ta;abe-okuta;abwkata;abywkwta|1me|NG|7.156|3.345|u|cpn0
+Kayseri|asr;caesarea;caesarea in cappadocia;casarea;cearee;cesarea;cesarea de capadocia;cesarea in cappadocia;cesaree;eusebeia;kaisareia;kaisaria;kaisarie;kaisarije;kaiseri;kaiseris;kaizarie;kajseri;kajsery;khuajseri;mazaca;qaisariye;qayseri;kai sai li;kaiseli;ki se ri;qysry;qysryh;qysryt;qyysry|117|TR|38.732|35.485|8s|cpfs
+Glasgow|gla;glascho;glaschu;glasgovo;glasgua;glaskobe;glazga;glazgas;glazgo;glazgos;glazgou;glazgov;glazgova;glazgua;glesga;kak-la-su-ko;qlazqo;galasago;ge la si ge;geullaeseugo;ghlaskw;glasago;glasgo;glasgw;glasgwv;glyasgo;gurasugo;jlasjw;kilasko;klas kow|210|GB|55.865|-4.258|8z|cohw
+Chiclayo|cix;chiclaium;chiklajo;chiklayu;chyklaja;ciklajus;chikeullayo;chikurayo;chyklayw;qi ke la yue;tshyklayw|16f|PE|-6.771|-79.841|3n|cdi7
+Kuching|kch;kucingas;gu jin;ku ching;kuchin;kucinga;kwchyng;kwtshyngh;qwzyng|20f|MY|1.550|110.333|6m|c84n
+Onitsha|onicha;qni;ao ni cha|3i|NG|6.150|6.786|u|c0x6
+Huai'an|ch'ing-chiang;ch'ing-chiang-p'u;ch'ing-chiang-shih;hia;huai-yin;huai-yin-ch'eng;huai-yin-hsien;huai-yin-shih;huaiyin;hwaiyin;hwaiyin-hsien;qingjiang;tsingkiangpo;tsinkiangpu|27o|CN|33.589|119.019|78|bwf2
+Warri|bappi;qrw;varri;wa li;wali;wari;wary|ka|NG|5.517|5.750|u|bhlj
+Québec|altepetl quebec;bandaraya quebec;cathair quebec;ciutat de quebec;jiji la quebec;kebec vile;kebek;kebeko;kebeku;kempek;kevek tava;kota quebec;kuehbehk;kvebek;kvebeka;kvebekas;kwebek;kwebek shehiri;lungsod ng quebec;qc;quebec ceety;quebec city;quebec hiria;quebec llaqta;quebec-chhi;quebec-su;quebecborg;quebecceaster;quebecstad;quebecum urbs;siudad ti quebec;tchubec;thanh pho quebec;vila de quebec;ville de quebec;yqb;kbk;kebaika sahira;kh wibek|1t8|CA|46.812|-71.215|56|bbv7
+Tyumen|cjumen';tjm;temen;tioumen;tiumen;tiumene;tjoemen;tjumen;tjumen';tjumen' khot;tjumena;tjumenj;tjumeno;tuemen;tumen;tumenum;tyoumen;tyumen';tyumeny;chumeni;qiu ming;tyumena;tywmn;tywmyn|2by|RU|57.152|65.527|7p|b4jz
+Leicester|caerlyr;leicestria;leiscester;lestehr;lester;lestera;lesteris;lestur;leysester;qew;lai si te;laystr;les texr;leseuteo;lstr;resuta|nd|GB|52.639|-1.132|8z|awok
+Ajman City|ajman;al ajman;qaj;ujman|1j|AE|25.402|55.479|62|ai43
+Qionghai|bar;ch'iung-hai;ch'iung-tung;ch'iung-tung-hsien;chia-chi;chia-chi-chen;chia-chi-shih;jiaji;jiaji zhen;kachek;katchek;qhx;qionghai shi;chunghai si;jia ji;qiong hai;qiong hai shi|tc|CN|19.242|110.464|78|aadc
+Kemerovo|kej;kemer;kemerava;kemerova;kemerovas;kemerovo khot;kemerowo;shcheglovsk;ke mai luo wo;kemelobo;kmrwf;kymyrwfw;kymyrww;qmrwbw|11e|RU|55.333|86.083|6u|a84i
+Kansas City|caasimada kansas;city of kansas;dinas kansas;greenwood;ilu kansas;kansas city i missouri;kansas lakanbalen;kansas sity;kansasurbo;kanzas shehiri;kanzas siti;kanzas sitis;kanzas-sici;kanzas-siti;kanzassitija;kota kansas;lungsod ng kansas;mkc;maple gardens;milton;town of kansas;westport;winnetonka;winnwood;kaenjaseusiti;kan sa si cheng;kanasasa siti;kansas syty;kanzasushiti;kencas nakaram;kensasa siti;qnzs syty|1ee|US|39.100|-94.579|2f|a6sy
+Gdańsk|danceke;dancigo;dantsic;danzica;danzig;gdn;gdan'sk;gdanjsk;gdans'k;gdanska;gdanskas;gdunsk;gedanum;gothiscandza;gudan'sku;gydanysg;nkntansk;qdansk;gadanska;gdnsq;ge dan si ke;geudanseukeu;ghdansk;gudanisuku;katansk;kday sk|1r2|PL|54.352|18.649|9u|9wdl
+Kirov|kvx;khlynov;kirau;kirof;kirov i kirov oblast;kirova;kirovas;kirow;viatka;vyatka;wjatka;ji luo fu;kilopeu;kirofu;kyrwf;kyrwf kyrwf awblast;kyrww;qyrwb|12s|RU|58.597|49.660|8w|9sx3
+Colorado Springs|cos;el paso;fontes coloratenses;kalarada-spryngs;kolorado springs;kolorado springsas;kolorado sprinqs;kolorado-springs;kolorado-springz;koloradospringsa;koloranto sprin'nks;kalorado sprinsa;ke luo la duo si pu lin si;klradw aspryngz;kolloladoseupeulingseu;kolorado springja;kolorryado springas;kororadosupuringusu;kwlwradw sbrynghs;qwlwrdw spryngs|i2|US|38.834|-104.821|2n|9sag
+Karagandy|kgf;karaganda;karagandi;qaragandi;qaraghandy|10d|KZ|49.802|73.102|5h|9om0
+Constantine|czl;cirta;constantina;konstantina;konstantini;jun shi tan ding;kanstainta'ina;konsutantinu;qsntynh;qsntynt;qwnstntyn|ic|DZ|36.365|6.615|3|9nap
+Cheboksary|csy;ceboksarad;ceboksarai;ceboksari;ceboksary;chabaksar;cheboksar;cheboksar';cheboksara;cheboksari;chehbaksary;choupachkar;csebokszari;czeboksary;shoupashkaru;shubashkar;shupashkar;shyvashar;supaskar;tcheboksary;tjeboksary;tscheboksary;tscheboxari;tseboksaro;tseboksary;tsjeboksari;tsjeboksary;txeboksari;txeboksary;chebogsali;chebokusaru;chybwksary;qie bo ke sa lei;tshybwksary;zbwqsry|hh|RU|56.132|47.252|96|9kql
+Kozhikode|ccj;calecute;calicut;calicutium;city of spices;kal'kutta;kalicut;kalikuto;kojikode;kolikod;kozhikkot;kozhikod;kozikkot;kozikode;kozsikode;kajahikode;kajhikada;kalikotu;kalykwt;karikatto;ke ze ke de;kealikkeat;kealikkeat jilla;kho chi khod;kojhikora;kojikodeu;kolikkot;kolikkota;kolikkotu;kolikoda;kolikora;qwzyqwd|11j|IN|11.248|75.780|6j|9fg2
+Uyo|quo|1r|NG|5.051|7.934|u|9cvy
+Kousséri|fort fureau;fort-foureau;kusseri;fwr fwrw;kwsyry;qswr|o6|CM|12.077|15.031|j|9c2j
+Kaliningrad|caliningrado;calininopolis;kgd;kalinin'nkrant;kaliningrada;kaliningradas;kaliningrado;kaliningradum;kaliningrau;kalininqrad;kalinjingrad;kalinyingrad;karaliaucios;karaliaucius;kenisberg;koenigsbarg;koenigsberg;koenigsberg in preussen;korigsberg;krolewiec;jia li ning ge lei;kalininagrada;kalliningeuladeu;kalynynghrad;kalynyngrad;kariningurado;qlynyngrd|zk|RU|54.706|20.511|8u|9bm2
+Karbala|karbala';karbalaa;karbalo;karbila;karmpala;kerbala;kerbela;meshed hussain;meshed hussein;nainawa;qerbelaja;shathi'ul-furat;vilojati karbalo;al-ghadiriya;ka er ba la;kaleuballa;karabala;karpala;karubara;karubara xian;krbla;ktrbala|10i|IQ|32.616|44.025|5o|9b82
+East Jerusalem|aust-jerusalem;baitulmuqaddis timur;dogu kudues;ekialdeko jerusalem;gjong jerusalem;gerusalemme est;ida-jeruusalemm;istochen erusalim;istocni jerusalem;istocni jeruzalem;iztochen jerusalim;jerusalem east;jerusalem est;jerusalem oriental;jerusalem-est;jerusalen este;oestra jerusalem;oost-jeruzalem;orienta jerusalemo;ost-jerusalem;ostjerusalem;skhidnij erusalim;urselime rocvetisi;uskhodni ierusalim;vostochnyj ierusalim;vychodni jeruzalem;wschodnia jerozolima;yerusalem timur;yerusalem wetan;yerusalemu ya mashariki;yerushalayim oryentala;alqds alshrqyt;dong ye lu sa leng;dong-yelusallem;dongerusaremu;kilakku erucalem;mshrqy yrwshlm;mzrh yrwslym;qds shrqy|0|PS|31.783|35.234|66|96hc
+Oakland|oak;oakland i california;okland;oklandas;oklend;oklenda;oouklant;oukland;ouklend;quercupolis;ao ke lan;awkland;awklnd;okalanda;okalyanda;okeullaendeu;oklant;okurando|dj|US|37.804|-122.271|3o|8zib
+Shymkent|cit;chimkent;chymkent;cimkent;schymkent;shimkent;simkent;simkenta;simkento;sjimkent;sjymkent;somkent;symkent;symkentas;szymkent;tsjimkent;ximkent;xymkent;chymknd;qi mu ken te;shimkenti;shimukento;shmkynt;shymknt;simakenta;swimkenteu;symqnt|0|KZ|42.300|69.600|5h|8vgw
+Gifu-shi|gifu;gifu city;gihu;gifushi;gihu si;qi fu;qi fu shi|qg|JP|35.423|136.760|7g|8ivm
+Kollam|coilum;coulao;desinganadu;kolam;kolamo;kullamalai;kvilon;quilon;keallam;kollama;korramu;kui long;kwlam;kwlm|11j|IN|8.881|76.585|6j|8g4z
+Kandahār|candahar;kdh;kandagar;kandaharo;kandehar;kandhar;qandahar;kan da ha;kandaharu;kndhar;qndhar|zy|AF|31.613|65.710|6e|8due
+Diadema|qdw|26v|BR|-23.686|-46.623|4u|8dex
+Cleveland|cle;cleaveland;forest city;klevalehnd;klevlando;kliulend;klivelant;klivland;klivlandas;klivlend;klivlenda;ka fu lan;ke li fu lan;keullibeullaendeu;kilivlant;klebhilyanda;klivhalanda;klyfland;klywlnd;kuriburando;qlyblnd|1mg|US|41.499|-81.695|47|8bfs
+Bochum|baukem;bochoum;bochumas;bohuma;bokhem;bokhum;qbo;bo hong;bo khum;bofumu;bohum;bokhuma;bokhumi;bwkhm;bwkhwm;bwkwm|1kk|DE|51.482|7.216|8f|89mp
+Betim|betin;qbk;bechin;bei ting;betima|1e0|BR|-19.968|-44.198|4u|88ao
+Kaunas|caunas;couna;kun;kaounas;kauen;kauna;kauno;kauns;kawnas;kovno;kowno;palemonas;kao na si;kaunaseu;kaunasu;khea nas;konasa;qwbnh|10z|LT|54.903|23.910|9s|812r
+Canberra|cbr;camberra;canberrah;kamberra;kambra;kampera;kanapera;kanbera;kanbero;kanberr;kanberra;kanberrae;kanberre;kham-phi-la;kaenbeola;kainabara;kainberra;kan pei la;kanabera;kanbra;kanpara;kenabera;kyanabara;kyanabera;kyanbera;kynbra;qnbrh|5u|AU|-35.283|149.128|89|7vrc
+Kenitra|al qunaytirah;al-kunajtira;kenitro;khenifra;lyautey;mina hassan tani;nna;port laoti;port-lyautey;ville de kenitra;alqnytrt;gai ni te la;keniteula;kenitora;qnytrh|15c|MA|34.261|-6.580|d|7uui
+Christchurch|chc;christopolis;cristcirice;kraistcerca;kraistcercas;kraisttserts;krajstchehrch;krajstcherch;krajstchjorch;krajstchurch;krayscoerc;kraystcherch;kristkirko;otautahi;ji du cheng;ke lai si te che qi;keulaiseuteucheochi;khi rstcheirch;kiraistcerc;kra'istacarca;kraystshrsh;kuraisutochachi;qryystzrz|dy|NZ|-43.533|172.633|a9|7st2
+Shekhupura|qila sheikhupura;sekhupura;sheikhu pura;sheikhupura;sheikkhupura;shekkhupura;ceykkuppura;shykhwpwra;shykhwpwrh;shykhwpwrh pakstan;xie hu bu er|1sf|PK|31.713|73.986|6g|7qs7
+Coventry|cvt;coventria;koventri;koventrija;koventris;koventry;kovuntri;kao wen chui;kawntry;khx wen thri;kobeonteuli;kovhentri;kwfntry;qwbntry|nd|GB|52.407|-1.512|8z|7p7i
+Nur-Sultan|ak-mola;akmola;akmolins'k;akmolinsk;aqmola;astana;astano;asztana;cilinograd;noer-soeltan;nour-soultan;nur-soltan;nur-sultano;ostona;qaraotkel;tse;tselinograd;a si ta na;aseutana;astanh;astant;asutana;nwr sltan;nwrsltan;nwrswltan;yastana|1ln|KZ|51.180|71.446|5h|7eo4
+Taihecun|ch'i-ho-ho;ch'i-t'ai-ho;qitaihe;taihe;tai he;tai he cun|ud|CN|45.763|130.850|78|7e89
+Piracicaba|pirasikaba;pirasykava;qhb;pi la xi ka ba|26v|BR|-22.725|-47.649|4u|7c1t
+Corrientes|cnq;ciudad de corrientes;karyentehs;korientes;korijentes;korjentesas;korrientes;taragui;ke lian te si;kolienteseu;korientesu;koriyentesa;kwrynts;kwryynts;qwryynts|im|AR|-27.468|-58.834|1n|79mj
+Kaluga|caluga;klf;kaloega;kalouga;kalug;kalugae;kalugo;kaluqa;kalyga;ka lu jia;kalluga;kalwga;kalwgha;karuga;klwga;qlwgh|zn|RU|54.529|36.275|96|79k2
+Qazvin|dakbayan sa qazvin;gzw;gazvin;kazvin;kazvinas;kazwin;kuazvin;qazwen;jia ci wen;kajeubin;kazvina;kxs win;qzwyn|1t0|IR|36.269|50.004|7e|75fn
+Córdoba|cardoue;cordoa;cordoba i spania;cordoue;cordova;corduba;kordava;kordoba;kordova;kordovo;kordowa;odb;ge duo hua;ke er duo wa;koleudoba;korudoba;kurtupa;kwrdwba;kxr do ba;qrtbh;qrtbt;qwrdwbh|3j|ES|37.892|-4.773|91|71f0
+Chanda|candrapur;chandrapur;candrapura;candrapura jille;candrapuram;chandrapwr;chndrapwr;chndrpwr;qian de la pu er|1ae|IN|19.951|79.295|6j|71cv
+Chongjin|cchongdzin;ch'ongjin;cheongjin;chkhonchzhine;chkhondzhin;chkhundzhin;chonjin;chonzhin';condzinas;congjin;cshongdzsin;rgo;seishin;seisin;tschiun-tschan;ch xng cin;cheongjinsi;chwngjn;congjina;qing jin shi|1kb|KP|41.796|129.776|70|70bc
+Corpus Christi|crp;korpous kristi;korpus kristi;korpus-kristi;korpus-krysty;korpuskristi;ke po si ke li si di;khxrpaskh ri sti;kopasukurisuti;kopeoseukeuliseuti;korpasa kristi;kwrbws krysty;kwrps krysty;qwrpws krysty|298|US|27.801|-97.396|2f|6y22
+Jundiaí|jundiahy;jurundiay;qdv;zhundiai;zhundijai;zundiajus;jundiya'i;jwndyay;rong di ya yi|26v|BR|-23.186|-46.884|4u|6w51
+Akita|axt;akita-shi;akita si;akyta;qiu tian;qiu tian shi|1l|JP|39.717|140.117|7g|6uyt
+Katowice|catowice;ktw;katavicy;katobitse;katovica;katovicai;katovice;katovice osh;katovicum;katovits;katovitse;katowicy;katowihi;kattowitz;kha-thok-vi-chu;stalinogorod;stalinograd;stalinogrod;ka tuo wei ci;ka tuo wei zhi;ka tuo wei zi;katobiche;katovis'sa;katovitsa;katovitses;katwfytsh;katwwch;katwwyts;ketovis;kha to wit se;kha to wits;kyatobhisa;qtwbyz;tcadrkatovitse|22n|PL|50.258|19.028|9u|6suc
+Chimbote|chm;chimputi;cimbote;cimboto;chinbote;chymbwth;qin bo te|2jg|PE|-9.085|-78.578|3n|6skm
+Cluj-Napoca|clj;castrum clus;claudiopolis;clausemburgo;clausenburg;cluj;cluj napoca;kalosvar;klausenburg;klouz-napoka;klujo;kluz;kluz napok;kluz-napoka;kluza-napoka;kluzas-napoka;kluzh-napoka;kluzh-napoka khot;koloszvar;kolozsvar;napoca;ke lu ri-na bo ka;keullujinapoka;khluch-na po ka;kluja-napoka;klwj nabwka;klwj napwka;klwzh napwka;klwzh-napwka;klwzh-npwka;qlwyznbwrg|hs|RO|46.767|23.600|8i|6sek
+Cherepovets|cee;cerepovec;cerepoveca;cerepovecas;cerepoveco;cerepovet;cerepovets;cerjepowjec;charapavec;cherepovec;cherepovec';cherepovetz;cserepovec;czerepowiec;tcherepovets;tjerepovets;tscherepowez;tserepovets;tsjerepovets;txerepovets;chelepobecheu;chrpwwts;chyrypwwts;qie lie bo wei ci;tshyrybwfyts|2fa|RU|59.133|37.900|96|6rmi
+Cusco|cuz;ciudad del cuzco;cosco;cuschum;cuscu;cuzco;kousko;kuska;kuskas;kusko;qusqu;kosko;ku s ko;ku si ke;kucukko;kuseuko;kusuko;kuzko;kwzkw;qwsqw|j5|PE|-13.523|-71.967|3n|6ouk
+Oshawa|osava;oshava;qwa;yoo;ao sha hua;awshawa;osyawa|1mw|CA|43.900|-78.850|56|6mbv
+Chernihiv|cernigau;cernigiv;cernigivo;cernigovas;cernihiv;cernihivo;cernihiw;cernihov;cerniqov;charnigau;chernigiv;chernigov;csernyihiv;czernihovia;czernihow;tchernihiv;tjernihiv;tschernigow;tschernihiw;tsernigiv;tsernihiv;tsjernihiv;txernihiv;cheleunihiu;chernigovi;cherunihiu;chrnyhyf;qie er ni ge fu;tshrnyhyf;z'rnyhyb|gj|UA|51.506|31.285|8v|6les
+Irbid|arbela;irbidas;qir;arbd;ileubideu;irubido;yi er bi de|wv|JO|32.556|35.850|5i|6l94
+Craiova|cra;croiova;kraiov;kraiova;krajova;krajova khot;krajowa;ke la yue wa;keulaioba;kraywfa;kraywwa;krayywwa;qrywbh|lm|RO|44.317|23.800|8i|6ioe
+Constanţa|cnd;constanca;constancia;constantia;constantza;constanza;costansa;costanza;kanstanca;kjustendzha;koestence;konstanca;konstancae;konstanco;konstansa;konstantsa;konstantza;konstanza;kuestence;kustenja;kustenje;kustenji;kyustendja;tomis;kang si tan cha;khxn s tan sa;konseutancha;kwnstansa;kwnstantsa;qwnstnzh|id|RO|44.181|28.634|8i|6i3r
+Kyzylorda|ak-mechet;ak-mechet';fort perovskij;fort perovsky;kzo;khizilorda;kizilorda;kizilornta;kozolorda;kuzulorda;kyzylarda;kzyl-orda;perovsk;qizilo'rda;qizilorda;qysylorda;qyzylorda;ke zi lei ao er da;khuy si lxx r da;kijilloleuda;kijilorada;kuzuroruda;kyzylwrda;qyzylwrda;qzl awrda|158|KZ|44.853|65.509|73|6fhc
+George Town|dzhordzhtaun;dzordz taun;dzordztauna;dzordztaunas;georgetown;gorgtauno;khiau-chhu-su;pen;penang;pinang;pinang george town;cxrc thawn;jarj tavun;jarja ta'una;jojitaun;jrj tawn pnang;jwrj tawn;jwrj twn;jwrjtwn;qiao zhi shi|1pa|MY|5.411|100.335|6l|6fhc
+Anchorage|anc;alaska city;an'koreitz;ancoraria;angits;ankoric;ankoridz;ankoridza;ankoridzas;ankoridzh;ankorij;ankorydzh;ankuridzh;brownville;dgheyay kaq';enkoridz;kisagvik;port woodrow;qatuk'e'usht;ship creek;tan;ves dnaghildeqt;woodrow;aengkeoliji;amkareja;an ke la zhi;ancorage byuro;ankarej;ankarejji;ankwryj;aynkrayj alaska;enkarej;enkoreja|2n|US|61.218|-149.900|1h|6eh3
+Aomori|aoj;aomori-shi;aomorishi;aomoli si;awmwry;qing sen;qing sen shi|48|JP|40.817|140.733|7g|6e8q
+Cherkasy|ckc;cerkasad;cerkasai;cerkasi;cerkaso;cerkassi;cerkasy;charkasy;cherkas khot;cherkasi;cherkassi;cherkassy;circassium;cserkaszi;czerkasy;tcherkassi;tcherkassy;tjerkasy;tscherkassy;tserkasso;tserkasy;tsjerkasi;tsjerkasy;txerkassi;txerkasy;cheleukasi;chrkasy;chrkysy;chyrkasy;qie er ka se|gi|UA|49.429|32.062|8v|6dls
+Cincinnati|cvg;cincinnatopolis;covalts station;cyncynaci;fort washington;losantiville;porkopolis;queen city;queen city of the west;sinsinati;sinsinatis;sinsinatti;sinsinnati;cincinatti;shinshinati;sinasinati;sinsinaeti;synsynaty;synsynty;synsynty awhayw;xin xin na ti|1mg|US|39.127|-84.514|47|6d4f
+Białystok|bialystok;balstoge;belastok;belostok;belostoko;bialistok;bilostok;bjalistok;bjalistoka;bjalistoko;bjelostock;bjolystok;byelostok;qyy;bi ya wei si tuo ke;biawiseutokeu;byalystwk;byawystwk|1qt|PL|53.133|23.164|9u|6973
+Gumi|kibi;kumi;kwimi;qkm;gui wei shi;gumisi|1ka|KR|36.114|128.336|77|68ji
+Catania|cta;catane;catina;katane;katania;katanija;katanya;qtnyh|22d|IT|37.492|15.070|9c|68hb
+Limeira|limejra;qgb;li mei la;li mey ra;limaye'ira|26v|BR|-22.565|-47.402|4u|67i9
+Tsuen Wan|ch'uan-wan;tsun wan;tsun wan wai;quan wan|0|HK|22.371|114.113|68|66s8
+Sétif|qsf;sathif;satif;setifas;setyf;sitifis;stif;sai ti fu;setifu;setipeu;stf;styf;styp;wlayt styf|270|DZ|36.191|5.414|3|66kt
+Greensboro|gso;grijnsburo;grinsboras;grinsboro;grynsbara;qrinsboro;ge lin si bo lei;geulinjeubeoleo;ghrynzbwrw;grinsaboro;grynsbwrw;grynzbwrw karwlynay shmaly;grynzbwrw shmaly kyrwlayna;gurinzuboro;kri ns bo ro|1k2|US|36.073|-79.792|47|6466
+Zagazig|az zaqaziq;ehz-zakazik;ez zaqaziq;qzz;zaqaziq;alzqazyq;jagajigeu;zai jia ji ge|21u|EG|30.588|31.502|c|63zd
+Ismailia|al-isma'iliyah;ismailieh;ismailija;ismailiya;ismailiyah;ismailiye;ismayilia;ismoiliya;iszmailija;qiv;iseumaillia;isma'iliya;isumairia;xis me xi li xa;yi si mei li ya|x3|EG|30.604|32.272|c|63rh
+Karlsruhe|carlsruhe;carolsruha;fkb;kallsruh;karlsroue;karlsrue;karlsrueh;karlsruje;ka er si lu e;kaleulseulue;karlsaruha;karlsrwh;karlsrwhh;karusurue;qrlsrwhh|6f|DE|49.009|8.404|8f|62zb
+Maebashi|maebashi-shi;maebashishi;maebasi;maehbasi;ma-ebasi si;qian qiao;qian qiao shi|so|JP|36.400|139.083|7g|6253
+Horlivka|gorlauka;gorlivka;gorlovk;gorlovka;gorlovko;gorlowka;horliwka;qorlivka;ge er luo fu ka;holeulliuka;hwrlybqh;hwrlyfka|lr|UA|48.336|38.053|8v|5yxi
+Kostroma|costroma;kmw;kastrama;kostrom;kostromna;kosztroma;ke si te luo ma;koseuteuloma;kosutoroma;kwstrwma;qwstrwmh|13r|RU|57.766|40.927|96|5y8o
+Gijón|chichonas;gigia;hihono;khikhon;kixoi;qij;xixon;gyjwn;hihon;hyhwn;khi khxn;khikhoni;khykhn;khykhwn;kikon;xi hong|0|ES|43.536|-5.662|91|5y5u
+Kashgar|k'a-shih;k'o-shih;khg;kachgar;kaixgar;kaschgar;kasgar;kasgara;kasgaras;kash;kashgar kona shahr;kashgar kone shahr;kashi;kashi shi;kashkar;kasjgar;kaszgar;kaxgar;kona shahr;qashqar;qasqar;qeshqer;shu-fu;su-fu;ka shen;kasagara;kaseu si;kashghr;kashqar;kashugaru;kashugaru shi;ke shen shi|2hc|CN|39.471|75.990|7j|5vz1
+Tshikapa|chikapa;tsh;qi ka pa;tshykaba|10r|CD|-6.416|20.800|y|5qdi
+Chula Vista|chula-vista;chulavista;cula vista;chullabiseuta;churabisuta;chwla wsta;chwla wysta kalyfrnya;cula bhista;qiu la wei si ta;tshwla fysta;zwlh wysth|dj|US|32.640|-117.084|3o|5p25
+Chandler|candler;candleris;chandler junction;chandlur;chaendeulleo;chandora;chndlr aryzwna;cyandlara;qian de lei;tshandlr|4v|US|33.306|-111.841|4h|5l98
+Cần Thơ|kan tho;vca;kanto;qin ju shi|jf|VN|10.037|105.788|67|5kb2
+Novo Hamburgo|novo amburgo;novo hamburg;novu-amburgu;potiguara;qhv;nobho hamaburgo;nobuambuleugu;nowu xam bur ku;xin han bao|1vc|BR|-29.678|-51.131|4u|5fv5
+Gdynia|civitas gdinensis;gdina;gdingen;gdinio;gdinja;gdinya;gdyna;gdyne;gdynja;gotenhafen;gothenhafen;kak-ten-ni-a;nkntinia;qyd;gdinia;gdnya;gdynyh;ge ding ni ya;geudinia;ghdynya;gudinya|1r2|PL|54.519|18.532|9u|5fs2
+Qarchak|qrchk|28t|IR|35.429|51.575|7e|5ebe
+Kropyvnytskyi|elisavet;elisavetgrad;elizavetgrad;jelisawetgrad;jelizawietgrad;kgo;kiravagrad;kirovo;kirovograd;kirovogrado;kirovohrad;kirovohrada;kirovohradas;kirovohrado;kirovoqrad;kirowo;kirowograd;kirowohrad;kropivnic'kij;kropivnickij;kropywnycki;kropywnyzkyj;sinowjewsk;yelisavetgrad;yelizavetgrad;yelizavety;zinov'evs'k;zinov'evsk;zinov'yevsk;zinovievsk;zinowjewsk;ji luo wo ge lei;kiloboheuladeu;kyrwwhrad;qrwpybnyzqy;qyrwbw;qyrwbwgrd;ylysbtgrd;zynwbyybsq|12t|UA|48.513|32.260|8v|5cha
+Częstochowa|czw;censtakava;censtochova;censtohova;censtokhova;chanstakhova;chenstochov;chenstokhov;chenstokhova;czenstochau;czynstochowy;khim-su-thok-khok-nga;tschenstochau;chen s to kho wa;chengseutohoba;chstwhwwa;qin si tuo huo wa;tshystwkhwfa;znstwhwbh|22n|PL|50.796|19.124|9u|5bgd
+Chemnitz|chemnicas;chemnicium;hemnica;kamenica;kamjenica;karl-marx-stadt;kemnic;kemnits;khemnic;saska kamenice;chymntz;kai mu ni ci;kemnicheu;kemunittsu;khe mniths;kmnytz;kymnts;qmnyz|20s|DE|50.836|12.929|8f|5ar8
+Gunsan|gunzan;kuv;kunsan;kunsanpo;kunzan;gunsansi;qun shan shi|1ke|KR|35.979|126.711|77|57ta
+Glendale|glendehjl;glendeilas;glendejl;nklenteil;qlendeyl;ge lan dai er;geullendeil;ghlandyl;glenadela;glndyl aryzwna;glndyyl;gurenderu|4v|US|33.539|-112.186|4h|55a6
+Neyagawa|neyagawa-shi;qin wu chuan;qin wu chuan shi|2kf|JP|34.766|135.628|7g|542d
+Krefeld|crefeld;krefel'd;krefeld-uerdingen;krefeldas;krefelde;krefelnt;krehfel'd;krieevel;krievel;qkf;ke lei fei er de;keulepelteu;kher fel d;krfld;kryfld;kureferuto;qrpld|1kk|DE|51.336|6.554|8f|53mo
+Košice|cassovia;ksc;kaschau;kassa;koesice;koshice;koshici;koshycy;kositse;koszyce;ke xi ce;kosiche;kositsa;kwshytsh;qwsyzh|13z|SK|48.714|21.258|8g|52j7
+Chernivtsi|cwc;cernauti;cernivci;cernivciai;cernivco;cernivtsi;cernovci;cernovice;charnaucy;chernivci;chernovci;chernovcy;chernovits;chernovitsy;chernovsi;chernovtsy;csernyivci;czerniowce;czernovicum;czernowitz;tchernivtsi;tjernivtsi;tschernowitz;tsernivtsi;tsjernivtsi;txernivtsi;cheleuniuchi;chernovtsi;chrnywtsy;chyrnywtsy;qie er nuo fu ce;zrnwbyz|gk|UA|48.291|25.940|8v|52ai
+Coatzacoalcos|koacakoal'kos;koacakoalkos;koacakoalkosas;port of mexico;puerto mexico;qtz;koateusakoalkoseu;kua cha kua er ke si;kwatzakwalkws|2e7|MX|18.149|-94.445|40|5233
+Chesapeake|cesapikas;chesapeack;chesapijk;chesapik;norfolk county;south norfolk;cespik;chesapiku;cheseopikeu;chsapyk wrjynya;chsapyk wyrjynya;qie sa pi ke;tshysabyk;zspyq|2ex|US|36.819|-76.275|47|51np
+Qinā|caene;kena;keneh;qana;qena;astan qna;qna|1t1|EG|26.164|32.727|c|51lu
+Georgetown|demerara;dzhordzhtaun;dzordztaun;dzordztauna;dzordztaunas;dzordztauns;geo;georgetown i guyana;georgiopolis;georgurbo;jojton;tzortztaoun;zhorzhtaun;cxrc thawn;jarajata'una;jarjata'una;jojitaun;jorjata'una;jorjtavun;jwrj tawn;jwrj twghn;qiao zhi dui;qiao zhi dun;zuo zhi cheng|kd|GY|6.804|-58.155|33|51c9
+Granada|grx;girnata;grana;granada - grenada;granado;granata;grenada;grenade;grenado;grenayd;lungsod ng granada;qranada;ge la na da;ge lin na da;geulanada;ghrnatt;grndh;guranada;gurenada;jranada;jrynada;kiranata;kran a da|3j|ES|37.188|-3.607|91|50t1
+Kitchener|ebytown;kiceneris;kicenero;kichener;kitchehner;town of berlin;ji qin na;kchnr;khitche nex r;kichineo;kitchina;kychnr;kytshnr;qyznr|1mw|CA|43.425|-80.511|56|50bo
+Kiel|kel;kielia;kielo;kil;kil';kile;kilo;kilonia;kyle;kylis;ji er;khil;kila;kiru;kyl;qyl|20y|DE|54.321|10.135|8f|4zli
+Quilmes|kil'mes;kilmes;kilmesas;ji er mei si;kilmeseu;kirumesu;kwylms;kylms;qylms|0|AR|-34.729|-58.264|1l|4xgw
+Kremenchuk|khu;kermenchuk;kramjanchug;kremenchug;kremenciuk;kremencsuk;kremencug;kremencuk;kremencuka;kremencukas;krementchouk;krementjuk;krementschug;krementschuk;krementsjoek;krementsjuk;krementsuk;krementxuk;krzemienczuk;ke lie mian qiu ge;keulemenchukeu;krmnchwk;kuremenchuku;qrmnzwg|1r0|UA|49.068|33.420|8v|4vja
+Gusau|qus|2ik|NG|12.170|6.664|u|4v1l
+Quthbullapur|qutubullapur|28w|IN|17.501|78.458|6j|4u8o
+Qarshi|bek budi;ksq;karaki;karchi;karshi;karshy;karsi;karsio;karsis;karsji;karszy;kharsh khot;qarsi;ka er xi;kaleusi;karasi;karushi;nkhshb;qarshy;qrshy;qrsy|1sy|UZ|38.861|65.789|76|4rzm
+Graz|grz;grac;graca;gracas;gradec;graecia;gratz;nkrats;qras;styrsky hradec;ge la ci;geulacheu;ghrats;grats;gratsa;gratsi;guratsu;kras|25l|AT|47.067|15.450|9r|4rjq
+Messina|mesina;messana;messine;mesyna;missina;qme;messhina;mo xi na;msynh;mysyna|22d|IT|38.194|15.553|9c|4ppo
+Concepción|ccp;ciudad de concepcion;ciudad ti concepcion;concepcioun;conceptio;kanseps'jon;koncepciono;koncepsion;konsep'sion;konsepcion;konseps'jon;konseps'on;konsepshon;konsepsion;konsepsjon;konsepsjona;konsepsjonas;konsepsjons;konsepsjuons;konsepsyon;kancepciyan;kang sai pu xi weng;kansepsiyan;kansepsiyana;knspsywn shyly;konsebsion;konsepsi'ona;konsepushion;kwnsbsywn tshyly;kwnsypshywn;kwnthbthywn tshyly;kxn sep si xxn;qwnspsywn|9m|CL|-36.827|-73.050|4s|4m7p
+Novi Sad|neoplanta;neusatz;novi sadas;novi sant;novi-sad;novi-sad khot;novij sad;novisada;novu sadu;novy sad;nowy sad;o-petervaradja;petervarad;qnd;ujvidek;varadinum petri;vasaros-varad;nobisadeu;novhi sada;novi-sadi;nuo wei sa;nwfy sad;nwwy sad;nx wi sad|2f8|RS|45.252|19.837|8e|4m7c
+Owerri|overi;overri;owerre;qow;ao wei li;awwyry;awyry;oweli|wj|NG|5.484|7.033|u|4lxa
+Guangyuan|gys;guangjuen;guanujuan';guong-nguong;jialing;kong-goan-chhi;kuan-yuan;kuang-juean;kuang-yuan;kuang-yuan-hsien;kwangyuan;kwangyuanhsien;quang nguyen;guang yuan;guang yuan shi;gwang-wian si;gwangywan|22c|CN|32.442|105.823|78|4kmt
+Rancagua|qrc;ran'kagoua;rankagua;rankagva;rankawa;lan ka gua;langkagwa;rangka kwa;rankagwa|17c|CL|-34.171|-70.744|4s|4k47
+Cartagena|cartachena;cartagena i spania;cartaxena;carthagene;carthago nova;kartachena;kartagena;kartagina;kartagjena;kartahena;kartaheno;kartakhena;karthageni;xuf;ka ta he na;kaleutahena;kartagna;kartajena;kartajina;kartakhyna;kartygana;karutahena;qrthnh|1g7|ES|37.605|-0.986|91|4jks
+Kırıkkale|kirikkale;kirikale;kurukkale;kyrykale;kyrykkale;qirixqele;ke lei ke ka lai;kilikalle;kurukkare;kyrkaly|15g|TR|39.845|33.506|8s|4iwy
+Tarhuna|el-buerat;el-ubberat;gasr tarhuna;qasr tarhunah;tarhunah;tarkhuny|1ga|LY|32.435|13.633|1d|4ikp
+Qui Nhon|ki n'on;kin-hon;kuinjon;kwinhon;qui nhan;quinn yan;quinton;quy nhon;uih;gui ren shi;kku-inyeon;kuinyon|cz|VN|13.776|109.224|67|4iaq
+Kostanay|ksn;kostanai;kostanaj;kostanajus;kustanai;kustanaisk;kustanaj;kustanay;nikolayevsk;qo'stanay;qostanai;qostanaj;qostanay;koseutanai;kosutanai;ku s ta ni;ku si ta nai;kwstnay;qwstanay;qwstanay qzaqstan;qwstanayy|13p|KZ|53.214|63.625|72|4i1c
+Chuncheon|cchuncchon;ch'unch'on;chhun-chhen;chhun-chhon-su;chkhunchkhon;cunceon;cuncon;cunconas;qun;shunsen;shusen;syunsen;tsch-hun-tsch-hon;chanchywn;chun chuan;chun chuan shi;chuncheonsi;chwnchywn;tshntshwn|pp|KR|37.875|127.734|77|4hua
+Kielce|kel'ce;kel'cy;kel'tsy;kelcai;kelce;khai-ngi-chhai;kjelce;qki;kai er cai;kielche;kylch;kylsy;kylts;qyylzh|2kg|PL|50.870|20.628|9u|4gye
+Gaborone|gbe;gabaroneh;gaberones;gaberones village;gaberono;gaboron;gaboronas;igaborone;nkamporone;qaborone;gabolone;gaboroni;gabwrwn;gbrwn;gebaroni;goborni;haborone;jabwrwn;jia bai long li;jia bo long li;ka bo rone;kaparoni|24o|BW|-24.655|25.909|m|4gt7
+Sabadell|qsa|ex|ES|41.543|2.109|91|4fbx
+São Carlos|qsc;san karlosas;san-karlos;san-karlus;sao carlos do pinhal;sao karlos;urbs carlopolitana;sa'o karlosa;sangkaleulluseu;saw karlws;sheng ka luo si|26v|BR|-22.017|-47.891|4u|4e7f
+Padova|padoa;padoue;padovo;padua;paduja;padwa;patavium;qpa;badwfa;pa duo wa;padoba|2e4|IT|45.408|11.886|9c|4d71
+Çorlu|charlu;chorlu;corum;tzirallum;tzurullum;chwrlw;qiao er lu;tshwrlw|28u|TR|41.159|27.800|8s|4cb6
+Chapra|chhapra;chkhapra;chupra;capara;capra;chapara;qia pu la|9f|IN|25.780|84.747|6j|4bjx
+Chiang Mai|amphoe muang chiang mai;cnx;changwat chiang mai;chiang-maj;chiangmai;chiengmai;cziang maj;kiangmai;muang chieng mai;muang jieng hmai;mueang chiang mai;xieng mai;zimme;chienmai;qing mai|gm|TH|18.790|98.985|5r|4b20
+Columbus|csg;kolambus;kolumbas;kolumbus;kulumbus;ge lun bu;klmbws jwrjya;kolambasa;kolleombeoseu;koronbasu;kwlmbs jarjya;kwlwmbws;qwlwmbws|q7|US|32.461|-84.988|47|4arn
+Gliwice|gleiwitz;glivice;glivices;glivicy;glivitse;glywicy;qlc;ge li wei cai;geullibiche;ghlyfytsh;glivisa;glybyzh;glywytsh|22n|PL|50.298|18.677|9u|49f7
+Kure|kure-chhi;gule si;khurea;kwrh hyrwshyma;kwrshy;qwrh;wu;wu shi|us|JP|34.232|132.567|7g|47ps
+Americana|amerikana;qwj;vila americana;villa americana;amrykna sayw paywlw;ya mei li jia na|26v|BR|-22.739|-47.331|4u|4792
+Coro|cze;corum;koro;koro shaary;santa ana de coro;santa ana de koras;santa-ana-de-koro;kolo;qwrw;santa ana dy kwrw;sheng an na de ke luo|o4|VE|11.405|-69.673|2c|46mz
+Klaipėda|klj;klaipada;klaipenta;klajpeda;klaypeda;lungsod ng klaipeda;memel;memela;ke lai pei da;keullaipeda;khil pheda;klaipedas;kuraipeda;qlypdh;qlyypdh|132|LT|55.707|21.139|9s|44dv
+Cork|corc;corcagia;corcaigh;cork - corcaigh;cork city;corkee;kork;korka;korkas;korkig;ork;ke ke;khxrk;kokeu;koku;kwrk;qwrq|1g3|IE|51.898|-8.471|8n|42wg
+Kōfu|kofe;kofu-shi;kofushi;kohu;kohu-chhi;gohu si;jia fu;jia fu shi;kho fu;koufu;koufushi;kwfw;kwfw yamanashy;qwpw|2hk|JP|35.667|138.567|7g|42ls
+Kabwe|broken hill;kabue;kabve;kabveh;qke;ka bu wei;kabeuwe;kabwy|fi|ZM|-14.447|28.446|z|41tf
+Quelimane|kelimane;kelimaneh;uel;ke li ma nei;kellimaneu;kerimane;kylymany|2ii|MZ|-17.879|36.888|11|41t0
+San Fernando del Valle de Catamarca|ctc;catamarca;katamarka;ka ta ma ka;qtmrqh;san frnandwdl wlh dkatamarka|ey|AR|-28.470|-65.785|1m|41os
+Camaçari|camacary;camassari;camassary;kamasari;qcc;ka ma sa li;kamakari|6l|BR|-12.697|-38.324|20|41na
+Qo‘qon|kokand;kokandas;quqon;kokando;kokanteu|og|UZ|40.529|70.942|7c|40np
+Cachoeiro de Itapemirim|cdi;cacheiro;cachoeiro do itapemirim;kashuehjru-di-itapemirin;kasoeiro de itapemirinas;qxd;aytabymyrym dy katshwyrw;kakahoye'iro de itapemirima|nu|BR|-20.849|-41.113|4u|40az
+Kütahya|cotiaeum;cotyaeum;kzr;kioutacheia;kiutahija;kjutakh'ja;kjutakhija;kjutakhja;kuetahiya;kuetahj;kuetahya;kutahiyah;kutaia;kutakh'ja;kutakhja;kutaya;kutahia;kwitahia;kwtahyh;kwtahyt;kyutahiya;qu ta xi ya|15d|TR|39.424|29.983|8s|3yr4
+Brescia|brz;bresha;breshia;bresia;bressia;brixia;qbs;bryshya;bu lei xi ya;bureshia|18c|IT|45.536|10.215|9c|3ym2
+Quanzhou|cchuean-cou;ch'uan-chou;ch'uan-chou-shih;chhien-chu-su;chin-chiang;chin-chiang-hsien;chinchew;chinchu;choan-chiu-chhi;chuanchowfu;chueenju shehiri;ciong-ciu;ciuandzou;cjuan'chzhou;jjn;quantsjou;tsin-chiang;tsingkianghsien;tsinkiang;tuyen chau;zaitun;zayton;che wiyn cow;chwanzhw;chwianjeou si;chwynzhw;kwanzhw;quan zhou;quan zhou shi;tshwantshw|p4|CN|24.914|118.586|78|3y33
+Kushiro|kuh;kushira;kushiro hokkaido;kushiro-shi;kusiras;kusiro;kusiro-chhi;kusyiro;chuan lu;chuan lu shi;gusilo si;khu chi roa;kwshyrw;kwshyrw hwkaydw;qwsyrw|uw|JP|42.975|144.375|7g|3xoc
+Çorum|charum;chorum;corumas;euchaita;tsoroum;cholum;chorumi;chorumu;chwrwm;jwrwm;koruma;qiao lu mu|2jj|TR|40.549|34.953|8s|3xiy
+Blida|al-bulajda;bilda;buleyde;dilida;el bouleida;qld;alblydh;alblydt;b li da;beullida;bo li da;burida|a5|DZ|36.470|2.828|3|3wrz
+Groningen|chronin'nken;grq;greunienge;grins;groninga;groninge;groningena;groningenas;groningue;grunneng;qroningen;vilojati groningen;furoningen;furoningen shi;ge luo ning gen;groningeni;heuloning-eon;hrwnyngn;khrwnyngn|s0|NL|53.219|6.567|8a|3vt6
+Rio Claro|qiq|26v|BR|-22.411|-47.561|4u|3v03
+Qianjiang|ch'ien-chiang;ch'ien-chiang-hsien;chien-kou;jqj;juan'lin';tsienkiang;yuanlin;yuanlin jiedao;yuan lin;yuan lin jie dao|vc|CN|30.421|112.892|78|3u6f
+Cape Coral|cabo coral;keip koralas;kejp koral;kejp korul;kejp-koral;kai pu ke lei er;keipeukoleol;kepa korala;kepukoraru;kyb kwral;kyp kwral flwryda;qyyp qwrl|ot|US|26.563|-81.950|47|3r7h
+Tomakomai|qtm;tomakomai-chhi;tomakomaj;domakomai si;shan xiao mu;shan xiao mu shi;thoa ma koami;twmakwmay;twmakwmay hwkaydw|uw|JP|42.637|141.603|7g|3qvq
+Hadano|hadano-chhi;hatano;hatano-machi;khadano;ha da noa;hadano si;hadanw;hadanw kanagawa;qin ye;qin ye shi|zv|JP|35.371|139.224|7g|3qh5
+Olsztyn|allenshteyn;allenstein;ol'shtyn;qyo|2g6|PL|53.780|20.494|9u|3okb
+Jaunpur|caunpur;dzhaunpur;jawnpur;jaunapura;jaunapuram;jaunpuru;jauyanapura;jwn pwr;jwnfwr;jwnpwr;jwnpwr atrprdysh;qiao en pu er|2cx|IN|25.754|82.687|6j|3muc
+Bordj Bou Arreridj|bordj bou arerridj;bordj-bou-arreridj;borj bu arrerij;burdz bu urajridz;qbj|at|DZ|36.073|4.761|3|3lwa
+Chirchiq|chirchik;circig;circik;circikas;tchirtchik;tjirtjik;tschirtschik;chileuchikeu;chiruchiku;chyrchyq;chyrchyq azbkstan;qi er qi ke|28k|UZ|41.469|69.582|7c|3lia
+Szeged|kiskundorozsma;qzd;seged;segedin;seghedin;szegedin;szeghed;tape;skdyn|iy|HU|46.253|20.148|8j|3j83
+Kigoma|kigoma-ujiji;kigome;kigomo;tkq;ji ge ma;kyghwma;kygwma;qygwmh|12h|TZ|-4.877|29.627|h|3ir0
+Sousse|hadrumetum;qso;sousa;souse;soussa;sus;susa;susah;susas;suss;sussa;szusza;su sai;suseu;susi;susu;swsh;swst;xi lan ni|243|TN|35.825|10.637|1e|3imz
+Barra Mansa|bara mansa;barra-mansa;qbn;ba la man sa shi|1vd|BR|-22.544|-44.171|4u|3il0
+Sidon|cidono;qsq;saida;sajda;sayda;sido;sidona;sidonas;sidone;sidoni;sidun;sydon;szidon;sai da;si dxn;syda;zydwn|24d|LB|33.558|35.371|5t|3i76
+Kunduz|kondoz;konduz;kundus;kunduz khot;kunduzas;qonduz;qunduz;shahr-e qondoz;und;kantacu;kndwz;kndz;kuduza;kun dou shi;kunduja;kundujeu;kunduza;qndwz;qndz|14n|AF|36.729|68.857|6e|3gxa
+Qapqal|ch'a-pu-ch'a-erh;ch'a-pu-ch'a-erh-ch'eng;chabucha'er;chapchal;ho-nan;k'uo-chi-ko-erh;kochiger;kodjiger;kodziger;kojiger;kuo-chi-lo;ning-hsi;ning-hsi-hsien;qapqal xibe zizhixian;qapqal zizhixian;turgen-sumun;cha bu cha er;cha bu cha er zi zhi xian|2hc|CN|43.802|81.087|7j|3fgg
+Nijmegen|gemeen nimwaege;naimechen;najmegen;neimegena;neimegenas;nejmegen;neymeyxen;nijmeyen;nimega;nimegen;nimegue;nimwege;nimwegen;nymegen;nymwegen;qnq;ulpia noviomagus batavorum;nai mei heng;naimehen;naymykhn;ne me ken;neimegeni;neimeheon;njmygan;nymykhn;nyymkn|q5|NL|51.843|5.853|8a|3eh8
+Grenoble|gno;gratianopolis;grehnobl';grelibre;grenobel;grenobl;grenobl';grenoblis;grenoblo;grenobul;nkrenompl;qroenobl;ge lei nuo bu er;geuleunobeul;ghrwnwbl;granobala;grenobala;grenobla;grenobli;grnwbl;grwnwbl;grynwbl;gurunoburu;kiranopil|5y|FR|45.179|5.715|98|3ec8
+Cambridge|cbg;caergrawnt;cantabrigia;grantanbrycg;kambrij;kejmbridzh;kembric;kembridz;kembridza;kembridzas;kembridzh;kembrigo;kembrydzh;kempritz;kiam-khiau;jian qiao;kambrydj;keimbeuliji;kembridj;kembrij;kembrija;kenburijji;khem bridc;kmbryj;kyamabrija;kymbrj;qyymbrydg'|nd|GB|52.200|0.117|8z|3e8y
+Sobral|januaria de acaracu;qbx;sobrat|f2|BR|-3.686|-40.350|2u|3dws
+Moshi|moschi;mosi;mosis;qsi;mo xi;mwshy;mwsy|12j|TZ|-3.350|37.333|h|3d3z
+Souk Ahras|qsk;souk-ahras;soukaras;souq ahras;suk ahras;suk ahrasas;suk aras;suk-akhras;suq ahras;szuk ahrasz;tagaste;su ge ai he la si;sukeualaseu;swq ahras;swq ahras aljzayr|242|DZ|36.286|7.951|3|3cy1
+Pécs|cinquechiese;fuenfkirchen;funfkirchen;hird;magyarurugy;malom;meced sabolc;mecek sabolc;mecsekalja;mecsekszabolcs;nadapipad;nadarpad;nagyarpad;pev;paetkostolie;patacs;pec;peca;pecas;pech;pechuj;pecuh;pecuj;pecuy-;pecz;pets;quinque ecclesiae;racvaros;somogy;sopianae;vasas;bytsh;pch;pechi;pei qi;pych;pz|7k|HU|46.072|18.231|8j|3cvd
+Gyeongju|keishu;keisyu;kjondzhu;kjong-dschu;kyeng-chu;kyeng-ju;kyong-choo;kyongju;kyonju;gyeongjusi;qing zhou;qing zhou shi|1ka|KR|35.843|129.212|77|3bs5
+Djelfa|dzilfa;jelfa;qdj;aljlft;jlfh;wlayt aljlft|l6|DZ|34.673|3.263|3|3b15
+Limassol|lemesos;lemessus;leymosun;limasol;limasol shaary;limasolis;limasolo;limisso;qli;li ma suo er;li ma sxl;limasoli;lymaswl;lymswl;rimasoru|17l|CY|34.684|33.038|6t|3ats
+York|aebura;eabhrac;eabhraig;eboracum;efrog;eoforwic;everoui;evrek;giork;jork;jorka;jorkas;jorvik;qqy;yark;yokeu;yoku;yorka;yue ke;ywrk;ywrq;yxrk|nd|GB|53.958|-1.083|8z|3alx
+Nova Friburgo|nova-friburgu;nueva friburgo;qgj;nobha phriburgo;xin fu li bao|1vd|BR|-22.282|-42.531|4u|3ac1
+Cairns|cns;kehrns;kerns;kernsa;kernsas;jian ci;kai en si;kairnsa;karnz;keanzu;keeonjeu;keeonseu;knz;kyrnz;qyyrns|1t9|AU|-16.924|145.766|82|3a43
+Qingyuan|cching-juean;ch'ing-yuan;ch'ing-yuan-hsien;chheng-oan-chhi;chhin-yen-su;ching-uong;cinujuan';qingcheng;thanh vien;tsingyuan;tsingyun;tsingyunhsien;ching-wian si;chngywan;chyngywan;kyngwan;qing yuan;qing yuan shi|s8|CN|23.700|113.033|78|38qf
+Chetumal|ctm;cetumalis;chetumal';ciudad chetumal;payo obispo;che tuma l;chtwmal;chtwmal. kyntana rw;qie tu ma er;ztwml|1tf|MX|18.514|-88.304|2b|38p7
+Ōme|ome-chhi;oume;awmh;awmh twkyw;ome si;qing mei;qing mei shi;xo mea|2a8|JP|35.784|139.243|7g|377v
+Uppsala|oupsala;qyx;ubsala;upfala;uppsal;uppsalae;uppsalir;upsala;upsalia;upsalo;apsala;awbsala;awpsala;ubsalla;upcala;upusara;wu pu sa la;xup sx la|2cp|SE|59.859|17.639|9k|375p
+Kerch|bospor;khc;kerc;kerc';kerca;kerce;kerch';kerci;kerco;kercs;kercz;keric;keritch;kertch;kertj;kerts;kertsch;kertschia;kertsj;kertx;panticapaeum;ke chi;keleuchi;kerchi;keruchi;krch;kyrtsh;qrz|5x|UA|45.357|36.475|9h|36x0
+Chingola|cgj;cingola;ching-golla;chingora;chngwla;qin ge la;shynghwla|ie|ZM|-12.529|27.884|z|36ms
+Moriguchi|moriguci;moriguti;moriguti-chhi;morigutsi;qgt;moa ringu ci;moliguchi si;mwryghwtshy awsaka;mwrygwchy awsaka;shou kou;shou kou shi|2kf|JP|34.733|135.567|7g|36gu
+Kolomna|columna;kalomna;kolom'na;kolomnae;kolomno;ke luo mu na;kollomna;koromuna;kwlwmna;qwlwmnh|1fi|RU|55.079|38.778|96|35yi
+Kreuzberg|bezirk kreuzberg;berlin-kreuzberg;kreizberg;krojcberg;mons crucis;ke luo yi ci bei ge;krayetsaberga;qrwyzbrg|9a|DE|52.500|13.403|8f|35u4
+Kragujevac|krabujevac;kragiyevac;kraguevac;kraguevac';kragujevaca;kragujevacas;krankougievats;ke la gu ye wa ci;keulaguyebacheu;khra kuye wat s;kraghwyyfats;kragwywats;kragwywts;kragwyywach;qrgwyybz|f6|RS|44.017|20.917|8e|35sh
+Naperville|fort naper;naper settlement;napervillium;napiersville;napierville;nejpervil;nejpervill;nepervill;qmx;nabrfyl;nei po wei er;neipabiru;neipeobil;neparabhila|wc|US|41.786|-88.147|2f|35i4
+Aix-en-Provence|aex-in-profentse;aikso provenca;ais de provenca;aix;aix-an-provans;aquae sextiae;ehks-an-provans;eks an provans;eks-an-provans;eksanprovansa;provanso eksas;qxb;aks awn brwfans;aks-an-prwans;ayks ayn prwns;egsangpeulobangseu;pu luo wang si de qu ai ke si;ya sang pu fang|1s4|FR|43.528|5.450|98|35ad
+Matanzas|matansas;matansasas;qma;vro;ma tan sa si;matansasu|1cp|CU|23.041|-81.578|35|357x
+Qujing|cchue-ting;ch'u-ching;ch'u-ching-hsien;chiu-ch'u-ching;cjujczin;khiok-cheng-chhi;khuc tinh;ku-tsing-fu;kuoh-ceng;kutsing;kutsinghsien;nan-ning;qujing hiria;chu cing;chwijing si;chwjng;qu jing;qu jing shi|2i4|CN|25.483|103.783|78|34nz
+Concordia|coc;konkordia;konkordija;kang ke di ya;kongkoleudia;konkorudia;kwnkwrdya;kwnkwrdya antry ryws;qwnqwrdyh|ng|AR|-31.393|-58.021|1n|341m
+Tizi Ouzou|qzi;tizi uzu;tizi wuzu;tizi-ouzou;tizi-uzu;ti ji wu zu;tijiuju;tyzy wzw|29y|DZ|36.712|4.046|3|3340
+Otaru|otaru-chhi;qot;awtarw;awtarw hwkaydw;otalu si;xiao zun;xiao zun shi;xoa ta ru|uw|JP|43.189|141.002|7g|32y8
+Amiens|am'en;amen;amian;amians;amien;amijen;amjen;amjena;amjenas;amyen;anmyin;qam;samarobriva;amiaeng;amieni;amiyam;amyan;xa meiyng;ya mian|u5|FR|49.900|2.300|98|32em
+Kimberley|kim;kimberli;kimberlis;kimburli;jin bo li;kimbarali;kimbeolli;kinbari;kmbrly shmaly kyp;kymbrly;qymbrly|1kv|ZA|-28.732|24.762|o|31mx
+Comodoro Rivadavia|crd;comodoro;komodoro rivadavija;komodoro-rivadavija;komorodo rivadavia;komodololibadabia;kwmwdwrw ryfadafya;kwmwdwrw rywadawya;qwmwdwrw rybdbyh|hb|AR|-45.864|-67.497|1r|30oi
+Tarragona|qgn;taragono;tarraco;tarrago;tarragone;taragona;taragwna;trgwnh|ex|ES|41.117|1.250|91|309v
+Amersfoort|amersfort;amersforto;qym|2cw|NL|52.155|5.388|8a|2zyi
+Korolev|kaliningrad;kalininskiy;karaljou;korol'ov;koroliov;koroliovas;koroljov;koroljow;korolov;korolova;korolow;korolyov;karwlyw;ke luo liao fu;kolollyopeu;kororyofu;kwrwlywf;kwrwlyww;qwrwlywb|1fi|RU|55.914|37.826|96|2zva
+Anand|aimand;anaud;qnb|sk|IN|22.553|72.955|6j|2yhl
+Itu|qtu;ytu;ytua;yi tu|26v|BR|-23.264|-47.299|4u|2y5u
+Hami|chamil;hmi;ha-mi-ch'eng-chen;ha-mi-chen;ha-mi-hsien;ha-mi-shih;kamil;kha-mi;khami;khamil;komul;koumoul;kumul;qomul;qumul;ha mi de qu;ha mi shi;kumuru shi|2hc|CN|42.834|93.506|7j|2xrk
+Apeldoorn|apeldoarn;apeldoorne;apeldorn;apeldornas;qyp;a po er duo lun;abldwrn;apeldoleun;aperudorun;apldwrn;epeladorna;xa phel dorn|q5|NL|52.210|5.969|8a|2xge
+São Caetano do Sul|qcx;san-kaehtano-du-sul|26v|BR|-23.623|-46.551|4u|2xad
+Queimados||1vd|BR|-22.716|-43.555|4u|2wql
+Cajamarca|cja;caxamarca;kachamarka;kakhamarka;kasamarko;kashamarka;qajamarka;qashamarka;ka ha ma ka;ka ha mar ka;kahamaleuka;kahamaruka|dg|PE|-7.164|-78.500|3n|2w60
+Marbella|marbel'ja;marbela;marbelja;marbellja;marbelya;marvegia;qrl;ma bei la;maleubeya;marbla;marbya;marbyla;maruberya|3j|ES|36.515|-4.886|91|2vvj
+Ajdabiya|aecdabiya;adjadabia;adschdabiya;adzdabija;adzedabija;adzhdabija;adzsdabija;agdabija;agedabia;ajdabiyah;corniclanum;ecdebiye;laecdabiaen;qgg;ai ji da bi ye;ajdabia;ajdabya;ajidabiya;ajudabiya|2c|LY|30.755|20.226|1d|2vo6
+Columbia|cae;columbia i sor-carolina;kalumbija;kolambija;koloumpia;kolumbi;kolumbia;kolumbija;kuolumbeje;ge lun bi ya;kalambiya;keolleombia;klmbya karwlynay jnwby;kolambiya;kolampiya;koronbia;kwlmbya jnwby kyrwlayna;kwlwmbya;qwlwmbyh|248|US|34.001|-81.035|47|2v8r
+Kislovodsk|kislavodsk;kislovods'k;kislovodsk - kislovodsk;kislovodskas;kislowodsk;kislowodzk;kisslowodsk;nartsaneh;ji ci luo wo ci ke;kiseullobocheukeu;kslwwwdsk;kyslwfwdsk;qyslwbwdsq|25b|RU|43.913|42.721|96|2ug3
+Hoofddorp|qhz|1kc|NL|52.303|4.689|8a|2uf2
+Quetzaltenango|aaz;kecaltenangas;kecaltenango;kesal'tenango;ketsaltenan'nko;ketzaltenango;quetzaltenanco;quexaltenango;quezaltenango;ke sa er te nan ge;keteusaltenang-go|1tb|GT|14.835|-91.518|31|2u12
+New Haven|hvn;n'ju khehven;n'ju-gejven;n'ju-khehjven;n'ju-khejven;nju khejven;nju khejvun;novus portus;nuheivena;queenapick;quillipiack;quinnepyooghq;quinnipiac;quinnypiock;quinopiocke;rodeberg;rodenburg;n'yu hevana;n'yu hyabhena;niu ha fen shi;niu hei wen;niu-heiveni;niw he wen;nyuheibeun;nyuheibun;nyw hyfn;nyw hyybn;nywhywn kntykt|ib|US|41.308|-72.928|47|2sk2
+Quilpué|kil'pueh;ji er pu ai;kirupue|2dm|CL|-33.048|-71.442|4s|2sif
+Relizane|ighil izane;prowincja relizane;qzn;relizan;ghlyzan;wlayt ghlyzan|1uj|DZ|35.737|0.556|3|2sdq
+Zugló|budapest xiv. keruelet;budimpeshta xiv okrug;lerchenfeld;quan xiv;bu da pei si di shi si qu|c2|HU|47.518|19.105|8j|2sb4
+Ouargla|ogx;quargla;uargla;warkala;warqla;ualeugeulla;wa er ge la;war kla;warugura;wrqlh aljzayr;wrqlt|1nt|DZ|31.949|5.325|3|2rui
+Thousand Oaks|tauzand ouks;tauzend-ouks;tauzund ouks;qian xiang shi;saujeondeuokeuseu;sauzandookusu;tawznd awks;tha'ujenda oksa;thwsnd awks|dj|US|34.171|-118.838|3o|2rsr
+Copiapó|cpo;kop'japo;kopiapo;kopijapo;kopjapo;kuopejapa;qhupiyapu;ke pi ya bo;kwbyabw;kwpyapw;kwpyapw shyly|5i|CL|-27.367|-70.331|4s|2rr4
+Shahr-e Kord|cqd;qhk;shahr kord;shahr kurd;shahrekord;shakhre-kord;shhr krd|g6|IR|32.326|50.857|7e|2rnl
+Concord|ccr;drunken indian;konkord;kang ke de;kankarda;kankwrd kalyfrnya;konkodo;kwnkwrd;qwnqwrd|dj|US|37.978|-122.031|3o|2ra3
+Győr|arrabona;d'er;d'jor;d'or;deras;djor;dz'jor;gjer;gera;gjur;gyirmot;gyoer;gyorszentivan;iaurinum;jura;menfocsanak;pinnyed;qgy;raab;cexr;diori;dywr;gywr;jeru;jie er;joeleu|sv|HU|47.683|17.635|8j|2qyx
+Sirte|gasr zaafran;macomades-euphranta;qasr sirt;srx;sert;sirt;sirta;sirto;surt;surtaen;surtas;surtiaen;syrta;syrte;syrti;szurt;vilojati surt;sileute;srt;su er te;su te;surti;suruto;syrt|22z|LY|31.209|16.589|1d|2quz
+Cadiz|cdz;cadice;cadis;cadix;cai;gadeira;gades;gadir;iungadir;kadis;kadisas;kadiz;kadizo;kadyks;kantith;la tacita de plata;jia de si;kadi s;kadiseu;kadisu;kads;kadydh;kadys;qads;qdys|3j|ES|36.527|-6.289|91|2pta
+Salerno|qsr;salernas;salerne;salernu;salernum;salierno;salyrnw;sareruno|dn|IT|40.675|14.793|9c|2p2d
+Kelowna|kelouna;ylw;ji long na;kellona;kerouna;klwna;kylwna;kylwwna;qlwnh|br|CA|49.883|-119.486|58|2oj9
+Soran|diana;diyana;diyane;qaryat diyana;sawran;dyana;qryt dyana;swran|nj|IQ|36.653|44.544|5o|2og8
+Guelma|calama;galma;gel'ma;gelma;kalima;qge;gai lei ma;qalmh aljzayr;qalmt;valmt|sf|DZ|36.462|7.426|3|2nd2
+Alagoinhas|alagoin'jas;alagoinjasas;qgs;a la ge yi ni ya si;alago'inahasa;alagoniasi|6l|BR|-12.136|-38.419|20|2mo0
+Barbacena|qak|1e0|BR|-21.226|-43.774|4u|2mar
+Colchester|clb;camulodunum;colneceaster;kolcesteris;kolchestr;kolchester;gao che shi da;ke er qie si te;kolcheseuteo;koruchesuta;kwlchstr;kwlshystr;kwltshystr;qwlzstr|nd|GB|51.889|0.904|8z|2m0z
+Ulm|oulm;owlm;qul;ul'm;ulma;ulmas;alm;awlm;ulleum;ulmi;urumu;wu er mu;xulm|6f|DE|48.398|9.992|8f|2kxv
+Karaman|ak yokus;darende;karamana;karamanas;kuaraman;laranda;qereman;ka la man;kalaman;karamani;qraman|10g|TR|37.181|33.215|8s|2kwf
+Kairouan|al qayrawan;al-kayrawan;al-qayrawan;cairuao;kairuan;kairuanas;kairwan;kajruan;kajruano;kayravan;keruan;qkn;qairawan;qairouan;qairwan;qayrawan;qayruvon;alqyrwan;kai lu wan;kaileuwan;qyrwan|za|TN|35.678|10.096|1e|2kfm
+Quevedo|kevedas;kevedo;ke wei duo|18k|EC|-1.029|-79.464|32|2k5o
+Qingzhou|ch'ing-chou;cinchzhou;i-tu;i-tu-hsien;tsingchow;tsingchowfu;yidu;yitu|21q|CN|36.697|118.480|78|2ibk
+Khenchela|krenchela;qkj;khnshlt|11x|DZ|35.436|7.143|3|2ia0
+Lausanne|lausana;lausonium;lauzano;losanna;losena;lozan;lozana;lozane;lozanna;qls;lo san;luo sang;rozan'nu|2du|CH|46.516|6.633|9x|2i33
+Cheltenham|chw;celtnamas;cheltenam;cheltnem;cheltnum;chelteuneom;cheltnam;cherutonamu;chltnham;qie er teng na mu;shltnham|nd|GB|51.900|-2.080|8z|2hun
+Bizerte|banzart;biserta;bizerta;hippo diarrhytus;hippou aksa;qiz;bi sai da;bijeleute;bizeruto;bnzrt;byzrth|9z|TN|37.274|9.874|1e|2gxw
+Balkh|bactra;bactresh;bakhtar;balch;balchas;balh;balhika;balho;balj;balx;bamik;bazirabad;belh;belx;bkahdi;daerah balkh;quan balkh;vazirabad;ba er he;balheu;barufu;blk;blkh|6z|AF|36.756|66.897|6e|2gn7
+Botoşani|botosan;botoshani;botoszany;qdd|b1|RO|47.750|26.667|8i|2gkf
+Botucatu|botukatu;qcj;bo tu ka tu|26v|BR|-22.886|-48.445|4u|2fuu
+Maba|ch'u-chiang;ma-pa;ma-pa-hsu;qujiang;ma ba|s8|CN|24.684|113.598|78|2fnt
+Cà Mau|cah;camo;cu mau;kamao;kamau;quan long;quang long;song kualon|j9|VN|9.177|105.152|67|2ec6
+Qūchān|gochan;qwchan|1ub|IR|37.106|58.510|7e|2e88
+Conselheiro Lafaiete|conselheiro lafayete;konsel'ejru-lafaeti;konseljeiro lafajete;lafaiete;qdf;konselahe'iro lapha'iyete;la fa ye di gu wen cheng|1e0|BR|-20.660|-43.786|4u|2e3w
+Resende|qrz;rez;rezende;rezendi;hejenji;lei sen di;rysndy|1vd|BR|-22.469|-44.447|4u|2e1m
+Chelmsford|celmsfordas;celmsfuords;chelleumseupeodeu;cherumusufodo;chlmzfwrd;qie er mu si fu de;tshylmsfwrd;zlmspwrd|nd|GB|51.736|0.470|8z|2e1j
+Nsukka|qnk|nh|NG|6.858|7.396|u|2dnt
+Atibaia|atibaja;qta;a di ba ya;achibaia shi;atiba'iya|26v|BR|-23.117|-46.550|4u|2dmg
+Caen|cfr;caam;cadomum;cadum;cadumum;caem;cahem;can;canz;caon;cathim;catomum;chaam;chaem;cham;kadunum;kaen;kan;kana;kanas;quaam;k xng;ka ang;kam;kang;kayn;kyn;qn|1jt|FR|49.186|-0.359|98|2dcw
+Cambridge|cambridge i massachusetts;cantabrigia;kehmbridzh;keimbridza;keimpritz;kejmbridzh;kembridz;kembridzas;kembridzh;kembrigo;kembrizh;kembrydzh;mishawum;new town;new towne;newtown;newtowne;old cambridge;jian qiao;kambrydj;keimbeuliji;kembrija;kempirij;kenburijji;khem bridc;kmbryj masachwst;qyymbrydg|1cj|US|42.375|-71.106|47|2d6q
+Garanhuns|garan'juns;qgp|1pi|BR|-8.882|-36.502|4o|2cxx
+Gabès|abes;gae;gabesas;gabis;kabis;nkampes;qabes;qabis;tacapae;tacape;gabeseu;gabesu;jia bei si;qabs;vabs;wlayt qabs|pe|TN|33.881|10.098|1e|2cxn
+Qingnian|lin-ch'ing;lin-ch'ing-hsien;lin-ch'ing-shih;linqing;lintsing;lintsingchow;lin qing;qing nian|21q|CN|36.840|115.712|78|2cwu
+Kufa|al kufa;al-kufa;al-kufah;cufa;ehl'-kufa;koefa;koufa;kufah;kufe;qada' al kufah;alkwfh;alkwft;ku fei;kupa;kupha;kwfh;kwph|1h0|IQ|32.051|44.440|5o|2cvk
+Zliten|isliten;izliten;qzl;subgoli;zalitan;ziliten;zlitan;zlitenas;ci li tan;jeulliten;zlytn;zuriten|1ec|LY|32.467|14.569|1d|2cus
+Kecskemét|heteny;hetenyegyhaza;kechkemet;keckemet;keckemetas;kai qi kai mei te;kchkmyt;kchkymt;kechikemeteu;kechikemeto;khechkhe met;qz'qmt|cs|HU|46.906|19.691|8j|2crb
+Kyzyl|belotsarsk;bielorsarsk;chi-ch'i-erh;k'en-mu-pi-ch'i-erh;kyz;kezelli;khem belder;kizil;kizil khoto;kizila;kozol;krasni;krasnij;krasny;krasnyy;kysyl;kyzyl khoro;kyzyl khoto;kyzyl shaary;kyzylas;qizil;kayzl;ke zi lei;kijil;kuzuru;kyzl;qyzyl|2bu|RU|51.711|94.453|6k|2bio
+Cabo Frio|cfb;caput frigidum;kabu-friu;qck;ka bo fu li ao;kabo phri'o|1vd|BR|-22.887|-42.026|4u|2bin
+Koblenz|coblenca;coblence;coblentz;coblenz;coblenza;confluentes;koblenc;koblencas;koblenci;koblencja;koblenco;koblentza;komplents;znv;ke bu lun ci;kobeullencheu;koburentsu;kwblns;kwblnts;kwblnz;qwblnz|1v0|DE|50.354|7.579|8f|2at3
+Namur|name;namen;nameur;namir;namira;namiuras;namjur;namouer;namuer;namurcum;namuro;namyr;namyur;qnm;na mu er;namu r;namwileu;namwr;namyuru;nmwr blzhyk|2g3|BE|50.467|4.867|8h|2a0c
+Aïn Beïda|aine beida;qbp|1nz|DZ|35.796|7.393|3|29lx
+Queenstown|ekomani;kuinstaun;kvinstaun;utw;kun shi dui|mm|ZA|-31.898|26.875|o|2999
+Jizan|djayzan;djazan;dzhizan;giz;gazan;gizan;jaizan;jazan;jezan;qizan|yi|SA|16.889|42.551|74|2966
+Queluz|kelush|sb|PT|38.757|-9.255|8x|27s7
+Qurayyat|al qurayyat;an nabk;an nabk abu nakhlah;gurayat;nabek;ury;alqryat|22|SA|31.332|37.343|74|27ef
+Concepción de La Vega|konsep'sion de la vega;konseps'jon-de-la-vega;konsepsion-de-la-vega;la vega;la wei jia;la wygha;labega;qwnspsywn dh lh wgh|15x|DO|19.222|-70.530|4t|2716
+Qianzhou|ch'ien-ch'eng;chi-shou;chi-shou-hsien;jishou;jishou shi;kishow;so-li;gan zhou;ji shou;ji shou shi|vf|CN|28.319|109.733|78|26yk
+Birigui|biriguei;biriguy;qcf;bi li ji;birigu'i|26v|BR|-21.289|-50.340|4u|26x1
+Colatina|collatina;kolatina;qch;qwltynh|nu|BR|-19.539|-40.631|4u|262u
+Qinzhou|cchin-cou;ch'in;ch'in-chou;ch'in-chou-chen;ch'in-hsien;chinchow;cin'chzhou;ginhcouh;kham chau;khim-chiu-chhi;khim-chu-su;king-ciu;yamchow;yamhsien;chinjeou si;chnzhww;kynzhw;qin zhou;qin zhou shi|s9|CN|21.973|108.626|78|25xg
+Oum el Bouaghi|canrobert;oum-el-bouachi;qmh;am albwaqy|1nz|DZ|35.875|7.114|3|25sl
+Qalyūb|kal'jub;kalyub;qaliub;qlywb|1sx|EG|30.179|31.206|c|25jj
+Kamianets-Podilskyi|kcp;kamyanets'-podil's'kyy;kam'janec'-podil's'kij;kamenec-podol'skij;kamenec-podolski;kamenets podol'ski;kamenets-podilski;kamenets-podol'sk;kamenets-podol'skiy;kamenez-podolsk;kamieniec podolski;kamjanec'-podil's'kij;kamjanets-podilskoi;kamjanets-podilskyi;kamjanets-podilskyj;kamjanez-podilskyj;kamyanets-podilsky;qmnyz-pwdwlsqy|121|UA|48.684|26.586|8v|255s
+Kwekwe|hwe hwe;kvekve;que que;kui kui shi;kwykwy|1du|ZW|-18.928|29.815|n|24i5
+Al Qaţīf|ehl'-katif;el katif;qatif;alqtyf|mq|SA|26.565|50.009|74|23tf
+Karabük|karabiukas;karabjuk;karabuek;karampouk;qerebuk|10b|TR|41.205|32.628|8s|237t
+Siracusa|lungsod ng siracusa;qic;sarausa;sioracus;siracuesa|22d|IT|37.075|15.287|9c|237k
+Muroran|muroran-chhi;qrn;mu roa rang;mulolan si;mwrwan|uw|JP|42.317|140.988|7g|2285
+Quincy|braintree;brantree;city presidents;kuajnsi;kuinsi|1cj|US|42.253|-71.002|47|208i
+Rize|bechirias;corum;provinsi rize;qri;rhizus|1vp|TR|41.021|40.522|8s|1zl0
+Sassari|qss;sasser;tatari;tathari;tattari|20g|IT|40.726|8.556|9c|1ywn
+Caraguatatuba|caragua;karaguatatuba;qcq|26v|BR|-23.620|-45.413|4u|1y3f
+La Spezia|la specija;qlp;specija;spedia;speza|17g|IT|44.103|9.824|9c|1wa3
+Qorveh|qurve;qurveh;qrwh|14r|IR|35.166|47.806|7e|1vv5
+Barra do Piraí|bara do pirajus;barra do parai;barra do pirahy;barra-du-pirai;qbd|1vd|BR|-22.470|-43.826|4u|1vn8
+Qiongshan|ch'iung-chou;ch'iung-shan;ch'iung-shan-hsien;hoihow;kiung chow fu|tc|CN|20.006|110.354|78|1vmx
+Quillacollo|ciudad quillacollo;ciudad de quillacollo;kiljakoljas;killaqullu;kviljakoljo|hu|BO|-17.392|-66.278|3m|1vd9
+Gubkin|goubkine;gupkin;qubkin;rabochiy poselok imeni gubkina;ghwbkyn|8r|RU|51.282|37.546|96|1v4o
+Qamdo|bpx;ch'a-mu-to;ch'ang-tu;ch'ang-tu-hsien;ch'ang-tu-tsung|2hd|CN|31.130|97.180|78|1uko
+San Antonio|qtn;san-antonio;sheng an dong ni ao|2dm|CL|-33.595|-71.607|4s|1u37
+Chino|cno;chynw;chynw kalyfrnya;qi nuo;sino|dj|US|34.012|-117.689|3o|1u1n
+Gharyan|garian;gasr garian;qgh;ghryan|xj|LY|32.172|13.020|1d|1tr7
+Courbevoie|curbavia;kurb'ovoa;kurbevua;kurbvoa;qev|2jm|FR|48.897|2.257|98|1tpi
+Qufu|cchue-fu;ch'u-fou;ch'u-fou-hsien;ch'u-fou-hsien-ch'eng;ch'u-fu-hsien|21q|CN|35.597|116.991|78|1tp4
+Hilversum|hilfertsom;hilvertsheim;khilversjum;khilversum;qyi|1kc|NL|52.223|5.176|8a|1sjc
+Chiguayante|chiguajante;chigwayante;qi gua yang te;shyghwanty;shygwanty shyly|9m|CL|-36.926|-73.028|4s|1rox
+Shache|qsz;so-ch'e;so-ch'e-chen;so-ch'e-hsien;so-ch'e-shih|2hc|CN|38.417|77.241|7j|1rnx
+Quzhou|cchue-cou;ch'u;ch'u-chou;ch'u-hsien;ch'u-hsien-ch'eng|2j1|CN|28.959|118.869|78|1rfs
+Como|com;come;komo;novum comum;qcm|18c|IT|45.808|9.083|9c|1r93
+Qal‘at Bīshah|bhh;bisha|3|SA|20.001|42.605|74|1r50
+Bistriţa|beszterce;besztercze;bistrica;bistritz;qby|9w|RO|47.133|24.500|8i|1qqu
+Konin|konina;koninas;ke ning;kwnyn;qwnyn|rv|PL|52.223|18.251|9u|1qp6
+Reşiţa|qrs;recita;reschitz;reschitza;resicabanya|ej|RO|45.301|21.889|8i|1qoc
+Quatre Bornes||1qd|MU|-20.264|57.479|a5|1qgx
+Hengelo|hemgelo;hengeloo;qyh|1o1|NL|52.266|6.793|8a|1qcp
+Izumiōtsu|ebisucho;idzumotsu;otsu;quan da jin|2kf|JP|34.500|135.400|7g|1qbo
+Toride|toride-chhi;torite;dolide si;qu shou;qu shou shi|vx|JP|35.900|140.083|7g|1qa4
+Zhuangyuan|ch'i-hsia;ch'i-hsia-hsien;qixia;qixia shi;tsisia|21q|CN|37.306|120.827|78|1p1e
+Catanzaro|catanzara;catanzaru;katandzaro;qcz;katanchalo|dh|IT|38.882|16.601|9c|1oxm
+Kőbánya|budapesti x rajoon;budimpeshta x okrug;quan x;bu da pei si di shi qu|c2|HU|47.484|19.139|8j|1oi6
+Zahlé|qzq;sahla;zachle;zahla;zahlah|96|LB|33.847|35.902|5t|1oap
+Marsala|qmr;marusara|22d|IT|37.799|12.437|9c|1o4b
+Kambar|qambar|22s|PK|27.588|68.001|6g|1ns9
+Gary|gyy;gehri;gehry;geri;qari|wo|US|41.593|-87.346|2f|1nj8
+Varese|baretium;qva;vareis;vareze;wa lei ze|18c|IT|45.821|8.825|9c|1nar
+Latina|littoria;qlt;ratina|16s|IT|41.466|12.904|9c|1mvl
+Qingquan|ch'i-shui;ch'i-shui-hsien-ch'eng;cincjuan';hsi-shui;hsi-shui-hsien|vc|CN|30.451|115.256|78|1mre
+Quibdó|kibdo;kimpdo;uib;ji bu duo;kib do|h3|CO|5.692|-76.658|27|1ly8
+Kawit|qwwyt|1m1|PH|14.444|120.902|6r|1khm
+Qaraçuxur|garachukhur;imeni kaganovicha;kaganovich;kaganovicha;karachekhur|6t|AZ|40.397|49.974|5q|1kbh
+Tetovo|cetava;kalkandelen;qalqan delen;tetobo;tetova|297|MK|42.010|20.972|9i|1ka8
+New Britain|hardware city;n'ju britan;n'ju-briten;nju briten;quebec|ib|US|41.661|-72.780|47|1k6g
+Almelo|almeloo;qyl|1o1|NL|52.357|6.662|8a|1k45
+Gouda|chaounta;gauda;gaudanum;guda;quda|24g|NL|52.017|4.708|8a|1jio
+Três Rios|entre-rios;qih;tres-rius;te lei si li ao si;tresa ri'osa|1vd|BR|-22.117|-43.209|4u|1jig
+Bebedouro|qau|26v|BR|-20.949|-48.479|4u|1jg6
+Alfenas|qxw;a er fei na si;alaphenasa|1e0|BR|-21.429|-45.947|4u|1j3i
+Plaridel|pandi;quingua;quinqua|ff|PH|14.887|120.857|6r|1im5
+Iguatu|qig;telha|f2|BR|-6.359|-39.299|2u|1ib0
+Maebaru-chūō|maebaru;maeharu;qian yuan zhong yang|p6|JP|33.559|130.201|7g|1i9v
+Quillota|kijota;kil'ota;kiljota;kilota;ji yue ta|2dm|CL|-32.883|-71.249|4s|1gar
+Caohe|caohe zhen;caojiahe;ch'i-ch'un;qichun;ts'ao-chia-ho|vc|CN|30.230|115.433|78|1fze
+Kasese|kse;ka sai sai;qssh|2gy|UG|0.183|30.083|q|1fwl
+Quartu Sant'Elena|cuartu santa aleni;quarto sant'elena|20g|IT|39.229|9.250|9c|1fek
+Stalowa Wola|qxq;stal'ova volja;staliova volia;staljova-volja;stalova vola|1qs|PL|50.583|22.053|9u|1fb3
+Sabae|qing jiang shi;zheng jiang|p5|JP|35.946|136.185|7g|1f5f
+Qionghu|yuan-chiang;yuan-chiang-hsien;yuanjiang shi;yuankiang;yuankiang-hsien|vf|CN|28.841|112.374|78|1f1d
+Chingleput|chengalpat;chengalpattu;cengalapattu;cenkalpattu;qin ge a er pa tu|27z|IN|12.692|79.977|6j|1eop
+Qingyang|fu-shan-hsien;fushan;fushan qu;qingyang jiedao;fu shan|21q|CN|37.496|121.258|78|1emu
+Qŭrghonteppa|kqt;kurgan tjube;kurgan-tyube;qurghan tyube|11w|TJ|37.834|68.782|63|1e5k
+Qinggang|ch'ing-kang;ch'ing-kang-chen;ch'ing-kang-hsien;qinggang xian;qinggang zhen|ud|CN|46.685|126.106|78|1diu
+Colón|kolon;kolonas;qco;ke long;kwlwn kywba|1cp|CU|22.721|-80.905|35|1dai
+Cosenza|cusenza;kozenca;qcs;kshntt;kwsnza|dh|IT|39.299|16.253|9c|1d9o
+Quimper|coriosopitum;kemper;kempera;montagne-sur-odet;tchimper|bn|FR|48.000|-4.100|98|1d9l
+Ashford|asfordas;ashford i kent;ehshford;eshford;qdh|nd|GB|51.146|0.874|8z|1cg3
+Cataguases|cataguazes;kataguazis;qcg;ka ta gua xi si;ka tak wa sis|1e0|BR|-21.389|-42.697|4u|1cbe
+Levallois-Perret|levallois;levallua pere;levallua-perre;levaloa pere;qbh|2jm|FR|48.894|2.289|98|1bz6
+Qingshuping|ch'ing-shu-p'ing;tsingshuping|vf|CN|27.381|112.021|78|1bu8
+Erzsébetváros|budapest vii. keruelet;budimpeshta vii okrug;elisabethstadt;quan vii;vii. budapester bezirk|c2|HU|47.502|19.072|8j|1bu8
+Bāmyān|bin;bamian;bamiyan;kala sarkari;qala sarkari|79|AF|34.822|67.827|6e|1bqf
+Ragusa|qrg;raguse;raguza;rausa;rgwzh|22d|IT|36.926|14.724|9c|1bd0
+Veenendaal|qvx;venendaal|2cw|NL|52.029|5.559|8a|1b9z
+Valjevo|qwv;valevas;valevo;valievo;ballebo|f6|RS|44.275|19.898|8e|1b3f
+Kırıkhan|kirikhan;qry khan;qrykhan|tv|TR|36.499|36.358|8s|1b04
+Troyes|qyr;trecae;troa;troias;troua|rq|FR|48.301|4.085|98|1awh
+Pirassununga|pirassinunga;pirasununga;qps;pi la su nong jia;pirasasununga|26v|BR|-21.996|-47.426|4u|1am5
+Kousa|apollinopolis parva;apollonopolis parva;qus;qws|1t1|EG|25.915|32.763|c|1afp
+Caratinga|karatinga;qtl;ka la ting jia;ka ra ti ngka|1e0|BR|-19.790|-42.139|4u|1aci
+Oued Rhiou|inkermann;oued riou;qou;wady arhyw;wady rhyw|1uj|DZ|35.961|0.919|3|1a6w
+Boufarik|qfd|a5|DZ|36.574|2.912|3|1a3i
+Itapetinga|itatinga;qit|6l|BR|-15.249|-40.248|20|1a2x
+Mococa|qoa|26v|BR|-21.468|-47.005|4u|1a12
+Carazinho|carasinho;karazin'ju;qre|1vc|BR|-28.284|-52.786|4u|19uh
+Sig|qil;saint-denis-du-sig|1cd|DZ|35.528|-0.194|3|19fh
+Ouezzane|ouazzane;quazzane;uazan;wazzan|284|MA|34.796|-5.578|d|19a4
+White Plains|quaropas;uajt plejns;uajt-plejns;vajt plajns;vajt plejns|1ik|US|41.034|-73.763|47|193v
+Al Hindīyah|hindiya;qada' al hindiyah;tuwairij;tuwairji;tuwayrij|10i|IQ|32.547|44.228|5o|18cy
+Cheshunt|chesant;chznt;qie sen te|nd|GB|51.700|-0.030|8z|189q
+Chicopee|cef;chikopi;qi ke pi;shykwby;shykwpy masachwst|1cj|US|42.149|-72.608|47|17s5
+Caltanissetta|caltanisetta;kal'tanissetta;nissa;qcl;karutanissetta|22d|IT|37.490|14.062|9c|17rf
+Potenza|oppido lucano;potentia;putenza;qpo|7y|IT|40.642|15.808|9c|17jl
+Mérida|emerita augusta;merido;qwx;mardt;mryda|o0|ES|38.916|-6.344|91|17ij
+Qinnan|ch'in-nan;ch'in-nan-ts'ang;qinnancang|27o|CN|33.253|119.913|78|176v
+Chivilcoy|chywylkwy;qi wei er ke yi;tshyfylkwy|0|AR|-34.896|-60.017|1l|162a
+Mairiporã|majriporan;qmc|26v|BR|-23.319|-46.587|4u|15zj
+Bouïra|qbz|b7|DZ|36.375|3.902|3|14ic
+Rio do Sul|itajahy do sul;qru;rio sul;riu-du-sul;nan he zhen|1zu|BR|-27.214|-49.643|4u|142w
+Queens Village|brushville;queens|1ik|US|40.727|-73.742|47|1427
+Qoryooley|coriole;coriolei;koriolay;qoreyole;qoryolay|18u|SO|1.788|44.530|14|13wo
+Qulsary|kol'sary;kul'sari;kul'sary|5r|KZ|46.953|54.020|5n|13io
+Tarnobrzeg|nova tarnovia;qep;tarnobjeg;tarnobrzyg;tarnobzega|1qs|PL|50.573|21.679|9u|12xn
+Al-Hamdaniya|al hamdaniya;al hamdaniyah;al-hamdaniya district;qada' al hamdaniyah;qarah qosh|1j6|IQ|36.271|43.378|5o|12kw
+Pordenone|pordenon;portus naonis;qad;porudenone|p2|IT|45.957|12.661|9c|12hi
+Quixadá||f2|BR|-4.971|-39.015|2u|1228
+Qiryat Ata|kefr ata;kir'jat-ata;kiryat ata;kiryat-ata;kufritta|tb|IL|32.811|35.113|6d|11s6
+Benevento|benevent;beneventum;beneviento;benewent;qbv|dn|IT|41.131|14.778|9c|11r7
+Ravensburg|qrb;ravensbourg;ravensburgas;ravenzburg;la fen si bao|6f|DE|47.782|9.611|8f|11o9
+Kutno|kutnas;ku te na;qwtnw|2kd|PL|52.231|19.364|9u|11ab
+Avellino|abellinum;qvn|dn|IT|40.915|14.791|9c|1148
+Kiryat Gat|gat;kir'jat-gat;kirjat gat;qastina alef;qiryat gat|24p|IL|31.610|34.764|6d|10m2
+El Hadjar|duzerville;qeh|3w|DZ|36.804|7.737|3|1000
+Centar Župa|centar zhupa;centar zsupa;merkez jupa;qendra zhupa;tsentar joupa|f3|MK|41.478|20.559|9i|z1g
+Nanao|nanao-chhi;nanao si;nanaw;nanayw ayshykawa;qi wei|wz|JP|37.050|136.967|7g|yyl
+Leiria|lejrija;qlr;vieira de leiria;lyyryh|16y|PT|39.744|-8.807|8x|yt4
+Drachten|drakhten;qyc;de la he teng;drakhtn|p1|NL|53.113|6.099|8a|yd5
+Frosinone|fresulone;frozinone;qfr;furojinone|16s|IT|41.640|13.341|9c|yc9
+Karmi’el|carmiel;karmiehl';karmiel;qiryat karmiel|1kw|IL|32.917|35.305|6d|y8u
+Istres|istr;istra;istras;istre;qie|1s4|FR|43.513|4.987|98|y8l
+Chartres|carnotes;chartrez;qtj;sartr;sartra|fs|FR|48.447|1.489|98|xtq
+Greenock|grianaig;grijnok;grinok;grinokas;qrinok|210|GB|55.948|-4.761|8z|xpm
+Qalqīlyah|kal kiliya;kal'kilija;kalkilieh;kfar saba;qalkilya|0|PS|32.190|34.971|66|xcc
+Kélibia|clupea;kelibija;qulaybiyah;qlybyt|0|TN|36.848|11.094|1e|xc9
+Heerenveen|hereveen;it hearrenfean;kherenven;qyz|p1|NL|52.959|5.919|8a|x92
+Ubari|awbari;qub;awbary|2fx|LY|26.590|12.775|1d|x5r
+Quwaysinā|kuesnah;quweisna;qwysna|1f6|EG|30.565|31.158|c|wyc
+Quinte West|kvinti vest;kuinteuesuto;kwyynt ghrby;qwynt wyst|1mw|CA|44.183|-77.566|56|wy1
+Moline|mli;molijn;molin;quad cities;mo lin|wc|US|41.507|-90.515|2f|wxl
+Chilecito|chilesito;cilesitas;chylsytw;qi lai xi tuo;zylsytw|15t|AR|-29.162|-67.497|1p|wlk
+Rosa Zarate|quininde|ns|EC|0.328|-79.474|32|wi1
+Sidi Bouzid|gammouda;qamudah;sidi bou zid;sidi bu zajd;sidi bu zayd|22f|TN|35.038|9.485|1e|whe
+Castro|qac|1om|BR|-24.789|-50.012|4u|wh7
+Rio Negrinho|qne|1zu|BR|-26.254|-49.518|4u|wca
+Ascoli Piceno|ascoli;askoli picheno;askoli-picheno;qno|1bq|IT|42.854|13.574|9c|w7h
+Quíbor||16m|VE|9.929|-69.620|2c|w1i
+Grande Prairie|gran preri;grand preri;grand-prehry;grand-preri;qrand-preri|2q|CA|55.167|-118.803|2q|vzq
+Aprilia|aprilia i lazio;aprilija;qzr;a pu li li ya;abrylya|16s|IT|41.595|12.654|9c|vpi
+Santander de Quilichao|quilichao;santander|ez|CO|3.009|-76.485|27|vha
+Quincy|bluffs;gem city;kuinsi;kvinsi;uin|wc|US|39.936|-91.410|2f|vgs
+Chakradharpur|chakardharpore;cakradharapura;cakratarpur;qia ke la da er pu er|y8|IN|22.676|85.629|6j|vbr
+Qā’en|qain;qayen;shahr-e qayen;qayn|24k|IR|33.727|59.184|7e|uzh
+Mafra|mafre;qmf;villa de mafra;ma fu la;maphra|1zu|BR|-26.111|-49.805|4u|uxd
+Ksar Hellal|kassar el hal;kesser el hal;qasr hallal|1et|TN|35.648|10.890|1e|upc
+Campobasso|campobass;campubbassu;campus bassus;kampobasso;qpb|1ep|IT|41.559|14.667|9c|unf
+Qiryat Moẕqin|kir'jat-mockin;kiryat motzkin;qiryat motskin;qiryat motsqin;qiryat motzkin|tb|IL|32.837|35.078|6d|uek
+Qiryat Yam|kir'jat-jam;kirjat jam;kiryat yam;kiryat-yam;qryt ym|tb|IL|32.850|35.070|6d|uax
+Glenrothes|gleann rathais;glenrotes;glenrotesas;glenrots;qlenrots|210|GB|56.195|-3.173|8z|u64
+Rieti|qrt|16s|IT|42.405|12.857|9c|u58
+Ramsgate|qqr;ramsgato;ramsgejt;ramsgit;laemseugeiteu|nd|GB|51.336|1.418|8z|tsw
+Rock Island|quad cities;rok ajland;rok-ajlend;stephenson;roka ayalanda|wc|US|41.509|-90.579|2f|tss
+Gogrial|gogriale;qaqriyal|0|SS|8.533|28.100|p|trg
+Karatau|chulak-tau;qaratau|xr|KZ|43.179|70.468|5h|t89
+Qaşr-e Qand|barqan;borgan;qasr qand;qasr-e-qand|231|IR|26.248|60.752|7e|t3u
+Quarto|kvarto|dn|IT|40.878|14.144|9c|t2r
+Struga|qxp;strouga;ustrugha;astrwga;seuteuluga|25g|MK|41.178|20.678|9i|suj
+Nedroma|qan|2a2|DZ|35.014|-1.748|3|sjn
+Imam Qasim|al qasim;al'-kasim;nahiyat al qasim;qasim;alqasm|6b|IQ|32.298|44.683|5o|sjk
+Chester-le-Street|chstr ly astryt;qie si te lei jie|nd|GB|54.859|-1.574|8z|shh
+Qiryat Bialik|kir'jat-bjalik;kiryat bialik;qiryat bialiq;qiryat-beyaliq|tb|IL|32.828|35.086|6d|s7b
+Rauma|qzu;raum;rauma linn;raumo;ravma|20k|FI|61.127|21.511|8q|s7a
+Teramo|interamnium;qea|9|IT|42.661|13.699|9c|rur
+Gadsden|double springs;gad;queen city of the coosa;gaejeudeon;gazuden|2k|US|34.014|-86.006|2f|ruc
+Nuoro|nugoro;qnu|20g|IT|40.320|9.326|9c|rqk
+Chernushka|tchernouchka;tschernuschka;tsjernusjka;qie er nu shen ka|1ph|RU|56.507|56.077|7p|rqe
+Kraśnik|krashnik;krasnika;krasnikas;ke la xi ni ke;qrsnyq|193|PL|50.924|22.227|9u|rne
+Currais Novos|curraes novos;kurrajs-novus;qcp;kurra'isa nobhosa;xin ku lai si|1vb|BR|-6.261|-36.518|2u|rfs
+El Kala|ehl'-kaly;la calle;port de la calle;qlk;alqalt|n6|DZ|36.896|8.443|3|rcp
+New Amsterdam|n'ju-amstehrdam;naujasis amsterdamas;nueva amsterdam;qsx;nyuamseuteleudam|mg|GY|6.248|-57.517|33|r1b
+Gero|gero-chhi;qero;gelo si;ghyrw;grw gyfw|qg|JP|35.800|137.233|7g|r08
+Chikodi|cikkodi;cikodi;cikodi taluka;qi ke di|10n|IN|16.429|74.586|6j|qzs
+Queen Creek|kuijn krijk;kvin krik;kvin-krik;rittenhouse;kvina krika|4v|US|33.249|-111.634|4h|qpi
+Quixeramobim|nova vila do campo maior|f2|BR|-5.199|-39.293|2u|qhd
+Fereydūn Kenār|faridun kinar;fereidun kenar;fereydunkenar;qasabeh;frydwn knar|1d1|IR|36.685|52.519|7e|qb5
+Marmaris|mararis;marmarice;physcus;qrq;ma er ma li si gang|1gh|TR|36.855|28.274|8s|q0z
+L'Aquila|aquila;aquila degli abruzzi;l'akvila;qaq;rakuira|9|IT|42.351|13.400|9c|pzv
+Korba|kourba;kurba;qurbah|0|TN|36.579|10.859|1e|px1
+Canela|canella;kanela;qcn|1vc|BR|-29.356|-50.814|4u|pvc
+Arcos|arkos;arkus;qrk;a er ke si;arkosa|1e0|BR|-20.282|-45.539|4u|pqj
+Atamyrat|kerki;qarki|16v|TM|37.836|65.211|5m|pne
+Elk Grove Village|elk grouv vilidz;elk grove;elka grobha bhileja;qryt alk ghrwf|wc|US|42.004|-87.970|2f|pna
+Quva|kuva;quwa|og|UZ|40.522|72.073|7c|plb
+Quảng Ngãi|kang ngei;kong-ngi-su;kuangngaj;kvang ngaj;kwang ngai|1tl|VN|15.120|108.792|67|pgg
+Chanderi|caderi;canderi;qian de li|19y|IN|24.713|78.138|6j|p45
+Farrokh Shahr|qahferokh;qahofrokh;qatarokh;qehfarukh;frkh shhr|g6|IR|32.272|50.980|7e|ozr
+Coaraci|guaraci;itacare;quaraci|6l|BR|-14.641|-39.551|20|oyg
+Curitibanos|curitybanos;kuritibanus;qcr|1zu|BR|-27.283|-50.584|4u|ost
+Quirinópolis||qw|BR|-18.448|-50.452|4u|ors
+Quitilipi||g3|AR|-26.869|-60.217|1n|or7
+Holstebro|khol'stebro;kholstebro;kholtesbro;qwo;huo er si te bu luo|f8|DK|56.360|8.616|8m|oqw
+Quvasoy|kubasay;kuvasa;kuvasay;kuwassai;quwasoy|og|UZ|40.297|71.980|5u|opk
+Qarah Ẕīā’ od Dīn|ghareh ziya' oddin;qara zia ud din;qaraziadin;qareh zeya ed din;qareh zia' od din|2gc|IR|38.892|45.026|7e|onf
+Ansbach|ansbachas;ansbakh;onoldum;qob;an si ba he|8c|DE|49.305|10.593|8f|okf
+Chichester|chichestur;cicesteris;cicestria;qug;chi chi s texr|nd|GB|50.837|-0.780|8z|ofa
+Quimbaya||1te|CO|4.623|-75.763|27|o7z
+Zira|qi la|1sf|IN|30.969|74.991|6j|o6u
+Nawanshahr|qnw;na wan si ha he er;na'oyanasahara;naraanasahara;navana sahara|1sf|IN|31.125|76.116|6j|o0h
+Korem|koram;kworam;quaram;quoram;quoram vecchia|29p|ET|12.506|39.523|2|nmx
+Nāḩīyat Saddat al Hindīyah|al hindiyah;hindiya;qaryat saddat al hindiyah;saddat al hindiyah;nahyt sdt alhndyt|6b|IQ|32.716|44.279|5o|nmm
+Post Falls|marshall;post fols;post-folls;post-fols;q'emiln|w1|US|47.718|-116.952|3o|nhx
+Qahderījān|kedargun;qadrijan;qadrja;qhdryjan|wy|IR|32.577|51.454|7e|mog
+Emmerich|ehmmerikh;ehmmerikh-am-rajn;emmerich am rhein;emmerik;qex|1kk|DE|51.839|6.248|8f|mll
+Ciutadella|ciudadela;qiu|6w|ES|40.001|3.841|91|mi0
+Damāvand|demavend;qasabeh-e damavand;dmawnd;qasabihi damawand|28t|IR|35.718|52.070|7e|mhk
+Quezaltepeque|kesal'tepeke;quezaltepque|15p|SV|13.831|-89.272|2s|mae
+Annemasse|anemasse;annimassia;annmass;qnj;an na ma si|5y|FR|46.194|6.238|98|ltf
+Ksour Essaf|ksour essef;ksursef;qsour essaf;qusur as saf|1af|TN|35.418|10.995|1e|lk0
+Qibray|kibrai;kibray|28k|UZ|41.390|69.465|7c|leu
+Queensbury|kuinzuberi|1ik|US|43.377|-73.613|47|ldj
+Menuma|qi zhao|1y3|JP|36.222|139.382|7g|ld0
+Zakopane|qaz;zakapaneh;jakopane;zha ke pa nei;zkwbn|175|PL|49.299|19.949|9u|la4
+Svendborg|qxv;svenborg;svennborge;svenborgi|1uh|DK|55.060|10.607|8m|l9d
+Quesada|ciudad quesada;kesada;sioudad kesada;villa quesada;ke sa da|2m|CR|10.324|-84.427|2h|l2m
+Quezon|keson;kiokong|91|PH|7.730|125.099|6r|kzw
+Kasba|qasba|9f|IN|25.856|87.538|6j|ks9
+Verden|ferden;qvq;veern;verden an der aller;fei er deng|18t|DE|52.923|9.235|8f|krw
+Quakers Hill||1ii|AU|-33.733|150.883|89|krc
+Strausberg|qpk;shtrausberg;straousmpernk;strausbergum;ashtrawsbrg|be|DE|52.579|13.887|8f|kk9
+Le Grand-Quevilly|gran-kevilli;grand-quevilly;le gran keviji;le-gran-kevilli;quevilly le grand|1jt|FR|49.401|1.046|98|kgq
+Qo‘rg‘ontepa|kurgan tyube;kurgan-tepe;kurgantepa;kyzyl-tepa;qurghontepa|3m|UZ|40.732|72.762|7c|jyd
+Zirndorf|cirndorf;zimdorf;qi er en duo fu;tsyndwrf;tsyrndwrf|8c|DE|49.442|10.954|8f|juu
+Quinta Do Conde||21d|PT|38.565|-9.043|8x|jra
+Qacha’s Nek|qacha's neck;qacha's nek residency;qachas nek camp;qachasnek camp;une|1su|LS|-30.115|28.689|12|jqd
+Quart de Poblet|cuart de poblet;kuart-de-poblet|2de|ES|39.481|-0.439|91|job
+Querecotillo||1qb|PE|-4.838|-80.646|3n|jlg
+Qeshm|bandar-e qeshm;gheshm;keshm;qishm;qshm|v2|IR|26.949|56.269|7e|jag
+Vincentown|brimstone neck;quakertown;quakytown;vincent town;vincent's town|1if|US|39.934|-74.748|47|j14
+Qarāwul|hazrat imam;hazrat imam saiyid;karaul;qaravol;qrawl|14n|AF|37.220|68.780|6e|ixs
+Quthing|cguting;moyeni;utg|1ti|LS|-30.400|27.700|12|ima
+Kourou|bourg de kourou;kouro;kur;kuru;qkr|0|GF|5.163|-52.643|2d|ijh
+Quţūr|kotur;qotur;qtwr|qa|EG|30.972|30.956|c|iea
+Sora|qxe|16s|IT|41.718|13.614|9c|iby
+Qualiano|kuariano|dn|IT|40.919|14.154|9c|ibs
+Tallkayf|qada' talkif;qada' tallkayf;tall kaif;tall kayf;tall'-kajf|1j6|IQ|36.491|43.121|5o|i5g
+Quaraí|kuarai;kuarajus;quarahy;kua la yi;kuraara'i|1vc|BR|-30.387|-56.451|4u|hx9
+Quiapo|kiyabo;quiapo district;kui a po qu|1dk|PH|14.600|120.983|6r|huq
+Aalsmeer|alsmer;qfa;a er si mei er|1kc|NL|52.259|4.760|8a|hqn
+Termini Imerese|qti;termini;thermae himerarae|22d|IT|37.982|13.697|9c|hpp
+Quattromiglia||dh|IT|39.345|16.238|9c|hnt
+Quedlinburg|kvedlinburg;kvedlinburgas;queddelnborg;quedlimburgo;quedlinbourg|20t|DE|51.788|11.150|8f|hlq
+Le Petit-Quevilly|le peti keviji;le pti keviji;le-peti-kevilli;petit-quevilly;quevilly le petit|1jt|FR|49.413|1.062|98|hib
+Qīr Moāv|al karak;ehl'-karak;el kerak;karak;kerak|19s|JO|31.182|35.700|5i|hf9
+Karakul’|kara kal;qorakul;stantslya-karakul|c7|UZ|39.533|63.833|76|hcn
+Quba|guba;kuba;kuuba;kuuval;kuwa|1t6|AZ|41.361|48.513|5q|had
+Pomezia|qez|16s|IT|41.669|12.501|9c|h8q
+Qiryat Shemona|al khalisa;el khalisa;halasa;halsa;ksw|1kw|IL|33.207|35.572|6d|h03
+Quellón|puerto quellon|18j|CL|-43.118|-73.617|4s|gu7
+Buston|chkalov;chkalovsk;bwstan;qi ka luo fu si ke|25x|TJ|40.234|69.695|63|gm9
+Chamba|caba;camba;campa;qia mu ba|uq|IN|32.555|76.126|6j|gla
+Sulmona|qln;salmona;sulmo|9|IT|42.049|13.926|9c|g9q
+Qadian|kadian|1sf|IN|31.822|75.377|6j|g7r
+Az Zuwaytīnah|ez zuetina;marsa uasili;qaryat az zuwaytinah;zueitina;zuetina|2c|LY|30.952|20.120|1d|g7r
+Grayslake|grays lake;greyslake;qmy|wc|US|42.344|-88.042|2f|g4z
+Heinola|khejnola;kheynola;qvv|1sn|FI|61.206|26.038|8q|g35
+Husum|guzum;huesem;khusum;khuzum;qhu|20y|DE|54.486|9.052|8f|g2x
+Harwich|harwick;kharidzh;kharvich;qqh;harwych|nd|GB|51.942|1.284|8z|fzn
+Chambersburg|chambers-town;chejmbersberg;chenbazubagu;chymbrzbrg pnslwanya;qian bo si bao|1pc|US|39.938|-77.661|47|fyr
+Qaisumah|aqi;al qaysumah;gaisum;gaisun;alqyswmt|mq|SA|28.311|46.127|74|fyl
+Qārah|kara;karra;qara;qart|1v9|SY|34.156|36.743|5z|fxs
+Ćuprija|chuprija;tsoupria;chwprya;qiu pu li ya;swpryya|f6|RS|43.928|21.370|8e|fvt
+Isleworth|qif;a'izalavartha;aizuruwasu;ayzlwrth|nd|GB|51.475|-0.342|8z|ftg
+Quickborn|kvikborn;kfykbwrn;ku yi ke bo er en;kwyykbwrn|20y|DE|53.728|9.909|8f|fqy
+Qadirpur Ran||1sf|PK|30.292|71.672|6g|fqv
+Guadix|acci;guadiks;guadis;gvadiks;quadix|3j|ES|37.299|-3.139|91|fqj
+Valkeakoski|qvk;valkeakoski linn;valkeakoskis;falkyakwsky;wa er kai a ke si ji|0|FI|61.264|24.031|8q|fq0
+Astorga|qwn|1om|BR|-23.233|-51.666|4u|fj4
+Kürten|kirten;kjurten;kuerten;qu er teng|1kk|DE|51.050|7.267|8f|fif
+Queensdale||mm|ZA|-31.871|26.979|o|fft
+Kebili|qibili;qbly|119|TN|33.704|8.969|1e|fc3
+Carouge|carroge;karuzas;karuzh;quadruvium;ka lu ri|q6|CH|46.181|6.139|9x|exc
+Qabāţīyah|kubatie;kubatiya;qabatiya;qabatye;qbatyt|0|PS|32.410|35.281|66|erb
+Marina di Massa|qmm|2bs|IT|44.004|10.107|9c|eqc
+Qazax|agkeynak;gazakh;kasach;kasachisee;kazachas|1sz|AZ|41.092|45.366|5q|el3
+Trzebinia|tsebina;tshebina;tshebinja;chbynya;qie bi ni ya|175|PL|50.159|19.470|9u|ej0
+Quarteira||o9|PT|37.069|-8.101|8x|ehr
+Chipiona|chipiana;qi pi ao na;tshaybywna|3j|ES|36.737|-6.437|91|ec7
+Qaţanā|katana;qatanah;qtna|1v9|SY|33.438|36.079|5z|ea7
+Quaregnon|cargnon;couargnon;karen'on;krwnywn|2g3|BE|50.441|3.865|8h|e9n
+Quezon|keson-siti|ff|PH|15.551|120.815|6r|e8j
+Qormi|hal qormi;kormi;kormis;ormi;awrmy|1t4|MT|35.876|14.472|92|e2e
+São José do Egito|queimadas;sao jose da ingazeira;sao jose das queimadas;sao jose do egypto|1pi|BR|-7.479|-37.274|4o|e22
+Cento|centas;centum;chento;qin tuo;sntw frara|na|IT|44.731|11.287|9c|e1b
+Kuçovë|kuchova;kucova;petrolia;qyteti stalin;stalin|98|AL|40.800|19.917|9m|e0m
+Joinville-le-Pont|joinville;zhoanvil l'o pon;zhuenvil'-le-pon;qiao lian cheng|2jm|FR|48.825|2.475|98|e0a
+Keta|kitta;kwitta;quittah|2fb|GH|5.918|0.988|1|dy5
+Rhenen|qpt;renen;reynen;lei nen;rynn|2cw|NL|51.959|5.568|8a|dxp
+Budva|bountva;budua;buedua;butua;qba|c3|ME|42.286|18.840|99|dw0
+Forssa|forsa;forss;qve;fu er sa;fwrsa|28p|FI|60.815|23.621|8q|drw
+Kara Suu|kara-su;kara-suu;qora-suu|1nf|KG|40.705|72.867|5u|dqg
+Quisqueya|ingenio quisquella|1zc|DO|18.555|-69.408|4t|dni
+Quatro Barras||1om|BR|-25.366|-49.077|4u|diu
+Cham|cham regen;qhq|8c|DE|49.226|12.655|8f|dcy
+Navalmoral de la Mata|naval'moral'-de-la-mata;navalmoral;navalmoral de la mota;qww;na wa er mo la er de la ma ta|o0|ES|39.892|-5.541|91|dak
+Qŭshkŭpir|kosh kunir;koshkupyr|2he|UZ|41.535|60.346|76|d2s
+Qalansuwa|kalansuva;qalansuwah;qallansawah;qlnswh|fa|IL|32.285|34.981|6d|d1e
+Chepstow|cas-gwent;chepstou;cepsto;qie pu si tuo|2g2|GB|51.641|-2.677|8z|ch5
+Qusar|kusary|1th|AZ|41.428|48.430|5q|cd2
+Shahrak|bati dara;kala shaharak;kala shahrak;markaz-e shahrak;qala bati dara|qe|AF|34.107|64.305|6e|cbj
+Qandala|cxn;candala;kandala|7n|SO|11.472|49.873|14|cab
+Carthage|karfagen;qartajannah|2bo|TN|36.861|10.332|1e|caa
+Freilassing|frajlasing;frajlassing;fraylasing;qfl;fraylasngh|8c|DE|47.841|12.981|8f|c9x
+Qaryat Sulūq|qaryat salug;qaryat saluq;soluch;solugh;suluq|8x|LY|31.668|20.252|1d|bzr
+Cugnaux|cugnaux-vingtcasses;cunhaus;kino;kjun'o;qu ni ao|1m2|FR|43.536|1.344|98|bvl
+Coogee|ku ji zhen;qwgy|1ii|AU|-33.920|151.255|89|btx
+Ajaokuta|qjk|137|NG|7.562|6.655|u|boo
+Qarqīn|karkin;karkin bazar;kkhanika;qarkin;quarkin|yl|AF|37.419|66.044|6e|bl6
+San Nicolás de Bari|qsn;san nicolas|1cw|CU|22.784|-81.913|35|bia
+Anklam|anklama;qkq;taglim;an ke la mu|1d5|DE|53.856|13.690|8f|bc6
+Ikast|qlz|f8|DK|56.139|9.158|8m|bc4
+Quiroga||1dp|MX|19.666|-101.523|40|bbh
+Cusset|cucet;cussetium;kise;kjusse;qu sai|5y|FR|46.135|3.456|98|b8i
+Quierschied|kvirshid;kui er xi de|1wr|DE|49.317|7.050|8f|b81
+Krems an der Donau|krems;krems-na-dunae;qrms|18q|AT|48.409|15.614|9r|b61
+Kelaat Mgouna|el kelaa;el kelaa des mgouna;kelaat mguna;qala'at mgouna|lz|MA|31.246|-6.133|d|ay6
+Chiva|xiva de bunyol;qi wa|2de|ES|39.467|-0.717|91|axj
+Al Qābil|gabil;qabil;qabil al hirth;alqabl|0|OM|22.571|58.695|6s|at4
+Benjamin Constant|benjamim constant;benzhamin-konstant;qav|3b|BR|-4.376|-70.032|2r|asu
+Kelsterbach|kel'sterbakh;kelsterbakh;qlh;ke er si te er ba he;kerusutabahha|ul|DE|50.061|8.529|8f|aoc
+Wörgl|woergl;qxz;v'orgul;vergl;vergl'|2bx|AT|47.489|12.062|9r|ann
+Qarazhal|kara-dzhal;karazhal|10d|KZ|48.006|70.796|5h|anj
+Quesnel|kvenel;kvesnel;yqz;kwyznl;kynyl|br|CA|52.978|-122.493|58|an0
+Taguatinga|qhn;santa maria;santa maria do taguatinga|2a3|BR|-12.404|-46.436|1k|akv
+Corralejo|koral'ekho;qfu|dq|ES|28.731|-13.867|7t|aia
+Quilalí||1lg|NI|13.567|-86.026|3r|ahi
+Qiziltepa|kizil-tepe;kyzyl tepe;kyzyltepa|1hv|UZ|40.033|64.850|76|agm
+Qobustan|duvannaya;duvanni;duvanny;duvannyy;duyannaya|6t|AZ|40.082|49.412|5q|ac6
+Uruzgān|orozgan;oruzgan;qala-i-hazar qadam;urz;arwzgan|2cr|AF|32.928|66.633|6e|abw
+Koluszki|koljushki;kolushki;koluski;ke lu shen ji;qwlwsqy|2kd|PL|51.739|19.820|9u|aan
+Lugovoye|kulan;lugovaya;lugovoe;lugovoy;qulan|xr|KZ|42.910|72.721|5h|a4o
+Quepem|quepem town|qu|IN|15.213|74.077|6j|a29
+Quivicán|kivikan|1cw|CU|22.823|-82.356|35|9yv
+Codroipo|codroip;qop|p2|IT|45.965|12.980|9c|9vv
+Quemado de Güines||2er|CU|22.788|-80.252|35|9ts
+Quintanar de la Orden|quintanar la orden|eu|ES|39.594|-3.042|91|9ts
+Quakenbrück|quakenbrueck;iquakenbrueck;kvakenbrik;kvakenbrjuk;quokenbruegge|18t|DE|52.675|7.950|8f|9tj
+Valbonne|qvi;val'bonn;vaubona;falbwny;wa er bang|1s4|FR|43.633|6.999|98|9qx
+Chonchi|chonch;trongchue;chwnchy shyly;qiong qi;shwnshy|18j|CL|-42.624|-73.775|4s|9p8
+Qarah Bāgh|karabagh;kharabagh;qara baqh;qarabagh;qareh bagh|uh|AF|34.940|61.776|6e|9ks
+George|dzhordzh;grj;jarj tavun;joji;qiao zhi|2gt|ZA|-33.963|22.462|o|9ix
+Quimperlé|kemperle;quimperlium;kan pei er lai;kanperure|bn|FR|47.867|-3.550|98|9i0
+Qalāt|kalat;kalat-i-ghilzai;qlat|2i7|AF|32.106|66.908|6e|9en
+El Quetzal|quetzal|1z7|GT|14.769|-91.818|31|9cq
+Giffnock|giffneck;giffnok;giofnag;qiffnok|210|GB|55.804|-4.295|8z|9ba
+Chelsea|chelsi;celsi;chlsy alabama;qie er xi;tshylsya|2k|US|33.340|-86.630|2f|9az
+Tukzār|kala sangcharak;qala sangcharak;sangcarak;sangcharak;takzar|20a|AF|35.948|66.421|6e|99x
+Al Qurayn|al ghuraim;al-qurain;qarain|mq|SA|25.483|49.600|74|99p
+Queenswood Heights||1mw|CA|45.471|-75.506|56|99c
+Qax|kakhi;qakh|1sv|AZ|41.418|46.920|5q|994
+Qutqashen|gabala;kutkashen;kutkashin;qabala|1st|AZ|40.982|47.849|5q|95n
+Gali|gal;galis;qali;galli;galy|5w|GE|42.627|41.738|7d|95h
+Yeraliyev|eraliev;kuryk;quryq;yeraliyevo;yeraly|1b8|KZ|43.180|51.681|5k|94s
+Chos Malal|chos-malal';cos malalis;hos;qiao si ma la er|1i9|AR|-37.378|-70.271|1s|91l
+Quezon||44|PH|10.436|123.260|6r|90h
+Ortigueira|ortigeira;queimadas;urtigueira|1om|BR|-24.208|-50.949|4u|8wk
+Quipapá||1pi|BR|-8.828|-36.012|4o|8wd
+Nörvenich|nerfenikh;nervenikh;njorfenikh;noervenich;qoe|1kk|DE|50.806|6.640|8f|8ux
+Sovata|opstina sovata;qsv;szovata;suo wa ta;swt|1g8|RO|46.583|25.067|8i|8uh
+Stonehaven|cala na creige;qxl;stanehyve;stongejven;stonhevenas|210|GB|56.964|-2.212|8z|8ru
+Quartucciu|quartuccio|20g|IT|39.253|9.178|9c|8r7
+Struer|comuna struer;kommun struer;municipi de struer;munisipalitas struer;qwq|f8|DK|56.492|8.594|8m|8qd
+Ksibet el Mediouni|ksib-el-mediouni;ksiba-el-mediouni;qusaybat al madyuni;sieba;xiebah|1et|TN|35.686|10.843|1e|8q9
+Farias Brito|quixara|f2|BR|-6.931|-39.566|2u|8pk
+Quixeré||f2|BR|-5.074|-37.989|2u|8oq
+Yazoo City|hanans bluff;jazu siti;jazuu siti;queen city of the delta;yazw syty|1ed|US|32.855|-90.406|2f|8od
+Chino Valley|chino vali;chynw wly aryzwna;cino bhyali;qi nuo gu;shynw faly|4v|US|34.758|-112.454|4h|8ld
+Quisao||1m1|PH|14.435|121.334|6r|8h9
+Gardabani|gardaban;karaya;karayazi;karayazy;qardabani|14w|GE|41.461|45.093|7d|8gs
+Quimilí||207|AR|-27.646|-62.417|1n|8gf
+Quartz Hill||dj|US|34.645|-118.218|3o|8f4
+Quinchía|nazaret|1ve|CO|5.340|-75.730|27|8en
+Tupi Paulista|gracianopolis;qtg;tupi|26v|BR|-21.381|-51.571|4u|8e5
+Ciechocinek|cehocineka;cekhocinek;hermannsbad;qie huo qi nei ke;zhwzynq|14u|PL|52.879|18.795|9u|8cw
+Kolno|kol'no;kolnas;ke er nuo;qwlnh|1qt|PL|53.411|21.929|9u|883
+Chertsey|chrtsy;qie te xi|nd|GB|51.388|-0.508|8z|855
+Grafton|gfn;qraftwn yyny gwnyy wlz|1ii|AU|-29.681|152.934|89|83p
+Cobh|an cobh;kouv;kov;kovas;queenstown|1g3|IE|51.850|-8.295|8n|83p
+Queenstown|distretto di queenstown;kvinstaun;queenstown pa new zealand;zqn;huang hou zhen|1no|NZ|-45.030|168.663|a9|822
+Kolbuszowa|kol'bushova;kolbushova;kolbusova;ke er bu shao wa;qwlbwswbh|1qs|PL|50.244|21.776|9u|822
+Queimadas||6l|BR|-10.978|-39.626|20|81z
+Quetigny||b6|FR|47.317|5.117|98|804
+Quatá||26v|BR|-22.247|-50.698|4u|802
+Kümmersbruck|kimersbruk;kjummersbruk;kuemmersbruck;qu mei er si bu lu ke|8c|DE|49.419|11.888|8f|7zx
+Quatis||1vd|BR|-22.407|-44.258|4u|7xt
+Qashar|kachar|13p|KZ|53.368|62.868|72|7xp
+Lauterach|qlx|2fd|AT|47.476|9.729|9r|7x7
+Quecholac||1sb|MX|18.955|-97.659|40|7vs
+Ouanaminthe|juana mendez;quanamenthe;wanament|1jo|HT|19.549|-71.725|4i|7t2
+Playa Blanca|plajja blanka;qly|dq|ES|28.864|-13.828|7t|7ps
+Rüdesheim am Rhein|ruedesheim am rhein;qsy;rideskhajm na rajni;rjudesgajm-am-rajn;rjudeskhajm-am-rajn|ul|DE|49.979|7.924|8f|7nl
+Komsomolets|komsomolec;qarabalyq|13p|KZ|53.750|62.058|72|7la
+Georgiyevka|georgievka;qorday|xr|KZ|43.039|74.713|5h|7kt
+Quarrata||2bs|IT|43.848|10.979|9c|7kd
+Skagen|qjv;skagenas;askagn;si ka en;skajn|1k7|DK|57.721|10.584|8m|7ir
+Potsdam|potsdam new york;te-wa-ten-e-ta-ren-ies;tsi tewate'nehtararenie's;pwtsdam;qryt bwtsdam|1ik|US|44.670|-74.981|47|7h4
+Egelsbach|egel'sbakh;egelsbakh;ehgel'sbakh;qef;ai ge er si ba he|ul|DE|49.968|8.663|8f|7fx
+Quezon||dd|PH|17.313|121.607|6r|7bh
+Cittanova|casale novum;chitanova;chittanova;qi ta nuo wa;tshtanwfa|dh|IT|38.354|16.079|9c|788
+Thompson|quinnatisset;thompson hill;thompson village;tompson|ib|US|41.959|-71.863|47|77y
+Gampaha|qampaha;ganpaha;jia mu po ha;kampaka|2gx|LK|7.090|79.993|5y|77q
+Quéven|kewenn|bn|FR|47.783|-3.417|98|76s
+Qiancheng|ch'ien-ch'eng;ch'ien-ch'eng-chen;ch'ien-yang;ch'ien-yang-hsien;chiu-ch'ien-yang|vf|CN|27.185|109.765|78|758
+Quiruvilca|ouiruvilca|15o|PE|-7.967|-78.200|3n|74a
+Quinta do Anjo|quinta da anjo|21d|PT|38.568|-8.942|8x|71g
+Al Qārah|el qara;qarah|mq|SA|25.417|49.667|74|70y
+Queréndaro||1dp|MX|19.810|-100.891|40|70x
+Querfurt|kverfurt;kfyrfwrt;ku ai er fu er te;kwyrfwrt|20t|DE|51.381|11.600|8f|6yj
+Qala i Naw|kala nao;kalai-naw;kalayi-nau;lqn;qal'eh now|6g|AF|34.987|63.129|6e|6y0
+Queensferry|cas chaolais;cas chaolas;south queensferry;jnwby kwynzfyry|210|GB|55.991|-3.398|8z|6ww
+Qarchī Gak|qrchy gk|6z|AF|37.040|66.789|6e|6we
+Qashyr|kachirski;kachirskiy;kachiry;kashir|1ox|KZ|53.066|76.105|5h|6w3
+Quibala|kibala|j1|AO|-10.734|14.980|x|6vn
+Queensbury||nd|GB|53.767|-1.849|8z|6vk
+Karaton|karatan;qaraton|5r|KZ|46.437|53.489|5n|6vd
+Cuers|cuer;ker;kjuehr;kjuers;qu ai er|1s4|FR|43.238|6.072|98|6ud
+Quakertown|flatland;kvejkertaun;richland;richland centre;swamp|1pc|US|40.442|-75.342|47|6tz
+Queijas||17v|PT|38.719|-9.263|8x|6t8
+Karkkila|hoegfors;karkkila linn;qvf;ka er ji la;kaleukilla|2d0|FI|60.534|24.210|8q|6sr
+Estación Queréndaro|querendaro|1dp|MX|19.883|-100.949|40|6rm
+Leeton|liton;qle|1ii|AU|-34.551|146.405|89|6nu
+Qorovulbozor|karaulbazar;qorowulbozor|c7|UZ|39.501|64.794|76|6ne
+Q’vareli|kvareli;kvarely;qvareli|zd|GE|41.955|45.817|7d|6n8
+Quesería|la queseria|hy|MX|19.387|-103.572|40|6n7
+Isabel|quiot|83|PH|10.927|124.434|6r|6mt
+Chester|cestara;chstr aylynwy;qie si te;tshystr|wc|US|37.914|-89.822|2f|6mk
+Plymouth|plimut;quit-qui-oc;blymwth;playmawt wskwnsn;plymwth wyskansyn|2h3|US|43.749|-87.977|2f|6k9
+Qaffīn|kuffin;quffin;fqyn|0|PS|32.433|35.083|66|6jt
+Elwood|duck creek;quincy|wo|US|40.277|-85.842|37|6iv
+Quinns Rocks||2gs|AU|-31.674|115.704|88|6ii
+Montvale|montvehjl;montvejl;qmv;mwntwyl nywjrsy|1if|US|41.047|-74.023|47|6ii
+Červený Kostelec|cherveni kostelec;rothkosteletz;qie er wei ni ke si tai lai ci|14e|CZ|50.476|16.093|9a|6ih
+Qarqaraly|karkaralinsk|10d|KZ|49.413|75.473|5h|6bn
+Oak Brook|oakbrook;ouk bruk;qho;awk brwk;oka bruka|wc|US|41.833|-87.929|2f|68r
+Qusmuryn|kushmurun|13p|KZ|52.451|64.620|72|67l
+Rayne|pauppenville;poupeville;pouppeville;queue tortue;lei en|18n|US|30.235|-92.268|2f|66o
+Quirihue||2jo|CL|-36.280|-72.541|4s|668
+Mittenwald|mitenvald;mittawoid;mittenval'd;qwd;mi teng wa er de|8c|DE|47.442|11.262|8f|664
+Chêne-Bourg|quercus;sen buras;xie ne bao|q6|CH|46.195|6.194|9x|653
+Kilmore|jie mo zhen;qi mo zhen|2eh|AU|-37.296|144.953|87|62h
+Quezon|alfonso xiii;keson-siti;kzwn palawan|1n8|PH|9.241|118.031|6r|62c
+Trzemeszno|tsemesno;tshemeshno;chmsnw;qie mei shen nuo|rv|PL|52.561|17.823|9u|61s
+Sandpoint|hangtown;q'apq'api;sandpojnt;samdapo'inta;sandbwynt|w1|US|48.277|-116.553|3o|61n
+Quincy|kuinsi;kvinsi;kun xi;kwynsy;kwyynsy flwryda|ot|US|30.587|-84.583|47|61i
+Quepos|puerto quepos;xqp|1sh|CR|9.431|-84.162|2h|60y
+Quincy-sous-Sénart|kensi-su-senar;quincy;qu an xi su sai na er|2jm|FR|48.673|2.534|98|60w
+Qidu|ch'i-tu|p4|CN|26.765|119.547|78|5zu
+Qal‘ah-ye Shahr|faoghan;kala shahar;qala sahr;qala shahar|20a|AF|35.547|65.568|6e|5zg
+Quévy-le-Petit||2g3|BE|50.369|3.936|8h|5xl
+Kazalinsk|kasalinsk;qazaly|158|KZ|45.764|62.101|73|5xi
+Saint-Benoît|quincay-les-plaisirs|1l8|FR|46.550|0.342|98|5v2
+Quintanar del Rey||eu|ES|39.333|-1.933|91|5tf
+Herkimer|kherkimer;stone ridge;qryt hrykymr|1ik|US|43.026|-74.986|47|5sv
+Qingguang|ch'ing-kuang;qingguang zhen;qing guang;qing guang zhen|29k|CN|39.199|117.033|78|5qw
+Sidqābād|makhmudraki;qal'eh-i-wazir;sedgabad;sedqabad;sdg abad|109|AF|35.023|69.351|6e|5pr
+Carnarvon|cvq;karnarvon;qrnrbwn|2gs|AU|-24.883|113.657|88|5pc
+Cohasset|cohasset village;conihasset;connohasset;kokhasseht;quonahassit|1cj|US|42.242|-70.804|47|5p8
+Qobu|kobi;kobu|a|AZ|40.405|49.713|5q|5ox
+Quincy|kuinsi;kvinsi;kun xi;kwynsy;kwyynsy washyngtn|2g7|US|47.234|-119.853|3o|5ol
+Shaftesbury|quk;sceftonia;shaftsbwry|nd|GB|51.005|-2.193|8z|5n6
+Qaţanah|katanneh;qatana;qatanna;qatannah;qatanne|0|PS|31.834|35.119|66|5m2
+Quilo-quilo||1m1|PH|13.864|121.221|6r|5hy
+Cuero|kvero;quairo;kwrw;kwrw tgzas|298|US|29.094|-97.289|2f|5hn
+Quebo||2ad|GW|11.333|-14.933|8|5gg
+Qabalān|kubalan;qblan|0|PS|32.102|35.289|66|5fn
+Neustadt-Glewe|neistate-gleve;neustadt in mecklenburg;nojshtadt-gleve;nojshtat-gleve;qgw|1d5|DE|53.378|11.593|8f|5d4
+Czaplinek|caplineka;chaplinek;czoplenko;tempelburg;qia pu li nei ke|2go|PL|53.558|16.233|9u|5cl
+Qubadlı|qubadli;ghubat'ly;koubatly;kubadli;kubatlu|1t7|AZ|39.344|46.582|5q|5be
+Quezon||1m1|PH|14.006|122.184|6r|590
+Quinto di Treviso|quinto;quinto di trevisio|2e4|IT|45.644|12.165|9c|58s
+Zierenberg|cirenberg;qi lun bei ge;tsyrnbrg|ul|DE|51.369|9.302|8f|58e
+Kzyltu|kishkenekol;kishkenekol';kyzl tau;kzyltuu;qyzyltu|1kg|KZ|53.636|72.341|5h|58b
+Airway Heights|ervej khajts;euruej khajts;ayrwy hayts;ayrwy hayts washyngtn;qi dao gao de|2g7|US|47.645|-117.593|3o|54f
+Zermatt|cermat;cermatt;prat-borgno;pratobornum;qzb|2dc|CH|46.020|7.749|9x|545
+Quebrangulo|victoria;vitoria|2l|BR|-9.319|-36.471|3q|52z
+Quiévrain|k'evren;kievren;kywrn|2g3|BE|50.407|3.684|8h|528
+Jindabyne|jinderboine;qjd;village of jindabyne|1ii|AU|-36.417|148.623|89|51v
+Queens Park||2gs|AU|-32.003|115.946|88|514
+Quesnoy-sur-Deûle|kenoe-su-deule;kenua-sjur-dejul';kenua-sjur-djol';kiezenet;le quesnoy-sur-deule|u5|FR|50.714|3.000|98|50g
+Quilmaná|quillmana|17k|PE|-12.949|-76.381|3n|4yy
+Quartier Militaire||1en|MU|-20.248|57.597|a5|4yg
+Questembert|kestamber;kistreberzh;qu ai si tang bei er|bn|FR|47.663|-2.452|98|4xk
+Grabs|quaravedes;ge la bu si|254|CH|47.182|9.444|9x|4xc
+Byron Bay|bajron behj;bajron-bej;qyn;bai lun wan;baileonbei|1ii|AU|-28.650|153.612|89|4x3
+Qızılhacılı|qizilhacili;kyzylgadzhily;kyzylgadzhyly|r0|AZ|40.577|46.858|5q|4vu
+Koniecpol|konecpol;konecpol';konecpole;ke nie ci bo er;qwnyyzpwl|22n|PL|50.775|19.689|9u|4vi
+Queanbeyan|kuinbejan;kuinbian;kvinbijan;kun bi en;kwynbyan|1ii|AU|-35.355|149.232|89|4uw
+Quiévrechain|k'evreshen;kevreshen;ji ye fu lei shang|u5|FR|50.392|3.668|98|4s9
+Quinzano d'Oglio|quizano|18c|IT|45.314|10.008|9c|4oe
+Quadrivio||dn|IT|40.625|15.104|9c|4od
+Czarne|carne;charne;czorne;hammerstein;qia er nei|1r2|PL|53.684|16.938|9u|4nn
+Quesada||3j|ES|37.843|-3.066|91|4mb
+Chickasaw|chikaso;chykasa alabama;cikasah;qi ka suo;tshykasw|2k|US|30.764|-88.075|2f|4le
+Orobó|queimadas|1pi|BR|-7.745|-35.602|4o|4jg
+Quarto d'Altino||2e4|IT|45.579|12.373|9c|4jc
+Oualidia|el oualidia;kasba oualidia;koudia oualidia;oualidiya;qasbah al walidiyah|ep|MA|32.734|-9.031|d|4hu
+Quinto Barrio (Ejido Cahuacán)||nx|MX|19.622|-99.418|40|4gz
+Quila|quilla|22r|MX|24.424|-107.222|3w|4gx
+Corcolle|querquetula|16s|IT|41.904|12.737|9c|4gs
+Malone|malon;te-ka-no-ta-ron-we;qryt malwn|1ik|US|44.849|-74.295|47|4fw
+Lubang|qpx|1n8|PH|13.858|120.124|6r|4fq
+Quatre Cocos||on|MU|-20.202|57.774|a5|4f0
+Quechultenango||sh|MX|17.414|-99.242|40|4ew
+Čitluk|aequum;chitluk;citlukas;opshtina chitluk;qi te lu ke|oe|BA|43.229|17.701|9f|4eu
+Quinta del Cedro||6p|MX|32.438|-117.066|55|4eg
+Queula||qu|IN|15.390|73.986|6j|4eb
+Querqueville|kerkevil';qu ai er qu ai wei er|1jt|FR|49.663|-1.691|98|4di
+Alcântara|qah|1bp|BR|-2.404|-44.417|2u|4d3
+Bath|bat;donatagwenda;ta-nigh-na-quan-da;tanighnaguanda;qryw bath|1ik|US|42.337|-77.318|47|4cj
+Quebradillas|kebradil'jas;kebradilas;ke bu la di ya si|0|PR|18.474|-66.939|4l|4c4
+Qazigund||xs|IN|33.638|75.143|6j|4aw
+Qarayeri|cirdaxan;dzhirdakhan;karaeri;karayeri|1yt|AZ|40.787|46.314|5q|4al
+Chester|chester court house;chesterville;chstr karwlynay jnwby;qie si te;tshystr|248|US|34.705|-81.214|47|48e
+Ouadda|oda;quadda;uadda|u3|CF|8.078|22.401|6|46y
+Quiberon|kiberen;kiberon;kiburon;qu yi bo long|bn|FR|47.484|-3.120|98|46u
+Kalkaman|kalkamak;kol'-koman;qalqaman|1ox|KZ|51.953|76.027|5h|46f
+Goshen|gwsn;qryt ghwshn|1ik|US|41.402|-74.324|47|45x
+Qaraūyl|abay;karaaul;karaul|mj|KZ|48.945|79.255|5h|425
+Quintana de la Serena||o0|ES|38.746|-5.672|91|41m
+Küttigen|kjuttigen;kuettigen;qu di gen|5|CH|47.415|8.050|9x|41e
+Vaduz|bantouz;qvu;vaduc;vaducas;vaduzo|2d7|LI|47.142|9.522|9p|40d
+Quintín Arauz|quintin arau|27a|MX|18.373|-93.219|40|3zu
+Quiindy|quyyndy|1ok|PY|-25.976|-57.234|1y|3yp
+Qumaym|qumeim;qmym|wv|JO|32.572|35.735|5i|3xz
+Czempiń|cempina;chempin;chempin';qin ping|rv|PL|52.144|16.764|9u|3xh
+Quezon|keson-siti|dd|PH|16.500|121.267|6r|3x4
+Quorndon||nd|GB|52.745|-1.173|8z|3wv
+Cucq|kik;kjuk;tchucq;kwsyk;qu ke|u5|FR|50.477|1.620|98|3wa
+Kippenheim|kipenkhajm;kippengajm;kippenkhajm;ji peng hai mu;qypnhyym|6f|DE|48.296|7.825|8f|3w0
+Quincy-Voisins|kensi-vuazen;quincy;quincy-segy|2jm|FR|48.901|2.876|98|3ve
+Campo Quijano|quijana;quijano|1yf|AR|-24.910|-65.637|1s|3uw
+Qaşr al Farāfirah|al farafirah;farafra;qasr farafra|1ij|EG|27.057|27.970|c|3uw
+Chisago City|chisago siti;chisago-siti;qi sa ge cheng;tshysaghw syty|1e2|US|45.374|-92.890|2f|3t0
+Carthage|kartehjdzh;kartidz;leakille;kartyj mysysypy;qrtaj|1ed|US|32.733|-89.536|2f|3s3
+Qasr Abu Hadi|qsr abw hady|22z|LY|31.059|16.659|1d|3ru
+Chinchón|cincono;qin qiong;tshyntshwn|1a2|ES|40.140|-3.423|91|3rq
+Qibyah|kibbia;qibya;qibye;qbyh|0|PS|31.977|35.010|66|3o9
+Tervakoski|qvs|28p|FI|60.814|24.626|8q|3o1
+Bega|qbe|1ii|AU|-36.674|149.842|89|3m3
+Krośniewice|krosnevice;ke luo xi nie wei cai;qrwsnyywwyzh|2kd|PL|52.256|19.170|9u|3k2
+Narromine|qrm|1ii|AU|-32.231|148.241|89|3ju
+Suvorovo|kozludza;kozludzha;novgradets;nowgradez;qwzlwjh|2dq|BG|43.331|27.599|9j|3ir
+Quilino|villa quilino|ja|AR|-30.214|-64.501|1n|3hy
+Kjellerup|kellerup;qjw|f8|DK|56.286|9.435|8m|3he
+Caesarea|cesaree;kaysaria;keisarya;kesarija;qesarya|tb|IL|32.519|34.905|6d|3h0
+Krzepice|ksepice;kshepice;ke re pi cai;qspyzh|22n|PL|50.971|18.729|9u|3gf
+Quantico Station|quantico station cdp|2ex|US|38.523|-77.318|47|3fo
+Qafqafā|qfqfa|y3|JO|32.349|35.939|5i|3ea
+Coningsby|qcy|nd|GB|53.106|-0.176|8z|3dw
+Ouango|quango;uango|1d4|CF|4.313|22.555|6|3d9
+Quşrah|kusrah;qusra;qsrt|0|PS|32.085|35.330|66|3bw
+Quijingue|triumpho;triunfo|6l|BR|-10.752|-39.209|20|3b9
+Jourdanton|dzordanton;jwrdantwn;qiao dan dun|298|US|28.918|-98.546|2f|3ar
+Kleczew|kleceva;klechev;ke lai qie fu;qlzb|rv|PL|52.371|18.177|9u|395
+Qaraçala|karachala;karachalinskaya|1yh|AZ|39.816|48.938|5q|38z
+Quezaltepeque|quetzaltepeque|gy|GT|14.636|-89.442|31|36m
+Quiroga||pl|ES|42.477|-7.275|91|36i
+Chelan|shelan;shulan;tsill-anne;chylan washyngtn;qi lan|2g7|US|47.841|-120.016|3o|34s
+Queanbeyan East||1ii|AU|-35.346|149.246|89|33v
+Kühbach|kikhbakh;kjubakh;kyubax;kyubahha;qu he ba he|8c|DE|48.491|11.187|8f|331
+Querum -  Wabenkamp||18t|DE|52.295|10.568|8f|32e
+Quirijnstok||1k0|NL|51.584|5.098|8a|32a
+Ribeira Grande|qeg;ribejra-grande;ribejra-grandi;da li bei la;hibeilageulandeu|66|PT|37.822|-25.521|7r|328
+Kushoky|qushoqy|10d|KZ|50.231|73.401|5h|30w
+Quillan|kijan;quilhan;qu yi lang|1m2|FR|42.876|2.182|98|305
+Catskill|catskill landing;qryt katskyl|1ik|US|42.217|-73.865|47|2zm
+Quitman|kvitman;kvitamyana;kwyytmn jwrjya;kywytman|q7|US|30.785|-83.560|47|2zj
+San Miguel Quetzaltepec|quetzaltepec;quezaltepec;san miguel|1ly|MX|16.974|-95.760|40|2z8
+Quemú Quemú||15r|AR|-36.055|-63.564|1s|2yz
+Al Qaşr|el qaser;qasr;alqsr|10e|JO|31.314|35.744|5i|2yo
+Qarāwat Banī Ḩasan|qrawt bny hsan|0|PS|32.126|35.101|66|2wh
+Qobustan|gobustan;maraza;marazi;marazy|qv|AZ|40.534|48.928|5q|2wa
+Owego|ah-wa-ga;qryt awyghw|1ik|US|42.103|-76.262|47|2vs
+Quistello||18c|IT|45.008|10.984|9c|2vc
+Paterswolde|qyt|lx|NL|53.145|6.565|8a|2tj
+Quartzsite|fort tyson;kuarcsajt;kvarcsajt;kvorcsajt;old fort tyson|4v|US|33.664|-114.230|4h|2sq
+Quipot||1m1|PH|13.956|121.319|6r|2sg
+Quessoy|kesoue|bn|FR|48.422|-2.661|98|2s0
+Korbous|korbous dar el oudiane;korbus;qurbus|0|TN|36.817|10.569|1e|2rh
+Quípama||b9|CO|5.519|-74.178|27|2r7
+Quiling||we|PH|18.068|120.544|6r|2r6
+Chipley|chipli;orange;chyply flwryda;cipali;qi pu li|ot|US|30.782|-85.539|2f|2r1
+Quarona||1q5|IT|45.760|8.267|9c|2qu
+Queenborough||nd|GB|51.418|0.744|8z|2qk
+Quimistán|ouimistan|1zt|HN|15.350|-88.400|53|2pp
+Quatre Soeurs|la coterie;quatre soeurs br.|on|MU|-20.299|57.771|a5|2pn
+Quinipot|quiniput;quinput|2ij|PH|7.180|122.220|6r|2pg
+Qalansīyah|kallansiya;qalansiya;qalansiyyah;qalansyah;qulansiyah|23h|YE|12.690|53.487|5g|2p8
+Queromarca||j5|PE|-14.184|-71.383|3n|2p4
+Kock|koc'k;kocka;ke ci ke;kwk;qwzq|193|PL|51.640|22.444|9u|2os
+Qquea||j5|PE|-14.054|-71.386|3n|2oq
+Quinapundan|quinapondan|83|PH|11.158|125.522|6r|2of
+Isle of Islay|ile;islay;queen of the hebrides|210|GB|55.785|-6.239|8z|2o1
+Lowville|qryt lwfyl|1ik|US|43.787|-75.492|47|2mw
+Quimichis||1hx|MX|22.361|-105.539|3w|2mp
+Quarouble||u5|FR|50.386|3.623|98|2ll
+Quirindi|uir|1ii|AU|-31.508|150.679|89|2lc
+Goubellat|quballat|10v|TN|36.542|9.663|1e|2l5
+Quévert|kever;qu ai wei er|bn|FR|48.464|-2.087|98|2kd
+Charolles|quadrigellae;sharol;sharol';sha luo lei;sharoru|b6|FR|46.435|4.275|98|2kb
+Barron|baron;quaderers camp;baroni;barwn;barwn wyskansyn|2h3|US|45.401|-91.849|2f|2ka
+Kapfenberg|kapfenbergas;ka pu fen bei ge;kapfnbrg;qpnbrg|25l|AT|47.445|15.293|9r|2jk
+Qiaojiang|ch'iao-chiang|vf|CN|27.937|110.676|78|2je
+Quruqsoy|kuruksay;kurusay|25x|TJ|40.576|69.380|63|2jc
+Queenscliff||1ii|AU|-33.783|151.285|89|2ir
+Künzing|kuenzing;quintanis|8c|DE|48.667|13.083|8f|2im
+Qaqortoq|jju;julian haab;julianehaab;julianehab;kakartok|0|GL|60.718|-46.036|2w|2hk
+Karasu|karaman;karasul';qarasu|13p|KZ|52.660|65.484|72|2hg
+Zingst|cingst;qin ge si te|1d5|DE|54.436|12.689|8f|2gu
+Ćmielów|chmeljuv;cmeljuv;cmelova;cmjelov;qi mei lu fu|2kg|PL|50.890|21.514|9u|2gq
+Cugand|kigan;kjugan;kugant;qu gang|1oy|FR|47.063|-1.253|98|2gl
+Kańczuga|kan'chuga;kanchuga;kancuga;kan qiu jia;qnzwgh|1qs|PL|49.983|22.412|9u|2gi
+Quilahuani||27e|PE|-17.318|-70.258|3n|2g8
+Qaraxanlı|qaraxanli;karakhanly|2ak|AZ|41.044|45.655|5q|2fy
+Quintong||we|PH|15.956|120.322|6r|2fu
+Delhi|qryt dlhy|1ik|US|42.278|-74.916|47|2fp
+Zillah|zila;jilla;jira;qi la;zylah|2g7|US|46.402|-120.262|3o|2f6
+Quinhámel|quinhameli|9p|GW|11.887|-15.856|8|2ew
+Eden|ehden;qdn|1ii|AU|-37.067|149.900|89|2em
+Qibu|ch'i-pu|p4|CN|26.508|119.545|78|2ee
+Queanbeyan West||1ii|AU|-35.355|149.204|89|2e9
+Quart|chateau de quart|49|IT|45.741|7.415|9c|2e7
+Kreva|agragaradok krehva;krehva;krevo;krewo;qrbw|rz|BY|54.312|26.292|94|2e4
+Kunów|kunov;kunuv;ku nu fu;qwnwb|2kg|PL|50.962|21.281|9u|2di
+Quebrada Canoa|canoa|1iv|PA|8.433|-81.783|4e|2d1
+Ziemetshausen|cimetsgauzen;cimetskhauzen;qi mei ci hao sen|8c|DE|48.292|10.535|8f|2cp
+Queen Victoria||on|MU|-20.220|57.708|a5|2c1
+Queens Park||1ii|AU|-33.899|151.247|89|2bz
+Zizers|cicers;zezras;zir;zizuris;qi ce si|rt|CH|46.936|9.565|9x|2bl
+Quetchehueca|quechehueca|23v|MX|27.264|-109.949|36|2bd
+Quintin|kenten;kintin;quintinum;qu an tan|bn|FR|48.403|-2.910|98|2b6
+Saint-Quentin-la-Poterie|quentin-la-poterie;saint-quentin|1m2|FR|44.044|4.444|98|2ay
+Qaxbaş|kakhbash|1sv|AZ|41.433|46.965|5q|2av
+Qinglang|ch'ing-hsi;chiu-ch'ing-ch'i;qingxi|sj|CN|27.125|108.733|78|28f
+Culoz|kilo;kjulo;kyuloz;kwlwz;qu luo|5y|FR|45.849|5.785|98|28d
+Palau|palau sardegna;qpd;parau|20g|IT|41.179|9.382|9c|285
+Quipot||44|PH|11.283|123.000|6r|283
+Ziesar|ciezar;cizar;qi sa er;tsyzar|be|DE|52.266|12.290|8f|27v
+Guiling|quiling|we|PH|15.843|120.615|6r|27t
+Quebracho||1oz|UY|-31.935|-57.901|44|27r
+Queidersbach||1v0|DE|49.367|7.633|8f|26q
+Quincieux||5y|FR|45.914|4.777|98|26k
+Quiliano|cuggioen;kuiriano|17g|IT|44.292|8.414|9c|25t
+Quattro Castella||na|IT|44.635|10.474|9c|25s
+Zistersdorf|cistejov;cistersdorf;qi si te si duo fu|18q|AT|48.543|16.761|9r|25k
+San Pedro Quiatoni|quiatoni;san pedro|1ly|MX|16.783|-96.031|40|25k
+Seward|qutalleq;s'juard;swd;sivard;sivod|2n|US|60.104|-149.444|1h|25i
+Quincampoix|kenkampua|1jt|FR|49.527|1.188|98|255
+Krasna Zor'ka|karacha-kangil;krasna zorka;krasnaja zor'ka;krasnaya zor'ka;qaraca qangil|5x|UA|45.134|34.040|9h|255
+Quipot|kipot|1m1|PH|13.779|121.397|6r|24s
+Qax İngiloy|kakh ingilo;kakh-bash-ingiloy;kakhingiloy|1sv|AZ|41.424|46.939|5q|24b
+Quarryville||1pc|US|39.897|-76.164|47|240
+Quebrada de Arena|quebrada arena|i3|HN|15.767|-85.917|53|23n
+Quarten|kvarten;quartus;kua er teng|254|CH|47.107|9.242|9x|23f
+Qala|kala;kala-machtagi|6t|AZ|40.443|50.168|5q|239
+Kinatakutan|quinatacutan|1m1|PH|13.955|122.468|6r|233
+Krynki|krinkai;krinki;ke lun ji;qrynqy|1qt|PL|53.264|23.773|9u|230
+Quinceo||1dp|MX|19.595|-102.000|40|22s
+Qarāwat Banī Zayd|qarawat bani zeid;quarawat bani zeid;qrawt bny zyd|0|PS|32.055|35.129|66|229
+Cybinka|cibinka;ziebingen;qi bin ka|195|PL|52.194|14.796|9u|21r
+Roissy-en-France|qzv;roissy;ruassi-an-frans;fu lang si de qu lu wa xi|2jm|FR|49.004|2.517|98|21n
+Quart d’Onyar|quart|ex|ES|41.940|2.841|91|21m
+Qiaogu||29k|CN|39.313|117.725|78|217
+Narooma|naruma;noorooma;qrx;bldt narwma|1ii|AU|-36.218|150.132|89|215
+St’epants’minda|kasbek;kazbeg;kazbegi;kazbek;qazbegi|1fs|GE|42.657|44.643|7d|210
+Czerniejewo|cernejevo;cherneevo;chernejevo;qie er nie ye wo|rv|PL|52.426|17.489|9u|20k
+Chewelah|chevila;chuuila;chwlah washyngtn;qi wei la;tshwlah|2g7|US|48.276|-117.716|3o|20f
+Pennington|hopewell;pehnnington;penington;penny town;queenstown|1if|US|40.328|-74.791|47|206
+Quinabigan||1n8|PH|12.994|121.478|6r|1zj
+Quinarayan||we|PH|17.444|120.472|6r|1z2
+Koprzywnica|koprzywinica;kopshivnica;kopshivnicja;kopsivnica;qwpsywwnyzh|2kg|PL|50.593|21.584|9u|1yg
+Quatretonda|cuatretonda|2de|ES|38.950|-0.400|91|1y9
+Qrendi|casal krendi;crendi;il-qrendi;krendi;krendis|1t5|MT|35.835|14.458|92|1x9
+Quissac|ouissac|1m2|FR|43.913|3.999|98|1wt
+Santo Domingo Pueblo|quigui;quiqui;santo domingo;to'hajilo|1ig|US|35.515|-106.366|2n|1w8
+Maxton|mxe;mackstown;quhele;shoe heel;tilden|1k2|US|34.735|-79.349|47|1w3
+Ḩajjah|hajja;qaryat hajja;qaryat hajjah;hjt|0|PS|32.204|35.131|66|1vw
+Kürnbach|kirnbakh;kjurnbakh;qu er en ba he|6f|DE|49.078|8.846|8f|1vs
+Quanah|kvona;kwana;kwanah tgzas|298|US|34.298|-99.740|2f|1vq
+Caudebec-en-Caux|caudebec;kodbek an ko;kodbek-an-ko;qux|1jt|FR|49.526|0.726|98|1uw
+Quime||15s|BO|-16.983|-67.217|3m|1us
+Qaryūt|kuriyut;qrywt|0|PS|32.070|35.294|66|1un
+Kinalaglagan|kinalaglagon;quinalaglagan;quinalaglagon|1m1|PH|14.001|121.098|6r|1ul
+Quibal||dd|PH|17.716|121.811|6r|1u0
+Człopa|czlopa;chlopa;clopa;schloppe;qi wo pa|2go|PL|53.089|16.121|9u|1tu
+Coroico|corioco;koroikas;korojko;quruyqu;villa de sagarnaga|15s|BO|-16.194|-67.730|3m|1tl
+Los Reyes Quiahuixtlan|quiahuitzlan|2a1|MX|19.340|-98.252|40|1t2
+Dunkirk|quincy|wo|US|40.375|-85.209|37|1sz
+Qırmızı Samux|qirmizi samux;krasnyy samukh|1yt|AZ|40.940|46.379|5q|1sf
+Ejido Quintana Roo|kintana-roo;quintana roo|6p|MX|32.468|-115.082|55|1s7
+Queniborough|queniboro|nd|GB|52.706|-1.047|8z|1s3
+Qogham|baladyr;bayaldyr;kogam|2bq|KZ|42.828|68.281|5h|1r8
+Quebrantadero|san jose|1fd|MX|18.524|-98.790|40|1r5
+Quarry Hill||2eh|AU|-36.776|144.280|87|1r2
+Querumer Forst||18t|DE|52.305|10.564|8f|1qk
+Vestbjerg|qxf;vestbjaerg|1k7|DK|57.132|9.959|8m|1qj
+Quesada|quezada|yr|GT|14.270|-90.040|31|1qi
+Quebrada Seca||io|HN|15.667|-87.950|53|1qg
+Jīt|jitt;qaryat jit;jyt|0|PS|32.214|35.171|66|1qb
+Qingshancun|cinshan';qingshan;qing shan;qing shan cun|21q|CN|36.154|120.682|78|1q1
+Qaramanlı|qaramanli;karamanli;karamanly;pederly|2hw|AZ|40.481|46.993|5q|1py
+Quebrada Bonita Adentro||i4|PA|9.297|-79.706|4e|1px
+Cesana Brianza|chezana brijanca;chezana-brianca;san fermu;sezana;qie sa na bu li ya en zha|18c|IT|45.817|9.300|9c|1pp
+Quitman|kuitman;kvitman;kwytman;kwytmn mysysypy|1ed|US|32.040|-88.728|2f|1pd
+Querétaro||go|MX|15.838|-92.758|40|1p7
+Quezon||2p|PH|12.600|123.950|6r|1p2
+Katherine|ktr;kehtrin;kyasarin;qtryn|1l2|AU|-14.465|132.263|85|1or
+Zielitz|cilic;qi li ci|20t|DE|52.290|11.676|8f|1nu
+Quinagaringan|kinagaringan|44|PH|11.122|122.588|6r|1nt
+Kinalansan|guinalansan;quinalansan|2p|PH|13.704|123.553|6r|1nd
+Santa María Quelites|quelites;santa maria|uo|MX|19.854|-99.348|40|1n9
+Quijorna||1a2|ES|40.428|-4.057|91|1n3
+San Juan Quiahue|quiahije;san juan;san juan quiahije|1ly|MX|16.302|-97.317|40|1mw
+Qohūrd-e ‘Olyā|ghohorde olya;khokhurd bala;qohord;qohord-e bala;qhrd bala|tk|IR|35.440|48.074|7e|1mr
+Duxford|qfo|nd|GB|52.094|0.159|8z|1mb
+Cromford|qrwmpwrd|nd|GB|53.108|-1.560|8z|1ll
+Winter Beach|quay;waverly|ot|US|27.719|-80.421|47|1lf
+Quitang||2p|PH|13.551|123.053|6r|1l3
+Quinto||4i|ES|41.424|-0.496|91|1k4
+Quel|kel;kel'|15t|ES|42.230|-2.052|91|1k2
+Al Qubaybah|al qubeiba;el qubeiba;qubeiba;alqbybt|0|PS|31.839|35.137|66|1js
+Querobabi|querobal|23v|MX|30.051|-111.026|36|1j8
+Chelva|chel'va;xelva;qie er wa|2de|ES|39.749|-0.997|91|1j6
+Quinto Vicentino||2e4|IT|45.575|11.628|9c|1j4
+Quezalguaque|quesalguaque|177|NI|12.507|-86.903|3r|1iu
+Qarnābād|qrn abad|qx|IR|36.822|54.592|7e|1ih
+Gorbatov|garbatau;gorbatow;qorbatov;ge er ba tuo fu;ghwrbatwf|1jf|RU|56.131|43.064|96|1hq
+Queenland||1c8|US|38.805|-76.791|47|1hl
+Cucuron|kikiron;kjukjuron;qu qu long|1s4|FR|43.773|5.439|98|1hj
+Qasım İsmayılov|qasim ismayilov;alabashly;kasum-ismailov;kasum-izmaylov;kasym-ismailov|21o|AZ|40.812|46.259|5q|1hh
+Qingxi|ch'ing-ch'i;choulin;tsintsi;qing xi|vf|CN|26.431|110.355|78|1h2
+Kárášjohka|karasjok;qkk|ok|NO|69.472|25.511|97|1h0
+Quinsac||1l8|FR|44.755|-0.488|98|1gz
+Quattro Strade||18c|IT|45.696|9.377|9c|1gw
+Quipile||j2|CO|4.745|-74.534|27|1go
+Quadrelle||dn|IT|40.949|14.639|9c|1gl
+Queenstown||246|AU|-34.861|138.510|81|1ft
+Černovice|cernovice u tabora;cernowitz;chernovice;qie er nuo wei cai|141|CZ|49.373|14.961|9a|1fr
+Civezzano|chivecano;chiveccano;civitianum;qi wei zha nuo|2ay|IT|46.091|11.185|9c|1fi
+Cevio|cevi;qie wei ao|29n|CH|46.315|8.603|9x|1f8
+Quintanar de la Sierra||19n|ES|41.983|-3.038|91|1ev
+Quitman|kvitman;kwiteumeon;kwytman;kwyytmn tgzas|298|US|32.796|-95.451|2f|1er
+Quelaines-Saint-Gault||1oy|FR|47.933|-0.800|98|1ed
+Santa Catarina Quiané|quiane|1ly|MX|16.883|-96.741|40|1ed
+Quero||2e4|IT|45.921|11.932|9c|1e7
+Queenstown|kuinstaun;kvinstaun;uee|28m|AU|-42.081|145.556|86|1e0
+Quarnbek|kvarnbek;ku a er en bei ke|20y|DE|54.333|9.983|8f|1dy
+Quechulac|quecholac|1sb|MX|19.373|-97.348|40|1dn
+Zell am Ziller|cell'-am-ciller;cell'-na-cillere;zell;zell in zillerthal;qi lei he gu cai er|2bx|AT|47.233|11.883|9r|1cu
+Quiévy|k'evi;kevi;ji ye wei|u5|FR|50.168|3.428|98|1ct
+Questa|san antonio del rio colorado|1ig|US|36.704|-105.595|2n|1cp
+San Lucas Quiavini|quiavini;quiaxini;san lucas|1ly|MX|16.896|-96.468|40|1ch
+El Quelite|quelite|22r|MX|23.559|-106.467|3w|1c5
+Quindici||dn|IT|40.865|14.647|9c|1c3
+Quincy|american ranch;gnf;kuinsi;kvinsi;quinsy|dj|US|39.937|-120.946|3o|1c0
+Kunheim|kjunajm;kuenheim;kunkhajm;qu nan|rq|FR|48.077|7.535|98|1br
+Oradour-sur-Vayres|oradour;oradour-sur-vavres;quardor|1l8|FR|45.732|0.867|98|1bl
+Quitzdorf||20s|DE|51.283|14.767|8f|1ba
+Joaquín Miguel Gutiérrez|quespala|go|MX|15.814|-91.949|40|1b9
+Cuinchy|kinshi;kjuenshi;kwyntshy;qu an xi|u5|FR|50.517|2.749|98|1b4
+Qūşīn|qusein;qwsyn|0|PS|32.238|35.183|66|1az
+Querrien|kerien;kerrijan;qu ai er li an|bn|FR|47.967|-3.533|98|1ax
+Quarto Inferiore||na|IT|44.531|11.417|9c|1at
+Vesele|koutlak;kutlak;qutlaq;vehsehleh;veseloe|5x|UA|44.858|34.880|9h|1aj
+Batemans Bay|bateman;batemans;qbw;bei tuo ma en si wan|1ii|AU|-35.707|150.175|89|1af
+Qandax|kandak;kandakh|2it|AZ|41.475|46.541|5q|19y
+Ziersdorf|cirsdorf;kiblic;qi si duo fu|18q|AT|48.530|15.927|9r|19x
+Gruyères|grejerco;greyerz;grueria;nkrygier;qruyer|p0|CH|46.583|7.082|9x|19q
+Quetzalapa||sh|MX|16.786|-98.503|40|19k
+Quincy|kuinsi|1do|US|41.944|-84.884|2o|19k
+Ziltendorf|cil'tendorf;ciltendorf;qi er teng duo fu|be|DE|52.206|14.624|8f|19j
+Quail Creek||298|US|28.776|-97.082|2f|198
+Quaderni||2e4|IT|45.329|10.790|9c|18y
+Calheta|kal'eta;ka lie ta;kallyeta;qlyyth|19x|PT|32.717|-17.183|7w|18y
+Quintero||27w|MX|22.663|-99.036|43|18o
+Apollo|qzp;warren|1pc|US|40.581|-79.566|47|184
+Küllstedt|kuellstedt;kilshtet;kjul'shtedt;kullstadt;qu er si te|29g|DE|51.276|10.280|8f|17u
+Quiamoloapan|quiamolapan;quiamolopan;zelandia|2e7|MX|18.062|-94.996|40|17g
+Quitupan||xp|MX|19.927|-102.873|40|173
+Quail Valley||dj|US|33.707|-117.245|3o|16q
+Querendas||sh|MX|18.343|-100.634|40|16p
+Qala|casal qala;il-qala;kala;la cala;alla|1sw|MT|36.036|14.309|92|16m
+Solnechnaya Dolina|koz;kozy;qoz;solnechnaja dolina;sonjachna dolina|5x|UA|44.872|35.106|9h|16e
+Quismondo||eu|ES|40.105|-4.324|91|16d
+Cugy|cugy fr;cugy i fribourg;qu ji|p0|CH|46.815|6.889|9x|16b
+Queis||20t|DE|51.476|12.135|8f|166
+Quettehou|kettu;tchettehou;qu ai tai wu|1jt|FR|49.593|-1.304|98|15w
+Chieuti|qefti|4d|IT|41.845|15.167|9c|15s
+Quarante||1m2|FR|43.347|2.962|98|15e
+Bárzana|quiros|0|ES|43.157|-5.973|91|154
+Queen City||298|US|33.149|-94.150|2f|14s
+Santiago Quiavicuzas|quiavicusas|1ly|MX|16.863|-95.716|40|14j
+Chesterfield|chesterfild;chstrfyld karwlynay jnwby;qie si te fei er de;tshystrfyld|248|US|34.736|-80.088|47|14c
+Clintondale|quaker street|1ik|US|41.695|-74.051|47|14c
+Küsten|kuesten;kisten;kjusten;kwstn;qu si teng|18t|DE|52.978|11.062|8f|149
+Olenevka|karadzhi;qaragy|5x|UA|45.383|32.533|9h|141
+West Stockbridge|indian town;queensborough;vest stokbridzh;astwkbryj ghrby masachwst|1cj|US|42.346|-73.366|47|141
+Litvinenkovo|kentugaj;litvinenkove;qaja asty|5x|UA|45.086|34.311|9h|13z
+Quinlan||298|US|32.910|-96.136|2f|13z
+Brooklyn|bruklin;qff|wu|US|41.734|-92.445|2f|13g
+Ransomville|quade's corners|1ik|US|43.239|-78.910|47|13f
+Quebradas|las quebradas;trinidad de quebradas|ox|HN|14.500|-87.350|53|131
+Quartell|cuartell|2de|ES|39.738|-0.265|91|12r
+Quartiano||18c|IT|45.358|9.418|9c|12l
+Quetame|quetarre|j2|CO|4.332|-73.861|27|126
+Qimeng|ch'i-meng|sj|CN|26.485|108.999|78|11u
+Warren|qrr|1ii|AU|-31.702|147.834|89|11g
+Quern|kvaern;kvern;ku ai er en|20y|DE|54.750|9.717|8f|11c
+Qasigiannguit|christianshaab;christianshab;jch;kasigianguit;kasigianguits|0|GL|68.819|-51.192|2w|119
+Quintenas|kentena;qu an te na|5y|FR|45.189|4.687|98|117
+Quattro Strade||2bs|IT|43.709|10.658|9c|116
+San Juan Quiotepec|quiotepec|1ly|MX|17.602|-96.587|40|116
+Quistinic|kistinid;kistinik;qu yi si di ni ke|bn|FR|47.904|-3.134|98|115
+Quinteño|el quiteno;quiteno|gz|PA|8.471|-82.394|4e|10s
+Quindalup||2gs|AU|-33.636|115.149|88|106
+Quartier Morin|katye moren;qartier-morin;ville de quartier morin|1jm|HT|19.697|-72.157|4i|103
+Qabaqçöl||6u|AZ|41.753|46.271|5q|zx
+Cetona|chehtona;chetona;citonia;qie tuo na|2bs|IT|42.967|11.903|9c|zn
+Quarata||2bs|IT|43.499|11.827|9c|zm
+Queen Anne|hardesty|1c8|US|38.899|-76.678|47|zk
+Queenton||1t9|AU|-20.075|146.282|82|zj
+Quaregna||1q5|IT|45.581|8.164|9c|zg
+San Juan Quetzalcoapan|quetzalcoapan|2a1|MX|19.379|-98.071|40|z2
+Quettreville-sur-Sienne|quettreville|1jt|FR|48.968|-1.468|98|z1
+Quintana Roo||go|MX|16.607|-93.562|40|yj
+Quero||eu|ES|39.511|-3.247|91|yg
+Queenscliff|kvinskliff|2eh|AU|-38.268|144.662|87|yf
+Quend|kan;quend-le-jeune;tchin;kang cun|u5|FR|50.316|1.636|98|yb
+Quattro Strade||2bs|IT|43.741|11.081|9c|y9
+Chinook|chinuk;shinuk;qi nu ke;shynwk;shynwk mwntana|1ez|US|48.590|-109.231|2n|y4
+Philadelphia|filadel'fija;quaker settlement|1ik|US|44.154|-75.709|47|xz
+Quebrada Larga||n3|HN|14.100|-86.367|53|xt
+Qırmızı Bazar|qirmizi bazar;karmir shouka;karmir shuka;karmir suka;krasnyj bazar|1c6|AZ|39.677|46.951|5q|xn
+Quincié-en-Beaujolais|quincie|5y|FR|46.119|4.616|98|xe
+Saint Andrews|queenstown;st andrews|2eh|AU|-37.602|145.272|87|x7
+Quinnesec||1do|US|45.806|-87.988|3x|x3
+Quorn|kuorn|246|AU|-32.347|138.042|81|x2
+Qalandiyā|kalendieh;kulundia;qalandiyah;qalandye;qlndya|0|PS|31.863|35.208|66|wh
+Quattordio|quatordi|1q5|IT|44.899|8.405|9c|we
+Quéménéven|kemenevan;kemeneven;qu ai mei nei wang|bn|FR|48.117|-4.117|98|w5
+Solnechnogorskoye|kuru-uzen';quru oezen;solnechnogorskoe;sonjachnogirs'ke|5x|UA|44.747|34.540|9h|vy
+Quintanilla de Onésimo|quintanilla de abajo;quintanilla de olivares|19n|ES|41.625|-4.363|91|vv
+Québriac|kevrieg|bn|FR|48.344|-1.827|98|vp
+Quinebaug||ib|US|42.024|-71.950|47|vh
+Qalqas|khirbat qalqas;khirbat qilqis;qlqs|0|PS|31.492|35.095|66|vg
+Qīrah|kireh;qira;qire;qyrt|0|PS|32.122|35.172|66|vf
+Quebrada||0|PR|18.357|-66.832|4l|ve
+Quaëdypre||u5|FR|50.935|2.454|98|v8
+Kühndorf|kuehndorf;kindorf;kjundorf;qu he en duo fu|29g|DE|50.609|10.489|8f|v0
+Quezailica|quesailica;quezailaca|if|HN|14.883|-88.733|53|uz
+Quamila|cuamila|1sb|MX|20.166|-97.919|40|ur
+Qingjiangqiao|ch'ing-chiang-ch'iao;qingjiang;qingjiang xiang|vf|CN|26.604|110.985|78|ua
+Quingey|kenzhe;kan re|b6|FR|47.102|5.883|98|u8
+Quart de les Valls|cuart de les valls|2de|ES|39.733|-0.267|91|u7
+Quincey||b6|FR|47.612|6.186|98|u5
+Quetzalapa||nx|MX|18.941|-99.597|40|u0
+Quemper-Guézennec|kemper-gwezhenneg;quemper-guezennac|bn|FR|48.704|-3.105|98|tu
+Quédillac|kedijak;kedilieg;qu ai di la ke|bn|FR|48.249|-2.142|98|tu
+Quiriego||23v|MX|27.520|-109.252|36|tk
+Sand Point|qagun tayagungin;sdp;sand pojnt;sand-pojnt;sandpoint|2n|US|55.337|-160.499|1h|tk
+Quillebeuf-sur-Seine|quillebeuf|1jt|FR|49.469|0.528|98|tf
+Quarantoli||na|IT|44.920|11.103|9c|tf
+Quartesana|quartesana balbo|na|IT|44.805|11.739|9c|ta
+Quinicuena|quincuana|1ly|MX|16.531|-97.524|40|t9
+Quargnento|quargnent|1q5|IT|44.946|8.488|9c|sy
+Emancipación Quetzalapa|quetzalapa;quetzalapa emancipacion|1sb|MX|19.173|-97.392|40|sy
+Quail Ridge||ot|US|28.349|-82.555|47|sw
+Quiers-sur-Bézonde|ke-sjur-bezond;quiers;bei zong de he pan qu ye er|fs|FR|47.996|2.441|98|sv
+Quercianella|quercianella sonnino|2bs|IT|43.460|10.368|9c|sv
+Quinssaines|quins-sames;quinssaimes|5y|FR|46.327|2.510|98|su
+Quelové|guelove|1ly|MX|15.983|-96.679|40|st
+Quevauvillers||u5|FR|49.824|2.084|98|ss
+Quincinetto|quinsne;kuinchinetto|1q5|IT|45.562|7.808|9c|ss
+Quellendorf||20t|DE|51.749|12.128|8f|sp
+Quéntar||3j|ES|37.193|-3.467|91|se
+Quintana del Castillo||19n|ES|42.660|-6.050|91|sa
+Cuxac-Cabardès|cuccac de cabardes;cuxac;kiksak kabarde;kjuksak-kabardes;qu ke sa ke ka ba er dai|1m2|FR|43.371|2.284|98|s8
+Cherokee|cheroki;ceroki;chrwky alabama;qie nuo ji;shyrwky|2k|US|34.757|-87.973|2f|s6
+Ziertheim|cirtajm;cirtgajm;cirtkhajm;qi er tai mu;tsyrthaym|8c|DE|48.652|10.399|8f|s3
+Quinton||1ml|US|35.123|-95.371|2f|s1
+Quer||eu|ES|40.605|-3.275|91|s0
+Quilly|killig|1oy|FR|47.461|-1.953|98|rt
+Quintana Roo|kintana-roo;quintana|2i1|MX|20.869|-88.632|3y|q6
+Quingentole||18c|IT|45.038|11.046|9c|pr
+Quiruelas de Vidriales||19n|ES|42.018|-5.829|91|pq
+Quintano||18c|IT|45.420|9.619|9c|p3
+Chester|chehster;chstr mwntana;qie si te;tshystr|1ez|US|48.511|-110.967|2n|oj
+Querévalo|querebalo;querevalos|gz|PA|8.372|-82.527|4e|oi
+Quadri|kuadori|9|IT|41.924|14.288|9c|nb
+Santa María Quiegolani|quiegolani;santa mari quiegolani|1ly|MX|16.277|-96.053|40|n2
+Quintela de Leirado||pl|ES|42.140|-8.101|91|mk
+Quebradanegra||j2|CO|5.117|-74.479|27|kx
+San Pedro Mártir Quiechapa|quiechapa;san pedro martir;san pedro quiechapa|1ly|MX|16.415|-96.245|40|kx
+Quesa||2de|ES|39.120|-0.740|91|kp
+Quintana y Congosto||19n|ES|42.256|-6.036|91|ip
+Cerzeto|qana|dh|IT|39.508|16.116|9c|i7
+Silverton|bakers park;greenville;quito;reeseville;sil'verton|i2|US|37.812|-107.665|2n|hp
+Quintana Redonda|kintana-redonda;jin ta na lei dong da|19n|ES|41.639|-2.614|91|fj
+Quintana del Marco||19n|ES|42.207|-5.850|91|dz
+Quebrada de Piedra|quebrada piedra|gz|PA|8.094|-81.679|4e|cn
+Quarna Sotto||1q5|IT|45.869|8.363|9c|bo
+Quinto Vercellese|quinto|1q5|IT|45.379|8.362|9c|a7
+Quassolo|kuassoro|1q5|IT|45.523|7.833|9c|9q
+Querol||ex|ES|41.423|1.397|91|93
+Quasano|quasani|4d|IT|40.967|16.574|9c|8h
+Citerna|chiterna;civitas sobariae;chiteleuna;chiteruna;qi tai er na|2cf|IT|43.499|12.114|9c|8b
+Quarna Sopra||1q5|IT|45.873|8.374|9c|81
+Quebrada Tula||1iv|PA|8.840|-81.996|4e|7v
+Quincod||49|IT|45.715|7.735|9c|7q
+Quicena||4i|ES|42.148|-0.360|91|7j
+Quemada||19n|ES|41.701|-3.575|91|75
+Quagliuzzo||1q5|IT|45.427|7.781|9c|6s
+Quintana del Puente||19n|ES|42.085|-4.206|91|6r
+Quintanilla de Arriba||19n|ES|41.620|-4.218|91|6e
+Quintanilla de Onsoña|kintanil'ja-de-onson'ja;kintanil'ja-de-onsonija|19n|ES|42.469|-4.664|91|64
+Quintanas de Gormaz||19n|ES|41.509|-2.976|91|5g
+Quintana del Pidio||19n|ES|41.759|-3.751|91|51
+Quintanavides||19n|ES|42.481|-3.424|91|4l
+Quintanaortuño||19n|ES|42.450|-3.683|91|4e
+Quintanilla de la Mata||19n|ES|41.989|-3.768|91|49
+Quintanilla de Urz||19n|ES|42.033|-5.849|91|3v
+Quaranti||1q5|IT|44.751|8.449|9c|3u
+Quintanilla del Monte|quintanilla|19n|ES|41.868|-5.349|91|3l
+Arosemena|quebrada grande|1oa|PA|8.971|-79.966|4e|3j
+Quebrada del Rosario||uk|PA|7.712|-80.742|4e|3f
+Quintanilla de Trigueros|quintanilla|19n|ES|41.854|-4.659|91|3c
+Quintanapalla||19n|ES|42.409|-3.533|91|38
+Quintanilla del Coco||19n|ES|41.983|-3.517|91|2w
+Quintanilla del Molar||19n|ES|41.989|-5.449|91|2e
+Quintanaélez||19n|ES|42.669|-3.299|91|29
+Quebrada de Oro||2e8|PA|8.035|-81.387|4e|21
+Quintanilla del Olmo||19n|ES|41.906|-5.407|91|1b
+Quintanabureba||19n|ES|42.587|-3.367|91|11
+Ćićevac|qi qie wa ci;sysywach|f6|RS|43.719|21.441|8e|4
+Grytviken|gritviken;griutvikenas;grjutviken;grutviken;qryotviken|0|GS|-54.281|-36.509|7y|2
+Tōrmay|qal'ah-ye tormay;turmay;twrmy|qd|AF|33.688|68.402|6e|0
+Qāshqāl|kakshal;kashkal';qaqshal;qaryah-ye qashqal;qasqal|1oq|AF|35.040|69.007|6e|0
+Sarfirāz Kalā|qal'ah-ye sar firaz;sarferaz kala;sarfirazkala;srfraz kla|qd|AF|32.983|67.965|6e|0
+Qurghān|bazar-e qurghan;kurghan;qorghan;bazar qrghan;qrghan|ob|AF|36.919|65.065|6e|0
+Quchanghī|kuchangi;qocanghi;qocangli;qochanghi;qochangi|k3|AF|34.062|66.278|6e|0
+Sangalak-i-Kaisar|qaisar;qaysar;qeysar;qysar|ob|AF|35.687|64.293|6e|0
+Qarghah’ī|deh mazang;dekhmazang;kargay;karghai;qargha'i|166|AF|34.554|70.243|6e|0
+Qarah Bāgh|karabag;qarabagh;qarehbagh;qrh bagh|qd|AF|33.198|68.108|6e|0
+Qal‘ah-ye Kūf|kala kuf;qal'a-i-kuf;qala-i-kof;qala-i-kot|6e|AF|38.041|70.473|6e|0
+Qal‘ah-ye Kuhnah||o8|AF|32.616|63.667|6e|0
+Qal‘ah-ye Shāhī|kalashakhi;qalla-isahi|1hj|AF|34.649|70.591|6e|0
+Qādis|kadis;qaddis;qades;qads|6g|AF|34.809|63.430|6e|0
+Qaryeh-ye Owbeh|caharmahale obe;chahar mahall-e obeh;obe;obeh;owbey|uh|AF|34.370|63.176|6e|0
+Nūsay|kusai;nesay darwaz;nusai;qaryah-ye nusay;nwsy|6e|AF|38.444|70.804|6e|0
+Nīlī|qaryah-e nili;nyly|k3|AF|33.722|66.130|6e|0
+Deh Khwāhān|deh khahan;kwh;khvahan;khwahan;qala khwahan|6e|AF|37.890|70.219|6e|0
+Kalakān|bazar-e kalakan;kala chan;kala khan;qala khan;bazar klkan|z0|AF|34.784|69.150|6e|0
+Fayẕābād|faizabad;faydz abad;feyzabad;qyd abad|ob|AF|36.291|64.862|6e|0
+Qal‘ah-ye Fārsī|farsi;kalafarsi|uh|AF|33.785|63.247|6e|0
+Dū Qal‘ah|kala-i-kah;qala-i-kah|o8|AF|32.142|61.447|6e|0
+Darqad|darkat;qeshlaq-e darqad;drqd|27s|AF|37.384|69.453|6e|0
+Ḏanḏar|qaryah-ye dandar;dndar|1oq|AF|34.791|69.475|6e|0
+Bagrāmī|bagrame;bigrami;qaryeh-ye bagrami;bgramy|z0|AF|34.494|69.274|6e|0
+Qarah Bāgh Bāzār|bazar-e qarah bagh;karabagbazar;qarabagh bazar;qareh bagh bazar;bazar qrh bagh|z0|AF|34.853|69.171|6e|0
+Pul-e Sangī|pol-e sangi;pule sangi;puli-sangi;qaryah-ye sangi;pl sngy|z0|AF|34.600|69.260|6e|0
+Langar|qaryah-ye langar;lngr;qryh lngr|1yj|AF|35.995|68.051|6e|0
+Ibrāhīm Khān|ebrahimkhan;ibrakhimkhan;qaryah-ye ibrahim khel;abrahym khan|1oq|AF|35.054|69.257|6e|0
+Qaranghū Tōghaī|karankutugay;qaryah-ye qaran toghai;qrnghw twghy;qryh qrn twghy|6z|AF|37.215|67.640|6e|0
+Qaram Qōl|qaramqol;qaramqul;qrm qwl|ob|AF|36.830|65.043|6e|0
+March|marc;qaryah-ye murch;mrch;qryh mrch|6e|AF|37.528|70.448|6e|0
+Qal‘ah-ye Na‘īm|kalanaim|z0|AF|34.400|69.167|6e|0
+Xarrë|cara;qare;xara;xare;xarja|2f5|AL|39.728|20.054|9m|0
+Qukës-Skënderbe|qukes-skenderbej;qukes-skenderbeu|0|AL|41.084|20.438|9m|0
+Qestorat|chiesarat;khiesarat;qesarat;qestorati|qp|AL|40.117|20.200|9m|0
+Qafëmal|chafamalit;qaf mal;qaf mali;qafa e malit;qafamal|225|AL|42.093|20.091|9m|0
+Petran|pertran;qender;qendra|qp|AL|40.209|20.418|9m|0
+Velipojë|qerret;velipoja;velipole;velipolja|225|AL|41.878|19.406|9m|0
+Qerret|cereti-eper;qereti i eperme;qerret i eper;qerret i eperm;qerret i madh|225|AL|42.053|19.837|9m|0
+Qelëz|lellza;qeleza;qellza;qellze;qelza|225|AL|42.090|19.895|9m|0
+Pinamar|balneario pinamar;qpq|0|AR|-37.108|-56.861|1l|0
+Olivos|qlv;ao li wo si;awlyfws bwyns ayrs;awlywws;olivosi|0|AR|-34.507|-58.487|1l|0
+Concepción|konsepsjonas;kang sai pu xi weng;knspsywn twkwman;kwnsbsywn twkwman;qwnspsywn|2bh|AR|-27.341|-65.596|1v|0
+Carmen de Patagones|cpg;karmen de patagones;karmen-de-patagones;patagones;qrmn dh ptgwns|0|AR|-40.798|-62.981|1l|0
+Bragado|qrf;bragadw;braghdw;bu la jia duo|0|AR|-35.119|-60.490|1l|0
+Qıvraq|qivraq;kivrag;kivrakh;kyvrak;kyvrakh|1h2|AZ|39.399|45.115|5q|0
+Cotoca|qutuqa;ke tuo ka|1zx|BO|-17.750|-62.834|3m|0
+Providencia|providensija;providentia;qov|1ui|CL|-33.431|-70.605|4s|0
+Quxar|ch'u-hsia;la-tzu;lazi xian;lhaze;quxia|2hd|CN|29.100|87.650|78|0
+Qümong|ju gompa;jumang;nixia;serxu;shih-ch'u|22c|CN|32.978|98.098|78|0
+Qira|cele;chira;chira-bazar;qira zhen;tjira|2hc|CN|37.028|80.803|7j|0
+Qiemo|ch'e-erh-ch'eng;ch'ieh-mo;ch'ieh-mo-ch'eng;ch'ieh-mo-hsien;ch'ien-mo|2hc|CN|38.134|85.530|7j|0
+Qiangqinxue|jen-pang;jen-pang-tsung;jen-pu;lun-p'eng-tsung;qamqenxoi|2hd|CN|29.267|89.900|78|0
+Jiajuedibu|hsiang-sha;hsiang-sha-tsung;qajortebu;schen-ssa-dsong;senja-dsong|2hd|CN|30.933|88.633|78|0
+Qagan Us|ch'a-han-wu-su;chahan wusu;dulan;dulan xian;tu-lan|1t2|CN|36.397|98.012|78|0
+Qinghe|ch'ing-ho;ch'ing-ho-ch'eng;ch'ing-ho-hsien;ch'ing-ko-li-ho;chinggil|2hc|CN|46.667|90.379|7j|0
+Qinglong|dejiang xian;de jiang xian;qing long|sj|CN|28.263|108.112|78|0
+Qianyou|hsiao-i;siaoyi;siaoyiting;syaoi;tso-shui|21i|CN|33.678|109.123|78|0
+Chaoge|ch'ao-ko;ch'ao-ko-chen;ch'i;ch'i-hsien;qixian|ug|CN|35.605|114.189|78|0
+Yujin|chien-wei;chien-wei-hsien;kienwei;kienwei-hsien;qianwei|22c|CN|29.209|103.946|78|0
+Yongqing|ch'ing-shui;ch'ing-shui-hsien;qingshui;qingshui xian;tsinshuy|pr|CN|34.748|106.127|78|0
+Yinggen|ch'iung-chung;qiongzhong;ying-ken;ying-ken-chen;ying-ken-p'u|tc|CN|19.038|109.840|78|0
+Yaohua|qixia qu;yaohua jiedao;yaohuamen;qi xia qu;yao hua|27o|CN|32.122|118.872|78|0
+Yancheng|ch'i-ho;qihe;yancheng jiedao;yen-ch'eng;yen-ch'eng-chen|21q|CN|36.799|116.744|78|0
+Xingguo|ch'in-an;ch'in-an-hsien;ch'ing-ang;qin'an;qin'an xian|pr|CN|34.859|105.669|78|0
+Qingyuan|veyyuan';wei-yuan-hien;wei-yuan-hsien;weiyuan;weiyuan xian|pr|CN|35.137|104.222|78|0
+Qincheng|ch'in-chou;qincheng qu;qinzhou qu;t'ien-shui;t'ien-shui-chen|pr|CN|34.580|105.727|78|0
+Quyang|sui-an;sui-p'ing-hsien;suiping;qu yang|ug|CN|33.145|113.990|78|0
+Songyuan|ch'ing-yuan;ch'ing-yuan-hsien;kingyuan;kingyuanhsien;qingyuan|2j1|CN|27.622|119.059|78|0
+Qili|ch'i-li;shih-t'ai;shitai;shitai xian;qi li|3s|CN|30.199|117.478|78|0
+Qingquan|shan'dan';shan-tan;shan-tan-hsien;shandan;shandan chengguanzhen|pr|CN|38.793|101.089|78|0
+Rongcheng|ch'ing-yang;ch'ing-yang-hsien;qingyang;qingyang xian;tsingyang|3s|CN|30.643|117.835|78|0
+Quyang|ching;ching-chou;ching-hsien;ching-hsien-ch'eng;jingxian|vf|CN|26.575|109.638|78|0
+Qujiang|ch'u;ch'u-hsien;quxian;tsyuysyan';qu jiang|22c|CN|30.842|106.968|78|0
+Quanzhou|ch'uan;ch'uan-chou;ch'uan-chou-chen;ch'uan-hsien;ch'uan-hsien-ch'eng|s9|CN|25.945|111.036|78|0
+Quanjiang|lung-ch'uan;sui-ch'uan-hsien;suichuan;suichuan xian;suichwan|ya|CN|26.310|114.513|78|0
+Zhaoyu|ch'i;ch'i-hsien;ch'i-hsien-ch'eng;kihsien;qi xian|21s|CN|37.355|112.317|78|0
+Qi Xian Chengguanzhen|ch'i;ch'i-hsien;kihsien;qixian;qi xian cheng guan zhen|ug|CN|34.550|114.783|78|0
+Qiongxi|ha-la-ma;hongyuan;hung-yuan;hurama;li hsien|22c|CN|32.793|102.543|78|0
+Qinhe|ch'in-yuan;ch'in-yuan-hsien;qinhe zhen;qinyuan;qinyuan xian|21s|CN|36.501|112.325|78|0
+Dingchang|ch'in-hsien;dingchang zhen;qin xian;qinxian;ding chang|21s|CN|36.763|112.687|78|0
+Qinting|lianhua;lianhua xian;lien-hua;lien-hua-chen;lien-hua-hsien|ya|CN|27.124|113.949|78|0
+Longgang|ch'in-shui;ch'in-shui-hsien;longgang zhen;qinshui;qinshui xian|21s|CN|35.689|112.158|78|0
+Qingyuan|ch'ing-hsu;ch'ing-hsu-hsien;ch'ing-yuan;ch'ing-yuan-ch'eng;ch'ing-yuan-hsien|21s|CN|37.617|112.326|78|0
+Chengguan|ch'ing-shui-ho;ch'ing-shui-ho-hsien;ch'ung-shui-ho;chengguan zhen;qingshuihe|wq|CN|39.907|111.673|78|0
+Qingkou|ch'ing-k'ou;ch'ing-k'ou-chen;ganyu xian;kan-yu;kan-yu-hsien|27o|CN|34.848|119.108|78|0
+Qinghua|bo'ai;ch'ing-hua;ch'ing-hua-chen;po-ai;po-ai-hsien|ug|CN|35.165|113.062|78|0
+Qingfu|ch'ing-fu;ch'ing-fu-hsien;kingfu-hsien;qing fu|22c|CN|28.437|104.516|78|0
+Qingfeng Chengguanzhen|ch'ing-feng;ch'ing-feng-hsien;qingfeng;tsingfenghsien;qing feng|ug|CN|35.904|115.105|78|0
+Qincheng|nan-feng-hsien;nanfeng;nanfeng xian;qincheng zhen;nan feng xian|ya|CN|27.213|116.530|78|0
+Qishan|ch'i-men;ch'i-men-hsien;kimen;kimenhsien;qimen|3s|CN|29.844|117.719|78|0
+Qilidian|ch'i-li-tien;qilidian jiedao;runzhou qu;qi li dian;qi li dian jie dao|27o|CN|32.182|119.401|78|0
+Qiaozhuang|ch'iao-ch'un;ch'iao-chuang;ch'iao-chuang-chen;ch'ing-ch'uan;qingchuan|22c|CN|32.590|105.233|78|0
+Qiaoxu|ch'iao-hsu;qiaoxu zhen;qiao wei;qiao wei zhen|s9|CN|22.956|109.761|78|0
+Qiaowa|bowa;jiaowu;mu-li-tsang-tsu-tzu-chih-hsien;muli;qiao wa|22c|CN|27.931|101.278|78|0
+Qiaotou|ch'iao-t'ou;ch'iao-t'ou-chen;datong huizu tuzu zizhixian;hsiang-shan;ta-t'ung|1t2|CN|36.935|101.674|78|0
+Qianqiu|ch'ien-ch'iu;ch'ien-ch'iu-chen;i-ma;qianqiu zhen;yima|ug|CN|34.742|111.872|78|0
+Qianling|baojing;baojing xian;pao-ching;pao-ching-hsien;paotsing|vf|CN|28.712|109.646|78|0
+Qabqa|ch'ia-pai-t'a-leng;ch'ia-pu-ch'ia;ch'ia-pu-ch'ia-chen;ch'ia-pu-ch'ia-kou;gabadalen|1t2|CN|36.281|100.613|78|0
+Qingyang|p'ing-shun-hsien;pingshun;pingshun xian;pinshun';qingyang zhen|21s|CN|36.207|113.417|78|0
+Qingping|mi;mi-hsien;mixian;xinmi;qing ping|ug|CN|34.537|113.375|78|0
+Meicheng|ch'ien-shan;qianshan;qianshan xian;tsienshanhsien;mei cheng|3s|CN|30.634|116.580|78|0
+Xinmatou|ch'iu-hsien;ma-t'ou-chen;matou;qiuxian;qiu xian|ub|CN|36.818|115.170|78|0
+Lucheng|lu-ch'eng-chen;lucheng jiedao;qishuyan qu;lu cheng;lu cheng jie dao|27o|CN|31.763|120.046|78|0
+Longjin|ch'ing-liu;ch'ing-liu-hsien;donghua;longjin zhen;qingliu|p4|CN|26.182|116.815|78|0
+Jinping|ch'iu-pei;ch'iu-pei-hsien;kiupehhsien;qiubei;jin ping|2i4|CN|24.031|104.227|78|0
+Zhangping|chang-p'ing;chang-p'ing-hsien;chang-p'ing-hsien-ch'eng;jingcheng;qingcheng jiedao|p4|CN|25.300|117.415|78|0
+Jinchuan|chin-ch'uan;ching-hua;ching-hua-hsien;jinchuan xian;quqen|22c|CN|31.476|102.059|78|0
+Hecheng|ch'ing-t'ien;ch'ing-t'ien-hsien;ch'ing-t'ien-hsien-ch'eng;hecheng zhen;qingtian xian|2j1|CN|28.139|120.288|78|0
+Fengming|ch'i-shan;ch'i-shan-hsien;ch'i-shan-hsien-ch'eng;fengming zhen;qishan|21i|CN|34.441|107.618|78|0
+Qilian|babao;bayuy;hbq;pa-pao;ba bao|1t2|CN|38.181|100.240|78|0
+Qitai|ch'i-t'ai;qitai zhen;shandu;shang tou;shang-tu|wq|CN|41.549|113.534|78|0
+Qinglong|ch'ing-lung;ch'ing-lung-ch'eng-kuan;ta-chang-tzu;ting-tu;tu-shan|ub|CN|40.406|118.944|78|0
+Qing’an|ch'ing-an;ch'ing-an-chen;ch'ing-ch'eng;kingcheng;qing'an xian|ud|CN|46.878|127.501|78|0
+Qian’an|ch'ang-fa-t'un;ch'ien-an;ch'ien-an-chen;tsyan'an;gan an|yf|CN|44.993|124.058|78|0
+Qasq|ch'a-su-ch'i;t'u-mo-t'e-tso-ch'i;tu-mo-t'e-ch'i;tumd zuoqi;tumoteyou qi|wq|CN|40.712|111.129|78|0
+Qindu|qindu qu;qin dou;qin dou qu|21i|CN|34.342|108.708|78|0
+Qianyang Chengguanzhen|qianyang;qianyang xian;qian yang;qian yang cheng guan zhen;qian yang xian|21i|CN|34.642|107.130|78|0
+Xiayang|qingpu qu;xiayang jiedao;qing pu qu;xia yang;xia yang jie dao|21r|CN|31.150|121.116|78|0
+Qianquan|huangbei;huangbei qu;qianquan jiedao;huang bei;huang bei qu|vc|CN|30.871|114.373|78|0
+Qianfeng|qianfeng jiedao;wanbailin qu;qian feng;qian feng jie dao;wan bai lin qu|21s|CN|37.849|112.521|78|0
+Qinhong|qinhong jiedao;qinhuai qu;qin hong;qin hong jie dao;qin huai qu|27o|CN|32.011|118.797|78|0
+Qianjiang|chengxi;chengxi jiedao;jiq;cheng xi;cheng xi jie dao|h7|CN|29.533|108.775|78|0
+Qiaonan|qiaonan jiedao;xiangyang qu;qiao nan;qiao nan jie dao;xiang yang qu|ud|CN|46.804|130.358|78|0
+Zhanqian|qianjin qu;zhanqian jiedao;qian jin qu;zhan qian;zhan qian jie dao|ud|CN|46.800|130.375|78|0
+Qinjiang|qinjiang zhen;shicheng xian;qin jiang;qin jiang zhen;shi cheng xian|ya|CN|26.330|116.335|78|0
+Qingyuan|tianxin qu;qing yuan;tian xin qu|vf|CN|28.117|112.998|78|0
+Xihu|qilihe qu;qi li he qu;xi hu|pr|CN|36.067|103.777|78|0
+Tantang|tantang zhen;qin tang;qin tang zhen|s9|CN|23.137|109.413|78|0
+Quero||2bn|EC|-1.381|-78.608|32|0
+Loimaa|loimaa linn;loimijoki;lojma;lojmaa;qzj|oj|FI|60.850|23.056|8q|0
+Queensferry||2g2|GB|53.200|-3.033|8z|0
+Qeredagh|qara dagh;qaradagh;qaradgh;qarah dagh;qere dagh|264|IQ|35.307|45.391|5o|0
+Qal‘at Şāliḩ|kala salih;kalaat saleh;kale sale;qala salih;qalat saleh|1d0|IQ|31.528|47.294|5o|0
+Qeładizê|qeladize;dizah;qala diza;qala dizeh;qaladiz|264|IQ|36.183|45.130|5o|0
+Al Qurnah|al qurna;qurnah;alqrnt|80|IQ|31.015|47.434|5o|0
+Al Maḩāwīl|khan al mahawil;mahawil;qada' al mahawil;almhawyl|6b|IQ|32.661|44.409|5o|0
+Al Ḩamzah|hamzah;qawam al hamzah;quwam al hamza;alhmzt|2h|IQ|31.724|44.977|5o|0
+Al Ḩawījah|al huwayjah;qadaa al-haweeja;alhwyjt|12r|IQ|35.326|43.773|5o|0
+Qushtepe|markaz qushtabah;qush tabbah;qush tappah;qushtabah;qushtapa|nj|IQ|36.002|44.038|5o|0
+Zaxu|qada' zakhu;zakho;zakhu;zakhu qadha';zaxo|li|IQ|37.142|42.682|5o|0
+Qarah Āghāj|qareh aghaj;qrh aghaj|mf|IR|37.219|47.217|7e|0
+Seyah Cheshmeh|kara aineh;qareh eyni;siah chashmeh;siah cheshmeh;siyah cheshmeh|2gc|IR|39.065|44.384|7e|0
+Qīr|qir va karzin;qyr;qyr w karzyn|oa|IR|28.483|53.035|7e|0
+Qaşr-e Shīrīn|ghasr-i-shirin;ghasr-shirin;qasr-i-shirin;qsr shyryn|11m|IR|34.516|45.579|7e|0
+Shahr-e Qods|karaj;qods;shahrak-e qods;qds;shhr qds|28t|IR|35.721|51.109|7e|0
+Qal‘eh Ganj|kalat-i-ganj;kalateh-ye ganj;mohammadabad|11l|IR|27.524|57.881|7e|0
+Qal‘eh-ye Khvājeh|qal'eh khajeh|128|IR|32.206|49.445|7e|0
+Garmsār|qeshlaq;qishlaq;shahr-e qeshlaq;grmsar;shahri qishlaq|217|IR|35.218|52.341|7e|0
+Fīrūzkūh|qasabeh-ye firuz kuh;fyrwzkwh|28t|IR|35.757|52.771|7e|0
+Shahreẕā|qomisheh;qomsheh;qowmsheh;qumisheh;shahriza|wy|IR|32.009|51.867|7e|0
+Khvāf|khaf;qasabeh-ye rud;rud;rui khaf;ruy|1ub|IR|34.576|60.141|7e|0
+Qā’em Shahr|qaym shhr|1d1|IR|36.481|52.891|7e|0
+Campo dei Fiori|quartiere campo dei fiori|18c|IT|45.551|9.199|9c|0
+Quickstep||2ax|JM|18.262|-77.646|3h|0
+Samā as Sirḩān|qaryat sama;sama;sma;sma alsrhan|1a7|JO|32.469|36.244|5i|0
+Juraynah|jarima;jereine;jureina;qaryat el jureina;jrynt|19v|JO|31.760|35.795|5i|0
+Al Qaţrānah|al qatrana;el qatrana;qatrani;alqtrant|10e|JO|31.251|36.049|5i|0
+Sennan|quan nan|2kf|JP|34.348|135.268|7g|0
+Inuotose|quan luo lai|48|JP|40.602|141.327|7g|0
+Kiyose|qing lai|2a8|JP|35.780|139.530|7g|0
+Izumisano|quan zuo ye|2kf|JP|34.379|135.320|7g|0
+Asakuchi|qian kou|1mj|JP|34.535|133.603|7g|0
+Kara-Dëbë|kara-djobjo;kara-dobo;qora-dyobyo|85|KG|40.244|72.045|5u|0
+Kara-Bak|qora-bak|85|KG|40.162|70.820|5u|0
+Kyzyl-Bulak|qizil-buloq|85|KG|40.052|71.737|5u|0
+Santa Catalina Quieri|quieri;santa maria|1ly|MX|16.321|-96.266|40|0
+Surulere|qsl;sufu-lere;suru-lere|168|NG|6.502|3.358|u|0
+Apapa|qap|168|NG|6.449|3.359|u|0
+Quebrada de Loro|quebrada loro|1iv|PA|8.359|-81.927|4e|0
+Quivilla||vb|PE|-9.599|-76.725|3n|0
+Quinuabamba||2jg|PE|-8.733|-77.367|3n|0
+Quinjalca||3b|PE|-6.092|-77.678|3n|0
+Quillo||2jg|PE|-9.329|-78.041|3n|0
+Quiches|quiches heights|2jg|PE|-8.395|-77.491|3n|0
+Querocoto|quereccoto;querecoto|dg|PE|-6.359|-79.036|3n|0
+Querocotillo|querecotillo|dg|PE|-6.274|-79.038|3n|0
+Quito-Arma||va|PE|-13.533|-75.333|3n|0
+Quiquijana||j5|PE|-13.823|-71.539|3n|0
+Quinua|comunidad de quinua|60|PE|-13.049|-74.139|3n|0
+Quiñota||j5|PE|-14.308|-72.136|3n|0
+Quinocay||17k|PE|-12.367|-76.233|3n|0
+Quinistaquillas|quinistaquilla|1f8|PE|-16.750|-70.883|3n|0
+Quince Mil|umi|j5|PE|-13.231|-70.754|3n|0
+Quillabamba||j5|PE|-12.863|-72.693|3n|0
+Quilcata||60|PE|-15.248|-73.454|3n|0
+Quilca||4q|PE|-16.714|-72.435|3n|0
+Quicacha|quicacha pueblo|4q|PE|-15.626|-73.798|3n|0
+Quiaca||1sg|PE|-14.433|-69.350|3n|0
+Queropalca||vb|PE|-10.181|-76.804|3n|0
+Querobamba||60|PE|-14.013|-73.840|3n|0
+Quequeña||4q|PE|-16.558|-71.451|3n|0
+Quellouno||j5|PE|-12.637|-72.559|3n|0
+Quehue||j5|PE|-14.380|-71.455|3n|0
+Quebrada Honda||j5|PE|-12.767|-72.233|3n|0
+Kishuara|quishuara|4e|PE|-13.694|-73.116|3n|0
+Quilcas||yo|PE|-11.936|-75.260|3n|0
+Quichuay||yo|PE|-11.890|-75.286|3n|0
+Quirino|angaki|we|PH|17.156|120.670|6r|0
+Quirino||dd|PH|17.133|121.700|6r|0
+Qila Saifullah|kila saifulla;killa saifulla bazar;killa-saifulla;new qila saifullah|70|PK|30.701|68.360|6g|0
+Qila Abdullah|killa abdullah|70|PK|30.728|66.661|6g|0
+Karney Shomron|qrny swmrwn|0|PS|32.171|35.098|66|0
+Al Quţaylibīyah|qtailbiye;qutaylibiyah;alqtylbyt;qtylbyt|16p|SY|35.292|36.016|5z|0
+Qarqania|kourkania;qurqanya;qurqina;qwrqnya;qwrqyna|w2|SY|36.138|36.612|5z|0
+Al Qaḩţānīyah|koubour el bid;qahtaniyyeh;qoubour el bid;qubur al bid;turbe sipi|2f|SY|37.029|41.546|5z|0
+Qasţal Ma‘āf|qastal maaf|16p|SY|35.824|35.952|5z|0
+Al Qamşīyah|qamsiyah;qamsiye;alqmsyt;qmsyt|28h|SY|35.034|36.015|5z|0
+Qal‘at al Maḑīq|kal'at al madik;kalaat moudik;kalat el mudik;qalaat el moudiq|tj|SY|35.415|36.391|5z|0
+Qadsayyā|adsaya;edsaya;koudsaya;qadisiya;qadsiya|1v9|SY|33.548|36.216|5z|0
+Kurnāz|kornaz;qurnaz;krnaz|tj|SY|35.390|36.488|5z|0
+Kinnsibbā|kensiya;kinnsibbah;kinsiba;kinsibba;qansiba|16p|SY|35.744|36.164|5z|0
+Khanāşir|khamassir;khanasser;qunasira;khnasr|2s|SY|35.782|37.499|5z|0
+Kassab|kesab;keseb;kessab;kiseb;qasab|16p|SY|35.926|35.990|5z|0
+Al Qadmūs|el qadmus;kadmous;qadmous;qadmouss;qadmus|28h|SY|35.099|36.160|5z|0
+Al Ḩamrā’|al hamrah;el hamra;hamra;qaraqol;qichlet el hamra|tj|SY|35.315|37.086|5z|0
+Qenterê||2s|SY|36.563|36.728|5z|0
+Qalaikhumb|kala khumb;kala-i-khamb;kalai khumb;kalaikhum;qala-i-khum|r8|TJ|38.454|70.789|63|0
+Qubodiyon|imeni nasir khisrav;kabadian;kabodiyen;kabodiyon;mikoyanabad|11w|TJ|37.410|68.186|63|0
+Taoyuan|comte de taoyuan;hsin-chu;hsin-chu-hsien;quan gjao vien;t'ao-yuan|286|TW|24.990|121.319|7b|0
+Qanliko‘l|leninabad;leninobod;qanlikul|10f|UZ|42.840|59.001|76|0
+Qozonketkan|kazanketken|10f|UZ|43.019|59.364|76|0
+Qo‘ng‘irot Shahri|gorod kungrad;qunghirot shahri|10f|UZ|43.052|58.846|76|0
+Qorako‘l Shahri|karakul';qorakul;stantsiya karakul'|c7|UZ|39.507|63.849|76|0
+Qorovulbozor Shahri|gorod karaulbazar;qorowulbozor shahri|c7|UZ|39.503|64.811|76|0
+Qorashina|karashina|1sy|UZ|38.342|66.563|76|0
+Qamashi Shahri|gorod kamashi|1sy|UZ|38.820|66.464|76|0
+Paxtaobod|kokankishlak;koran-kishlak;pakhtaabad;pakhtaobod;quqonqishloq|3m|UZ|40.929|72.497|7c|0
+Qorao‘zak|karauzak;karauzyak;qorauzak|10f|UZ|43.022|60.017|76|0
+Qiziltepa Shahri|gorod kyzyltepa|1hv|UZ|40.025|64.829|76|0
+Qo’shrabod||1ym|UZ|40.254|66.688|76|0
+Quiriquire||1es|VE|9.979|-63.220|2c|0
+Queniquea|ke ni ke a|2bz|VE|7.917|-72.014|2c|0
+Quebrada Seca||7p|VE|8.700|-70.319|2c|0
+Thọ Xuân|quan phu|29b|VN|19.931|105.522|67|0
+Mường Chiên|quinh nhai;quynh nhai|277|VN|21.842|103.566|67|0
+Quỳnh Côi||29h|VN|20.662|106.327|67|0
+Quỳ Hợp|qui hop|1ir|VN|19.325|105.183|67|0
+Oui Dat|qui dat;quy dat|1tj|VN|17.805|105.970|67|0
+Quỳ Châu|ke bon;phu qui chau;qui chau|1ir|VN|19.552|105.094|67|0
+Quế Sơn|dong phu|1tk|VN|15.674|108.220|67|0
+Kim Sơn|que phong|1ir|VN|19.604|104.919|67|0
+Quan Hóa||29b|VN|20.385|105.100|67|0
+Quảng Yên|kang yen;kwang yen|1tm|VN|20.942|106.803|67|0
+Thị Trấn Quảng Uyên|quang uyen|eb|VN|22.695|106.442|67|0
+Ba Đồn|ba don;quang trach|1tj|VN|17.754|106.424|67|0
+Quán Hàu|quang ninh|1tj|VN|17.404|106.641|67|0
+Phú Lộc|cao doi xa;quan phu loc|29j|VN|16.280|107.859|67|0
+Quán Hành|nghi loc|1ir|VN|18.779|105.646|67|0
+Gia Nghĩa|nghia duc;quang duc|0|VN|12.004|107.691|67|0
+Quang Nam|dien ban;kwang nam;vinh dien|1tk|VN|15.889|108.254|67|0
+Dầu Tiếng|quan dau tieng;tri tam;xom dau tieng|cw|VN|11.274|106.359|67|0
+Đắk Tô|dak to;dac to;quan dak to|13g|VN|14.661|107.839|67|0
+Cầu Giát|quynh luu|1ir|VN|19.146|105.631|67|0
+Bù Đốp|bu dop;bo duc;quan ba duc;quan bo duc;xa phuoc loc|cx|VN|11.955|106.800|67|0
+Quận Bảy|phu my|vt|VN|10.712|106.736|67|0
+Quảng Xương||29b|VN|19.729|105.783|67|0
+Quan Sơn||29b|VN|20.259|104.945|67|0
+Quán Lào||29b|VN|19.972|105.651|67|0
+Quế||vk|VN|20.581|105.873|67|0
+Quảng Hà||1tm|VN|21.451|107.756|67|0
+Quốc Oai||vl|VN|20.990|105.641|67|0
+Quảng Phú||2k4|VN|12.820|108.077|67|0
+Quận Hai||vt|VN|10.792|106.749|67|0
+Quận Chín||vt|VN|10.840|106.771|67|0
+Quận Bốn||vt|VN|10.767|106.706|67|0
+Quận Sáu||vt|VN|10.747|106.649|67|0
+Quận Năm||vt|VN|10.756|106.667|67|0
+Quận Một||vt|VN|10.781|106.699|67|0
+Quận Phú Nhuận||vt|VN|10.795|106.676|67|0
+Quận Tân Phú||vt|VN|10.784|106.637|67|0
+Quận Mười Một||vt|VN|10.764|106.644|67|0
+Quận Mười||vt|VN|10.768|106.666|67|0
+Quận Ba||vt|VN|10.775|106.686|67|0
+Quận Bình Thạnh||vt|VN|10.803|106.697|67|0
+Qishn|ihn;qshn|27|YE|15.424|51.678|5g|0
+Qa‘ţabah|kataba|0|YE|13.855|44.706|5g|0
+Qaryat al Qābil|al qabil;qabil;qryt alqabl|0|YE|15.450|44.128|5g|0
+Al Qaţan|al hawtah;al qatn;al-hautah;hauta;qatan|t9|YE|15.841|48.456|5g|0
+Qaryat ad Da‘īs||vy|YE|13.988|44.275|5g|0
+Qumbu||mm|ZA|-31.163|28.871|o|0
+Quilengues||vh|AO|-13.992|13.767|x|0
+Quipungo||vh|AO|-15.122|14.560|x|0
+Quilpie||1t9|AU|-26.151|143.579|82|0
+Queenscliffe||2eh|AU|-38.269|144.662|87|0
+Quairading||2gs|AU|-32.015|117.398|88|0
+Quixabeira||6l|BR|-11.413|-40.133|20|0
+Quiterianópolis||f2|BR|-5.890|-40.728|2u|0
+Quixelô||f2|BR|-6.151|-39.117|2u|0
+Quartel Geral||1e0|BR|-19.287|-45.584|4u|0
+Queluzito||1e0|BR|-20.731|-43.894|4u|0
+Querência||1cq|BR|-12.321|-52.548|2j|0
+Quatipuru||1or|BR|-0.826|-47.010|23|0
+Queimadas||1on|BR|-7.427|-35.898|2u|0
+Quixaba||1on|BR|-7.051|-37.118|2u|0
+Quixaba||1pi|BR|-7.721|-37.873|4o|0
+Queimada Nova||1q3|BR|-8.540|-41.248|4o|0
+Quarto Centenário||1om|BR|-24.296|-53.120|4u|0
+Quatiguá||1om|BR|-23.555|-49.920|4u|0
+Quatro Pontes||1om|BR|-24.504|-54.006|4u|0
+Quedas do Iguaçu||1om|BR|-25.432|-52.983|4u|0
+Querência do Norte||1om|BR|-23.101|-53.563|2a|0
+Quinta do Sol||1om|BR|-23.798|-52.157|4u|0
+Quitandinha||1om|BR|-25.901|-49.505|4u|0
+Quissamã||1vd|BR|-22.096|-41.391|4u|0
+Quatro Irmãos||1vc|BR|-27.813|-52.461|4u|0
+Quevedos||1vc|BR|-29.307|-54.070|4u|0
+Quinze de Novembro||1vc|BR|-28.744|-53.116|4u|0
+Quilombo||1zu|BR|-26.726|-52.677|4u|0
+Quadra||26v|BR|-23.300|-48.043|4u|0
+Queiroz||26v|BR|-21.793|-50.236|4u|0
+Queluz||26v|BR|-22.513|-44.781|4u|0
+Quintana||26v|BR|-22.097|-50.371|4u|0
+Quilaco||9m|CL|-37.684|-72.006|4s|0
+Quilleco||9m|CL|-37.467|-71.967|4s|0
+Quinta de Tilcoco||17c|CL|-34.355|-70.965|4s|0
+Queilén||18j|CL|-42.856|-73.564|4s|0
+Quemchi||18j|CL|-42.133|-73.517|4s|0
+Quinchao||18j|CL|-42.533|-73.417|4s|0
+Quillón||2jo|CL|-36.733|-72.467|4s|0
+Quilicura||1ui|CL|-33.367|-70.750|4s|0
+Quinta Normal||1ui|CL|-33.450|-70.700|4s|0
+Quintero||2dm|CL|-32.783|-71.533|4s|0
+Qingyang Shi||pr|CN|36.236|107.581|78|0
+Qiandongnan Miao and Dong Autonomous Prefecture||sj|CN|26.574|108.599|78|0
+Qianxinan Bouyeizu Miaozu Zizhizhou||sj|CN|25.388|105.387|78|0
+Qamdo Shi||2hd|CN|31.584|97.223|78|0
+Qvareli||zd|GE|41.955|45.817|7d|0
+Qiryat Gat||24p|IL|31.610|34.764|6d|0
+Qadirganj||2cx|IN|27.783|79.067|6j|0
+Qaḑā’ Kifrī||l4|IQ|34.523|44.858|5o|0
+Qaser-e Qand||231|IR|26.227|60.746|7e|0
+Qabanqoli||tk|IR|35.198|49.178|7e|0
+Qader Khalaj||tk|IR|35.401|48.730|7e|0
+Qadimi||tk|IR|34.652|48.737|7e|0
+Qahavand||tk|IR|34.860|49.005|7e|0
+Qajar Ab-e Sofla||tk|IR|34.435|48.975|7e|0
+Qarah Day||tk|IR|35.125|49.282|7e|0
+Qarah Tegini||tk|IR|34.440|48.936|7e|0
+Qaranqu Darreh||tk|IR|35.513|48.178|7e|0
+Qasabestan||tk|IR|34.420|48.188|7e|0
+Qasemabad-e Laklak||tk|IR|34.675|47.972|7e|0
+Qater Owlan||tk|IR|35.375|48.932|7e|0
+Qayesh||tk|IR|35.496|48.867|7e|0
+Qazan Qarah||tk|IR|35.662|48.082|7e|0
+Qazi Mardan||tk|IR|34.777|48.014|7e|0
+Qeshlaq Baba Rostam||tk|IR|34.142|48.362|7e|0
+Qeshlaq-e Anuch||tk|IR|34.116|48.578|7e|0
+Qeshlaq-e Deh Ful||tk|IR|34.244|48.337|7e|0
+Qeshlaq-e Dehnow||tk|IR|34.500|48.567|7e|0
+Qeshlaq-e Mohammadi||tk|IR|34.067|48.917|7e|0
+Qeshlaq-e Najaf||tk|IR|34.372|48.245|7e|0
+Qeshlaq-e Pust Shuran||tk|IR|34.403|48.216|7e|0
+Qeshlaq-e Qobad||tk|IR|34.588|48.896|7e|0
+Qeshlaq-e Shirazi||tk|IR|34.384|48.939|7e|0
+Qeshlaq-e Sofla||tk|IR|34.701|49.070|7e|0
+Qeshlaq-e Valiollah||tk|IR|34.352|48.224|7e|0
+Qeydli Bolagh||tk|IR|35.015|48.288|7e|0
+Qilab||tk|IR|34.304|48.061|7e|0
+Qohurd-e Sofla||tk|IR|35.471|48.059|7e|0
+Qoli Laleh-ye Sofla||tk|IR|34.528|48.260|7e|0
+Qolqolabad||tk|IR|35.131|49.291|7e|0
+Quch Tappeh||tk|IR|34.927|48.026|7e|0
+Qushjeh||tk|IR|35.664|48.306|7e|0
+Qeshm||v2|IR|26.783|55.867|7e|0
+Qods||28t|IR|35.717|51.067|7e|0
+Queensborough/ Tunbridge||1x2|JM|18.043|-76.821|3h|0
+Quick Step||1x8|JM|18.233|-77.678|3h|0
+Qaraton||5r|KZ|46.435|53.486|5n|0
+Qazaly||158|KZ|45.763|62.108|73|0
+Quarte Chemins||ev|LC|13.991|-60.976|51|0
+Querétaro||1ta|MX|20.721|-100.447|40|0
+Quinapondan||mt|PH|11.150|125.517|6r|0
+Quiling||8|PH|18.068|120.544|6r|0
+Quinarayan||8|PH|17.444|120.472|6r|0
+Quintong||8|PH|15.956|120.322|6r|0
+Quirino||8|PH|17.150|120.667|6r|0
+Quezon||12|PH|17.317|121.617|6r|0
+Quibal||12|PH|17.716|121.811|6r|0
+Quirino||12|PH|17.133|121.700|6r|0
+Quezon||13|PH|15.550|120.817|6r|0
+Qila Saifullāh District||70|PK|30.954|68.340|6g|0
+Quetta District||70|PK|30.175|66.762|6g|0
+Qila Didar Singh||1sf|PK|32.800|74.100|6g|0
+Quadrazais||sb|PT|40.325|-6.998|8x|0
+Queijas||sb|PT|38.722|-9.266|8x|0
+Queiriz||sb|PT|40.736|-7.450|8x|0
+Quintas de São Bartolomeu||sb|PT|40.371|-7.099|8x|0
+Quintã de Pêro Martins||sb|PT|40.882|-7.083|8x|0
+Queluz||17v|PT|38.757|-9.255|8x|0
+Qiya||1ao|SA|21.067|41.017|74|0
+Quwayzah||1ao|SA|21.490|39.277|74|0
+Qaba'||26|SA|24.400|39.650|74|0
+Qiba||26|SA|27.403|44.328|74|0
+Qufar||mq|SA|27.415|41.619|74|0
+Qiba||2g|SA|27.403|44.328|74|0
+Qufar||t5|SA|27.415|41.619|74|0
+Qitabir||yi|SA|17.333|43.250|5g|0
+Quwayda'||yi|SA|16.733|42.890|74|0
+Qiya||1u|SA|21.067|41.017|74|0
+Quwayzah||1u|SA|21.490|39.277|74|0
+Qardaha District||16p|SY|35.396|36.086|5z|0
+Quelicai||89|TL|-8.601|126.559|61|0
+Quitman County||q7|US|31.867|-85.019|47|0
+Queen Anne's County||1c8|US|39.038|-76.085|47|0
+Quitman County||1ed|US|34.251|-90.289|2f|0
+Quay County||1ig|US|35.104|-103.550|2n|0
+Queens County||1ik|US|40.657|-73.839|47|0
+Quebrada||1sd|US|18.357|-66.832|4l|0
+Quebradillas||1sd|US|18.474|-66.939|4l|0
+Quebradillas Municipio||1sd|US|18.440|-66.925|4l|0
+Qŭrghontepa Tumani||3m|UZ|40.750|72.833|7c|0
+Qorako’l||c7|UZ|39.499|63.854|76|0
+Quận Ba Đình||vl|VN|21.036|105.822|5r|0
+Quận Hà Đông||vl|VN|20.955|105.769|5r|0
+Qafl Shamer||tg|YE|15.909|43.364|5g|0
+Qarah||tg|YE|16.402|43.474|5g|0
+Qishn||27|YE|15.700|51.324|5g|0
+Qatabir||1wp|YE|17.337|43.331|5g|0
+Qulensya Wa Abd Al Kuri||23h|YE|12.555|53.587|5g|0

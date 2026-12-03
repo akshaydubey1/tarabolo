@@ -1,0 +1,2666 @@
+Shanghai|sha;san'nkae;sanchajus;sangaj;sangay;sanghaj;sanghay;sanhaja;sanhajo;sanxay;schanghai;shang-hai;shang-hai-shih;shangai;shangaj;shanghai - shang hai;shankhaj;sjanghae;sjanghai;szanghaj;thuong hai;xangai;cankay;sanghae;sanghai;seiynghi;shang hai;shang hai shi;shanghay;shanghhay;shanhai;zhong guo shang hai|21r|CN|31.222|121.458|78|daaqa
+Jakarta|batavia;big durian;cakarta;d'akarta;daerah khusus ibukota jakarta;djakarta;djogkarta;dki jakarta;dzakarta;dzhakarta;dzhakartae;gakarto;giacarta;iacarta;jkt;jacarta;jayakarta;jogkarta;nga-ka-that su-tu thit-khi;sunda kelapa;tzakarta;xacarta;xhakarta;yajgyadaz;yakarta;zhakarta;g'qrth;jakaleuta;jakarata;jakartta;jakaruta;jkarta;ya jia da|jh|ID|-6.215|106.845|6b|531ll
+Chongqing|ckg;cchung-cching;ch'ung-ch'ing;ch'ung-ch'ing-shih;chongqing - zhong qing;chongqing shi;chuncin;chungking;congcing;congcingas;congcingo;csungking;cuncjina;pa;pa-hsien;trung khanh;tshung-khin;tsjoengking;yu-chou;yuzhou;caungakiga;ceancin;chng ching;chungching si;chwng kyng;chwngchng;congachinga;congkinga;conkin;tshwnghtshyngh;z'wngz'yng;zhong qing;zhong qing shi|h7|CN|29.563|106.553|78|4fubk
+Chengdu|ctu;ccheng-tu;cendu;cengdu;cengduo;ch'eng-tu;ch'eng-tu-hsien;ch'eng-tu-shih;chehndu;chendu;chengdu shi;chundu;csengtu;cwngzduh;hua-yang;sang-tu-su;seng-to-chhi;sing-du;thanh do;tsen'nkntou;txengdu;cengadu;centu;chantu;cheing tu;cheng dou;cheng dou shi;cheongdu si;chngdw;chyngdw;tshnghdw;zngdw|22c|CN|30.667|104.067|78|4exwm
+Jinan|ca-nang;che-lam-chhi;chi-nam-su;chi-nan;chi-nan-shih;cijnanz;cinanum;csinan;czinan';dzinan;dzinanas;dzjinana;ginano;jinan shi;li-ch'eng;szinan;tna;te nam;ti-nan;tsi-nan-fu;tsinah;tsinan;tzinan;zhinan';ci hnan;cinana;ji nan;ji nan shi;jinan si;jinana;jynan|21q|CN|36.668|116.997|78|2kxo5
+Zhengzhou|cgo;cencou;ceng-cou;cengcou;cheng;cheng-chou;cheng-chou-shih;cheng-hsien;chengchow;chhiang-chu-su;chzhehnchzhou;chzhenchzhou;cjencjou;csengcsou;cwngcouh;czengczou;dang-ciu;dzendzou;dzengdzou;dzhundzhou;genggouo;trinh chau;tsentsoou;zengzou;zhengtsjou;zhengzhou shi;canaco;cancau;ceing cow;cencavu;jeongjeou si;jhengajho'u;tshnghtshw;zheng zhou;zheng zhou shi;zhngzhw;zhyngzhw|ug|CN|34.758|113.649|78|2j6c9
+Changchun|cgq;cancuna;cangcun;cangcunas;cangcuno;cangzcenh;cchang-cchun;ch'ang-ch'un-hsien;ch'ang-ch'un-shih;chanchun;chanchun';changchuen;changchun shi;chhong-chhun-su;csangcsun;diong-chung;hsin-chin;hsin-ching;hsinking;k'ua-ch'eng-tzu;kwan-cheng-tze;tiong-chhun-chhi;truong xuan;cangacuna;changachuna;changchun si;changchwn;jangchun;tshanghtshwn;zhang chun;zhang chun shi|yf|CN|43.880|125.323|78|2hve9
+Chittagong|cgp;cattagram;cetagons;chitagong;chittagong ghat;chottogram;citagaon;citagong;citagonga;citagongas;citagongo;cittaqonq;cottogram;csittagong;islamabad;tsitankon'nk;catagamva;cattagrama;chittagon;chytagwng;cirragean;cit ta kxng;cittagang;cittagonga;cittakon;ji da gang;ji da gang shi;shytaghwngh;shytajwnj;zytgwng|h0|BD|22.338|91.832|60|2c0v2
+Zibo|c-po;chang-chou-shih;chang-tien;chang-tien-shih;chu-phok-chhi;cu-bauk;czybo;dzubo;truy bac;tzu-po;zhangdian;jjeubo si;shi bo shi;zaybw;zi bo;zi bo shi;zybw|21q|CN|36.791|118.063|78|1v2j0
+Zhongshan|zhong shan;zhong shan shi|s8|CN|21.320|110.572|7j|1uwe3
+Changsha|csx;cangsa;cangzsah;cansa;cchang-sa;ch'ang-sha-hsien;ch'ang-sha-shih;changsja;chansha;chhong-sa-su;csangsa;diong-sa;tng-soa-chhi;truong sa;tsan'nksa;cangasa;chang cha;changsa;changsa si;channasa;tshanghsha;zhang sha;zhang sha shi|vf|CN|28.199|112.971|78|1ubbw
+Jeddah|chidda;cidda;ciddae;cidde;djedda;djeddah;djidda;dschidda;dzeda;dzedda;dzhida;dzhidda;dzhiddae;dzhiddat;dzhidde;dzhyda;dzida;dzidd;dzidda;dzsidda;dzudda;gedda;gidda;gido;iedda;jed;jaddah;jedda;jida;jidda;jiddah;jidde;judah;juddah;tzenta;yida;yidda;zhidda;gdh|1ao|SA|21.490|39.186|74|1pgja
+Chicago|chi;cekaga;chi-ka-ko;chicagu;chikago;chykaga;cikaga;cikago;cikaqo;e-chicago;kikako;shikago;sicagum;sikago;the windy city;tsikago;windy city;chikhako;cikako;shkagw;shykaghw;shykagw;shykajw;shyqgw;sikkagea;syqgw;zhi jia ge|wc|US|41.850|-87.650|2f|1mb6q
+Jaipur|caypur;dzaipur;dzaipuras;dzajpur;dzajpura;dzhajpur;dzsaipur;gajpuro;iaipura;jai;jainagar;jaipur city;jayapur;jaypur;jeypore;tzaipour;zhajpur;ceyppur;chay pu ra;jaipuleu;jaipura;jaipuru;jayapura;jayapuram;jaybwr;jaypwr;jypwr;zhai pu er;zhai pu ya|1tw|IN|26.920|75.788|6j|1m4em
+Algiers|alg;al jazair;al-jezair;alcher;alge;algeirsborg;alger;algeri;algero;algier;algir;alje;aljer;aljir;alse;alxer;alzer;alzhir;alzhir khot;alzhir shaary;alzhyr;alziir;alzir;alzira;alzirs;alzyras;argel;argier;arhel;arjel;arxel;caesair;cathair na hailgeire;cezayir;icosium;jazoir;zzayer;a er ji er;ala-jaza'ira|2u|DZ|36.732|3.087|3|16dz3
+Sapporo|spk;sapara;saporas;saporo;sapporo-chhi;sapporo-shi;sapporoshi;sapporum;szapporo;capporo;sabwrw;sap poa roa;sapwrw;saspolo si;sypwrw;zha huang;zha huang shi|uw|JP|43.067|141.350|7g|14cyb
+Tijuana|tij;tia juana;tichouana;tichuana;tihuana;tikhuana;tikhuanae;tykhuana;zaragoza;di hua na;tifuana;tihaw na;tihu'ana;tihvana;tikhavana;tykhwana|6p|MX|32.503|-117.004|55|rvuf
+Zapopan|sapapan;sapopan;sapopanas;tzapopan;sa bo pan;sabwban khalyskw;zapwpan khalyskw|xp|MX|20.724|-103.385|40|ohjn
+Volgograd|caricyn;estalingrado;stalingrad;stalingrado;tsaritsyn;vog;valgagrad;vl'gogradu;volgograda;volgogradas;volgogrado;volgogradum;volnkonkrant;volqoqrad;wolgograd;zarizyn;bolgogeuladeu;fu er jia ge lei;fwlghwghrad;fwljwjrad;volagagarata;volgogradi;volkokirat;wlgwgrad;wwlgw grad;wwlgwgrad;wwlgwgrd;wxl kok rad|2f9|RU|48.719|44.502|9t|loex
+Zhu Cheng City||21q|CN|35.995|119.403|78|lfls
+Zaria|zar;zarija;zariya;zarja;jalia;zari'a;zarya;zha li ya|z2|NG|11.111|7.723|u|kwfl
+Qiqihar|ca-ca-hak-i;ch'i-ch'i-ha-erh;ch'i-ch'i-ha-erh-shih;chhe-chhe-ha-ngi-su;ciciharas;ciciharo;cicikar;cicikhar;lung-chiang;lung-chiang-hsien;lungkiang;ndg;qiqiha'er;qiqiha'er shi;qiqihaer;qiqihar shi;qiqihar-chhi;te te cap nhi;tsitsihar;zizikar;chichi har;chichiha-eol si;chichiharu;chichiharu shi;chychyhar;qi qi ha er;qi qi ha er shi|ud|CN|47.341|123.960|78|iwu4
+Jacksonville|ceksonvill;cow creek;cow ford;cowford;dzeksonvil;dzeksonvila;dzeksonvilis;dzhaksnvil;dzhehksanvil;dzhehksonvill;dzheksonvill;iacsoniapolis;iacsonvilla;jax;tzaksonvil;wakka pilatka;zhehksonvill;gqswnwwyl;jaegseunbil;jaikasanavila;jaiksanavila;jakcanvil;jakswnfyl;jakusonbiru;jeksanavhila;jeksonvili;jie ke xun wei er;jyakasanabhila;jyaksanabhila;jyksn wyl|ot|US|30.332|-81.656|47|ilrz
+Zhabei|cha-pei;zha bei|21r|CN|31.259|121.460|78|i05c
+Chihuahua|altepetl chihuahuah;byen chihuahua;cuu;chihuahua city;chihuahua by;chiuaua;chiuauae;chivava;cihuahua;ciuaua;dakbayan sa chihuahua;tsiouaoua;chiwawa;chyywaywa. chyywaywa;qi wa wa shi;zhi hua hua shi|gs|MX|28.635|-106.089|2g|hceo
+Freetown|fna;frijtaun;fritaun;fritauna;fritaunas;fritauno;fritonn;frytaun;phritaoun;saint george;urbs libera;farita'una;fri thawn;frita'una;frytawn;frytwn;fu li dun;furitaun;peulitaun;phrita'una;phritaun;piritavun;zi you shi|2gr|SL|8.487|-13.236|l|h7bj
+Zaporizhia|aleksandrovsk;aleksandrowsk;alexandrovsk;alexandrowsk;ozh;oleksandrivsk;saporischschja;saporoschje;saporoshje;zaborozha;zaparozhzha;zaporijia;zaporijja;zaporijjia;zaporijya;zaporiyia;zaporizhja;zaporizhzhia;zaporizhzhya;zaporizia;zaporizja;zaporizza;zaporizzia;zaporizzja;zaporizzsja;zaporojye;zaporoze;zaporozh'e;zaporozh'ye;zaporozhje;zaporozhye;zaporozi;zaporozie;zaporozje;zabarwjya;zha bo li ri zha;zha bo luo re|2is|UA|47.823|35.190|9w|h2d5
+Zarqa|az zarqa';ehz-zarka;kalaat el zerka;qza;qal'at az zarqa';zarka;zerka;jaleuka;zaruka;zha er ka|2iv|JO|32.073|36.088|5i|gzmh
+Anyang|ayn;ahn yang;an duong;an'jan;an'jang;an-jang;an-yang-hsien;anjan;anjang;anjangas;chang-te;changte-fu;changteh;changten;dengtalu;zhangde;an yang shi;an-yang si;anyangh;deng ta lu|ug|CN|36.096|114.383|78|gqq1
+Zhumadian|chu-ma-tien;chu-ma-tien-chen;chu-ma-tien-shih;chzhumadjan';hsin-chuang;zhu ma dian shi|ug|CN|32.979|114.029|78|ffk0
+Zhuzhou|chu chau;chu-chiu-chhi;chu-chou;chu-chou-shih;chu-chu-su;chuchow;chzhuchzhou;cu-cou;cyu cou;dhu;dzhudzhou;dzudzou;gugou;jianning;tu-ciu;zhutsjou;zhuzhou shi;jujeou si;zhanzhw;zhu zhou;zhu zhou shi;zhwzhww|vf|CN|27.833|113.150|78|f7ce
+Zagreb|agram;andautonia;lungsod ng zagreb;sagrab;sagreb;sagwzlwgbouh;sakreb;zag;zabrag;zabreg;zagabbria;zagabria;zagavria;zagrab;zagrabia;zagreba;zagrebas;zagrebi;zagrebo;zagrebs;zagrep;zagrev;zagrzeb;zahreb;zankremp;zaqreb;cakirep;jagareba;jageulebeu;jagriba;jhagreba;sa ge lei bu;sa kerb;zagaraba;zaghrb;zagrb;zagurebu;zajryb;zghrb|2ic|HR|45.814|15.978|9v|ezbq
+Zhangjiakou|cang-tia-kchou;chang-chia-k'ou;chang-chia-k'ou-shih;chang-kia-k'ou;changchiakow;changkiakow;chzhanczjakou;chzhantseyakou;diong-ga-kau;dzhandzjakou;ganjakou;kalgan;khaalgan;truong gia khau;wan-ch'uan;wan-ch'uan-hsien;zqz;jangjakeou si;jangjyakw;zhang jia kou;zhang jia kou shi;zhangjyakww|ub|CN|40.810|114.879|78|euey
+Zigong|c-kung;ceu-gong;chu-kong-chhi;cigung;czygun;dzigongas;dzugun;tu cong;tzekung;tzeliuching;tzeliutsing;tzu-kung;tzu-kung-shih;tzu-liu-ching;tzuliutsing;zkl;jjeugung si;zi gong;zi gong shi;zygang;zygwng;zyjwnj|22c|CN|29.342|104.777|78|esdl
+Zaragoza|caesaraugusta;caesarea augusta;caragoca;salduba;salduie;saragoca;saragosa;saragosae;saragoso;saragossa;saragosse;saragoza;saragozza;saraqosa;zaz;zgz;zaragosa;zaragozo;zargoza;sa la ge sa;sa ra ko sa;salagosa;saragwsa;sarajwsa;srgwsh;srqstt;taragota|4i|ES|41.656|-0.877|91|egb1
+João Pessoa|cidade felipea;fredericia;jpa;joan-pesoo;parahiba;parahyba;paraiba;zhoao pesoa;zhuan-pesoa;zhuan-pessoa;zoan pesoa;zoao pesoa;co xea pes so xa;ho'ava peso'a;joanpesoa;joya'o pesasoya;juangpesoa;jwaw byswa;jwaw pyswa;ruo ang pei suo a;zhwaw pswa parayyba|1on|BR|-7.115|-34.863|2u|dy83
+Zhanjiang|chan-chiang;chan-chiang-shih;chankiang;chzhan'czjan;fort bayard;hsi-ying;kwangchow;kwangchowan;kwangchowwan;tram giang;tsamkong;zha;zhanjiang shi;zhan jiang;zhan jiang shi|s8|CN|21.281|110.343|7j|do4e
+Zhenjiang|chen-chiang;chen-chiang-ch'eng;chen-chiang-hsien;chen-chiang-shih;chenkiang;chinkiang;chinkiang fu;chinking;tan-t'a;tan-t'u;tantuhsien;zuj;zhenjiang shi;zhen jiang;zhen jiang shi|27o|CN|32.211|119.455|78|dk2w
+Jaboatão dos Guararapes|zhaboatan-dus-guararapis;zhaboatao dos guararapis;zhaboatao dos gvararapes;zhabuatan-dus-guararapis;jaboatangduseugualalapeseu;jaboraata'o dosa guraararapesa;re bo a tao|1pi|BR|-8.113|-35.015|4o|di48
+Djibouti|byen djibouti;cibuti;dinas jibwti;diobuiti;djiboeti;djibouti chhi;djibuti;dschibuti;dzhibuti;dzhybuci;dzibuti;dzibutis;dzjibuty;dzsibuti;gibuti;gibuto;gibutum;ilu djibouti;jib;jabuuti;jiboti;jibouti;jibuti;lungsod ng djibouti;mbanza ya djibuti;sita jibouti;syudad han djibouti;tzimpouti;xibuti;yibuti;zhibuti shaary;ci buti;ciputti;dzsybwty;gybwty;jbwty;ji bu de shi;ji bu ti cheng;jibuchi shi|l7|DJ|11.589|43.145|i|ddeb
+Zhangzhou|cang-cou;chang-chou;chang-chou-shih;changchow;changchowfu;chiang-chiu-chhi;chong-chu-su;chuong chau;chzhanchzhou;ciong-ciu;dzangdzou;dzhandzhou;gangou;jyangju shehiri;lung-ch'i;lung-ch'i-hsien-ch'eng;lungki;lunki;zhangtsjou;jangjaw;jangjeou si;shou zhou shi;zhang zhou;zhang zhou shi;zhangzhw|p4|CN|24.513|117.656|78|cn47
+Genoa|cenova;dzenova;goa;genes;genova;genovo;genua;genuja;janov;xenova - genova;zena;jeno'a;jenoba;jnwa;jnwt;re na ya|17g|IT|44.405|8.944|9c|cfpb
+Zahedan|dowzdab;duzdab;duzdap;zah;zahedanas;zahedano;zahidan;zaidan;zakhedan;cakitan;jahedan;jahedana;zahdan;zahedana;zahedani;zha hei dan|231|IR|29.496|60.863|7e|btws
+Changwon|cangvonas;cchangwon;ch'angwon;changuon;chanvon;chkhanvon;cshangvon;sangwon;shogen;chang yuan;chang yuan shi;chang-wonsi;changwn;changwwn;tshanghwwn;zngwwn|24e|KR|35.228|128.681|77|bsds
+Mersin|icel;mersina;mersine;merson;mersyna;myrte;zephyrium|1dg|TR|36.812|34.639|8s|bj02
+Jiangmen|chiang-men;chiang-men-ch'eng;chiang-men-shih;czjanmehn';czjanmyn';dziangmenas;dzjanmun;geng-muong;giang mon;gjanmen;hsin-hui;hsin-hui-hsien;kang-mng-chhi;kong-mun-su;kongmoon;kongmoon city;kongmun;pakhai;sunwui;tiang-men;wom moon;wong mun;zbd;jangmeon si;jiang men;jiang men shi;jyangmn;jyangmyn;zhyangmn|s8|CN|22.583|113.083|78|betf
+Jiaozuo|chiao-tso;chiao-tso-chen;chiao-tso-kung-k'uang-ch'u;chiao-tso-shih;chiau-chok-chhi;cieu-cauk;czjaoczo;gjaoguo;tiao-cuo;tieu tac;tsiaotso;tszyaotszochzhen;jaojjwo si;jiao zuo;jiao zuo shi;jyawzww;zhyawzw|ug|CN|35.240|113.233|78|b3c4
+Zhuhai|chau hai;chu hai;chu-hai;chu-hai-chhi;chu-hoi-su;chzhukhaj;cio-hai;cu-chaj;dzhukhaj;dzukhaj;guhaj;heung chau;hsiang-chou;hsiang-chou-chen;hsiang-chou-fou;huengchow;juxey shehiri;xiangzhou;zuh;juhai si;jwhay;zhu hai;zhu hai shi;zwhay|s8|CN|22.277|113.568|78|aqq7
+Mariupol|hayeren;mpw;marijupol;marioupol;marioupol';marioupoli;mariupol';mariupolj;maryupal';zhdanov;hindi;kartuli;ma li wu bo er;ma ri xupal;maliupol;mari'upol;mari'upola;marywbwl;marywpwl;mrwpl;ri ben yu|lr|UA|47.095|37.541|8v|abmi
+Himeji|hime;himeci;himedi;himegi;himezi;himezi-chhi;khimedzhi;khimedzi;khimehdzi;hi mea ci;himeji si;hymgy;hymyjy;ji lu shi;zhen lu|vi|JP|34.817|134.700|7g|abit
+Long Beach|lgb;litus longum;lon'nk bits;long bich;long bijch;long bycas;long-bich;longbica;lonq bic;willmore city;lam bica;lamga bica;lang bic;lang bych kalyfrnya;lang bych kylyfwrnya;langa bica;long-bichi;longbichi;lwng byz;lwngh bytsh;lxng bich;rongubichi;zhang tan|dj|US|33.767|-118.189|3o|a5uk
+Mesa|hayden;msc;mejsa;mesa city;zenos;me sa;mei sa;msh;mysa;mysa ayryzwna;myza|4v|US|33.422|-111.823|4h|a429
+Juiz de Fora|jdf;zhuis-di-fora;zhuiz de fora;zhuiz di fora;zhuiz-di-fora;zuis de fora;chwis di f xra;ju'ija de phora;ju-iseujipola;ru yi si di fu la|1e0|BR|-21.764|-43.350|4u|a2sx
+Zunyi|chun-gi-chhi;cong-ngie;cuenji;cun-i;czun'i;dzuni;gunji;tsun-i;tsun-i-ch'eng;tsun-i-hsien;tsun-i-shih;tsunyi;tsunyi-hsien;tuan nghia;zyi;jjun-i si;zun yi;zun yi shi;zwnyay;zwnyy;zwnyyy|sj|CN|27.687|106.907|78|9zsk
+Joinville|joi;zhoinvile;zhoinvili;zhojnvili;zoinvilis;jo'inabhilale;joinbilli;ruo yin wei lai;zwynwwyly|1zu|BR|-26.304|-48.846|4u|9vy0
+Zamboanga|burleigh school;ciudad ti zamboanga;dakbayan sa zamboanga;lungsod ng zamboanga;syudad han zamboanga;zam;zamboanga city;zamboanga lakanbalen;samboang-ga;san bao yan;sanboanga|2ij|PH|6.910|122.074|6r|9t3r
+Cheboksary|csy;ceboksarad;ceboksarai;ceboksari;ceboksary;chabaksar;cheboksar;cheboksar';cheboksara;cheboksari;chehbaksary;choupachkar;csebokszari;czeboksary;shoupashkaru;shubashkar;shupashkar;shyvashar;supaskar;tcheboksary;tjeboksary;tscheboksary;tscheboxari;tseboksaro;tseboksary;tsjeboksari;tsjeboksary;txeboksari;txeboksary;chebogsali;chebokusaru;chybwksary;qie bo ke sa lei;tshybwksary;zbwqsry|hh|RU|56.132|47.252|96|9kql
+Nagasaki|ngs;nagasacium;nagasaki-shi;nagasakis;nagasakishi;nagasako;nagaszaki;nangasaque;nagasaki si;nagazaky;naghasaky;najazaky;zhang qi;zhang qi shi|1gy|JP|32.750|129.883|7g|8sik
+Panamá|ciudad de panama;ciutat de panama;pty;panama city;panama hiria;panama by;panama-stadt;panama-urbo;panama-stad;panamurbo;pole tou panama;ziuda de panama;ba na ma cheng;panama si;panama siti;panamashiti;panamasiti;pnmh syty;shhr panama|1ob|PA|8.994|-79.520|4e|8qy0
+Zanzibar|ilu zanzibar;poli tis zanzivaris;sansibar;sansibar-stadt;unguja;znz;zanjibar;zanzibar city;zanzibar by;zanzibaras;zanzibaro;janjibaleusiti;mdynt znjbar;sang gei ba er shi;zanjibarushiti;zanzibari;zngbar;znzybr syty|2ir|TZ|-6.164|39.198|h|8ngq
+West Jerusalem|jerusalem west;vaestra jerusalem;vest-jerusalem;vestjerusalem;westjerusalem;zapadnyj ierusalim|y4|IL|31.782|35.220|6d|8kn4
+Zhoukou|chiu-khau-chhi;chou-chia-k'ou;chou-k'ou;chou-k'ou-chen;chow-kia-kow;chu khau;chzhouko;chzhoukou;ciu-kau;cou-kchou;dzoukou;juko shehiri;shang-shui-hsien;tsjoukou;zhoukouzhen;jeoukeou si;zhou kou;zhou kou shi;zhwkw;zhwwkww|ug|CN|33.633|114.633|78|82xx
+Zhangjiakou Shi Xuanhua Qu|ch'ang-chia-k'ou-shih;hsuan-hua;hsuan-hua-ch'eng;hsuan-hua-hsien;hsuan-hua-shih;suanhwa;xuanhua;zhang jia kou shi xuan hua qu|ub|CN|40.610|115.045|78|804u
+Zhaoqing|cao-cching;chao-ch'ing;chao-ch'ing-chen;chao-chou;chao-king;chzhaocin;dieu-keng;dzaocing;kao-yao;kao-yao-hsien;koyiu;koyiu-hsien;koynihsien;sau-khin-su;shiu hing;shiuhing;shiuhingfu;tiau-kheng-chhi;trieu khanh;jaoching si;zhao qing;zhao qing shi;zhawchng;zhawchyng;zhawkyng|s8|CN|23.049|112.461|78|7rap
+Nagano|nagano-shi;naganoshi;zhang ye;zhang ye shi|1gx|JP|36.650|138.183|7g|7pww
+Taraz|auliye-ata;dmb;dzhambul;jambul;talas;taras;taraza;tarazas;zhambyl;ta la ci;talajeu;tarazu;traz|xr|KZ|42.900|71.367|5h|7ocp
+Zanjān|jwn;zendzhan;zenjan;znjan|2in|IR|36.676|48.496|7e|7ntr
+Shiqi|chung-shan;chung-shan-ku-chih;heungschan;heungshan;hsiang-shan;shekki;shih-ch'i;shih-ch'i-chen;shiqi jiedao;shiqizhen;zhongshan;shi qi;shi qi jie dao|s8|CN|22.517|113.385|78|7c4i
+Zürich|cirihe;cirikh;ciurichas;cjurikh;cjurikh khot;cjurykh;cuerih;curych;lungsod ng zuerich;su-la-sie;suerix;syurix;tsuerix;tsurique;turicum;turitg;zrh;zeurich;zirich;zirik;zuerich;zuerigh;zuerih;zuric;zuricu;zurigh;zurigo;zuriko;zurique;zurych;zyriche;zyrihu;churihhi;chwilihi;curikku;jhyurika;jurikha;su li shi;su rik|2je|CH|47.367|8.550|9x|7boi
+Ciudad Bolívar|angostura;bolivar;bolivar llaqta;cbl;s'judad-balivar;s'judad-bolivar;siudad bolivar;siudad bolivaras;syudad bolivar;ziuda bolivar;bo li wa er cheng;si'udada bolivara;siudad-bolivari;siudadeubollibaleu;sywdad bwlywar|am|VE|8.129|-63.541|2c|78sw
+Tieling|t'e-ling;t'ieh-ling;t'ieh-ling-hsien;ttv;telin;tie ling;tyeling si;zhi ling shi|17a|CN|42.293|123.841|78|75n7
+Soyapango|sojapangas;sojapango;soyopango;zoyapanco;suo ya pan ge;swyapangw|1zd|SV|13.710|-89.140|2s|72ek
+Jundiaí|jundiahy;jurundiay;qdv;zhundiai;zhundijai;zundiajus;jundiya'i;jwndyay;rong di ya yi|26v|BR|-23.186|-46.884|4u|6w51
+Andijon|azn;andican;andidzhan;andijan;andisjan;andizan;andizhan;andizhan - andijon;andizjan;an ji yan;ztnjan|3m|UZ|40.782|72.344|7c|6toz
+Ganja|elisavetpol;elizavetpol';gaencae;gaendz;gaendzjae;ganca;gandja;gandza;gandzha;gandzhe;ganga;ganjak;gence;gendzakh;gendze;gjandzha;gjanzha;gyandzha;kvd;kirovabad;kirowabad;nkantza;yelizavetpol';gngh;gnjh;gyanja;jnja;knjh;zhan gu|pq|AZ|40.683|46.361|5q|6pqs
+Chernihiv|cernigau;cernigiv;cernigivo;cernigovas;cernihiv;cernihivo;cernihiw;cernihov;cerniqov;charnigau;chernigiv;chernigov;csernyihiv;czernihovia;czernihow;tchernihiv;tjernihiv;tschernigow;tschernihiw;tsernigiv;tsernihiv;tsjernihiv;txernihiv;cheleunihiu;chernigovi;cherunihiu;chrnyhyf;qie er ni ge fu;tshrnyhyf;z'rnyhyb|gj|UA|51.506|31.285|8v|6les
+Zeytinburnu||x7|TR|40.994|28.904|8s|66sn
+Zagazig|az zaqaziq;ehz-zakazik;ez zaqaziq;qzz;zaqaziq;alzqazyq;jagajigeu;zai jia ji ge|21u|EG|30.588|31.502|c|63zd
+Zhytomyr|jitomir;jytomyr;schytomyr;shitomir;ztr;zhitomir;zhitomiru;zhytomir;zitomir;zitomiria;zjytomyr;zotomor;zsitomir;zytomierz;zytomyr;zytomyras;jitomileu;jytwmyr;ri tuo mi er;z'ytwmyr;zhytwmyr|2j3|UA|50.265|28.677|8v|61qo
+Gelsenkirchen|gel'zenkirkhen;gelsenkiaerken;gelzenkirchenas;gelzenkirhene;gelzenkirheni;gelzenkirkhen;helzenkirxen;nkelzen'kirchen;zej;gai er sen ji xing;geljenkileuhen;gelsanakarsana;geruzenkiruhyen;ghylsnkyrshn;glsnkrchn;glznkyrshn;glznqyrkn;kel sen kheiyr khein|1kk|DE|51.505|7.097|8f|5scs
+Chula Vista|chula-vista;chulavista;cula vista;chullabiseuta;churabisuta;chwla wsta;chwla wysta kalyfrnya;cula bhista;qiu la wei si ta;tshwla fysta;zwlh wysth|dj|US|32.640|-117.084|3o|5p25
+Jersey City|arissheck;dinas jersey;dzersi siti;dzersi sitis;dzersisitija;dzerzi siti;dzhehrsi-sici;dzhersej siti;dzhersi-siti;dzhursi siti;hudson;jec;jersey ceety;paulus hook;paulus's hook;powles hook;thanh pho jersey;grzy syty;jajishiti;jarsi siti;jeojisiti;jrzy syty;jyrsy syty;ze xi shi|1if|US|40.728|-74.078|47|5nxe
+Kropyvnytskyi|elisavet;elisavetgrad;elizavetgrad;jelisawetgrad;jelizawietgrad;kgo;kiravagrad;kirovo;kirovograd;kirovogrado;kirovohrad;kirovohrada;kirovohradas;kirovohrado;kirovoqrad;kirowo;kirowograd;kirowohrad;kropivnic'kij;kropivnickij;kropywnycki;kropywnyzkyj;sinowjewsk;yelisavetgrad;yelizavetgrad;yelizavety;zinov'evs'k;zinov'evsk;zinov'yevsk;zinovievsk;zinowjewsk;ji luo wo ge lei;kiloboheuladeu;kyrwwhrad;qrwpybnyzqy;qyrwbw;qyrwbwgrd;ylysbtgrd;zynwbyybsq|12t|UA|48.513|32.260|8v|5cha
+Częstochowa|czw;censtakava;censtochova;censtohova;censtokhova;chanstakhova;chenstochov;chenstokhov;chenstokhova;czenstochau;czynstochowy;khim-su-thok-khok-nga;tschenstochau;chen s to kho wa;chengseutohoba;chstwhwwa;qin si tuo huo wa;tshystwkhwfa;znstwhwbh|22n|PL|50.796|19.124|9u|5bgd
+Temuco|ciudad temuco;temouko;temukas;temuko;temuks;zco;te mu ke;temu ko;temyukea;tymwkw|15l|CL|-38.740|-72.598|4s|53qp
+Sasebo|saseba;sasebo-chhi;sasebum;saseho;sa sea boa;sasebo si;sasybw;sasybw nagasaky;ssbw;zuo shi bao;zuo shi bao shi|1gy|JP|33.168|129.725|7g|537o
+Tegal|kota tegal;kutha tegal;tgal;tygal wsty jawa;tyghal;zhi ge|xw|ID|-6.869|109.140|6b|52xo
+Sylhet|jalalabad;rajnagar;silet;silhatas;silhatta;silkhet;silot;sreehatta;srihotto;szilhet;zyl;cil'het;shiretto;silahata;sileta;silles;sylht;sylt;xi er he te shi|26n|BD|24.899|91.872|60|52vc
+Chernivtsi|cwc;cernauti;cernivci;cernivciai;cernivco;cernivtsi;cernovci;cernovice;charnaucy;chernivci;chernovci;chernovcy;chernovits;chernovitsy;chernovsi;chernovtsy;csernyivci;czerniowce;czernovicum;czernowitz;tchernivtsi;tjernivtsi;tschernowitz;tsernivtsi;tsjernivtsi;txernivtsi;cheleuniuchi;chernovtsi;chrnywtsy;chyrnywtsy;qie er nuo fu ce;zrnwbyz|gk|UA|48.291|25.940|8v|52ai
+Chesapeake|cesapikas;chesapeack;chesapijk;chesapik;norfolk county;south norfolk;cespik;chesapiku;cheseopikeu;chsapyk wrjynya;chsapyk wyrjynya;qie sa pi ke;tshysabyk;zspyq|2ex|US|36.819|-76.275|47|51np
+Georgetown|demerara;dzhordzhtaun;dzordztaun;dzordztauna;dzordztaunas;dzordztauns;geo;georgetown i guyana;georgiopolis;georgurbo;jojton;tzortztaoun;zhorzhtaun;cxrc thawn;jarajata'una;jarjata'una;jojitaun;jorjata'una;jorjtavun;jwrj tawn;jwrj twghn;qiao zhi dui;qiao zhi dun;zuo zhi cheng|kd|GY|6.804|-58.155|33|51c9
+Rạch Giá|lit-ka-su;rac'zja;rach zhia;racza;rat'zja;vkg;zhac zhja;di shi shi;lagja;racha gya;rakkuza;rch gya;sak sa|130|VN|10.012|105.081|67|4w78
+Geelong|dzhelong;dzhilong;dzilong;dzilongas;gex;zhelon;ghylwngh;gilonga;gylang;gylwng;jeollong;ji lang;jilongi;jirongu;jylang;jylanq|2eh|AU|-38.147|144.361|87|4ueq
+Juazeiro do Norte|jdo;jaozeiro;joazeiro;juazeiro;zhuazeiro do norte;zhuazejru-du-norti;zuazeiro do norte;bei ru a ze lu;juraajaye'iro do norte|f2|BR|-7.213|-39.315|2u|4tse
+Oberhausen|obergauzen;oberhauzen;oberhauzenas;oberhauzene;oberkhauzen;omperchaouzen;overhus;zoy;ao bo hao sen;awbrhawzn;obahauzen;obeohaujen;oberhauzeni|1kk|DE|51.478|6.862|8f|4p48
+Zelenograd||1fh|RU|55.983|37.181|96|4mgf
+Jacareí|jacarehy;zhakarei;jakare'i;ya ka lei yi|26v|BR|-23.305|-45.966|4u|4kfq
+Numazu|numadu;numadzu;numasu;numazu-chhi;namazw;nu masu;numajeu si;nwmazw shyzwka;nwmazw shyzwywka;zhao jin;zhao jin shi|224|JP|35.100|138.867|7g|4dni
+Jōetsu|dz'oecu;dzjoehcu;dzoecu;joecu;joetsu-shi;zyoetu-chhi;co xeasu;jo-esseu si;jwytsw;jwytsw nygata;jwyytsw nygata;shang yue;shang yue shi|1j2|JP|37.148|138.236|7g|4dih
+Chiang Mai|amphoe muang chiang mai;cnx;changwat chiang mai;chiang-maj;chiangmai;chiengmai;cziang maj;kiangmai;muang chieng mai;muang jieng hmai;mueang chiang mai;xieng mai;zimme;chienmai;qing mai|gm|TH|18.790|98.985|5r|4b20
+Az Zāwīyah|az zawiyah al gherbiyah;ez zauia;zauia;zavia;zawia;alzawyt|2iy|LY|32.757|12.728|1d|4abk
+Hagen|khagen;zey;hageni;haghn|1kk|DE|51.361|7.472|8f|49j0
+Nagaoka|nagaoka-chhi;na nga xoa ka;nagaoka si;nagawka nygata;nagaywka nygata;naghawka;zhang gang;zhang gang shi|1j2|JP|37.450|138.850|7g|46pi
+Zabrze|hindenburg;zabje;zaborze;zabzas;zabze;zabzhe;zabzheh;zobrze;jabeuje;sab che;zabjh;zabuje;zabzhh;zha bu re|22n|PL|50.325|18.786|9u|44a9
+Zinder|sinder;znd;zindehr;zinderis;jandeleu;jin de er;sinde xr;zanderu;zndr;zyndr|2j6|NE|13.807|8.988|18|43pc
+Zlatoust|slatoust;zlatavust;zlato-oest;zlatooust;zlatousta;zlatoustas;zlatoutsk;ci la tuo wu si te;jeullatouseuteu;zlatwst;zlatwwst;zuratousuto|gh|RU|55.171|59.651|7p|43nq
+Zoucheng|chou-hsien;czouchehn;czouchen;trau thanh;tsou;tsou-hsien;tsowhsien;zouxian;jjeoucheong si;zou cheng shi|21q|CN|35.401|116.966|78|430p
+Zawiya|al harah;el-hara;haraf az zawiyah;harat az zawiyah|2iy|LY|32.752|12.728|1d|3zm3
+Zaoyang|tsao-yang;tsao-yang-hsien|vc|CN|32.127|112.754|78|3yd9
+Quanzhou|cchuean-cou;ch'uan-chou;ch'uan-chou-shih;chhien-chu-su;chin-chiang;chin-chiang-hsien;chinchew;chinchu;choan-chiu-chhi;chuanchowfu;chueenju shehiri;ciong-ciu;ciuandzou;cjuan'chzhou;jjn;quantsjou;tsin-chiang;tsingkianghsien;tsinkiang;tuyen chau;zaitun;zayton;che wiyn cow;chwanzhw;chwianjeou si;chwynzhw;kwanzhw;quan zhou;quan zhou shi;tshwantshw|p4|CN|24.914|118.586|78|3y33
+Genève|cenevre;gva;genava;genebe;genebra;geneue;geneva;genevi;genevo;genevra;genewa;genf;ginebra;ginevra;jenewa;jenwe;xenebra;zeneva;zhehneva;zheneva;znev;jeneba;jineva;jnyf;jnywa;junevu;ri nei wa;znbh|q6|CH|46.202|6.146|9x|3xyl
+Zaozhuang|cao-cuang;cho-chng-chhi;co-cong;czaochzhuan;i-hsien;tao trang;tsao-chuang;tsao-chuang-shih;tsaochwang;tssaochwang;jjaojwang si;zao zhuang;zao zhuang shi;zawzhwang|21q|CN|34.865|117.554|78|3xpt
+Sakura|sakura-chhi;sa kura;sakula si;sakwra;sakwra chyba;zuo cang;zuo cang shi|gq|JP|35.717|140.233|7g|3wut
+Newport News|n'juport-n'jus;new port newce;new porte newce;newport ness;newport newse;newport's news;newportes newce;newportes newes;newports news;phf;point hope;pointe hope;porte newce;the new port of the newces;zww|2ex|US|37.083|-76.470|47|3wq9
+Saarbrücken|saarbruecken;scn;saarbrecken;saarbrigge;saarbrjuken;saarbrjukken;saarbruekken;saarbruken;saarmpryken;saravipons;sarbriken;sarbriukenas;sarbruch;sarebryken;sarrebruck;zarbrikene;jaleubeulwiken;jarabryukana;sa er bu lu ken;sar brukhkhein;sarabrukena;sarbrkn;sarbrwkn;sha bo qin;zarbrwkn;zaruburyukken|1wr|DE|49.233|7.010|8f|3vu3
+Shangqiu|chu-chi;chu-kia-tsi;chu-sun-chi;sang-cchiou;shancju;shang-ch'iu;shang-ch'iu-shih;siong-khiu-chhi;siong-kiu;sjangqiu;thuong khau;zhuji;sangchu si;shang qiu;shang qiu shi;shangchyw;shanghkyw|ug|CN|34.450|115.650|78|3vtu
+Chattanooga|a'tla'nuwa;atala'nuwa';cha;catanuga;chatanuga;chattanuga;lookout city;old french store;ross landing;ross's landing;ross's store;ross's warehouse;ross's wharf;tsattanounka;cetanuga;cha ta nu jia;chaeteonuga;chatanwga tnsy;tshatanwgha;ztnwgh|293|US|35.046|-85.310|47|3s98
+Zhenzhou|i-chang;i-cheng;i-cheng-hsien;i-tcheng;icheng ku;yangtzehsien;yicheng;yizheng shi;zhenzhou zhen;yi zheng shi;zhen zhou;zhen zhou zhen|27o|CN|32.280|119.170|78|3rt2
+Mzuzu|kaningina;mzouzou;mzuzo;zzu;eumjuju;mu zu zu;muzuzu;mzwzw|1l1|MW|-11.466|34.021|9|3rap
+Licheng|licheng jiedao;tseng-ch'eng;tseng-ch'eng-hsien;tsengching;tsengshing;zengcheng;ceng cheng;li cheng;li cheng jie dao|s8|CN|23.295|113.825|78|3pbb
+Mansfield|mansfijld;mansfildas;mehnsfild;mensfild;zma;maenseupildeu;man si fei er de;mansufirudo;mnspyld;mnzfyld|nd|GB|53.133|-1.200|8z|3oom
+Mülheim|muelheim;milchaim;mjul'khajm-na-rure;moelm;moeln;muelheim an der ruhr;mulheim-on-ruhr;zoo|1kk|DE|51.432|6.880|8f|3ny0
+Jackson|dzekson;dzeksona;dzeksonas;dzeksons;dzhaksun;dzhehksan;dzhekson;jan;jackson i mississippi;le fleurs bluff;siti of dzhekson;tzakson;zhehkson;gqswn;jaegseun;jakcan;jaksan;jakswn;jakuson;jeksana;jie ke xun;jkswn mysysypy;jyakasana;jyaksana;jyksn;jyksn msyspy|1ed|US|32.299|-90.185|2f|3noy
+Arad|arw;altarad;aradia;aradinum vetus;micalaca;mikelaka;murasel;muresel;o-arad;orodinum;zsigmondhaza|4g|RO|46.183|21.317|8i|3mg9
+Saga|hsg;saga japonija;saga-shi;sagashi;sa nga;saga si;sagha;zuo he;zuo he shi|1wz|JP|33.233|130.300|7g|3jhw
+Zenica|zenicja;jenicha;se nit sa;ze ni cha;zenitsa;znyka;znytsa;znyzh;zynytsa|oe|BA|44.202|17.904|9f|3ivb
+Solingen|solich;zio;zolin'nken;zolingen;zolingenas;zolingene;jolling-gen;so ling ngein;suo lin gen;swlngn;zolingeni;zoringen;zwlynghn;zwlyngn|1kk|DE|51.173|7.085|8f|3itj
+Sidon|cidono;qsq;saida;sajda;sayda;sido;sidona;sidonas;sidone;sidoni;sidun;sydon;szidon;sai da;si dxn;syda;zydwn|24d|LB|33.558|35.371|5t|3i76
+Leverkusen|laevverkuuse;leberkouzen;leverkuzen;leverkuzenas;leverkuzene;zoa;lbrqwzn;le fexr khu sein;lebeokujen;lei wo ku sen;lwrkwzn;lyfrkwzn;lywrkwsn;rebakuzen|1kk|DE|51.030|6.984|8f|3hki
+Ziguinchor|zig;zighinkor;zigincor;ziginshor;ziginsor;ziginsoras;zigiunchor;zinguinhor;ji jin shao er;jiganshoru;jiginsyoleu;zygynchwr|2j4|SN|12.568|-16.273|g|3faa
+Ashikaga|ashikaga - zu li shi;asikaga;asikaga-chhi;ashykaga twchygy;ashykagha;asikaga si;zu li;zu li shi|2a4|JP|36.333|139.450|7g|3f7b
+Zhicheng|chi-kiang;chih-ch'eng;chih-chiang;chih-chiang-chen;chih-chiang-hsien;chihkiang;chihkianghsien;zhicheng zhen;zhi cheng;zhi cheng zhen|vc|CN|30.296|111.505|78|3ezb
+Modena|modene;modna;mutina;zmo;mwdyna|na|IT|44.648|10.925|9c|3eli
+Rzeszów|jesuv;rze;reichshof;resov;resovia;rjashiv;rzeszuw;zesova;zesuv;zesuvas;zhehshau;zheshev;zheshov;zheshuv;che chuf;jeshufu;jesyupeu;jyshwf;re shu fu;zhshwf;zswb|1qs|PL|50.041|21.999|9u|3e7i
+Palmdale|pmd;palmdejl;balmdyl;palm dyl kalyfrnya;pamadela;pamuderu;zong lu gu|dj|US|34.579|-118.116|3o|3e6n
+Zemun|opstina zemun;semlin;semlino;taurunum;zeman;zemlen;zimony;jemun;ze meng;zmwn|f6|RS|44.846|20.401|8e|3c1z
+Zhaodong|chao-tung;chao-tung-chen;chzhaodun;man'gou;man-kou;t'ien-tsao-kang;zhaodong shi;zhaodong zhen;zhao dong;zhao dong shi;zhao dong zhen|ud|CN|46.068|125.983|78|3b52
+Salzburg|estado de salzburgo;ijolati zaltsburg;lungsod ng salzburg;szg;saizburg;salcburg;salcburk;salisburgh;salisburgium;salisburgo;salisburgu;salisburgum;saltsmpournk;saltzburg;salzborg;salzbourg;salzburgi liidumaa;salzburgo;salzbursko;zal'cburg;zalcburg;zalcburga;zalcburgas;zaltsburq;chai er ci bei ge;jalcheubuleukeu;jaltsaburga;sa er ci bao;sa er si bao;salajaburga;saljhabarga;sals bur k;salzaborga;salzbrg;salzbwrgh;zaltsburgi;zaltsbwrg;zarutsuburuku;zlzbwrg|1yi|AT|47.799|13.044|9r|3ach
+Jizzax|cizzak;dishsak;djizak;djizaks;dzhizak;dzhizzak;dzizakas;dzjizak;dzyzak;gizaho;jizak;jizzakh;jizzaq;zhyzak;dzyzq;ji zha ke;jijaheu;jizafu;jizakha;jyzakh;jyzk;jyzkh|yj|UZ|40.123|67.828|76|39s2
+Chetumal|ctm;cetumalis;chetumal';ciudad chetumal;payo obispo;che tuma l;chtwmal;chtwmal. kyntana rw;qie tu ma er;ztwml|1tf|MX|18.514|-88.304|2b|38p7
+Zhulebino|zhelyabino|1fh|RU|55.700|37.850|96|37qo
+Rockford|rfd;rmc;rokfard;rokford;rokfordas;the forest city;zrk;logpeodeu;luo ke fu de;rakaphorda;rokkufodo;rwkfwrd;rwqpwrd|wc|US|42.271|-89.094|2f|36eu
+Taishan|gjai son;hsin-ning;sunning;sunninghsien;taicheng;taicheng jiedao;taishan shi;tajshan';thoi-san-su;toishan;toyshan;zca;tai cheng;tai cheng jie dao;tai shan;tai shan shi;taisan si;tayshan;tayyshan|s8|CN|22.251|112.780|78|3480
+Arnhem|arecanum;arnem;arnema;arnheim;arnhemas;arnhemia;arnhim;gemeen arnem;zym;a na mu;aleunheom;anemu;arnahema;arnemi;arnhm;arnm|q5|NL|51.980|5.911|8a|31be
+Zheleznodorozhnyy|obiralovka;zheleznodorozhny;zheleznodorozhnyj;zjeleznodorozjnyj|1fi|RU|55.744|38.017|96|31ao
+Zamora|samora-de-idal'go;zmm;zamora de hidalgo|1dp|MX|19.985|-102.284|40|31a3
+Darmstadt|darmshhat;darmshtadi;darmshtadt;darmshtat;darmstadium;darmstat;darmstatas;darmstate;darmundestadt;ntarmstat;zcs;da mu shi ta te;daleumsyutateu;darmastata;darumushutatto;drmstdt|ul|DE|49.872|8.650|8f|30bl
+Zaanstad||1kc|NL|52.453|4.814|8a|3039
+Jacmel|jak;jakmel;yaquimo;zhakmel';zhakmele;jakeumel;jakumeru;jkml;ya ke mei lei|25s|HT|18.234|-72.535|4i|2yge
+Osorno|zos|18j|CL|-40.574|-73.133|4s|2wrh
+Tyre|es sur;sor;sour;sur;surru;tir;tiro;tyr;tyras;tyros;tyrus;alswr;swr;tai er;tirusu;zr;zwr|24d|LB|33.273|35.194|5t|2wbo
+Zama|dzama;sama;zama-chhi;jama si;sa ma;zama kanagawa;zuo jian;zuo jian shi|zv|JP|35.488|139.391|7g|2vwv
+Valdivia|ciudad de valdivia;val'divija;val'dyvija;valdeveje;valdivija;zal;bal di beiy;baldibia;baldybya;barudibia;wa er di wei ya;waldywya|18k|CL|-39.814|-73.246|4s|2uy3
+Reggio nell'Emilia|redzho-ehmilija;reggio;reggio emilia;reggio d'emilie;zro|na|IT|44.698|10.631|9c|2uuo
+Zhalantun|butha qi;cha-lan-tun;chzhalan'tun';chzhalantun;cjalanjtunj;nzl;pu-t'e-ha-ch'i;tsa-lan-t'un;xinghua;xinghua jiedao;ya-lu;ya-lu-hsien;zalantun;zhalantun shi;bu te ha qi;xing hua;xing hua jie dao;zha lan tun;zha lan tun shi|wq|CN|48.009|122.737|78|2u0w
+Nablus|flavia neapolis;nablusas;nablusz;nabulus;namplous;naplouse;naplusa;napouse;neapolis;schechem;shechem;shekhem;sichem;sihhem;siquem;sychem;sykhem;zdf;na bu lu si;nabeulluseu;nabls;nablws;naburusu;skm|0|PS|32.221|35.254|66|2sk6
+Girardot City|gir;girardot;zhirardo|j2|CO|4.301|-74.808|27|2sj5
+Jaraguá do Sul|jaragua;zharagua-du-sul;jaragu'a do sula;nan ya la gua|1zu|BR|-26.486|-49.067|4u|2seq
+Manzanillo|cozcatlan;mansanil'o;zlo;man sa ni yue;mansaniyo;manzanylw;mnsnyw|hy|MX|19.117|-104.342|40|2sc3
+Zugló|budapest xiv. keruelet;budimpeshta xiv okrug;lerchenfeld;quan xiv;bu da pei si di shi si qu|c2|HU|47.518|19.105|8j|2sb4
+Regensburg|ratisbon;ratisbona;ratisbonne;ratyzbona;regensboerj;regensburga;regensburgas;regensburgo;regenzburg;rehgensburg;rengschburg;renkensmpournk;rezno;zpm;legenseubuleukeu;lei gen si bao;regensburgi;regensuburuku;rgnsbwrg;ryghnsbwrgh;rygnzbrg|8c|DE|49.015|12.102|8f|2rnj
+Zacatecas|altepetl zacatecah;sakatekas;zcl;zacatecas city;sa ka te ka si;sakatekaseu;sakatekasu;sqtqs;zakatkas .zakatkas|2i8|MX|22.768|-102.581|40|2rjn
+Zyablikovo|zjablikovo|1fh|RU|55.617|37.767|96|2rjc
+Stamford|rippowams;stamfordas;stehmford;stemford;ztf;astmfwrd kntykt;seutaempeodeu;si tan fu;stamfwrd;stemapharda;stmpwrd;styamapharda;sutanfodo|ib|US|41.053|-73.539|47|2rfu
+El Eulma|saint-arnaud;zae|270|DZ|36.153|5.690|3|2r1b
+Elbląg|ehl'bljong;ehl'blong;el'bleng;el'blong;elbing;elbinga;elbingas;elbl'ong;elblong;elblonga;elwing;ilfingburg;zbg;ai er bu long ge;alblng;alblngh;elbeullongkeu;eruburonku;xe lb lxng k|2g6|PL|54.152|19.409|9u|2qfa
+Jequié|jeq;jiquie;jiquy;zhekie;jekie;jeku'iye;re ji ye|6l|BR|-13.859|-40.085|20|2qcz
+Itapetininga|itapetinga;ztp;yi ta pei di ning jia|26v|BR|-23.592|-48.053|4u|2per
+Az Zubayr|az zubair;az zuhair;el zubair;zobier;zubair;alzbyr|80|IQ|30.392|47.702|5o|2mno
+Recklinghausen|recklinghusium;reklinghauzenas;reklingkhauzen;riaekelhusen;zpl;lei ke lin hao sen;lekeullinghaujen;rekkuringuhauzen;rklynghawzn|1kk|DE|51.614|7.197|8f|2mh2
+Zhoucun|chou-lin-chen;chou-ts'un;chou-ts'un-chen;chowtsun|21q|CN|36.817|117.817|78|2mg2
+Göttingen|goettingen;choettingen;g'otingen;getingen;getingenas;getingene;getynga;gjottingen;gjotyngen;gotinga;gottinga;nketin'nken;zeu;gatingen;ge ting gen;gettingen;ghwtynghn;goeting-gen;gtyngn;gwtyngn;gyotingana;keiththing ngein|18t|DE|51.534|9.932|8f|2m91
+Zābol|acz;zabol';zabl|231|IR|31.031|61.495|7e|2m4l
+Zyuzino|zjuzino|1fh|RU|55.656|37.568|96|2ld4
+Zhaoyuan|chao-yuan;chao-yuan-hsien;luofeng;zhaocheng;zhaoyuan shi;luo feng;zhao yuan shi|21q|CN|37.365|120.410|78|2klc
+Bottrop|botrop;botropas;zcj;bo te luo pu;boteulopeu;botoroppu;bttrwp|1kk|DE|51.524|6.928|8f|2kit
+Jaú|jahu;zhau;ja'u;ya wu|26v|BR|-22.296|-48.558|4u|2jza
+Zielona Góra|gruentberg;grunberg;ieg;prasia elysiorum;zelena gura;zeliona gura;zeljona-gura;zeloena gur;zelona gura;zelono gora;zhel'ona gora;zielona gura;zielona nkora;zjaljona-gura;zjelona gora;jiellonagula;jlwna ghwra;lu shan cheng;zhlwna gwra;zhylwna gwra;zylwna gwra|195|PL|51.935|15.506|9u|2jdt
+Remscheid|remsaint;remsayd;remseidas;remshajd;zpn;lei mu sha yi de;lemsyaiteu;remshaidi;remushaito;rmshayd;rmsyyd|1kk|DE|51.180|7.192|8f|2ida
+Cherkessk|batalpashinsk;cerkesk;cerkessk;cherkes kuala;cherkessk shakhar;czerkiesk;shehrdzhehs kualeh;sherkesh shakhar;tscherkessk;tserkessk;tsjerkessk;yezhovo-cherkessk;zhezhoro-cherkessk;cheleukeseukeu;cherukesuku;zrqsq|10c|RU|44.223|42.058|96|2hog
+Zoetermeer|zeutermaer;zwtrmyyr|24g|NL|52.057|4.493|8a|2hdx
+Mingshui|chang-ch'iu;ming-shui-chen;zhangqiu|21q|CN|36.717|117.500|78|2gmi
+Chesterfield|cesterfildas;chesterfild;chesturfijld;zfi;che shi da fei te;cheseuteopildeu;chesutafirudo;chstrfyld|nd|GB|53.250|-1.417|8z|2f8h
+Reutlingen|rejtlingen;roitlingenas;roitlinken;rojtlingen;zpp;loiteulling-gen;luo yi te lin gen;roitoringen;rwytlynghn;rwytlyngn|6f|DE|48.491|9.204|8f|2ewj
+West Jordan|okcidenta jordan;uehst-dzhordan;vest dzordan;vest-dzhordan;zapaden dzhordan;weseuteujodeon;wst gwrdn;wst jrdn ywta;wyst jwrdan;xi qiao dan|2ct|US|40.610|-111.939|2n|2edm
+Zwolle|gemeen zwolle;svolla;swol;zvole;zvolle;ci wo lei;jeubolleo;jhvola;s wol lex;zfwlh;zi wo lei;zwwlh|1o1|NL|52.513|6.094|8a|2e9p
+Chelmsford|celmsfordas;celmsfuords;chelleumseupeodeu;cherumusufodo;chlmzfwrd;qie er mu si fu de;tshylmsfwrd;zlmspwrd|nd|GB|51.736|0.470|8z|2e1j
+Zhuji|chu-chi;chu-chi-hsien;chu-chi-hsien-ch'eng;chuki;chukihsien;zhuji shi;zhu ji;zhu ji shi|2j1|CN|29.719|120.242|78|2dfl
+Zliten|isliten;izliten;qzl;subgoli;zalitan;ziliten;zlitan;zlitenas;ci li tan;jeulliten;zlytn;zuriten|1ec|LY|32.467|14.569|1d|2cus
+Zhaotong|cao-tchung;chao-t'ung;chao-t'ung-hsien;chiau-thong-chhi;chieu thong;chzhaotun;cieu-tung;en-an;en-an-hsien;zat;cea thng;jaotung si;zhao tong;zhao tong shi;zhawtwng|2i4|CN|27.317|103.717|78|2cew
+Sergiyev Posad|sergiev posad;sergijev posad;sergijev possad;sergijew possad;sergiyev;sergiyevskiy posad;siergijew posad;zagorsk|1fi|RU|56.300|38.133|96|2cas
+Zhongxiang|an-lu;anlu;anlufu;chung-hsiang;chung-hsiang-hsien;chungsiang;yingzhong|vc|CN|31.166|112.583|78|2c0j
+West Covina|okcidenta covina;uehst-kovina;vest kovina;zapadna kovina;zapadnaja kovina;vesta kobhina;weseuteukobina;wst kwwyna kalyfrnya;wst qwbynh;wyst kwfyna;xi ke wen na|dj|US|34.069|-117.939|3o|2bpg
+Palm Bay|palm bej;palm-bej;balm bay;palm by flwryda;pama be;pamubei;zong lu wan|ot|US|28.034|-80.589|47|2b8w
+Jalai Nur|cha-lai-no-erh;chaiainor;chalainor;chzhalajnor;chzhalaynor;dalainur;dalaynur;zhalai nuo'er;zha lai nuo er|wq|CN|49.450|117.700|78|2b78
+Moers|m'ors;mers;mersas;meurs;mjors;mors;zon;meirs;mo er si;moeleuseu;mwrz;mwyrs;myrs|1kk|DE|51.453|6.633|8f|2b6w
+Koblenz|coblenca;coblence;coblentz;coblenz;coblenza;confluentes;koblenc;koblencas;koblenci;koblencja;koblenco;koblentza;komplents;znv;ke bu lun ci;kobeullencheu;koburentsu;kwblns;kwblnts;kwblnz;qwblnz|1v0|DE|50.354|7.579|8f|2at3
+Siegen|sge;zigen;jigen|1kk|DE|50.875|8.024|8f|2aqy
+Bergisch Gladbach|bergish gladbakh;jlaebbisch;zcg|1kk|DE|50.986|7.133|8f|29xk
+Xinghua|hsin-hsing;hsing-hua;hsing-hua-ch'eng;hsing-hua-hsien;sinkhua;xinxing;zhaoyang|27o|CN|32.939|119.834|78|29q6
+Jena|ena;iena;zjs;jyna;ye na;yena;yna;yyna;yynh|29g|DE|50.929|11.590|8f|28so
+Gera|gerapolis;zga;ge la;gela;gra;gyra|29g|DE|50.880|12.082|8f|28r7
+Zhezqazghan|bol'shoy dzhezkazgan;dzn;dzhezkazgan;jez-kazgan;jezgazgan;schesqasghan;zhezkazgan|10d|KZ|47.783|67.767|5h|28it
+Yuxi|giok-khe-chhi;hongta;hongta qu;hsin-hsing;jue-si;jujsi;ngoc khe;nguk-ka;sinhing;sinhingchow;yu-ch'i;yu-ch'i-hsien;yu-hsi;yuki;yuki-hsien;zhoucheng;hong ta;hong ta qu;wisi si;ygzy;yu si;yu xi;yu xi shi|2i4|CN|24.355|102.542|78|2845
+Zhanaozen|novyj uzen';schangaoesen;zhangaoezen;zhangaozen|1b8|KZ|43.341|52.862|5k|27xq
+Hildesheim|chilnteschaim;gil'dehsgajm;gil'desgajm;hildesheima;hildesheimas;hildesia;hilmessen;khil'deskhajm;khildeskhajm;zno;hildeseuhaim;hirudesuhaimu;hyldshaym;hyldshyym;xi er de si hai mu|18t|DE|52.151|9.951|8f|27ik
+Erlangen|ehrlangen;erlanga;erlangenas;erlangene;erlanken;zcz;ai er lan gen;ai er lang gen;arlangn;arlnjn;arlynjn;earangen;eleullang-gen|8c|DE|49.591|11.008|8f|2783
+Witten|vitehn;viten;vitenas;vitten;zqr;biten;fytn;wei teng;wytn|1kk|DE|51.444|7.353|8f|264f
+Salzgitter|zpu;zal'cgitehr;zal'cgitter;zalcgiter;zalcgiteris;jalcheugiteo;sa er ci ji te;zaltsghytr;zaltsgytr;zarutsugitta|18t|DE|52.157|10.415|8f|25zr
+Chikushino-shi|chikushino;zhu zi ye;zhu zi ye shi|p6|JP|33.496|130.516|7g|25fl
+Zonguldak|onq;sandaraca;songuldak;sungul;zanguldak;zon'nkoulntak;zonguldakas;zonguldaq;zonquldak;zoungouldagh;zunguldak;jong-guldakeu;zangwldak;zngwldagh;zong gu er da ke;zonguldaki;zongurudaku;zwnghwldaq;zwngwldagh;zwngwldak|2j8|TR|41.451|31.793|8s|25c5
+Trier|augusta treverorum;treier;trevere;treveri;treveris;treves;trevir;treviri;treviro;trewir;trir;trire;triri;tryr;tryras;zqf;te li er;teulieo;the riyr;toria|1v0|DE|49.756|6.639|8f|259d
+Zhangye|campichu;cang-jie;chang-i;chang-yeh;chang-yeh-hsien;chang-yeh-shih;changyen;chzhanue;diong-ik;dzhanie;ganzhou;kan-chou;kanchow;truong dich;yzy;zhangye shi;zhanue;gan zhou;jang-ye si;zhang ye;zhang ye shi|pr|CN|38.934|100.452|78|255s
+M’Sila|msila;zzs;almsylt|19r|DZ|35.706|4.542|3|255s
+Subotica|maria-theresianopel;maria-theresiopel;maria-theresiopolis;sawaditz;subotiza;szabadka;szent-maria;theresiopel;zubotica|2f8|RS|46.100|19.667|8e|255s
+Zelenodolsk|parat;selenodolsk;zelenadol'sk;zelendol'sk;zelenodol's'k|1uv|RU|55.844|48.518|96|24uo
+Barika|zzb;brykt|87|DZ|35.389|5.366|3|249q
+Zwickau|cvikau;cvikava;cvikkau;cygnea;stadt zwickau|20s|DE|50.727|12.488|8f|248c
+Iserlohn|iserlaun;iserlon;izerlon;izerlonas;znr|1kk|DE|51.375|7.703|8f|23jq
+Zheleznogorsk|zeleznogorsk;zjeleznogorsk|14t|RU|52.331|35.371|96|23jg
+Jérémie|jee;jeremi;jeremias;zheremi;jelemi|rp|HT|18.650|-74.117|4i|238f
+Zhukovskiy|otdykh;stakhanovo;zia;zhukovskij;zhukovskogo|1fi|RU|55.595|38.120|96|2300
+Zaxo|zakhaw;zakho;zakhu;zaxu;zakhw|li|IQ|37.149|42.686|5o|21cc
+The Woodlands|te-vudlends;vudlands;ze-vudlends;dha wwdlandz;wu de lan shi|298|US|30.158|-95.489|2f|20ev
+Zheleznogorsk|atomgrad;devyatka;zeleznogorsk;zjeleznogorsk|146|RU|56.251|93.532|6k|20ei
+Zhengjiatun|cheng-chia-t'un;cheng-chia-t'un-chen;chengkiatun;liao-yuan;liao-yuan-hsien|yf|CN|43.506|123.506|78|209u
+Zefta|zifta;zfty|qa|EG|30.714|31.244|c|1zi3
+Zhongshu|chung-shu-chen;chzhunshu;kuang-hsi;kwangsi-hsien;kwangsichow|2i4|CN|24.517|103.767|78|1ysm
+Ratingen|zpj;la ting gen;lating-en;ratlyngn|1kk|DE|51.297|6.849|8f|1yom
+Zipaquirá|sipakira;sipakila;sypagyra;xi pa ji la|j2|CO|5.022|-74.005|27|1yeb
+Sumbawanga|sut;sumbauanga;sumbavanga;zumbawanga;zumbayanga|1w7|TZ|-7.967|31.617|h|1wsp
+Zárate|general j.f. uriburu;general jose f. uriburu;general uriburu;sarate;sa la te|0|AR|-34.098|-59.029|1l|1wi5
+Velbert|fel'bert;felbert;velbed;zqj;fei er bei te|1kk|DE|51.335|7.043|8f|1vn9
+Zhaogezhuang|chao-chia-chuang;chao-ko-chuang;chaokochwang;zhao ge zhuang|ub|CN|39.765|118.412|78|1usb
+Zhangjiajie|cang-tia-tie;chong-ka-kie-su;chzhanczjacze;dyg;dayong|vf|CN|29.129|110.478|78|1uf7
+Žilina|ilz;jilina;silina;sillein;solna|2ld|SK|49.223|18.739|8g|1uch
+Zhoushan|chzhoushan';dinghai qu;hsn;zhoushan shi;ding hai|2j1|CN|29.989|122.205|78|1t3w
+Heróica Zitácuaro|zitacuaro|1dp|MX|19.436|-100.357|40|1t1v
+Zomba|jomba;song ba;zonba;zwmba malawy|24x|MW|-15.386|35.319|9|1qg4
+Zhuanghe|chuang-ho;chuang-ho-chen;chuang-ho-chieh;chuang-ho-hsien;chwangho|17a|CN|39.701|122.991|78|1q0w
+Dorsten|doessen;zcx;duo si teng;dwrstn|1kk|DE|51.662|6.965|8f|1ppp
+Zrenjanin|becicherecu mare;becicherecul mare;beckerek;becskerek;betschkerek|2f8|RS|45.384|20.382|8e|1pjx
+Cesena|caesena;cesene;chezena;zisena|na|IT|44.139|12.243|9c|1p9i
+Zarzis|dzardzis;dzsardzsisz;jarjis;zarzia;zerzis|1d6|TN|33.504|11.112|1e|1p78
+Zhuangyuan|ch'i-hsia;ch'i-hsia-hsien;qixia;qixia shi;tsisia|21q|CN|37.306|120.827|78|1p1e
+Zlín|gtw;gottvoldov;gottwald;gottwaldov;sillein|2j7|CZ|49.226|17.671|9a|1orr
+Zahlé|qzq;sahla;zachle;zahla;zahlah|96|LB|33.847|35.902|5t|1oap
+Castrop-Rauxel|kastrop-rauksel;kastrop-rauksel';stadt castrop-rauxel;zcm;ka si te luo pu-lao ke sai er|1kk|DE|51.557|7.312|8f|1o4k
+Roosendaal|rosendael;rozendael;rozendal;rozendal';zyo|1k0|NL|51.531|4.465|8a|1nz1
+Gladbeck|gladbek;gladbeki;zek;ge la de bei ke;geullateubekeu|1kk|DE|51.571|6.986|8f|1nd8
+Saint-Pierre|sent-p'er;zse|0|RE|-21.339|55.478|a7|1n5b
+Rheine|rajn;rajne;rene;zpq;lai nei|1kk|DE|52.285|7.441|8f|1n0r
+Viersen|firzen;veeese;zqk;fei er sen;fyrzn|1kk|DE|51.254|6.394|8f|1mrd
+Delmenhorst|dehl'menkhorst;del'menkhorst;delmenkhorst;demost;zct|18t|DE|53.051|8.631|8f|1mk5
+Khemis Miliana|affreville;el khemis;el khemis miliana;zzk;afrfyl|67|DZ|36.261|2.220|3|1mjd
+Troisdorf|trojsdorf;zqg;te luo si duo fu;trwysdwrf;trwyzdwrf|1kk|DE|50.809|7.150|8f|1lod
+Bocholt|bokelt;bokhol't;bokholt;zci;bo huo er te|1kk|DE|51.839|6.615|8f|1l1z
+Zhlobin|korpilovka;zlobin|qz|BY|52.893|30.024|94|1ke9
+Zugdidi|sugdidi;zugdidis;zygdidi;zwgdydy|1yp|GE|42.509|41.871|7d|1kby
+João Monlevade|joao;monlevade;zhuan-monlevadi;joya'o monala'ibhade;ruo ang meng lai wa di|1e0|BR|-19.810|-43.174|4u|1k56
+Arujá|uruja;zfu|26v|BR|-23.396|-46.321|4u|1jm5
+Zhoucheng||21q|CN|35.912|116.312|78|1jly
+Zaandam|zandam;zandamas;jandam;zan dan;zan dm|1kc|NL|52.439|4.826|8a|1jbw
+Shakhtars’k|katyk;shakhtersk;zapadno-gruppskiy|lr|UA|48.057|38.438|8v|1jbo
+Norderstedt|nordershtedt;nordershtet;norderstedt stadt;zov;nrdrashtt|20y|DE|53.686|9.980|8f|1j4f
+Zelenogorsk|barga;selenogorsk;ust'-barga;zelenagorsk;zelenogorsk i krasnojarsk kraj|146|RU|56.112|94.599|6k|1j22
+Zadar|chadra;iadera;jadera;zad;zadara|2i9|HR|44.116|15.225|9v|1ize
+Zográfos|zografou|5p|GR|37.976|23.769|8d|1isy
+Celle|cehle;cele;cella;celle i tyskland;zcn|18t|DE|52.623|10.080|8f|1isi
+Dinslaken|dinslakena;ntinslaken;zcv;ding si la ken;dynslakn|1kk|DE|51.562|6.743|8f|1igd
+Linares|zlr;li na lei si;linaleseu|1ct|CL|-35.847|-71.593|4s|1hnj
+Jaboticabal|zhabotikabal;jabotikabala;ya bo di ka ba er|26v|BR|-21.255|-48.322|4u|1hjm
+Larbaâ|arba;el-arba;l'arba;larba;zzl|a5|DZ|36.565|3.154|3|1hgy
+Suwałki|suwalki;suvalkai;suvalki;suwalkie;zwk|1qt|PL|54.112|22.931|9u|1heu
+Northridge|zelzah;northarija|dj|US|34.228|-118.537|3o|1gtx
+Zhenlai|ch'a-kan-nao;ch'a-kan-shao;chen-lai;chen-lai-chen;chen-tung|yf|CN|45.850|123.297|78|1ga8
+Ixtapa-Zihuatanejo|ixtapa zihuatanejo;jose azueta;siuatanekho;zih;zihuatanejo|sh|MX|17.643|-101.552|40|1g0g
+Neuwied|langendorf;neuweid;nojvid;zou;nwyfyd|1v0|DE|50.434|7.471|8f|1fjp
+Unna|una;zqi;awna;weng na|1kk|DE|51.538|7.690|8f|1fhq
+Zamora|samora;zob;zamoro;thamora;zamwra|19n|ES|41.506|-5.745|91|1f5h
+Sabae|qing jiang shi;zheng jiang|p5|JP|35.946|136.185|7g|1f5f
+Zhangjiagang|sha-chou;shazhou;yang-she-chen;yang-she-ying;yangshe|27o|CN|31.865|120.539|78|1eyf
+Zamość|zamasc';zamosc';zamosca;zamoscia;zamose|193|PL|50.723|23.252|9u|1eya
+Shiki|siki;zhi mu;zhi mu shi|1y3|JP|35.833|139.583|7g|1egz
+Broomfield|bjc;broomfield heights;city of broomfield;zangs spur|i2|US|39.921|-105.087|2n|1e7d
+Herford|hiarwede;kherford;znk;hei er fu de;heruforuto|1kk|DE|52.115|8.673|8f|1e27
+Grevenbroich|grefenbrojkh;grevenbroichas;grevenbroikh;grevenbrokh;zev|1kk|DE|51.091|6.583|8f|1dzf
+Fulda|foulnta;ful'da;zee;fu er da;furuda|ul|DE|50.552|9.675|8f|1d74
+Zhicheng|ch'ang-hsing;ch'ang-hsing-hsien;ch'ang-hsing-hsien-ch'eng;changhing;changhing-hsien|2j1|CN|31.008|119.909|78|1d6x
+Dormagen|dormaje;zcw;duo er ma gen;dwrmaghn;dwrmagn|1kk|DE|51.097|6.832|8f|1d26
+Zarechnyy|zarechnyj;zaretsjnyj|1pd|RU|53.204|45.192|96|1d23
+Zayed City|bid' zayed;madinat za'id;madinat zayid;mdynt zayd|b|AE|23.654|53.705|62|1cze
+Garbsen|altgarbsen;garbzen;olengarbsen;zeh;garbzn|18t|DE|52.414|9.590|8f|1cvv
+Zalău|zalaou;zalehu;zaleu;zaluu;zalyu|275|RO|47.200|23.050|8i|1csg
+Żory|sohrau;zhori;zhory;zori;zoros|22n|PL|50.045|18.701|9u|1cqu
+Jupiter|dzhjupiter;dzupiter;jupita;jwbytr flwryda;zhu bi te|ot|US|26.934|-80.094|47|1cdv
+Zhaozhou|chao chow;chao-chi;chao-chou;chao-chou-chen;chao-chou-hsien|ud|CN|45.683|125.317|78|1c4l
+Zarechnyy|zarechnyj|1pd|RU|53.133|46.583|96|1by3
+Nagahama|nagakhama;zhang bang;zhang bang shi|21y|JP|35.383|136.267|7g|1bwp
+Zhaobaoshan|chen-hai;chen-hai-hsien;chen-hai-hsien-ch'eng;chinhai;zhaobaoshan jiedao|2j1|CN|29.970|121.688|78|1btn
+Zalaegerszeg|jegersek;zalaederseg;zalaegerseg;zalaegersegas;zalaegerszegium|2ig|HU|46.840|16.844|8j|1bre
+Sindelfingen|zpz;zindel'fingen;zindelfingen;zintelfinken;jinderufingen|6f|DE|48.700|9.017|8f|1bb3
+Horad Zhodzina|gorad zhodzina;gorod zhodino;schodsina;zhodino;zhodzina|1e4|BY|54.099|28.333|94|1b2n
+Zeist|seist;zajst;zejst;zeyst;jeiseuteu|2cw|NL|52.090|5.233|8a|1b11
+Lokoja|lairdstown;zokoja|137|NG|7.797|6.740|u|1aqr
+Zhijiang|chih-chiang;chikiang;gjn;ma-chia-tien;majiadian|vc|CN|30.421|111.753|78|1afd
+Rosenheim|pons aeni;rousnam;rozengajm;rozenkhajm;zpr|8c|DE|47.856|12.122|8f|1afb
+Zushi|dou zi|zv|JP|35.295|139.578|7g|1ac7
+Zhujiajiao|ching-t'ing-chiang;chu-chia-chiao;chu-chieh-ko;chzhuczjaczjao;zhujiajiao zhen|21r|CN|31.108|121.057|78|1aao
+Langenfeld|langefaeael;langenfel'd;znx;lang gen fei er de;langnfld|1kk|DE|51.108|6.948|8f|19te
+Zhaoyuan|chao-chou;chao-yuan;chao-yuan-chen;chao-yuan-hsien;chaochow|ud|CN|45.500|125.133|78|19t6
+Offenburg|ofenburg;offenbourg;offenburgum;zpa;ao fen bao|6f|DE|48.474|7.945|8f|19pi
+Zarand|zrnd|11l|IR|30.813|56.564|7e|19if
+Zehlendorf|zehlendorf bezirk;berlin-zehlendorf;celendorf;zlndwrp|9a|DE|52.433|13.250|8f|1945
+Zgierz|zgeza;zgezas;zgezh;zgjezh;znkies|2kd|PL|51.856|19.406|9u|18s4
+Sōja|sozya;zong she|1mj|JP|34.675|133.751|7g|18cd
+Zhongxing|chung-hsing;chung-hsing-chen;chunghing;chunking;siyang|27o|CN|33.704|118.679|78|188q
+Zhigulevsk|otvazhnoye;otvazhnyy;zjigulevsk|1yl|RU|53.400|49.495|9d|181y
+Nōgata|naogata;naokata;zhi fang|p6|JP|33.741|130.723|7g|17ud
+Asaka|asake;assake;leninsk;zelensk|3m|UZ|40.642|72.239|7c|17s0
+Dewsbury|d'jusberi;diusberis;djusburi;djuzberi;zeq|nd|GB|53.691|-1.629|8z|17pc
+Hilden|gil'den;hilde;khil'den;khilden;znn|1kk|DE|51.168|6.931|8f|17n9
+Sankt Augustin|sankt-avgustin;zankt-augustin;sheng ao gu si ding;zankt agstyn;zankt awghstyn|1kk|DE|50.775|7.197|8f|17a6
+Zijinglu|gongyi;hsiao-i;hsiao-i-chen;kung-hsien;xiaoyi|ug|CN|34.760|112.971|78|178h
+Changling|ch'ang-ling-chen;ch'ang-ling-hsien;ch'ang-ling-tzu;zhang ling|yf|CN|44.265|124.000|78|1735
+Zile|zil|2a6|TR|40.303|35.886|8s|16yo
+Zamoskvorech’ye|zamoskvorech'e|1fh|RU|55.733|37.633|96|16fs
+Euskirchen|oeskerche;ojskirkhen;zed;ao yi si ji xing;aywskyrsh|1kk|DE|50.661|6.787|8f|16cp
+Jonquière|xjq;zhonk'er|1t8|CA|48.416|-71.249|56|16be
+Meerbusch|merbush;zok;mei er bu shi;myrbwsh|1kk|DE|51.253|6.688|8f|16ay
+Zürich (Kreis 11)|zuerich kreis 11|2je|CH|47.423|8.522|9x|15v8
+Zinacantepec|san miguel zicantepec;san miguel zinacantepec;zinacatepec|nx|MX|19.284|-99.734|40|15u4
+Aveiro|abeiro;avejru;zav|5z|PT|40.644|-8.646|8x|15si
+Schweinfurt|shvajnfurt;suevofortum;zpw;shfaynfwrt;shi wei yin fu te|8c|DE|50.049|10.222|8f|15oc
+Zawiercie|zaverce;zaverche;zavercis;zavertse;zaviercis|22n|PL|50.488|19.417|9u|150n
+Az Zulfī|az zilfi;zul;zilfi;alzulfi|1vo|SA|26.299|44.815|74|1508
+Gummersbach|gumersbakh;gummersbakh;zew;ghwmrsbakh;gu mei er si ba he|1kk|DE|51.026|7.565|8f|14zv
+Zacapu||1dp|MX|19.822|-101.789|40|14qu
+West Sacramento|vest sakramento;zapaden sakramento;vesta syakramento;wst sakramntw kalyfrnya;wyst sakramyntw|dj|US|38.580|-121.530|3o|14oh
+Zabīd|zebid;zbyd|20|YE|14.195|43.315|5g|14ku
+Bergkamen|berkamen;biaergkoamen;zch;bei ge ka men;brghkamn|1kk|DE|51.616|7.645|8f|14dl
+Zarinsk|sarinsk;zarinskaja;zarinskaya;zarynsk;zha lin si ke|32|RU|53.707|84.949|5s|14a9
+Zhovti Vody|geltonieji vandenys;jovti vodi;jovti vody;rudnik shvarts;scholti woody|l8|UA|48.345|33.504|8v|13s7
+Żoliborz|zalborz|1ci|PL|52.269|20.986|9u|13au
+Zumpango|nlu;zumpango de ocampo;zumpango-de-okampo|nx|MX|19.797|-99.099|40|135i
+Zhob|apozai;fort sandeman;fort sanderman;pzh|70|PK|31.341|69.449|6g|12zt
+Schwerte|schweierte;shverte;sverte;zpx;shfyrth|1kk|DE|51.444|7.567|8f|12vz
+Zacapú|sakapu;zacapu de mier|1dp|MX|19.814|-101.792|40|12o0
+Peine|paane;pajne;zpg;baynh;pai nei|18t|DE|52.319|10.235|8f|12jl
+Zaranj|sarandsch;zaj;zaranas;zarandj;zarandz|1j5|AF|30.960|61.860|6e|12gr
+Zaječar|zaechar;zagetsar;zaicear;zaiciar;zajchar|f6|RS|43.904|22.264|8e|12fc
+Ziway|zwai;zway|1nc|ET|7.933|38.717|2|124o
+Sittard|sitardas;zittert;sitaleuteu;sytard;xi ta de|17n|NL|50.998|5.869|8a|11cg
+Soest|saust;zest;zoest;zost;suo si te|1kk|DE|51.576|8.106|8f|112d
+Rastatt|rashhat;rashtat;rashtatt;zrw;la shi ta te|6f|DE|48.859|8.210|8f|10yq
+Jacobina|jcm;zhakobina;jakobina;ya ke bi na|6l|BR|-11.181|-40.514|20|10r9
+Glenview|nbu;zwv|wc|US|42.070|-87.788|2f|10ly
+Nakama|nakama-chhi;nakama si;nakamh fwkwywka;zhong jian;zhong jian shi|p6|JP|33.817|130.710|7g|102h
+Zahirabad||28w|IN|17.681|77.607|6j|zvs
+Zürich (Kreis 3)|zuerich kreis 3|2je|CH|47.358|8.503|9x|zia
+Singen|zingen;singena;xin gen;zynghn;zyngn|6f|DE|47.759|8.840|8f|z9c
+Zwijndrecht|zuindracum;zvayndrext;zvejndrekht;zvejndrekhte;ci wei en de lei he te|24g|NL|51.818|4.633|8a|z9c
+Numata|numata-chhi;numata si;nwmata;nwmata gwnma;zhao tian|so|JP|36.633|139.050|7g|z4m
+Soest|sust;zoest;swst|2cw|NL|52.173|5.292|8a|yql
+Zuwārah|wax;zouara;zuara;zuava;zuvara|1lm|LY|32.931|12.082|1d|yq0
+Zyryanovsk|ziryanovsk;zyranovsk;zyranovskoye;zyrjanovsk;zyryan|mj|KZ|49.727|84.273|5h|yo1
+Zürich (Kreis 9)|zuerich kreis 9|2je|CH|47.382|8.480|9x|ymm
+Keşan|keshan;kessani;rousion;zorlanae|mw|TR|40.856|26.630|8s|yg4
+Berriane|berrian;zbi|qb|DZ|32.826|3.767|3|yec
+Zduńska Wola|zdun'skaja-volja;zduns'ka volja;zdunska vola;zdunska volia;zdunska volja|2kd|PL|51.599|18.940|9u|ycj
+Zvolen|altsohl;zolyom;zwolen|7e|SK|48.574|19.153|8g|yc6
+Zouila|az zawilah;zuila|1af|TN|35.501|11.061|1e|y7x
+Pirmasens|baermesens;pirmazens;pirminisensna;zpi;pi er ma sen si|1v0|DE|49.201|7.605|8f|xmm
+Goslar|goslaer;goslaria;zet;ge si la er;ghwslar|18t|DE|51.904|10.428|8f|xm0
+Suhl|zso;zul;zul';jul;su er|29g|DE|50.609|10.694|8f|xkl
+Dzhetygara|dzhetygora;dzhetygorinskiy sovkhoz;jetygara;zhetikara;zhetiqara|13p|KZ|52.190|61.199|72|x9c
+Zavolzh’ye|pestovo;zavolzh'e;zavolzje|1jf|RU|56.641|43.394|96|x3o
+Nakano|zhong ye|15i|JP|36.750|138.367|7g|wyc
+West Vancouver|vancouver barat;west vankuver;zapaden vankuvur;fankwfr alghrbyt;weseuteubaenkubeo|br|CA|49.367|-123.167|58|wxy
+Gennevilliers|genneville;gennevillers;zhanvilije;zhennvil'e;zhenvil'e|2jm|FR|48.933|2.300|98|wmu
+Chilecito|chilesito;cilesitas;chylsytw;qi lai xi tuo;zylsytw|15t|AR|-29.162|-67.497|1p|wlk
+Zainsk|sainsk;seve;jainseukeu;zainsuku;zaynsk|1uv|RU|55.319|52.069|96|wfw
+Saint-Priest|beau-priest;zele-patriote|5y|FR|45.697|4.944|98|w4p
+Zaraza|sa la sa|sr|VE|9.350|-65.325|2c|w0b
+Zelenokumsk|selenokumsk;sovetekoye;sovetskoye;vorontsovo-aleksandrovskoye;woronzowo-alexandrowskoje|25b|RU|44.407|43.881|96|vve
+Seevetal|seevedaal;zefetal;zevetal';sai fei ta er|18t|DE|53.400|9.967|8f|vua
+Draa el Mizan|dra el mizan;dra el mizane;dra-ehl'-mizan;zzd|b7|DZ|36.536|3.833|3|vu7
+Żyrardów|zhirardov;zhirarduv;zirardova;zyrarduvas;ri la er du fu|1ci|PL|52.049|20.446|9u|vrv
+Gerona|zherona|ff|PH|15.607|120.598|6r|vki
+Azazga|agagza;agazza;zza|29y|DZ|36.745|4.372|3|vcf
+Sopot|sopat;sopota;sopotas;sopoty;zoppot|1r2|PL|54.442|18.560|9u|uz2
+Zacatecoluca|zacateccoluca|15s|SV|13.500|-88.867|2s|ukd
+Sumoto|zhou ben|vi|JP|34.343|134.889|7g|uii
+Dilbeek|dilbek;zibbeek;di er bei ke;dylbyk|oo|BE|50.848|4.260|8h|ugq
+Saña|zana|16f|PE|-6.919|-79.582|3n|u8w
+Siegburg|sieburch;siegburgum;zpy;zigburg;ziqburq|1kk|DE|50.800|7.208|8f|u73
+Żary|sorau;sorau in nieder lausitz;soraw;zara;zarai|195|PL|51.642|15.137|9u|tx7
+El Idrissia|zenina|l6|DZ|34.445|2.527|3|tve
+Zacatelco|cakatelko;santa ines zacatelco;zacatlatelco|2a1|MX|19.216|-98.240|40|toi
+Zouerate|az zuwayrat;azuwayrat;ouz;zoueiratt;zouerat|29v|MR|22.735|-12.471|19|tbk
+Joué-lès-Tours|joue;zhu-le-tur|fs|FR|47.352|0.669|98|swq
+Fredericia|fredericija;frederisija;zbj;furezerishia;peuledelisia|1uh|DK|55.566|9.753|8m|sia
+West Hollywood|sherman;vest kholivud;zakhidnij gollivud;zapaden kholivud;zapadnyj gollivud|dj|US|34.090|-118.362|3o|ry6
+Zürich (Kreis 10)|zuerich kreis 10|2je|CH|47.408|8.501|9x|ry0
+Izkī|azki;ziki;azky|h|OM|22.933|57.767|6s|rxn
+Zutphen|zjutfen;zutfen|q5|NL|52.138|6.201|8a|rx8
+Zacapa|sakapa|0|GT|14.972|-89.531|31|rug
+Zhmerynka|smerinca;zhmerinka|2eu|UA|49.037|28.112|8v|rqw
+Zvishavane|shabani;shavani|1ck|ZW|-20.327|30.066|n|rp4
+Novokazalinsk|ajteke-bi;ayteke bi;zhangaqazaly|158|KZ|45.848|62.153|73|ror
+Znojmo|znaim;znain;znaym;znoimas;znojma|yc|CZ|48.855|16.049|9a|r80
+Safranbolu|saframpoli;safranbalu;zafranboli;fan hong hua cheng;safuranboru|10b|TR|41.251|32.694|8s|r6y
+Zweibrücken|zweibruecken;cvajbriken;cvajbrjukken;deux ponts;deux-ponts|1v0|DE|49.247|7.370|8f|r6d
+Sinsheim|sinse;zinsgajm;zinsheimas;zinskhajm;jinseuhaim|6f|DE|49.253|8.879|8f|r6b
+Zagora|ozg|lz|MA|30.332|-5.838|d|r4i
+Jacarezinho|jacaresinho;zhakarezin'ju|1om|BR|-23.161|-49.969|4u|r2q
+Joliette|xjl;zhol'et;zholijet;jwlyyt kybk;zhwlyt|1t8|CA|46.016|-73.424|56|qtw
+Zuénoula|zenoula;zouenoula|20j|CI|7.430|-6.051|0|qkj
+Zharkent|djarkent;dzharkent;jarkent;panfilov;scharkent|2y|KZ|44.167|80.007|5h|qk6
+Zahir Pir||1sf|PK|28.813|70.523|6g|qbt
+Zürich (Kreis 7)|zuerich kreis 7|2je|CH|47.373|8.580|9x|q3g
+Zacatlán|sakatlan;zacatlan de las manzanas|1sb|MX|19.936|-97.961|40|q14
+Zhangatas|dzhanatas;dzhanytas;zhanatas|xr|KZ|43.562|69.734|5h|puc
+Zaidpur||2cx|IN|26.831|81.329|6j|prp
+Zima|sima;ji ma;zyma|21e|RU|53.920|102.044|6a|ppn
+Zgorzelec|gorlitz;zgorzelice;zgozeleca;zgozelecas;zgozhelec|18v|PL|51.149|15.008|9u|pnj
+Zintan|as-sintan;az zintan;ehz-zintan;ez-zintan;zis|xj|LY|31.932|12.253|1d|pgo
+Reggane|reggan;zaouiet reggan;zaouiet reggane;rqan|o|DZ|26.716|0.171|3|pfy
+Seelze|zel'ce;zelce;sai er ce;zyltsh|18t|DE|52.396|9.597|8f|pdv
+Zapotlanejo||xp|MX|20.622|-103.068|40|ozc
+Żywiec|saybusch;zhivec;zhivec';zhivjec;ziveca|22n|PL|49.685|19.192|9u|osk
+Zamania|zaminia|2cx|IN|25.420|83.558|6j|op4
+Znamensk|kapustin jar;snamensk;znamensk i astrakhan oblast;znamiensk;ci na mian si ke|5f|RU|48.584|45.734|8c|omq
+General José de San Martín|cheneral chose de san martinas;colonia zapallar;el zapallar;general san martin;zapallar|g3|AR|-26.537|-59.342|1n|oi6
+Uekimachi-mōno|ueki;uekimachimouno;zhi mu ding wu wei|14k|JP|32.900|130.689|7g|og8
+Villarrica|vil'jarrika;vil'jaryka;vilarika;viljarika;zvc|15l|CL|-39.286|-72.228|4s|odu
+Zapala|apz;sapala;sa pa la|1i9|AR|-38.899|-70.054|1s|oby
+Zira|qi la|1sf|IN|30.969|74.991|6j|o6u
+Geraardsbergen|geeraardsbergen;gerardsbergen;grammont;he la er ci bei heng;zhrardzbrzhan|oo|BE|50.773|3.882|8h|nrr
+Jaraguá|zaragua;zharagua;ya la gua|qw|BR|-15.757|-49.334|4u|ngp
+Zaïo|toumiat zaio;tumiat;tumiat zaio|15j|MA|34.943|-2.733|d|n5k
+Zagor’ye|zagor'e|1fh|RU|55.577|37.667|96|n5c
+Zürich (Kreis 6)|zuerich kreis 6|2je|CH|47.392|8.544|9x|n3z
+Ibusuki|ibusuki-chhi;aybwswky;aybwswky kagwshyma;ibuseuki si;zhi su|z7|JP|31.233|130.650|7g|mxa
+Sundern|sonnern;zundern;sun deng;zwndrn|1kk|DE|51.328|8.004|8f|muh
+Az Zabadānī|zabadani;zabadany;zabdani;zebdani;zebedani|1v9|SY|33.725|36.100|5z|mst
+Zunheboto||1gw|IN|25.967|94.517|6j|mrf
+Zeitz|cajc;ceicas;zitc;cai ci;tsayts|20t|DE|51.050|12.137|8f|mql
+Zernograd|sernograd;zernagrad;zernoqrad;zernovol;zernovoy|1w2|RU|46.845|40.308|96|ml0
+Zürich (Kreis 2)|zuerich kreis 2|2je|CH|47.338|8.521|9x|mjj
+Senftenberg|zenftenberg;zenftenbergas;zly komorow;jenpeutenbeleukeu;sen fu teng bei ge|be|DE|51.525|14.002|8f|md8
+Zarzal||2di|CO|4.395|-76.072|27|m6x
+Zalingei|zlx;zalingee;zalinguei;zalinjay;zalinje|f7|SD|12.909|23.471|r|m4v
+Zheleznogorsk-Ilimskiy|korshunikha;zheleznogorsk;zheleznogorsk-ilimskij;zjeleznogorsk-ilimskij|21e|RU|56.577|104.122|6a|lyg
+Znomenka|snamenka;znamyanka;znam'janka;znamenka;znamenka pervaya|12t|UA|48.713|32.665|8v|lum
+Zürich (Kreis 9) / Altstetten|zuerich kreis 9 altstetten;altstetten|2je|CH|47.389|8.485|9x|lub
+Zürich (Kreis 12)|zuerich kreis 12|2je|CH|47.404|8.576|9x|lr1
+Zaventem|saventhem;zha fen te mu;zwantm|oo|BE|50.884|4.473|8h|lr0
+João Pinheiro|zhuan-pin'ejru;joya'o pinahe'iro;ruo ang pi nie lu|1e0|BR|-17.742|-46.172|4u|lo0
+Saalfeld|zaal'fel'd;zal'fel'd;zalfeld;sa er fei er de;zalfld|29g|DE|50.648|11.365|8f|lmf
+Ancud|an'koud;ankud;ankudas;ankun;zud|18j|CL|-41.871|-73.816|4s|lmc
+Jaru|juru;zhara|1vy|BR|-10.439|-62.466|4k|lm7
+Zarechnyy|zarechnyj;zaretsjnyj|26f|RU|56.811|61.325|7p|lf2
+Zolotonosha||gi|UA|49.668|32.040|8v|le2
+Zakopane|qaz;zakapaneh;jakopane;zha ke pa nei;zkwbn|175|PL|49.299|19.949|9u|la4
+Selm|siaelm;stadt selm;zel'm;zelm;sai er mu|1kk|DE|51.697|7.468|8f|l90
+Zürich (Kreis 4) / Aussersihl|zuerich kreis 4 aussersihl;aussersihl|2je|CH|47.378|8.521|9x|l1l
+Zomin Shaharchasi|saamin;zaamin;zomin|yj|UZ|39.961|68.396|76|kw5
+Zarya|zarja|1fi|RU|55.755|38.096|96|ku0
+Zeya|seja;zeja|3f|RU|53.736|127.257|7n|ktz
+Pucón|buscarlo;pukon;pukonas;zpc;pu kong|15l|CL|-39.282|-71.954|4s|ksp
+Zaida||129|PK|34.059|72.467|6g|ko3
+West Linn|linn city;robins nest;vehst linn;vest lin;zapaden lin|1n4|US|45.366|-122.612|3o|kip
+Zaltbommel|zarutobomeru;zha er te bo mo er|q5|NL|51.810|5.244|8a|kcv
+Jora|joura;zhora|19y|IN|26.342|77.809|6j|kbm
+Zionsville|zajonsvil|wo|US|39.951|-86.262|37|kag
+Żagań|jagan';jaqan;sagan;saganum;zagana|195|PL|51.618|15.315|9u|k97
+Zevenaar|zevenar|q5|NL|51.930|6.071|8a|k3z
+Xenia|exenia;ksenia;ksenija;zenea;zinija|1mg|US|39.685|-83.930|47|k1k
+Zest’aponi|dshugeli;dzhugeli;kvirily;namaneva;sestafoni|wh|GE|42.109|43.036|7d|jz7
+Zittau|citau;citava;cittau;sitavia;tsitaou|20s|DE|50.898|14.808|8f|jw9
+Zirndorf|cirndorf;zimdorf;qi er en duo fu;tsyndwrf;tsyrndwrf|8c|DE|49.442|10.954|8f|juu
+Zavodoukovsk|sawodoukowsk;zavodaukousk;zavodo-oekovsk;zavodooukovsk;zavodoukovskiy|2by|RU|56.504|66.552|7p|jte
+Zwedru|tchien;zvedru;zwadhru|rm|LR|6.068|-8.136|15|jta
+Zhongxing New Village|chung hsing new village;chung-hsing-hsin-tsun;jhongsing;zhongxing|1hk|TW|23.959|120.685|7b|jpp
+Zanesville|westbourne;zzv;zanes town;zehjnsvill;zejnsvil|1mg|US|39.940|-82.013|47|joa
+Zelino|zeljino;zheline;zhelino|2lb|MK|41.980|21.064|9i|jm6
+Zverevo|swerewo;zverava;zvyereva;zwieriewo;zwjerjewo|1w2|RU|48.021|40.123|96|j9u
+Makurazaki|makurasaki;mazuraki;zhen qi|z7|JP|31.267|130.317|7g|j9n
+Zărnești|zernesch;zernest|bj|RO|45.561|25.318|8i|j8e
+Soignies|soani;sougniye;suan'e;suan'i;zinnik|2g3|BE|50.579|4.071|8h|j6t
+Zafar|almazar;olmazor;vrevskiy|28k|UZ|40.983|68.900|7c|j4d
+Zumpango del Río|xumpango;zumpango;zumpango-del'-rio|sh|MX|17.654|-99.527|40|j2n
+Palmetto Bay|pameto bej;balmytw bay;palmtw by flwryda;zong lu wan|ot|US|25.622|-80.325|47|j0i
+Zaraysk|zaraisk;zarajsk|1fi|RU|54.761|38.878|96|j0d
+Zheleznovodsk|shelesnowodsk;zheleznovodak;zhelyednovodsk;zjeleznovodsk|25b|RU|44.139|43.020|96|j08
+Salzkotten|zal'ckotten;zalckoten;sa er ci ke teng;zaltsktn;zaltskwtn|1kk|DE|51.672|8.601|8f|iy9
+Victoria|viktorija;zic;bigtolia;wei duo li ya|15l|CL|-38.233|-72.333|4s|iy3
+Zungeru||1j1|NG|9.807|6.152|u|iv3
+Zottegem|sottegem;zotegem;ztzhm;zuo te hai mu|oo|BE|50.870|3.811|8h|iuq
+Zuru||118|NG|11.435|5.235|u|is2
+Syke|zike;swike;sykh;zwkt|18t|DE|52.913|8.822|8f|iqa
+Codlea|feketehalom;kodla;kodlja;opstina codlea;zeiden|bj|RO|45.700|25.450|8i|inw
+Samborondón|samrondon;zamborondon|se|EC|-1.963|-79.724|32|ily
+Zion|sion;zajon;zion city;jaieon;zai en|wc|US|42.446|-87.833|2f|ilx
+Embarcación|zai|1yf|AR|-23.210|-64.100|1s|ihl
+Sonneberg|stadt sonneberg;zoneberg;zonneberg;suo nei bei ge;zon'neberuku|29g|DE|50.359|11.175|8f|ig4
+Zorgo|zorgho;zorogo|1qi|BF|12.249|-0.615|1a|ifo
+Jardim|vuon;zardin;zhardin;jardima;jrdm jnwby matw grwsw|1cr|BR|-21.480|-56.138|2a|ick
+Zdolbuniv|zdolbunov;zdolbunovo;zdolbunow;zdolbunuv|1vn|UA|50.521|26.243|8v|ia9
+Gif-sur-Yvette|gif;zhif sir ivet;zhif-sjur-ivett;zifa pie ivetas;jipeuswileu-ibeteu|2jm|FR|48.683|2.133|98|i5x
+Ząbki|zombkai;zombki;zompki;zong bu ji;zwbky|1ci|PL|52.293|21.105|9u|i41
+Zug|cug;tugium;zlm;zoug;zugo|2jc|CH|47.172|8.517|9x|i2z
+Zwevegem|sweveghem;zvevegem;zwevehem;ci wei fu hai mu;zwywwzhm|oo|BE|50.813|3.338|8h|i0u
+Sangerhausen|zangergauzen;zangerkhauzen;jang-geohaujen;sang ge hao sen;zanghrhawzn|20t|DE|51.472|11.295|8f|i0j
+Cahors|cadurcum;caors;kaor;zao;ka ao er|1m2|FR|44.449|1.437|98|i03
+Sassandra|sasandra;zss;sa sang de la|7t|CI|4.954|-6.085|0|hyi
+Zeribet el Oued|zribet el oued|9u|DZ|34.683|6.511|3|hw3
+Zacualtipán||uo|MX|20.650|-98.656|40|hud
+Zafarwal|zaffarwal|1sf|PK|32.345|74.900|6g|ht2
+Jaguaribe|jaguaribe mirim;zhaguaribi|f2|BR|-5.891|-38.622|2u|hsp
+Sehnde|seinje;zende;sai en de;zndh;zyndt|18t|DE|52.314|9.968|8f|hsk
+Shido|zhi du|z5|JP|34.323|134.173|7g|hmz
+Zambrów|zambrov;zambrova;zambruv;zambruvas;zan bu lu fu|1qt|PL|52.986|22.243|9u|hmx
+Zapotiltic||xp|MX|19.627|-103.418|40|hm9
+Lerma de Villada|lerma;zerma de villada|nx|MX|19.289|-99.512|40|hix
+Zarautz|zarauz|7z|ES|43.284|-2.170|91|hgj
+Zolochiv|solotschiw;zlochev;zlochuv;zloczow;zolochev|19h|UA|49.806|24.894|8v|hg0
+Palm Springs|balm sbrnghz;palm aspryngz flwryda;pama springas;zong lu quan|ot|US|26.636|-80.096|47|h8l
+Setti Fatma|sette fatna;setti fadma;sti fadma;sti-fadma;zaouia sti fatma|1wy|MA|31.225|-7.678|d|h6z
+Svetlyy|cimerbude;svetlas;svetlyj;tsimmerbude;zimmerbude|zk|RU|54.675|20.135|8u|h2f
+Zhouzhuang|chou-chuang;chou-chuang-chen;chzhouchzhuan;zhouzhuang zhen;zhou zhuang|27o|CN|31.118|120.844|78|gz4
+Duba|daba;dhaba;diba;zbe;ziba'|27d|SA|27.351|35.690|74|gz4
+Frauenfeld|frauehnfel'd;frauenfel'd;frauenfelda;zhe;frawnfyld|29f|CH|47.558|8.899|9x|gyj
+Zedelgem|zedel'gem;zedelghem;zillegem;zillehem;ze de er hai mu|oo|BE|51.142|3.137|8h|gy8
+Mrągowo|mragovo;mrongovas;mrongovo;sensburg;zadzbork|2g6|PL|53.864|21.305|9u|gy5
+Soltau|gemeen soltau;zol'tau;zoltau;joltau;suo er tao|18t|DE|52.986|9.843|8f|gxl
+Seesen|sesa;zezen;sai sen;zyzn|18t|DE|51.891|10.178|8f|gwl
+Geneva|dzeniva;zheneva;jenebha;jnyf;zhnw aylynwy|wc|US|41.888|-88.305|2f|gtq
+Sondershausen|zonderskhauzen;song de er si hao sen;zwndrshawzn;zwndrzhawzn|29g|DE|51.370|10.870|8f|gtm
+Zemoura|zemmora|1uj|DZ|35.723|0.755|3|gsq
+Zacatepec|zacatepec de hidalgo|1fd|MX|18.654|-99.190|40|gnm
+Zabrat|sabrat|6t|AZ|40.477|49.942|5q|gic
+Yanykurgan|janykurgan;yani-kurgan;yany-kurian;zhanakorgan;zhangaqorghan|158|KZ|43.907|67.246|73|ggr
+Sonthofen|zontgofen;zonthofen;zontkhofen;song te huo fen;zwnthwfn|8c|DE|47.518|10.283|8f|gf9
+Zelenchukskaya|zelenchugskaya;zelenchukskaja;zelentsjukskaja|10c|RU|43.858|41.589|96|gal
+Zemst|sempst;zamst;ze mu si te|oo|BE|50.983|4.461|8h|ga0
+Salzwedel|soltwedel;zsq;zal'cvedel';zalcvedel;sa er ci wei de er|20t|DE|52.854|11.152|8f|g8y
+Az Zuwaytīnah|ez zuetina;marsa uasili;qaryat az zuwaytinah;zueitina;zuetina|2c|LY|30.952|20.120|1d|g7r
+Zürich (Kreis 3) / Sihlfeld|zuerich kreis 3 sihlfeld;sihlfeld|2je|CH|47.374|8.512|9x|g6p
+Dietikon|zdx|2je|CH|47.402|8.400|9x|g4d
+Sömmerda|soemmerda;z'omerda;zemerda;zjommerda;se mei er da|29g|DE|51.159|11.115|8f|g39
+Žďár nad Sázavou|zgar nad sazavou;mesto zd'ar;mesto zd'ar a zamek zd'ar;saar;sar|141|CZ|49.563|15.939|9a|g33
+Andapa|zwa|0|MG|-14.650|49.650|9y|g1q
+Sulzbach-Rosenberg|suizboch-rosnberg;sulzbach;zul'cbakh-rozenberg;zulcbakh-rozenberg;su er ci ba he-luo sen bei ge|8c|DE|49.501|11.746|8f|g18
+Zoersel|obl|oo|BE|51.268|4.713|8h|fxe
+Miandrivazo|zva|0|MG|-19.529|45.456|9y|fx3
+Sena Madureira|purus;senna madureira;zmd|g|BR|-9.063|-68.672|4q|ftw
+Secunda|sekunda;zec|1fq|ZA|-26.550|29.167|o|fr6
+Senta|szenta;szintarev;zenta;sen ta;snth|2f8|RS|45.928|20.077|8e|fny
+Zele|ze lai;zl|oo|BE|51.066|4.040|8h|fm4
+Zulpich|cjul'pikh;slaget vid tulpiacum;tolbiac;zuelpich|1kk|DE|50.694|6.654|8f|flc
+Zhosaly|dzhusaly;jusaly;karmakchi;zhusaly|158|KZ|45.488|64.078|73|fhd
+Zürich (Kreis 6) / Unterstrass|zuerich kreis 6 unterstrass;unterstrass|2je|CH|47.395|8.537|9x|fgt
+Chislehurst|chizlkherst;cisalaharsta;zyzlhrst|nd|GB|51.417|0.069|8z|ffk
+Zonhoven|zoneve;zonhovena;zonkhoven;son ho fein;zong huo fen|oo|BE|50.991|5.368|8h|fde
+Zinjibār|az zanjabar;zanjibar;zmjibar;znjbar|d|YE|13.129|45.381|5g|fc7
+Bordj Zemoura|zemmoura;zemmours;zemoura;zemours|at|DZ|36.275|4.857|3|f9i
+Zhukovka|zjukovka|by|RU|53.533|33.725|96|f6y
+Zaprešić|zapreshic;zapreshich;zapresicius;japeulesichi;zabrshytsh|2id|HR|45.856|15.808|9v|f68
+Žatec|saaz;zhatec;jatetsu;zha tai ci|2ju|CZ|50.327|13.546|9a|f4n
+San Juan Zitlaltepec|citlaltepetl;san juan citlaltepec;zitlaltepec|1fd|MX|19.812|-99.145|40|f4g
+Seligenstadt|zeligenshhat;zeligenshtadt;zeligenshtat;sai li gen si ta te;zerigenshutatto|ul|DE|50.043|8.974|8f|f3l
+El Malah|el melah;rio salado;zfissaf;almalh;ryw saladw|68|DZ|35.391|-1.092|3|ezb
+Žiar nad Hronom|svaty kriz nad hronom|7e|SK|48.592|18.850|8g|eyo
+Zvenihorodka|swenyhorodka;zvenigorodka;zvenogorodka;zvenyhorodka;zwinogrodka|gi|UA|49.079|30.968|8v|es9
+Zuhres|zugrehs;zugres|lr|UA|48.011|38.264|8v|er5
+Jouy-le-Moutier|jouy;zhui-le-mut'e;ru yi lei mu di ye|2jm|FR|49.011|2.040|98|eq7
+Zeewolde||op|NL|52.330|5.542|8a|eoe
+Dzüünharaa|dzueuenharaa;dzuunkharaa;zuunehkharaa|214|MN|48.852|106.458|7i|ej2
+Zaragoza||43|CO|7.490|-74.869|27|ei3
+Eleşkirt|toprakkale;zeydekan;zeydikan;zidikan|69|TR|39.798|42.676|8s|ehd
+Sarstedt|zarshtedt;zarshtet;sa er si te;zarashtt;zarshtyt|18t|DE|52.235|9.854|8f|efy
+Iselin|ewr;zme|1if|US|40.575|-74.322|47|efb
+Haibara-akanedai|hagihara;hagiwara;haibara;zhen yuanakane tai|1hn|JP|34.533|135.950|7g|e94
+Złotów|zlotow;flatow i. westpr.;zlotau;zlotov;zlotova|rv|PL|53.363|17.041|9u|e6z
+Tsukawaki|kusu;zhong xie|2ke|JP|33.277|131.156|7g|e6b
+Sulzbach|zul'cbakh;zulcbakh;zwltsbakh|1wr|DE|49.299|7.057|8f|e64
+Zaqatala|sakataly;ztu;zagatala;zakatali;zakatalsk|2it|AZ|41.632|46.645|5q|e3p
+Zwijndrecht|zuindracum;zvejndrekht;zwyndrecht;ci wei en de lei he te;zwyyzhndrkt|oo|BE|51.220|4.327|8h|e2x
+Franconia|franconia station;frankonija;zfo|2ex|US|38.782|-77.146|47|e2t
+Givors|zhivor;ghyfwrz;ji hua he;zhywwr|5y|FR|45.591|4.769|98|e1i
+Wettingen|vetingenas;vetingo;vettingen;zlf;wei ting gen|5|CH|47.470|8.316|9x|e1b
+Zacoalco de Torres|zacoalco;zacoalco de torre|xp|MX|20.228|-103.569|40|e0s
+Joinville-le-Pont|joinville;zhoanvil l'o pon;zhuenvil'-le-pon;qiao lian cheng|2jm|FR|48.825|2.475|98|e0a
+Izazi|isasi;zasi|ww|TZ|-7.200|35.733|h|dwa
+Zürich (Kreis 11) / Oerlikon|zuerich kreis 11 oerlikon;oerlikon|2je|CH|47.408|8.543|9x|dtu
+Zhirnovsk|zhirnovoye;zhirnovskiy;zhirnoye;zjirnovsk|2f9|RU|50.984|44.773|9t|dsv
+Sinzig|sentiacum;zincig;zincigas;xin qi xi;zyntsyg|1v0|DE|50.544|7.246|8f|dso
+Zürich (Kreis 11) / Seebach|zuerich kreis 11 seebach;seebach|2je|CH|47.422|8.548|9x|drv
+Amorebieta|amorebieta-echano;amorebieta-etxano;zornotza|7z|ES|43.217|-2.733|91|drm
+Zubia|la zubia|3j|ES|37.119|-3.584|91|dqj
+Zapolyarnyy|zapoljarnyj|1g9|RU|69.415|30.814|96|dq5
+Izyaslav|izjaslav;izyaslavl';zaslav;zaslavl;zaslavl'|121|UA|50.119|26.821|8v|dpa
+Nakanojōmachi|nakanojo;zhong zhi tiao ding|so|JP|36.587|138.841|7g|dot
+Bangolo|zagna|l3|CI|7.012|-7.486|0|do0
+Zeerust||1km|ZA|-25.537|26.075|o|dnw
+Zalţan|zelten;zltn|1lm|LY|32.947|11.867|1d|dno
+Zimovniki||1w2|RU|47.147|42.472|96|dn2
+Kreuzlingen|krojclingen;zhu;ke luo yi ci lin gen;krwzlnzhan;krwzlynghn|29f|CH|47.651|9.175|9x|dmf
+Зуунмод|zuunmod|2c2|MN|47.707|106.953|7i|dlq
+Zaysan|szi;zaisan|mj|KZ|47.467|84.871|5h|dkw
+Słubice|slubice;damm-vorstadt;slubices;zliwice;zliwitz|195|PL|52.351|14.561|9u|djz
+Zeralda||29t|DZ|36.712|2.842|3|djv
+Zielonka|zel'onka;zelenka;zeljonka;zelonka;zhel'onka|1ci|PL|52.304|21.160|9u|dim
+Same|ssame;zame|1d3|TZ|-4.067|37.733|h|dgv
+Svitavy|svitave;svitavi;zwittau;si wei ta wei|1oo|CZ|49.756|16.468|9a|dg3
+Zürich (Kreis 11) / Affoltern|zuerich kreis 11 affoltern;affoltern|2je|CH|47.418|8.512|9x|dax
+Zossen|cosen;cossen;sosny;cuo sen;swzh|be|DE|52.216|13.449|8f|d82
+Selb|zel'b;zelb;sai er bu;zerupu;zlb|8c|DE|50.171|12.131|8f|d7w
+Zürich (Kreis 10) / Höngg|zuerich kreis 10 hoengg;hoengg|2je|CH|47.403|8.497|9x|d7h
+Zvečan|zaccan;zvechan|0|XK|42.907|20.840|8e|d48
+Tzaneen|lta;cha nen;zanyn|17o|ZA|-23.833|30.164|o|d2y
+Zaghouan|zaghouane;zaghwan;zaguan;zagvan;zankouan|2ia|TN|36.403|10.143|1e|d1r
+Zarumilla||2bk|PE|-3.503|-80.273|3n|d1n
+Zandvoort|landvoort|1kc|NL|52.371|4.533|8a|d0k
+Nyon|noviodunum;zrn;n'on|2du|CH|46.383|6.240|9x|cyl
+Beltsville|behltsvill;beltsvil;old vansville;vansville;zfe|1c8|US|39.035|-76.907|47|cxw
+Złotoryja|zlotoryja;aurimontium;goldberg;goldberg in schlesien;slotoryja|18v|PL|51.126|15.920|9u|ctg
+Sigmaringen|sigmaringa;zigmaringen;zigmaryngen;xi ge ma lin gen;zygmaryngn|6f|DE|48.088|9.230|8f|csw
+Bellinzona|belinzona;bellincona;bellinzone;bilitio;zdi|29n|CH|46.193|9.017|9x|csc
+Zürich (Kreis 9) / Albisrieden|zuerich kreis 9 albisrieden;albisrieden|2je|CH|47.374|8.490|9x|cps
+Zachary||18n|US|30.649|-91.156|2f|cow
+Łapy|lapy;lapi;lapiai;zieciuki;wa pei|1qt|PL|52.991|22.884|9u|coi
+Zafra|cafra;safra;sa fu la;safura|o0|ES|38.425|-6.417|91|co8
+Olten|ol'ten;zju;ao er teng;awltan;awltn|23q|CH|47.350|7.903|9x|cnv
+Yemva|emva;zheleznodorozhnyj;zheleznodorozhnyy;zjeleznodorozjnyj|13f|RU|62.590|50.859|96|cno
+Seeheim-Jugenheim|zeegajm-jugengajm;zekhajm-jugenkhajm;sai hai mu-you gen hai mu;syhym - ywjynhaym|ul|DE|49.765|8.652|8f|cnf
+Zvenigorod|svenigorod;swenigorod;zveniqorod;zwienigorod;zwjenigorod|1fi|RU|55.734|36.859|96|cnf
+Ząbkowice Śląskie|frankenstein;frankenstein in schlesien;zabkowice;zabkowice szlascze;zombkovice shl'onske|18v|PL|50.590|16.812|9u|cld
+Baden|aquae helveticae;baden ag;baden i aargau;badenas;zdg|5|CH|47.473|8.306|9x|cfq
+Zmiyiv|gottvald;gotval'd;zmiev;zmiiv;zmiyev|11u|UA|49.675|36.348|8v|cf3
+Zürich (Kreis 2) / Wollishofen|zuerich kreis 2 wollishofen;wollishofen|2je|CH|47.340|8.531|9x|ceh
+Zherdevka|chibisovka;chibizovka;staraya zherdevka;zjerdevka|27y|RU|51.849|41.461|96|ccz
+Gien|zhian;zhijan;zhjen;jian;ran zhen|fs|FR|47.693|2.631|98|cbi
+Zola Predosa|zola|na|IT|44.490|11.218|9c|cbh
+Grenchen|granges;grenchenas;grenkhen;zhi;ge lun xing|23q|CH|47.192|7.396|9x|caf
+Zinapécuaro|zinapecuaro de figueroa|1dp|MX|19.860|-100.829|40|c8z
+Vevey|lungsod ng vevey;v'ove;veve;vibiscum;zkz|2du|CH|46.463|6.843|9x|c78
+Zürich (Kreis 10) / Wipkingen|zuerich kreis 10 wipkingen;wipkingen|2je|CH|47.395|8.525|9x|c4m
+Zerbst|cerbst;serbisco;servesta;ce er bu si te;tsbrst|20t|DE|51.966|12.085|8f|c3k
+Simmerath|soemmert;zimerat;zimmerat;zoemmert;xi mo la te|1kk|DE|50.600|6.300|8f|c2m
+Zelenogradsk|cranz;grants;krantas;krants;kranz|zk|RU|54.959|20.477|8u|c2k
+Zlaté Moravce|aranyosmarot;zlata-moraucy;zlate moravtse;zlate-moravce;zi la te mo la fu cai|1jc|SK|48.386|18.401|8g|c1u
+Beylagan|beylaqan;jdanov;zhdanov;zhdanovsk|9e|AZ|39.776|47.619|5q|c1b
+Zinacatepec|san sebastian;san sebastian zinacatepec|1sb|MX|18.335|-97.246|40|c14
+Zürich (Kreis 8)|zuerich kreis 8|2je|CH|47.355|8.561|9x|bz3
+Jequitinhonha|sao miguel de jequitinhonha;zhekitin'on'ja;cheki ti n yonya;jeku'itinahonaha;re ji di ni ao ni ya|1e0|BR|-16.434|-41.003|4u|bxj
+Dzaoudzi|dza;dzaoudzi-labattoir;zaudzi;zao de ji;zauji|0|YT|-12.783|45.257|a6|bu3
+Jelcz|jelczc;jelez;jeltsch;zaklady samochodowe jelcz sa|18v|PL|51.021|17.321|9u|bt8
+Zamora||2il|EC|-4.067|-78.955|32|bsc
+Zhashkiv|zasashkhov;zhashkov|gi|UA|49.245|30.110|8v|bs0
+Zimnicea|opstina zimnicea;zimnica;zimnice;zimnich;zimnicha|28z|RO|43.656|25.365|8i|br0
+Żabbar|haz-zabbar;zabar;zabaras;jabaleu;zha ba er|2l3|MT|35.876|14.535|92|bli
+Lubsko|ljubs'ko;ljubsko;lupsko;sommerfeld;zemr|195|PL|51.785|14.972|9u|bki
+Zelenogorsk|poselok terioki;selenogorsk;terijoki;terioki;teriyoki|1xw|RU|60.200|29.702|96|bji
+Zürich (Kreis 3) / Alt-Wiedikon|zuerich kreis 3 alt-wiedikon;alt-wiedikon|2je|CH|47.362|8.515|9x|bir
+Zubin Potok|zubin potoku;zubinpotok|0|XK|42.914|20.690|8e|bhw
+Zavodskoy|zavodskoj|1s0|RU|43.462|132.285|7m|bgx
+Zehdenick|cedenik;zehdenik;ce de ni ke;tshdnyk;tsyhdynk|be|DE|52.979|13.332|8f|bfd
+Burgdorf|berthoud;burgdorf be;burgdorf i bern;burgdorfas;zdp|9b|CH|47.059|7.628|9x|bes
+Zulte||oo|BE|50.920|3.449|8h|bbi
+Dzuunmod|dzun-mod;dzun-modo;dzuun modo;zun-mod;zuunmod|2c2|MN|47.707|106.953|7i|bb8
+Zephyrhills|abbott's station;zph;zephyr hills|ot|US|28.234|-82.181|47|b9v
+Demre|eynihal;gokyazi;kale;zumrutkaya|42|TR|36.244|29.985|8s|b4k
+Zavidovići|zavidovichi;zha wei duo wei qi|oe|BA|44.446|18.150|9f|b3g
+Zábřeh|azbreh;hohenstadt;zabrekh;zabrzeha;zabrzheg|1mp|CZ|49.883|16.872|9a|b2w
+Sandhausen|sondhause;zandgauzen;zandkhauzen;sang de hao sen;zantohauzen|6f|DE|49.343|8.659|8f|b28
+Sassenberg|zasenberg;zassenberg;zassenberq;sa sen bei ge;zasnbrgh|1kk|DE|51.992|8.041|8f|b0h
+Genappe|djinape;genepien;zhenap;re na pu;zhnp|2g3|BE|50.612|4.452|8h|b0a
+Dzhalagash|zhalagash;zhalaghash|158|KZ|45.083|64.667|73|az6
+Langenthal|langental;langental';langenthal be;zhw;lang gen ta er|9b|CH|47.215|7.796|9x|ay0
+Morges|morgia;morzh;zjq;mo er ri;moleuju|2du|CH|46.511|6.499|9x|aw5
+Żnin|dietfurt;zhnin;znina;zninas;ri ning|14u|PL|52.850|17.720|9u|at4
+Zemio|imo|u0|CF|5.031|25.136|6|asw
+Villa de Zaachila|opstina villa de zaachila;zaachila|1ly|MX|16.951|-96.749|40|arr
+Ziro|zer;zero|55|IN|27.595|93.839|6j|apx
+Županja|zhupanja;zsupanja;zsupanya;zupana;jupanya|2fk|HR|45.078|18.698|9v|aoi
+Zeulenroda||29g|DE|50.653|11.984|8f|amb
+Zarghūn Shahr|katawaz;khayr kot;khayr kut;zaraghun sahr;zarghun sahr|1o7|AF|32.847|68.446|6e|all
+Živinice|zhivinice;zhivinice grad;ri wei ni cai|oe|BA|44.449|18.650|9f|aix
+Ukrainka|ignatovka;ihnativka;ukrayinka;zlodeevka;zlodeyevka|154|UA|50.143|30.746|8v|ais
+Zhytkavichy|jitkovichi;jytkavitchy;zhitkavichi;zhitkovichi;zhytkavychy|qz|BY|52.217|27.856|94|aim
+El Zulia|villa zulia;zulia|1jv|CO|7.932|-72.601|27|afl
+Zaslawye|saslauje;zaslaue;zaslauje;zaslav;zaslavje|1e4|BY|54.011|27.270|94|af0
+Zaozërsk|zaozjorsk|1g9|RU|69.401|32.448|96|ad1
+Zdzieszowice|deschowitz;odertal;zagieszowice;zdzeshovice;zdzesovice|1my|PL|50.425|18.123|9u|ac9
+Zizur Mayor|cizur mayor;zizur;zizur nagusia|1hu|ES|42.788|-1.691|91|aap
+Złocieniec|zlocieniec;falkenburg;walczemborg;zlacenec;zlocenec|2go|PL|53.533|16.011|9u|aah
+Juruti|jurity novo;juruty novo;zhuruti;ru lu di|1or|BR|-2.152|-56.092|4r|aad
+Znamenskoye|znamenskoe;znamenskoje|1mt|RU|57.128|73.828|6w|a9g
+Solms|zol'ms;zolms;suo er mu si;zlms;zwlms|ul|DE|50.536|8.407|8f|a82
+Zimapan||uo|MX|20.738|-99.382|40|a7v
+Zavitinsk|sawitinsk;zavicinsk;zavitaya;zavitins'k;jabitinseukeu|3f|RU|50.111|129.442|7n|a6m
+Einsiedeln|ajnzidel'n;ajnzideln;zdz;ai yin xi de lun|20z|CH|47.128|8.747|9x|a58
+Altınekin|altinekin;zivarik|13i|TR|38.308|32.869|8s|a3m
+Geneva|dzeniva;ganundasaga;geneve;ljinivonju-jork;zheneva|1ik|US|42.869|-76.978|47|a2u
+Zangguy|tsang-kuei|2hc|CN|37.283|78.767|7j|a1v
+Zürich (Kreis 4) / Hard|zuerich kreis 4 hard;hard|2je|CH|47.383|8.509|9x|a0g
+Zhovkva|nesterov;schowkwa;zholkev;zholkva;zhulkev|19h|UA|50.058|23.973|8v|a0d
+Arbon|arboni;arbor felix;zdd;a er bang;arbwn|29f|CH|47.517|9.433|9x|9z9
+Genas|zhena|5y|FR|45.731|5.002|98|9xq
+Zavolzhsk|sawolschsk;zavoljsk;zavolshk;zavolzh'ye;zavolzjsk|xc|RU|57.482|42.138|96|9wv
+Sulingen|zulingen;su lin gen;zwlyngn|18t|DE|52.684|8.809|8f|9wj
+Zara|kocgiri|232|TR|39.898|37.758|8s|9vh
+Sulz am Neckar|sulz;zul'c-am-nekkar;zul'c-na-nekkare;zulc am nekar;nei ka he pan su er ci|6f|DE|48.362|8.633|8f|9uj
+Chasŏng|chasong-up;jijo;tscha-song;zizyo|g4|KP|41.461|126.641|70|9ts
+Zbarazh|zbaraz|295|UA|49.664|25.776|8v|9ts
+Bathurst|baterst;zbf;ba se si te;basasuto|1ic|CA|47.618|-65.651|42|9t6
+Ziniaré|zimare;zinarie|1qi|BF|12.582|-1.297|1a|9sv
+Zawyat an Nwaçer|nouaceur;nouaseur;nwacer|ep|MA|33.380|-7.619|d|9so
+Zeven|cefen;ceven;ce fen;tswn;tsyfn|18t|DE|53.297|9.277|8f|9q7
+Zaprudnya|gari;zaprudnja|1fi|RU|56.567|37.433|96|9np
+Zaruma||n1|EC|-3.691|-79.612|32|9nd
+Zuidwijk||24g|NL|51.875|4.485|8a|9my
+Zvenigovo|chavash utare;provoj;swenigowo;zvenigovskiy zaton;zveniqovo|1bt|RU|55.975|48.013|96|9ms
+Zastron||oy|ZA|-30.302|27.084|o|9lt
+Saverne|savern;zabern;zawere;sa wei er en;safyrn|rq|FR|48.742|7.362|98|9lj
+Juvisy-sur-Orge|juvisy;zhuvizi-sjur-orzh;ao er ri he pan yu wei xi|2jm|FR|48.683|2.383|98|9js
+Zango||10y|NG|13.053|8.486|u|9jn
+Gisors|gisortium;zhizor;ji suo er;jyzwr|1jt|FR|49.282|1.780|98|9jf
+Zella-Mehlis|cela-melis;cella-melis;ce la-mei li si;tsl;tsyla-mylys|29g|DE|50.656|10.660|8f|9jd
+Newman|mount newman;n'jumen;zne|2gs|AU|-23.356|119.736|88|9i4
+Zandhoven|santhoven|oo|BE|51.215|4.662|8h|9hu
+Zhukovo|ugodskiy zavod;zhukov;zjukovo|zn|RU|55.032|36.744|96|9ho
+Zorritos|puerto villar|2bk|PE|-3.680|-80.678|3n|9gl
+Zakamensk|gorodok;sakamensk;zakamens'k;zakamenskas;zakamiensk|1un|RU|50.374|103.286|6a|9ga
+Zajas|zajac;zajasz;zajazi;zaiasi|131|MK|41.607|20.938|9i|9fe
+Pasewalk|pazeval'k;pazevalk;pazevalka;pozdzewolk;zsk|1d5|DE|53.506|13.990|8f|9co
+Uzwil|ucvil';uzvilis;zkx;awzwyl;wu ci wei er|254|CH|47.437|9.134|9x|9cf
+Zalanga||8a|NG|10.614|10.176|u|9ba
+Zevio||2e4|IT|45.372|11.129|9c|9ab
+Znamenka|kukuyevka|1ne|RU|52.898|35.977|96|997
+Gerpinnes|djerpene;zherpin;zherpinn;zhrpyn|2g3|BE|50.338|4.527|8h|98p
+Zgorzelisko||18v|PL|51.138|17.134|9u|98f
+Zuyevka|zuevka;zujevka|12s|RU|58.405|51.134|8w|981
+Jodoigne|djodogne;geldenaken;zhodoan;zhoduan';ruo du wa nie|2g3|BE|50.724|4.869|8h|97e
+Zemetchino|semettschino;zametchino;zemettsjino|1pd|RU|53.497|42.616|96|97c
+Zelzate|selzaet;selzaete|oo|BE|51.190|3.808|8h|96l
+Zaragoza||15p|SV|13.589|-89.289|2s|92d
+Zürich (Kreis 5)|zuerich kreis 5;industriequartier|2je|CH|47.388|8.522|9x|921
+Zhetibay|zhetybaj;zhetybay|1b8|KZ|43.594|52.079|5k|91v
+Zschopau|chopau;cshopau;csopava;chwpa;ci xiao bao|20s|DE|50.748|13.077|8f|915
+Krasnozavodsk|krasnosawodsk;krasnozavods'k;krasnozavodskiy;krasnozawodsk;zagorskiy|1fi|RU|56.450|38.217|96|90u
+Zetel|cetel;cetel';ce te er|18t|DE|53.417|7.983|8f|90k
+Cefalù|cefalas;cefalu';cifalu;z'plw|22d|IT|38.039|14.023|9c|8yl
+Zonnebeke|sonnebeca;zonebeke;zonempeke;zunnebeke;zuo nei bei ke|oo|BE|50.873|2.987|8h|8xp
+Żejtun|casal zeitun;iz zeitun;iz-zejtun;zeitun;zeitunas|2l6|MT|35.856|14.533|92|8wt
+Zwönitz|zwoenitz;cvenic;cvenica;cvjonic;ci wei ni ci|20s|DE|50.630|12.810|8f|8wr
+Zakynthos|zth;zacinto;zakinthos;zakintos;zante|wt|GR|37.780|20.896|8d|8wl
+Joigny|ioviniacum;zhuan'i;jowani;ru wa ni|b6|FR|47.983|3.401|98|8w7
+Zmeinogorsk|smeinogorsk;zmieinogorsk;zmjainagorsk;ci mei yi nuo ge er si ke;zmynwghwrsk|32|RU|51.158|82.195|5s|8vu
+Zagarolo|zagaroro|16s|IT|41.842|12.815|9c|8vp
+Zofingen|cofingen;zll;zofingo;zofingue;zofinguen|5|CH|47.288|7.946|9x|8u3
+Bowen|zbo|1t9|AU|-20.014|148.248|82|8t5
+Zürich (Kreis 12) / Hirzenbach|zuerich kreis 12 hirzenbach;hirzenbach|2je|CH|47.402|8.586|9x|8qv
+Szigetvár|siget;sigethum;sigetvar;zigetvar;sygtwar|7k|HU|46.049|17.806|8j|8oz
+Jibou|jibau;jiboul;opstina jibou;zhibou;zsibo|275|RO|47.259|23.257|8i|8mn
+Salem|baden;zalem|6f|DE|47.763|9.290|8f|8m4
+Zolochiv|zolochev|11u|UA|50.280|35.982|8v|8m0
+Sinzheim|zincgajm;zinckhajm;xin ci hai mu|6f|DE|48.767|8.167|8f|8jq
+Tselina|celina;zelina|1w2|RU|46.534|41.033|96|8jn
+Haz-Zebbug|lebbug;zebbudzh;zebbuj|2l4|MT|35.872|14.441|92|8jb
+Sonoma|zanoma;conoma;swnwma;swnwma kalyfrnya|dj|US|38.292|-122.458|3o|8il
+Zimatlán de Álvarez|zimatlan|1ly|MX|16.869|-96.784|40|8h6
+Sassenburg|zasenburg;zassenburg;sa sen bao|18t|DE|52.517|10.633|8f|8h2
+Jeumont|zhemon;zhjomon;re meng|u5|FR|50.297|4.101|98|8gk
+Lyss|lis;zjl;li si;liseu;lys|9b|CH|47.074|7.307|9x|8ft
+Zhabinka|stara sabinka;zabinaa;zabinka|bm|BY|52.198|24.012|94|8fd
+Volodarsk|valadarsk;volodarskas;volodary;wolodarsk;zolodary|1jf|RU|56.231|43.188|96|8dq
+Ciechocinek|cehocineka;cekhocinek;hermannsbad;qie huo qi nei ke;zhwzynq|14u|PL|52.879|18.795|9u|8cw
+Khoni|choni;koni;tsulukidze;zulukidse|wh|GE|42.327|42.424|7d|8bw
+Zaragoza|zaragosa|1sb|MX|19.771|-97.555|40|8af
+Zakrzów||18v|PL|51.166|17.137|9u|8a9
+Someren|zomere|1k0|NL|51.385|5.711|8a|88y
+Kloster Lehnin|kloster-lenin;luise-henrietten-stift;zisterzienserkloster lehnin|be|DE|52.320|12.743|8f|88d
+Santa María Zolotepec|zolotepec|nx|MX|19.417|-99.493|40|880
+Zardob|zardab|2iu|AZ|40.218|47.712|5q|86s
+Salzhemmendorf|zal'ckhemmendorf;zalckhemendorf;sa er ci hei men duo fu;zarutsuhenmendorufu|18t|DE|52.067|9.587|8f|86j
+Zabaykal’sk|otpor;zabajkal'sk;zabajkalsk|2i6|RU|49.651|117.326|5w|85f
+Zayukovo|zajukovo;zayukovskoye;zayunevski|yz|RU|43.616|43.334|96|85b
+Zierikzee|zieriksee|2iz|NL|51.650|3.919|8a|837
+Zürich (Kreis 12) / Schwamendingen-Mitte|zuerich kreis 12 schwamendingen-mitte;schwamendingen-mitte|2je|CH|47.406|8.572|9x|830
+Zaki Biam|zaki biyem|95|NG|7.507|9.610|u|82u
+Zaragoza||ht|MX|28.493|-100.922|43|82l
+Queenstown|distretto di queenstown;kvinstaun;queenstown pa new zealand;zqn;huang hou zhen|1no|NZ|-45.030|168.663|a9|822
+Zin’kiv|zen'kov|1r0|UA|50.208|34.364|8v|80p
+Zürich (Kreis 4) / Langstrasse|zuerich kreis 4 langstrasse;langstrasse|2je|CH|47.378|8.529|9x|80i
+Zwiesel|cvizel;cvizel';zwiesl;zwisel;ci wei sai er|8c|DE|49.017|13.238|8f|7yv
+Zadonsk|sadonsk;zadons'k;zadwnsk;zha dong si ke|17s|RU|52.390|38.926|96|7yu
+Le Locle|le lokl;le-lokl';zja;leulokeul;li luo ke|1i8|CH|47.056|6.749|9x|7xj
+Zetland||1ii|AU|-33.907|151.209|89|7x9
+Procida|proceta;zjj;purochida|dn|IT|40.756|14.015|9c|7w4
+Zacatepec||1sb|MX|19.266|-97.533|40|7vg
+Jennings|dzenings;jnyngz lwyyzyana;zhan ning si|18n|US|30.222|-92.657|2f|7us
+Süßen|sussen;zisen;zjusen;zjussen;xu sen|6f|DE|48.679|9.755|8f|7uf
+Zubova Polyana|zubova poljana;zubovz polyana;zubu;zupova poljana|1ut|RU|54.077|42.837|96|7t3
+Zindah Jān|fusanj;fushanj;zendajan;zendeh jan;zindajan|uh|AF|34.343|61.747|6e|7so
+Zumarraga|sumaraga;sumarraga;su ma la jia;sumalaga;thwmaragha|7z|ES|43.089|-2.314|91|7so
+Zyrya|zira;zirja;zirya|6t|AZ|40.366|50.292|5q|7sj
+Sulęcin|cielecin;sulencin;zielenzig|175|PL|52.444|15.117|9u|7sa
+Zeuthen|cojten;cuo yi teng|be|DE|52.348|13.622|8f|7s4
+Gérardmer|ormont;zherardmer;zherarme;zherarmer;jerarume|rq|FR|48.073|6.878|98|7s4
+Zalukokoazhe|abukovo;dzehlykuueh kuuazheh;zalukokoazje|yz|RU|43.904|43.216|96|7pp
+Zunil||1tb|GT|14.785|-91.483|31|7pe
+Simbach am Inn|ini zimbax;simbach;simboch am inn;zimbakh am in;zimbakh-am-inn|8c|DE|48.265|13.023|8f|7p7
+Zapadnaya Dvina|zapadnaja dvina|2bw|RU|56.259|32.075|96|7oq
+Zürich (Kreis 7) / Hottingen|zuerich kreis 7 hottingen;hottingen|2je|CH|47.370|8.563|9x|7ny
+Villa Zaragoza|villa de zaragoza;zaragoza|1z6|MX|22.037|-100.731|40|7nf
+Zürich (Kreis 3) / Friesenberg|zuerich kreis 3 friesenberg;friesenberg|2je|CH|47.364|8.504|9x|7n9
+Zürich (Kreis 6) / Oberstrass|zuerich kreis 6 oberstrass;oberstrass|2je|CH|47.389|8.550|9x|7n6
+General Zuazua|zuazua|1lh|MX|25.895|-100.108|43|7my
+Zürich (Kreis 5) / Gewerbeschule|zuerich kreis 5 gewerbeschule;gewerbeschule|2je|CH|47.385|8.530|9x|7mr
+Zymohiria|cherkasskoye;zimogir'ja;zimogiria;zimogor'e;zimogor'ye|199|UA|48.585|38.938|9w|7kf
+Zarechnyy|zarechnyj;zaretsjnyj|1un|RU|51.849|107.521|6a|7ke
+Zvëzdnyy|bershetskiye dachi;zvezdnyj|1ph|RU|57.733|56.315|7p|7k8
+Zalari||21e|RU|53.558|102.507|6a|7jp
+Zlatni Pyasatsi|golden sands;goldstrand;zlatni pjasuci;zlote piaski;zolotye peski|2dq|BG|43.285|28.042|9j|7j4
+Zalishchyky|zaleshchik;zaleshchiki;zaleshchyki;zaleshiki;zaleszczyki|295|UA|48.643|25.738|8v|7it
+Znamenskoye|mundar-jurt;mundar-yurt;znamenka;znamenskoe;znamenskoje|gg|RU|43.679|45.129|96|7ft
+Zaragoza||2e7|MX|17.958|-94.642|40|7fr
+Zambrano||am|CO|9.747|-74.816|27|7dp
+Zheshart|zhershart;zheshert;zjesjart|13f|RU|62.073|49.573|96|7cu
+Tlahualilo de Zaragoza|tlahualilo;zaragoza|m7|MX|26.106|-103.443|43|7cd
+Zorleni||2dt|RO|46.267|27.717|8i|7c7
+Zav’yalovo|zav'jalovo;zavjalovo|32|RU|52.838|80.920|5s|7bw
+Jurbise|djurbize;jurbeke;zhjurbiz;zhurbiz;zhwrbyz|2g3|BE|50.531|3.909|8h|7bf
+Zefyri|zefiri|5p|GR|38.066|23.717|8d|7am
+Zierbena|ciervana;ciervana-abanto;la cuesta;la cuesta-ciervana|7z|ES|43.350|-3.083|91|79m
+Weinfelden|vajnfel'den;vajnfelden;weinfeld;zld;wei yin fei er deng|29f|CH|47.567|9.100|9x|79i
+Sarnen|sarno;zkc;zarnen;zarnenas;jaleunen|1m0|CH|46.896|8.245|9x|79e
+Gerzat|gerzac;zherza;re er zha|5y|FR|45.826|3.145|98|78m
+Zaragoza||gt|GT|14.650|-90.890|31|781
+Ziębice|muensterberg;zembice;zembise;zhembice;ziembice|18v|PL|50.601|17.041|9u|774
+Zuchwil|cukhvil';chu he wei er|23q|CH|47.202|7.566|9x|75g
+Villa Zempoala|zempoala|2e7|MX|19.444|-96.408|40|74x
+Zacualpa||1tc|GT|15.027|-90.878|31|74p
+Zafferana Etnea|zafarana etnea;zaffarana etnea;zafferana|22d|IT|37.679|15.104|9c|73y
+Gstaad|gshtad;gstad;gstadas;zhk;ghshtad|9b|CH|46.472|7.287|9x|73k
+Żurrieq|casal zurrico;iz-zurrieq;zebbudzh;zouriek;zurikas|2l7|MT|35.831|14.474|92|725
+Gignac-la-Nerthe|gignac;ginhac;ginhac de la nerta;zhin'jak-la-nert;zhinak la nert|1s4|FR|43.393|5.236|98|722
+Zavety Il’icha|ibyche;li'ichi|11q|RU|49.037|140.270|7m|720
+Zollikofen|colikofen;collikofen;cuo li ke fen|9b|CH|46.999|7.458|9x|71d
+Sebnitz|zebnic;zebnica;sai bu ni ci;zbnyts|20s|DE|50.975|14.276|8f|716
+Zafarabad||2cx|IN|25.699|82.734|6j|70y
+Zürich (Kreis 7) / Witikon|zuerich kreis 7 witikon;witikon|2je|CH|47.358|8.591|9x|70r
+La Trinitaria|zapaluta|go|MX|16.119|-92.052|40|6z6
+Zaandijk|zan dai ke;zand jk|1kc|NL|52.475|4.807|8a|6z4
+Südlohn|suedlohn;zidlon;zjudlon;swdlwn;xu de luo en|1kk|DE|51.933|6.867|8f|6yo
+Żuromin|zhuromin;zuramin;zuromina;ru luo ming;zwrwmyn|1ci|PL|53.066|19.909|9u|6yj
+Żychlin|zhikhlin;zihlina;ri he lin;zyklyn|2kd|PL|52.244|19.626|9u|6y9
+Rorschach|rorshakh;zjz;luo er sha he|254|CH|47.478|9.490|9x|6y0
+Masalovka|kovalev;mosolov;zavodskoj;zavodskoy|1w2|RU|48.404|40.261|96|6wk
+Chippendale|zypndyyl|1ii|AU|-33.887|151.197|89|6w8
+Znamenka||27y|RU|52.417|41.431|96|6vn
+Zwenkau|cvenkau;cvenkava;ci wen kao;tsfynkaw;tswyka|20s|DE|51.219|12.330|8f|6vd
+Zhezkent||mj|KZ|50.931|81.362|5h|6v4
+Zillmere||1t9|AU|-27.356|153.045|82|6u4
+Zumaia|zumaya|7z|ES|43.295|-2.253|91|6r3
+Jarny|zharni;ya er ni|rq|FR|49.159|5.876|98|6ps
+Zaza del Medio|zaza|1zj|CU|21.997|-79.367|35|6or
+Sontra|zontra;song te la;zntra;zontora;zwntra|ul|DE|51.072|9.936|8f|6nk
+Sonsbeck|zonsbek;song si bei ke|1kk|DE|51.607|6.379|8f|6n0
+Lymanske|limanskoe;sel'ts;zel'ts;zel'tsy|1m6|UA|46.656|29.967|8v|6mw
+Zorneding|corneding;cuo er ne ding;zwrndyng|8c|DE|48.084|11.824|8f|6md
+Zastavna|zastavka;zastazna|gk|UA|48.523|25.844|8v|6l4
+Žabalj|jabalj;josefsdorf;josephsdorf;josipovac;zhabal|2f8|RS|45.372|20.064|8e|6k7
+Žepče|zhepche;re pu qie|oe|BA|44.427|18.038|9f|6k6
+Brumunddal|brumunddalen;zvb|uc|NO|60.881|10.939|97|6ih
+Zawadzkie|andreashutte;andreashutte oberschlesien;zavadskje;zavadz'ke;zavadzke|1my|PL|50.605|18.485|9u|6if
+Zlatna||2o|RO|46.106|23.232|8i|6h5
+Zacapoaxtla|sakapoastla|1sb|MX|19.873|-97.589|40|6gw
+Jouy-en-Josas|jouy;jouy-le-peuple;zhui-an-zhozas|2jm|FR|48.759|2.170|98|6gv
+Söhlde|soehlde;zelde;zjol'de;se he er de|18t|DE|52.189|10.232|8f|6g9
+Dyatlovo|djatlovo;dzentsel;dzjatlava;dzyatlava;zdzentsyul|rz|BY|53.463|25.407|94|6ek
+Parfino|zhereslo|1lc|RU|57.973|31.648|96|6da
+Zürich (Kreis 2) / Enge|zuerich kreis 2 enge;enge|2je|CH|47.361|8.531|9x|6d9
+Siegsdorf|siagsdorf;zigsdorf;xi ge si duo fu;zygsdwrf|8c|DE|47.823|12.643|8f|6cm
+Zhänibek|djanibek;djanybek;djiembet;dzhanibek;dzhanybek|2gj|KZ|49.422|46.847|6x|6c4
+Zirl|cirl|2bx|AT|47.274|11.240|9r|6aq
+Zomergem|somergein;somergem|oo|BE|51.120|3.565|8h|6am
+Sulzbach|zul'cbakh;zulcbakh;su er ci ba he;zurutsubahha|ul|DE|50.134|8.528|8f|6ad
+Zhatay|zhataj;zhataystroy|1y5|RU|62.160|129.828|7n|69v
+Zarasai|ezerenai;jeziorossy;jeziorosy;novo aleksandrovsko;novo alexandrovsk|2cu|LT|55.732|26.251|9s|68v
+Zwoleń|zvolen;zvolen';zvolena;zbwln;zi wo lun|1ci|PL|51.355|21.588|9u|67k
+Zell||6f|DE|48.692|8.063|8f|67f
+Zvornik|zvonik;zvornikas;jeuboleunikeu;zi wo er ni ke|1uw|BA|44.386|19.102|9f|66y
+Sursee|surze;zku;zurze;zurzee;zurzehe|197|CH|47.171|8.111|9x|66m
+Zelów|zeljuv;zelova;ze lu fu|2kd|PL|51.465|19.220|9u|66b
+Simmern|zimern;zimmern;xi mei er en;zymrn|1v0|DE|49.982|7.524|8f|65n
+Zalla|el corrillo;sal'ja;sa li ya;zala|7z|ES|43.233|-3.133|91|64n
+Zalesovo||32|RU|53.994|84.743|5s|64g
+Zoutleeuw|leau;zoutleew|oo|BE|50.833|5.104|8h|63d
+Zaterechnyy|zaterechnyj;zateretsjnyj|25b|RU|44.793|45.210|96|61n
+Zalaszentgrót|csaford;tekenye;zalakoppany;zalaudvarnok|2ig|HU|46.945|17.079|8j|60k
+Salach|zalakh|6f|DE|48.692|9.737|8f|602
+Giubiasco|cibiascum;giuebiasch;zhu bi ya si ke|29n|CH|46.172|9.008|9x|5zc
+Zag||sg|MA|28.022|-9.294|d|5zb
+Tomislavgrad|duvno;zupanjac|oe|BA|43.718|17.225|9f|5yx
+Seiersberg|zajersberg;sai er si bei ge|25l|AT|47.000|15.400|9r|5yo
+Aigle|agllo;aigle vd;egul;ehgl';zdc|2du|CH|46.318|6.965|9x|5yj
+Jalhay|djalhe;zhale;ya lai;zhlh|2g3|BE|50.559|5.968|8h|5xk
+Tsarychanka|carichanka;carychanka;tsarichanka;zaritschanka|l8|UA|48.937|34.479|8v|5w6
+Zheleznodorozhnyy|zheleznodorozhnyj;zjeleznodorozjnyj|21e|RU|57.905|102.778|6a|5vx
+Zell am See|cel am ze;cel am zee;cell'-am-ze;cell'-am-zee;zaei am see|1yi|AT|47.323|12.798|9r|5vn
+Salzbergen|saoltbiaergen;zal'cbergen;zalcbergen;sa er ci bei er gen|18t|DE|52.333|7.350|8f|5v6
+Zoryns’k|yelenovka;zorins'k;zorinsk|199|UA|48.412|38.624|9w|5t8
+Želiezovce|zeljezovce;zhel'ezovce;zhelezovce;zseliz;jylyzwftsy|1jc|SK|48.051|18.654|8g|5sy
+Zagoryanskiy|zagaryanskiy;zagorjanskij;zagoryanskoye|1fi|RU|55.932|37.958|96|5sq
+Zadawa||8a|NG|11.450|10.367|u|5s7
+Zangilan|icari;ikari;kovsakan;zangelan;zangilak|2im|AZ|39.084|46.660|5q|5rv
+Givet|djivet;fort-la-montagne;zhive;ri wei;zhywh|rq|FR|50.138|4.825|98|5qw
+San Francisco Zacacalco|san francisco;zacacalco|1fd|MX|19.929|-98.983|40|5q4
+Zavidovo||2bw|RU|56.533|36.533|96|5pk
+Zubtsov|subzow;zoebtsov;zoubtsov;zubcou;zubcov|2bw|RU|56.175|34.589|96|5ph
+Lenzburg|lencburg;lencburgo;lenzbourg;zjc;lanzbwrg|5|CH|47.389|8.175|9x|5pc
+Zaragoza||we|PH|16.387|119.944|6r|5pb
+Zimatepec|santa ursula;santa ursula zimatepec|2a1|MX|19.421|-98.165|40|5oy
+Zaṟah Sharan|sharan;sharnah;sherana;sheranna;zara saran|1o7|AF|33.146|68.792|6e|5om
+Zheleznodorozhnyy|zheleznodorozhnyj|gh|RU|55.102|61.549|7p|5nt
+Zlatograd|dara-dere;daridere;slatograd;zlatograde;zlatonkrant|23f|BG|41.380|25.096|9j|5nn
+Zirc||2ed|HU|47.264|17.874|8j|5n6
+Oberwart|felsoor;gornja borta;obervart;owawart;zgornja borta|cg|AT|47.290|16.206|9r|5mg
+Nagatoro|zhang jing|1y3|JP|36.103|139.110|7g|5m9
+Longboat Key|longbout ki;langabota ki;langbwt ky flwryda;lwnghbwt ky;zhang chuan jiao|ot|US|27.413|-82.659|47|5lu
+Santo Domingo Zanatepec|sonatepec;zanatepec|1ly|MX|16.483|-94.348|40|5ld
+Zanica||18c|IT|45.641|9.686|9c|5l6
+Trílofos|spates;trilofo;trilofon;zomvatoi;zoumbates|fg|GR|40.469|22.972|8d|5kr
+Zelenoborskiy|lesobirzha;poselok lesobirzhi;ruhtinanlahti;zelenoborskij|1g9|RU|66.845|32.362|96|5k7
+Zbąszyń|zbonshin;zbonshin';zbonsina;zi bang shen|rv|PL|52.251|15.925|9u|5jl
+Zboriv|zborov;zborow;zboruv|295|UA|49.665|25.141|8v|5iv
+Zacamulpa||nx|MX|19.356|-99.331|40|5h5
+Zwingenberg|cvingenberg;ci wen gen bei er ge;tswyngnbrg|ul|DE|49.724|8.611|8f|5gq
+Zuidhorn||s0|NL|53.247|6.403|8a|5gj
+Zambezi|bbz;balovale;rio zambeze;sambesi;zambesi|1l6|ZM|-13.543|23.105|z|5gi
+Zaojiacheng|zaojiacheng zhen;zao jia cheng;zao jia cheng zhen|29k|CN|39.277|117.436|78|5gf
+Żarów|saarau;saaru;zarova;zarrow;zharov|18v|PL|50.941|16.495|9u|5g9
+Jœuf|joeuf;zh'of;zhef;zhjof;ziofas|rq|FR|49.233|6.017|98|5g8
+Sulzbach am Main|sulzbach;zul'cbakh-am-majn;zul'cbakh-na-majne;zulcbakh na majni;mei yin he pan su er ci ba he|8c|DE|49.911|9.153|8f|5g1
+Jurançon|juranson;zhjuranson;zhuranson;zhu lang song|1l8|FR|43.288|-0.387|98|5fl
+Saerbeck|zarbek;zerbek;sa ai er bei ke;sayrbk;zabekku|1kk|DE|52.174|7.634|8f|5f7
+Zürich (Kreis 7) / Fluntern|zuerich kreis 7 fluntern;fluntern|2je|CH|47.380|8.561|9x|5ep
+Zel’va|zehl'va;zelwa|rz|BY|53.151|24.813|94|5eg
+Zutendaal|sutendael|oo|BE|50.933|5.575|8h|5de
+Zacapechpan|san gregorio zacapechpan|1sb|MX|19.054|-98.351|40|5db
+Sobótka|sobutka;zobten;zobten am berge;suo bu te ka|18v|PL|50.900|16.744|9u|5bu
+Zholymbet|dzhalambet;dzholonbet;dzhoronbet|1n|KZ|51.742|71.712|5h|5b0
+Zongolica||2e7|MX|18.667|-96.997|40|5ay
+Zundert|groot zundert;zjundert|1k0|NL|51.472|4.656|8a|59v
+Zhumysker||0|KZ|49.333|49.400|6x|59u
+Sögel|soegel;suugel;zegel;zjogel';se ge er|18t|DE|52.850|7.517|8f|59l
+Ciboure|ciboro;sibur;ziburu;shiburu;sybwrh|1l8|FR|43.385|-1.668|98|59a
+Salzweg|zal'cveg;zalcveg;sa er ci wei ge;saltswg|8c|DE|48.617|13.483|8f|591
+Zempoala||uo|MX|19.916|-98.666|40|58u
+Zierenberg|cirenberg;qi lun bei ge;tsyrnbrg|ul|DE|51.369|9.302|8f|58e
+Zürich (Kreis 7) / Hirslanden|zuerich kreis 7 hirslanden;hirslanden|2je|CH|47.362|8.568|9x|581
+Sinzing|zincing;syntsyng;xin qin ge|8c|DE|49.000|12.033|8f|56s
+Zavetnoye|amta;zavetnoe;zavetnoje|1w2|RU|47.119|43.890|96|56f
+Cintruénigo|cintruenico;zentroniko|1hu|ES|42.079|-1.805|91|56c
+Zarichne|pogost zazhechny;pogost-zarechnyy;pohost zarzeczny;zarechnoye;zaricne|1vn|UA|51.813|26.129|8v|55b
+Sinn|zin;zinn|ul|DE|50.650|8.333|8f|54a
+Zermatt|cermat;cermatt;prat-borgno;pratobornum;qzb|2dc|CH|46.020|7.749|9x|545
+Saanen|saanen-gstaad;zanen;sa nen|9b|CH|46.489|7.260|9x|53x
+Sianów|sanowo;sjanov;sjanova;sjanuv;zanow|2go|PL|54.226|16.291|9u|53i
+Zanè||2e4|IT|45.722|11.449|9c|53c
+Žarnovica|zarovnica;zharnovica;zsarnoca;jarnwfytsa;zha er nuo wei cha|7e|SK|48.481|18.716|8g|538
+Zhangwan|chang-wan|p4|CN|26.711|119.592|78|532
+Zingem|syngem|oo|BE|50.904|3.653|8h|530
+Zaouiat Djedidi|sidi djedid;sidi djedidi;zaouiet djedidi;zaouit djedidi;zawiyat al jadidi|0|TN|36.644|10.574|1e|52v
+Visp|fisp;viege;visp i sveits;vispo;zlb|2dc|CH|46.294|7.881|9x|52o
+Żmigród|trachenberg;zhmigrod;zhmigrud;zmigroda;ri mi ge lu de|18v|PL|51.467|16.906|9u|51q
+Zmeyskaya|zmejskaja|1uu|RU|43.336|44.157|96|51h
+Żukowo|zukowo g|1r2|PL|54.342|18.365|9u|50e
+Rzepin|reppen;rypin lubuski;zepina;zhepin;jepin|195|PL|52.346|14.832|9u|508
+Zaokskiy|poselok zaokskiy;zaokskij;zaokskoye|2bi|RU|54.732|37.405|96|500
+Sirnach|zirnakh;xi na he|29f|CH|47.462|8.998|9x|4zj
+Železný Brod|eisenbrod|17b|CZ|50.643|15.254|9a|4yy
+Zagorje ob Savi|gmina zagorje ob savi;obcina zagorje ob savi;zagore prie savos;zagore-ob-savi;zagorje|2ib|SI|46.132|14.997|8y|4yv
+Zusmarshausen|cusmarsgauzen;cusmarskhauzen;chu si ma er si hao sen|8c|DE|48.400|10.599|8f|4xc
+Zgurovka|z.hurivka;zgurivka;zhurivka|154|UA|50.503|31.785|8v|4wx
+Zellingen|celingen;cellingen;ce lin gen|8c|DE|49.897|9.817|8f|4wt
+Brande|gmina brande;zmw|f8|DK|55.943|9.128|8m|4wl
+Zuni Pueblo||1ig|US|35.073|-108.851|2n|4v2
+Gières|zh'er;zher;zhjer;ge ai|5y|FR|45.180|5.789|98|4uz
+Waging am See|vaging na jezeru;vaging-am-ze;waging;zeei vaging;bin hu wa jing|8c|DE|47.934|12.734|8f|4ur
+Zmiyëvka|zmievka;zmijevka;zmijovka|1ne|RU|52.667|36.374|96|4uo
+Zyryanskoye|zyrjanskoe;zyrjanskoje|2af|RU|56.831|86.627|7h|4ul
+Juvignac|juvinhac;zhjuvin'jak;zhuvin'jak;rui wei ni ya ke|1m2|FR|43.614|3.811|98|4uh
+Zitlaltépec|san pablo;san pablo zitlaltepec;zitlaltepetl|2a1|MX|19.204|-97.907|40|4ug
+Zvoriştea||25n|RO|47.833|26.283|8i|4ub
+Dzhambeyty|dzhambeita;dzhambejty;dzhambeyta;dzhambeytinskaya stavka;zhympity|2gj|KZ|50.257|52.599|6x|4ty
+Zona Industriale||dn|IT|40.848|14.284|9c|4td
+Zuya|zuja|5x|UA|45.054|34.322|9h|4t2
+Za‘tarah||0|PS|31.674|35.257|66|4si
+Zell im Wiesental|cel im vizental;cell';cell'-im-vizental';zell en el valle del wiese;tsl dr wyzntal|6f|DE|47.706|7.852|8f|4se
+Zawoja||175|PL|49.644|19.542|9u|4s8
+Zürich (Kreis 1)|zuerich kreis 1;altstadt|2je|CH|47.371|8.542|9x|4rt
+Zuid-Scharwoude||1kc|NL|52.687|4.808|8a|4r9
+Zamboanguita|zamboanguit|82|PH|9.102|123.200|6r|4r8
+Gesves|djeve;zhev;re fu;zhsw|2g3|BE|50.401|5.075|8h|4qu
+Zarech’ye|zarech'e|1fi|RU|55.687|37.392|96|4qo
+Zelo Buon Persico||18c|IT|45.412|9.432|9c|4qk
+Sottrum|soettmer;zotrum;suo te lu mu;zottorumu|18t|DE|53.117|9.233|8f|4qb
+Biloela|biloila;zbl|1t9|AU|-24.396|150.515|82|4po
+Zuera|suehra;suera;su ai la;thwyra|4i|ES|41.868|-0.790|91|4pe
+Jaunay-Clan|jaunay;zhone-klan;ruo nai ke lang|1l8|FR|46.685|0.372|98|4pd
+Tsarevo|carevo;michurin;tzarevo;vasiliko;zarewo|cf|BG|42.170|27.845|9j|4p1
+Žamberk|senftenberg;zamberka;zhamberk;jambeleukeu;ran bei er ke|1oo|CZ|50.086|16.467|9a|4oy
+Zăneşti||1i0|RO|46.817|26.550|8i|4ot
+Zhirnov|zhirov;zjirnov|1w2|RU|48.171|41.126|96|4ol
+Zitlala||sh|MX|17.690|-99.186|40|4oh
+Zimmern ob Rottweil|cimern ob rotvajl;cimmern-ob-rotvajl';zimmern ce rottweil|6f|DE|48.167|8.594|8f|4od
+Zapatoca|azt|202|CO|6.815|-73.268|27|4o4
+Raufoss|zmq|1mz|NO|60.726|10.613|97|4o4
+Geneva|dzeniva;zheneva;gnwa awhayw;jnyf|1mg|US|41.805|-80.948|47|4o3
+San Miguel Zapotitlan|san miguel;zapotitan|22r|MX|25.948|-109.047|3w|4o0
+Zavodskoy|zavodskoj|1n|KZ|52.470|72.015|5h|4nv
+Zhanga Buqtyrma|novaja bukhtarma;novaya bukhtarma|mj|KZ|49.630|83.525|5h|4ne
+Zeil|zeil am main|8c|DE|50.010|10.595|8f|4n4
+Sauerlach|zauehrlakh;zauerlakh;zauerlax;sawyrlakh;shao ai er la|8c|DE|47.972|11.654|8f|4mf
+Seelow|zelov;jello;sai luo;zerou gao de|be|DE|52.534|14.381|8f|4m5
+Zschorlau|chorlau;cshorlau;ci xiao er lao|20s|DE|50.567|12.650|8f|4l4
+Janzé|gentieg;ianzeium;zhanze;rang ze|bn|FR|47.959|-1.498|98|4kn
+Zalegoshch’|zalegoshh';zalegosjtsj|1ne|RU|52.899|36.891|96|4kl
+Zacháro|zakharo|2gi|GR|37.483|21.650|8d|4jq
+Central City|cehntral siti;sentral siti;sntr syty;sntral syty kntaky;zhong yang shi|11f|US|37.294|-87.123|2f|4jo
+Sissach|zissakh;xi sa he|7w|CH|47.464|7.809|9x|4j5
+Zilair|jylajyr;zylayr|1um|RU|52.233|57.439|7p|4j4
+Zephyrhills West|zephyrhills west cdp|ot|US|28.231|-82.206|47|4ix
+Zuni||dn|IT|41.217|14.131|9c|4io
+Zeitlarn||8c|DE|49.078|12.112|8f|4ih
+Zeithain|cajtgajn;cajtkhajn;cytan;zeithaini vald;cai tai yin|20s|DE|51.334|13.338|8f|4i7
+Jassans-Riottier|jassans;zasan riotie;zhassan-riot'e;jasan-ghywtyyr;ya sang-li ao di ye|5y|FR|45.981|4.761|98|4i7
+Zero Branco||2e4|IT|45.600|12.164|9c|4i6
+Zollikon|collikon;zollikon dorf;cuo li kong;zwlykwn|2je|CH|47.340|8.574|9x|4hg
+Zuiderburen|zuidburen|p1|NL|53.173|5.843|8a|4gu
+Zlatitsa|slatiza;zlatica;zlatitza;zlatiza|23l|BG|42.717|24.133|9j|4gq
+Željezno Polje||oe|BA|44.399|17.941|9f|4gn
+Zelhem||q5|NL|52.007|6.349|8a|4g0
+Sickte|zikte|18t|DE|52.218|10.642|8f|4fv
+Az Zawr|az zaur;az zor;failakka village;zor;aalzawr|ec|KW|29.442|48.275|6n|4fq
+Zhizdra|shisdra;zjizdra|zn|RU|53.746|34.740|96|4fd
+Gémenos|gemas;zhemenos;zhemno;zhemnos;re mang ao|1s4|FR|43.298|5.628|98|4f3
+Samus’|samus;zaton samus'kin|2af|RU|56.745|84.704|7h|4ei
+Zogno||18c|IT|45.794|9.660|9c|4e6
+Zetea|zetelaka|tr|RO|46.383|25.367|8i|4di
+Appenzell|apencelo;zap|4c|CH|47.331|9.410|9x|4cx
+Zavoronezhskoye|zavoronezhskoe;zavoronezjskoje;zovoronezhskoye|27y|RU|52.880|40.553|96|4ct
+Zeeland|ziland;xi lan;zyland;zylnd myshygan|1do|US|42.813|-86.019|2o|4ca
+Kayabağlar|zokayit|22j|TR|37.986|41.668|8s|4bl
+Zürich (Kreis 8) / Mühlebach|zuerich kreis 8 muehlebach;muehlebach|2je|CH|47.357|8.557|9x|4aq
+Sotuta|zotuta|2i1|MX|20.597|-89.008|3y|4a4
+Zdvinsk||1le|RU|54.702|78.661|6v|49v
+Zorya|camcic;camcicu;kamchik;kamczyk;sorja|1m6|UA|45.991|29.692|8v|49k
+Herzogenbuchsee|khercogenbukhze;khercogenbukse;zhn;he zuo gen bu he sai|9b|CH|47.188|7.706|9x|49e
+Zaigrayevo|zaigraeve;zaigraevo;zaigrajevo;zaigrakvo;zaigrayeva|1un|RU|51.835|108.267|6a|494
+Sulzbach an der Murr|sulzbach;zul'cbakh-an-der-mur;zul'cbakh-an-der-murr;zul'cbakh-na-mure;zulcbakh an der mur|6f|DE|49.003|9.500|8f|47x
+Sittensen|zitensen;zittens;zittenzen;jittenzen;xi teng sen|18t|DE|53.276|9.504|8f|47q
+Zărneşti||cq|RO|45.300|26.867|8i|47n
+Genlis|zhanli;zhanlis;rang li|b6|FR|47.242|5.224|98|47h
+Stansted Mountfitchet|hdq;headquarters;stansted;zzz|nd|GB|51.900|0.200|8z|46t
+Zagon||it|RO|45.767|26.117|8i|46g
+Zubří||2j7|CZ|49.466|18.092|9a|469
+Zaragoza de Guadalupe|zaragoza|1fd|MX|19.148|-99.644|40|45t
+Złotniki|zlotniki|18v|PL|51.138|16.889|9u|459
+Zykovo||146|RU|55.955|93.161|6k|451
+Zimmerman|city of zimmerman;lake fremont|1e2|US|45.443|-93.590|2f|44m
+Sonnefeld|zonefeld;zonnefel'd;suo nei fei er de;zon'neferuto|8c|DE|50.217|11.133|8f|44h
+Kotor|cattaro;cattoro;zkq;kotoleu;kotoru|13t|ME|42.421|18.768|99|44h
+Oberammergau|obaammagau;oberamergau;zox;awbr amrgaw;shang a ma gao|8c|DE|47.598|11.067|8f|44g
+Süsel|suesel;zizel;zjuzel';xu sai er|20y|DE|54.081|10.702|8f|44a
+Zvečka||f6|RS|44.640|20.164|8e|43t
+Zandberg||1k0|NL|51.573|4.785|8a|438
+Jebel|schebel;szephely;zsebely|29r|RO|45.556|21.214|8i|436
+Jonesborough|dzonsboro;jonesboro;jwnzbwrw;zhwhansbwrg tnsy|293|US|36.294|-82.473|47|42z
+Verkhovyna|verkhovina;zabie;zhab'ye;zhabeye|xb|UA|48.156|24.791|8v|42y
+Biograd na Moru|biograd;biograd-na-moru;blandona;zaravecchia;bi ao ge lei na mo lu|2i9|HR|43.943|15.452|9v|42t
+Zeelst||1k0|NL|51.424|5.416|8a|42o
+Zephyrhills South|zephyrhills south cdp|ot|US|28.215|-82.189|47|42k
+Zhigalovo|zjigalovo|21e|RU|54.811|105.158|6a|42g
+Zelarino||2e4|IT|45.515|12.208|9c|424
+Zlynka|slynka;zlink;zlinka;zlonka;ci lun ka|by|RU|52.427|31.738|96|424
+Zelenogorskiy|zelenogorskij|11e|RU|55.033|87.000|6u|41t
+Szczytna|scitna;shchitna;shhitna;zhitna|18v|PL|50.413|16.447|9u|41e
+Rovnoye|rovnoe;rovnoje;zel'man|20e|RU|50.776|46.051|9g|418
+Zhelezinka|zhelezinskaya;zheleznenka|1ox|KZ|53.539|75.313|5h|415
+Midfield|midfild;mdfyld;midaphilda;mydfyld alabama;zhong chang|2k|US|33.462|-86.909|2f|412
+Zürich (Kreis 12) / Saatlen|zuerich kreis 12 saatlen;saatlen|2je|CH|47.411|8.565|9x|40p
+Sersheim|zersgajm;zerskhajm;sai er si hai mu;srshaym|6f|DE|48.967|9.017|8f|40f
+Satteldorf|zateldorf;zattel'dorf;sa te er duo fu;zatterudorufu|6f|DE|49.170|10.080|8f|3zs
+Zemeş|taslaul de sus;tazlau de sus|6d|RO|46.583|26.417|8i|3zn
+Sumiswald|zumisval'd;su mi si wa er de|9b|CH|47.027|7.745|9x|3zb
+Żołynia|zolynia|1qs|PL|50.162|22.308|9u|3yx
+Zagórz|zagirja;zagoza;zagozh;zaguzh;zgwrd|1qs|PL|49.515|22.267|9u|3yh
+Arpaçay|arpachaj;sarusat;zarsat;zarusat|10p|TR|40.845|43.327|8s|3ye
+Jacou|jacon;zhaku;jkw;ya ku|1m2|FR|43.661|3.912|98|3xz
+Mysłakowice|myslakowice;zillerthal-erdmannsdorf|18v|PL|50.841|15.779|9u|3xo
+Zapata|carrizo|298|US|26.907|-99.271|2f|3xd
+Zbąszynek|neu bentschen;zbonshinek;zbonsineka;ci bang xi nei ke|195|PL|52.243|15.817|9u|3wx
+Interlaken|entrelagos;interlacus;zin;antrlakn;ayntrlakn|9b|CH|46.684|7.866|9x|3wr
+Zebrzydowice||22n|PL|49.878|18.611|9u|3w6
+Sargans|senegaunis;zka;zargans;sa gan si;srgan|254|CH|47.049|9.441|9x|3w5
+Sollenau|zollenau;suo lei nao|18q|AT|47.898|16.248|9r|3vy
+Sevenum|zaerem|17n|NL|51.413|6.037|8a|3vv
+De Westereen|de westerein;zwaagwesteinde|p1|NL|53.257|6.036|8a|3vq
+Zapfendorf|capfendorf;cha pu fen duo fu|8c|DE|50.018|10.932|8f|3vd
+Jouars-Pontchartrain|jouars;zhuar-ponshartren|2jm|FR|48.789|1.899|98|3v8
+Zavallya|zaval'e;zaval'ye;zavallja|12t|UA|48.214|30.016|8v|3v6
+Zakharivka|frunzivka;frunzovka;zakhar'yevka;zakharovka|1m6|UA|47.332|29.759|8v|3v3
+Zhaqsy|dzhaksy;zhaksy|1n|KZ|51.911|67.317|5h|3ux
+Zhdanovichy|zhdanovicha;zhdanovichi|1e4|BY|53.943|27.425|94|3uw
+Brig|briga-glis;brigue;brigue-glis;zdl;buriku|2dc|CH|46.317|7.983|9x|3uw
+Zürich (Kreis 8) / Seefeld|zuerich kreis 8 seefeld;seefeld|2je|CH|47.355|8.555|9x|3uu
+Soleuvre|zolver;zolwer|e3|LU|49.521|5.938|90|3uk
+Zlynka|novoukrainsk;zlinka|12t|UA|48.485|31.539|8v|3ud
+Zebulon|zebjulon;zbylan karwlynay shmaly|1k2|US|35.824|-78.315|47|3tw
+Zapotlán de Juárez|zapotlan|uo|MX|19.977|-98.864|40|3tt
+Zürich (Kreis 8) / Weinegg|zuerich kreis 8 weinegg;weinegg|2je|CH|47.352|8.570|9x|3tj
+Žalec|obcina zalec;jaretsu|2l9|SI|46.252|15.165|8y|3tb
+Zaymishche|zajmishhe;zajmisjtsje|by|RU|52.726|32.233|96|3ta
+Zakan-Yurt|prigorodnoe;prigorodnoye;romanovskaja;romanovskaya;sakan-jurt|gg|RU|43.262|45.423|96|3t7
+Zruč nad Sázavou|zruc|25m|CZ|49.740|15.106|9a|3st
+Zborište||oe|BA|45.146|16.017|9f|3sq
+Zubutli-Miatli|zabutli-miatli|1uo|RU|43.199|46.812|96|3sm
+Az Zāwiyah|ez zawiya;ez zawye;zawiya;zawiyah;alzawyt|0|PS|32.096|35.040|66|3sl
+Zeytinliova|palamut;yavakoy;yayakoy|1bd|TR|38.991|27.676|8s|3s9
+Zacoalpan|zacualpa;zacualpan|sh|MX|16.745|-98.288|40|3s4
+Zacualpan|zacoalpan;zacualpa;zacualpam|1hx|MX|21.247|-105.166|3w|3rx
+Zolotukhino||14t|RU|52.084|36.378|96|3rq
+Seifhennersdorf|wodowe hendrichecy;zajfkhenersdorf;zajfkhennersdorf;zaruz;zeifhennersdorfa|20s|DE|50.935|14.602|8f|3ri
+Jarnac|iarnacum;zharnak;jrnak;ya er na ke|1l8|FR|45.682|-0.173|98|3ri
+Zdovbytsya|zdolbica;zdolbitsa;zdovbicja|1vn|UA|50.496|26.241|8v|3qy
+Santa María Zacatepec|zacatepec|1ly|MX|16.764|-97.990|40|3qu
+Zharkovskiy|zharkovskij;zjarkovskij|2bw|RU|55.849|32.270|96|3q9
+Záhony|zakhon'|26p|HU|48.409|22.176|8j|3pj
+Zimmi|zimi|24v|SL|7.314|-11.308|l|3p8
+Zsámbék||1pl|HU|47.548|18.720|8j|3p3
+Zator||175|PL|49.996|19.438|9u|3or
+Suderburg|zuderburg;su de er bao|18t|DE|52.896|10.451|8f|3oq
+Sennwald|zennval'd;zenvald;sen wa de|254|CH|47.261|9.503|9x|3og
+Zeeland|op-zeeland;seelandt;selant;zelant;zelland|1k0|NL|51.697|5.676|8a|3ny
+Ziduri|costienii de jos|cq|RO|45.300|27.083|8i|3nk
+Zasechnoye|zasechnoe;zasetsjnoje;zosechnoye|1pd|RU|53.109|45.079|96|3nh
+Zaykovo|zajkovo|26f|RU|57.561|62.757|7p|3nf
+Zăbala|zabola|it|RO|45.900|26.183|8i|3nd
+Żurawica||1qs|PL|49.823|22.789|9u|3mm
+Ẕur Hadassa|tsur hadassa;zwr hdsh|y4|IL|31.719|35.097|6d|3mk
+Zabierzów|comuna de zabierzow;gmina zabezhuv;gmina zabierzow;zabezhuv|175|PL|50.114|19.798|9u|3m9
+Gornje Živinice|muslimanske zivinice;zivinice gornje|oe|BA|44.429|18.617|9f|3lh
+Zoar||2gt|ZA|-33.496|21.444|o|3lf
+Blahodatne|biliche;bilicze;blagodatne;vilichi;zhovtneve|2fc|UA|50.664|24.249|8v|3l8
+Znamensk|snamensk;velau;veluva;wehlau;znamenskas|zk|RU|54.614|21.227|8u|3js
+Bad Saarow|bad zarov;bad-zarov;zarow;ba te sa luo|be|DE|52.283|14.067|8f|3jm
+Sulzberg|zul'cberg;zulcberg|8c|DE|47.660|10.350|8f|3jf
+Saryg-Sep|saryy-sey;saryye-sep;znamenka;znamenskiy|2bu|RU|51.491|95.561|6k|3ja
+Zyukayka|ziukajka;zjukajka|1ph|RU|58.204|54.708|7p|3ik
+Zmajevo|alt-keer;alt-ker;altwiesen;backa dobra;gross-ker|2f8|RS|45.454|19.691|8e|3ib
+Jonzac|zhonzak;zonzak;jonzakku;rong zha ke|1l8|FR|45.446|-0.435|98|3ho
+Zătreni|zatrenii|2fm|RO|44.767|23.850|8i|3ho
+Seeon-Seebruck|seon-seebruck;zeeon-zeebruk;zeon-zebruk;sai weng-sai bu lu ke;zyywn-zybrwk|8c|DE|47.967|12.467|8f|3hd
+Sachseln|zaksel'n|1m0|CH|46.867|8.233|9x|3hb
+Zeebrugge|seebruegge;zebrjuge;zebrjugge;zeebruges;zeebrygge|oo|BE|51.329|3.182|8h|3h0
+Ziabar (Gaskar)|gaskar;zeyabar;zia' bar;ziabar;ziabera|qh|IR|37.426|49.246|7e|3h0
+Zduny|zduni;zi du nei|rv|PL|51.646|17.377|9u|3gy
+Zavetnyy|zavetnyj|145|RU|44.932|41.137|96|3gm
+Zovuni|molla kasum|4h|AM|40.511|44.439|7q|3gk
+Zapolyarnyy|zapoljarnyj|13f|RU|67.496|63.733|96|3gc
+Zeltweg|cel'tveg;celtveg;ce er te wei ge|25l|AT|47.183|14.750|9r|3fz
+Geneva|dzeniva;zheneva;zheniva;jenebha;jie ni wa|2k|US|31.033|-85.864|2f|3fw
+Zumpahuacán||nx|MX|18.916|-99.566|40|3fm
+Zlaté Hory|cukmantl;zlate horai;zlate hori;zlate khori;zlate-gori|1mp|CZ|50.264|17.396|9a|3fi
+Cvikov|zwickau;ci wei ke fu|17b|CZ|50.777|14.633|9a|3f7
+Osage Beach|osb;zebra|1ee|US|38.130|-92.653|2f|3f5
+Zumikon|cumikon;chu mi kong|2je|CH|47.332|8.623|9x|3ew
+Surwold|zurvol'd;zurvold;su er wo er de|18t|DE|52.978|7.515|8f|3et
+Seckach|zekakh;zekkakh;sai ka;zekkaha|6f|DE|49.442|9.334|8f|3es
+Gedinne|djedene;zhedin;re di ne;zhwdyn|2g3|BE|49.980|4.937|8h|3eo
+Zimandu Nou|zimandul-nou|4g|RO|46.283|21.400|8i|3ek
+Salzhausen|zal'ckhauzen;zalckhauzen;sa er ci hao sen|18t|DE|53.223|10.170|8f|3ee
+Zell||1v0|DE|50.029|7.182|8f|3ea
+El Zapote|zapote|xp|MX|21.113|-102.806|40|3e9
+Zhalghyztobe|zhangiztobe;zhangyz tyube|mj|KZ|49.211|81.216|5h|3e8
+Zverinogolovskoye|swerinoglowskaja;zveringolovskoye;zverinogolovskiy;zverinogolovskoe;zverinogolovskoje|14s|RU|54.454|64.852|7p|3e8
+Al Jīzah|jiza;jizah;jize;ziza;aljyzt|3d|JO|31.699|35.955|5i|3e5
+Sevelen|sevelen sg;zefelen;zevelen;sai wo lun|254|CH|47.122|9.486|9x|3e0
+Zăbrani|gutenbrunn;guttenbrunn;guttennbrunn;temeshidegkut;zabrany|4g|RO|46.067|21.550|8i|3e0
+Topliceni|zgirciti|cq|RO|45.417|27.000|8i|3di
+Zawidów|seidenberg;zavidov;zavidova;zaviduv;zha wei du fu|22n|PL|51.025|15.062|9u|3d8
+Zevgolateió|tranozevgolateio;zevgolateion;zevgolatio;zevgolation|1p4|GR|37.933|22.800|8d|3d7
+Żarki|zharki;zha ji;zrqy|22n|PL|50.625|19.364|9u|3d7
+Wervicq-Sud|vervik-sjud;wervik-zuud;zuid-wervik;nan wei er wei ke|u5|FR|50.775|3.042|98|3cy
+San Miguel Zozutla|san miguel;zozutla|1sb|MX|18.754|-97.655|40|3cv
+Sigriswil|zigrisvil';xi ge li si wei er|9b|CH|46.717|7.713|9x|3cl
+Zaozyornoye|jaly-mojnak;zaozerne;zaozernoe|5x|UA|45.158|33.279|9h|3cc
+West Wendover|vehst vednovehr;vest vendover;zapaden uendouvur;wst wndwr nwada;wyst wyndwfyr|1ia|US|40.739|-114.073|2n|3ba
+Zasosna||8r|RU|50.631|38.397|96|3b3
+Sidi Smai’il|sidi smail;sidi smaine;sidi-smain;zaouia sidi smain|ep|MA|32.825|-8.511|d|3av
+Zalamea de la Serena||o0|ES|38.651|-5.661|91|3ap
+Zongozotla||1sb|MX|19.979|-97.728|40|3ai
+Zabrišće||oe|BA|43.792|16.942|9f|3ad
+Zonnemaat||q5|NL|51.931|6.062|8a|3a2
+Żabno|zadno;zhabno;zabnw;zha bu nuo|175|PL|50.133|20.886|9u|3a2
+Jargeau|jargolium;zharzho;jrgw;ya er ruo|fs|FR|47.863|2.126|98|39p
+Zoeterwoude-Dorp|zoeterwoude|24g|NL|52.120|4.496|8a|39i
+Zuzwil|zuzwil sg|254|CH|47.475|9.112|9x|39e
+Zachepylivka|zacepilivka;zachenilovka;zachepilivka;zachepilovka|11u|UA|49.194|35.239|8v|395
+Bad Zurzach|bad-curcakh;zurzach;zurzacha;bad tswrtsy;bad zywrzash|5|CH|47.588|8.294|9x|391
+Grand Forks|grand-forks;zgf|br|CA|49.033|-118.436|58|38w
+Zăpodeni||2dt|RO|46.750|27.650|8i|38v
+Zăvoi|zavoiu|ej|RO|45.517|22.417|8i|38t
+Swan River|svon river;zjn;tian e he|1be|CA|52.106|-101.268|5a|38m
+Zollikerberg||2je|CH|47.345|8.601|9x|38b
+Kultuk|zabaykalsk|21e|RU|51.721|103.696|6a|37b
+Zaḩar|zhr|wv|JO|32.567|35.778|5i|37a
+Shimorskoye|gryaznovka;shimorskoe;sjimorskoje;zhimorskoye|1jf|RU|55.328|42.026|96|377
+Kiszombor|zombor|iy|HU|46.183|20.433|8j|36r
+Plandište|mariolana;plandishte;planduliste;zichidorf;zichifalva|2f8|RS|45.227|21.122|8e|36i
+Sörup|soerup;zerup;zjorup;se lu pu|20y|DE|54.717|9.667|8f|36e
+Seßlach|sesslach;zeslakh;zeslax;sai si la;zesuraha|8c|DE|50.190|10.842|8f|35k
+Żelechów|zelechuw;zelehova;zhelekhov;zhelekhuv;re lai hu fu|1ci|PL|51.811|21.897|9u|35j
+Zirgan||1um|RU|53.222|55.919|7p|35f
+Singuilucan|zinguilucan|uo|MX|19.969|-98.519|40|358
+Žiežmariai|zeizmariai;zhezhmarjaj;zhezhmaryay;zhiyezhmaryai;zhizhmory|10z|LT|54.807|24.441|9s|34s
+Zumpahuacán||nx|MX|18.837|-99.581|40|34o
+Sennfeld|zenfel'd;zenfeld;zennfel'd;sen fei er de;znfld|8c|DE|50.039|10.260|8f|34m
+Zörbig|zoerbig;cerbig;cjorbig;ce er bi xi;tswrbygh|20t|DE|51.629|12.117|8f|34k
+Villa Basilio Nievas|zonda|1z2|AR|-31.550|-68.733|1t|346
+Sindi|sindis;tsintengof;zinten;zintenhof;syndy|1so|EE|58.401|24.668|9l|344
+Zell am Main|cel na majni;cel'-am-majn;cell'-na-majne;zell;mei yin he pan ce er|8c|DE|49.812|9.870|8f|343
+Berzovia|bersovia;berzobis;jidovin;zsidovin|ej|RO|45.426|21.628|8i|33z
+Zolling|coling;colling;cuo ling;tswlyng|8c|DE|48.450|11.767|8f|33x
+Zabolotiv|zablotov;zablotow;zablotuv;zabolotov|xb|UA|48.471|25.286|8v|33x
+Sierning|zirning;xi er ning|2cj|AT|48.043|14.309|9r|33t
+Zelenikovo|zelenikove|2j0|MK|41.884|21.588|9i|33o
+Zagnitkiv|zagnitkov;zahnitkiv|1m6|UA|48.049|28.892|8v|334
+Zacate Colorado||2e7|MX|20.497|-97.524|40|31s
+Zavetnoye|rot front;zavetnoe;zavetnoje;zavetnyy|25b|RU|44.749|41.599|96|318
+Cerknica|cerknicja;circonio;obcina cerknica;zirknitz;cai er ke ni cha|fv|SI|45.793|14.363|8y|314
+Delvinë|del'vina;delvina;delvino;delvinon;zelvinou|2f5|AL|39.951|20.098|9m|30s
+Zürich (Kreis 4) / Werd|zuerich kreis 4 werd;werd|2je|CH|47.372|8.526|9x|30n
+Zuidlaren|sudlaren;zaountlaren;ze yi de la lun|lx|NL|53.094|6.682|8a|30h
+Soyatitán|zoyatitan|go|MX|16.294|-92.424|40|30g
+Zwettl Stadt|zwettl;zwettl-niederoesterreich|18q|AT|48.607|15.167|9r|30c
+Zatyshshya|zatish'ye;zatishshja|1m6|UA|47.334|29.873|8v|30c
+Bromont|bromon;zbm;brwmwn;brwmwn kbk|1t8|CA|45.317|-72.649|56|307
+Zbýšov|zbeschau;zbishov;zbisova;zbysov u brna;zi bi shao fu|yc|CZ|49.155|16.350|9a|302
+Süderbrarup|sonder brarup;suederbrarup;ziderbrarup;zjuderbrarup;xu de er bu la lu pu|20y|DE|54.633|9.783|8f|2zz
+Zinacantán|zinacatan|go|MX|16.760|-92.723|40|2zo
+Zambrano||ox|HN|14.267|-87.400|53|2zl
+Jacob-Bellecombette|jacob;zhakob-bel'kombett|5y|FR|45.558|5.915|98|2z9
+Zaberfeld|caberfel'd;caberfeld;cha bei er fei er de;zabr fyld|6f|DE|49.056|8.927|8f|2yr
+Zarichchya|zarech'ye;zaricca;zazheche|xb|UA|48.521|24.649|8v|2yg
+Sigmaringendorf|zigmaringendorf;xi ge ma lin gen duo fu|6f|DE|48.066|9.262|8f|2yb
+Zdice|zditz;zi di cai|25m|CZ|49.912|13.977|9a|2y0
+Sailauf|zajlauf;zaylauf;sai lao fu;sylf;zairaufu|8c|DE|50.025|9.259|8f|2xv
+Solotvyn|solotvin;solotvina;solotwina;zolotvina|xb|UA|48.702|24.422|8v|2xn
+Żarki||175|PL|50.083|19.352|9u|2xd
+Zoquite|zoquite de abajo|2i8|MX|22.785|-102.422|40|2x8
+Zhireken|zjireken|2i6|RU|52.827|117.307|5w|2wm
+Zahānah|zana|9z|TN|37.040|10.039|1e|2wl
+Zschadrass||20s|DE|51.138|12.818|8f|2wj
+Juillan|julhan;zhjujan;zhujan;rui yi lang|1m2|FR|43.199|0.026|98|2wf
+Sempach|zempakh;sampk;sen pa he|197|CH|47.136|8.191|9x|2wa
+Az Zabābidah|az zababida;az zababide;ez zababida;zababida;alzbabdt|0|PS|32.387|35.324|66|2w7
+Zhaishi Miaozu Dongzuxiang|chai-shih-chen;chiu-sui-ning;chzhaysichzhen;jiusuining;sui-ning|vf|CN|26.501|110.044|78|2w6
+Jouarre|zhuarr;ru a er|2jm|FR|48.927|3.132|98|2vy
+Ostseebad Zinnowitz|zinnowitz|1d5|DE|54.077|13.911|8f|2vs
+Grindelwald|grindel'val'd;grindelvald;zhj;ge lin de wa;gryndlwald|9b|CH|46.624|8.036|9x|2vm
+Gelos|zhelos;re luo|1l8|FR|43.283|-0.371|98|2vk
+Kholm-Zhirkovskiy|kholm;kholm zhirkovskij;kholm zjirkovskij;kholm-zhirkovskij;zhirkovskiy|23e|RU|55.519|33.473|96|2vi
+Zagra||9w|RO|47.333|24.283|8i|2vh
+Mayrhofen|mairhofen;majerkhofen;majrgofen;majrkhofen;zillertal|2bx|AT|47.167|11.867|9r|2vc
+Živinice||1uw|BA|44.548|17.374|9f|2va
+Zelienople||1pc|US|40.795|-80.137|47|2v1
+Zibido San Giacomo||18c|IT|45.360|9.111|9c|2ux
+Zagyvarékas||ys|HU|47.267|20.133|8j|2us
+Zaplavnoye|zaplavnoe;zaplavnoje|2f9|RU|48.705|45.023|9t|2ul
+Sonnewalde|grozisco;zonevalde;zonneval'de;suo nei wa er de;znnwald|be|DE|51.692|13.647|8f|2uk
+Zugliano-Terenzano-Cargnacco||p2|IT|46.008|13.217|9c|2uf
+Zuid-Berghuizen||1o1|NL|52.301|6.933|8a|2u8
+Simbach|markt simbach;simpach;zimbakh;zimbax;symbakh|8c|DE|48.566|12.739|8f|2u0
+Zliv|zliw;zi li fu|yd|CZ|49.066|14.366|9a|2tk
+Zolotkovo||2f4|RU|55.528|41.105|96|2tj
+Koloniya Zastav’ye|zastav'ye|1vn|UA|50.817|27.033|8v|2t6
+Söll|soell;zjoll'|2bx|AT|47.504|12.192|9r|2sv
+Zyryanka|novaya zyryanka;zkp;zyrjanka|1y5|RU|65.735|150.894|6p|2sr
+Zahna|cana|20t|DE|51.914|12.786|8f|2sn
+Žacléř|schatzlar;scheczler;zhaclerzh;zha ci lai ri|14e|CZ|50.663|15.911|9a|2sd
+Chkalovskoye|chkalovskoe;tsjkalovskoje;zen'kovka|1s0|RU|44.838|133.043|7m|2s6
+Zavet|sawet;zavjet;zavot;zavut;zavyet|1uc|BG|43.760|26.681|9j|2rp
+Žiri|sairach|2le|SI|46.042|14.107|8y|2ro
+Zacango||nx|MX|18.956|-99.698|40|2rm
+Zarza de Alange|zarza;zarza de san alanje;zarza de junto alange;zarza junto alange|o0|ES|38.818|-6.218|91|2rg
+Yeste|este;zoste;ysth;ysty|eu|ES|38.369|-2.318|91|2rg
+Seekirchen am Wallersee|seekirchen;seekirchen markt;seekirer am wollersee;zeekirkhen-am-vallerzee;zekirkhen-am-vallerze|1yi|AT|47.900|13.133|9r|2rf
+Zarcero||2m|CR|10.186|-84.391|2h|2qv
+Zornheim|cornkhajm;cuo er en hai mu|1v0|DE|49.890|8.225|8f|2qv
+Sohren|zoren;suo lun|1v0|DE|49.933|7.317|8f|2qn
+Zandak|dagbas;dagbash;zandaku;zandakua;zandaq|gg|RU|43.057|46.456|96|2ql
+Zahvizdya|zagvizda;zagvozd'ye;zagvuz'dzh|xb|UA|48.918|24.653|8v|2qi
+Juziers|zhuz'er|2jm|FR|48.991|1.848|98|2qh
+Adelboden|adel'boden;zdb;a de er bo deng;aderuboden;adlbwdn|9b|CH|46.491|7.560|9x|2qd
+Zapotitlán de Vadillo|zapotitlan|xp|MX|19.549|-103.811|40|2q2
+Zalamea la Real|zalamea|3j|ES|37.680|-6.660|91|2pe
+Jouques|jocas;zhuk;ru qu ai|1s4|FR|43.637|5.637|98|2p8
+Zacualpan de Amilpas||1fd|MX|18.784|-98.766|40|2p0
+Zaliznychne|bolgarijka;bulgarica;salisnytschne;zaliznichne;zaliznichnoe|1m6|UA|45.749|28.614|8v|2ov
+Zăvoaia|slujitorii-albesti|bc|RO|44.950|27.483|8i|2oq
+Zesgehuchten||1k0|NL|51.417|5.550|8a|2o4
+Zapotitán de Hidalgo|zapotitan|xp|MX|20.326|-103.478|40|2nt
+Zhinvali|zhinvani|1fs|GE|42.132|44.773|7d|2nq
+Seefeld in Tirol|seefeld;seefeld in tyroli;xow;zeefel'd;zefel'd-in-tirol'|2bx|AT|47.330|11.188|9r|2nk
+Złoczew|zloczew;zloceva;zlochev;zi wo qie fu;zlwzb|2kd|PL|51.417|18.604|9u|2nj
+Zarubino||1s0|RU|42.633|131.090|7m|2ni
+Zonderwijk||1k0|NL|51.411|5.394|8a|2nf
+Żernica||22n|PL|50.248|18.615|9u|2mg
+Lunca Cetățuii|lunca cetatuiei;zanca;zanea|vw|RO|47.097|27.563|8i|2m2
+Siegenburg|sigenburg;zigenburg;xi gen bao|8c|DE|48.754|11.848|8f|2ls
+Zschepplin|cheplin;csheplin;zschepplini vald;ci xie pu lin|20s|DE|51.500|12.600|8f|2lp
+Rzgów|zgova;zhgov;zhguv;zgwb|2kd|PL|51.663|19.492|9u|2lm
+Sulgen|sulgen tg;zul'gen;su er gen|29f|CH|47.540|9.186|9x|2lj
+Zumbrota|city of zumbrota;zwmbrwta|1e2|US|44.294|-92.669|2f|2lh
+Kayiry|kairi;kairy;zapadnyye kairy|11z|UA|46.945|33.706|8v|2lg
+Gevrey-Chambertin|zhevre shamberten;zhevre-shamberten;re fu lei shang bei er tan;xie fei xiang bei dan;zhwrh-shanbrtn|b6|FR|47.226|4.968|98|2l8
+Sülfeld|suelfeld;zilfeld;zjul'fel'd;xu er fei er de|20y|DE|53.800|10.233|8f|2l1
+Zakroczym|zakrochim;zakrocima;zha ke luo qi mu;zqrwzym|1ci|PL|52.434|20.612|9u|2kz
+Zletovo||1s3|MK|41.989|22.236|9i|2ks
+Zürich (Kreis 10) / Rütihof|zuerich kreis 10 ruetihof;ruetihof|2je|CH|47.414|8.479|9x|2ke
+Gétigné|gestiniacum;yestinieg;zhetin'e;zhetine;re di nie|1oy|FR|47.077|-1.248|98|2ke
+Fairview|fervju;zfw|2q|CA|56.067|-118.386|2q|2k0
+Zabolotovka||2fe|RU|50.278|39.314|96|2jw
+Zonal’noye|zonal'naya;zonal'noe;zonalnoje|32|RU|52.666|84.933|5s|2jo
+Zwierzyniec|zvezhinec;zvezhinec';zvezineca;zvjezhinec;zfyjynyts|193|PL|50.614|22.975|9u|2jl
+Giromagny|zhiroman'i;zhiromani;ji luo ma ni;jiromani|b6|FR|47.743|6.827|98|2ji
+Seengen|zeengen;zengen;sen gen|5|CH|47.325|8.207|9x|2jc
+Gévezé|geveseium;gevrezeg;zheveze;re wei ze|bn|FR|48.219|-1.790|98|2jb
+Zapotlán del Rey||xp|MX|20.466|-102.926|40|2j4
+Zsombó||iy|HU|46.326|19.975|8j|2is
+Zhemtala|zjemtala|yz|RU|43.284|43.656|96|2iq
+Zblewo|hoch stublau;zblevo|1r2|PL|53.934|18.323|9u|2in
+Zirándaro de los Chávez|zirandara;zirandaro|sh|MX|18.476|-100.979|40|2ie
+Zarraga|zarrago|44|PH|10.820|122.608|6r|2id
+Zarrentin||1d5|DE|53.551|10.915|8f|2i3
+Zhigansk|shigansk;zix;zjigansk|1y5|RU|66.766|123.374|7n|2hx
+Zrnovci|zrnovce|2jb|MK|41.854|22.444|9i|2hw
+Žrnovnica||252|HR|43.521|16.559|9v|2hi
+Zozocolco de Hidalgo|bozocalco;zozocolco|2e7|MX|20.140|-97.576|40|2hh
+Zicuirán||1dp|MX|18.878|-101.969|40|2hb
+Zugliano||2e4|IT|45.730|11.524|9c|2h5
+Zapponeta|zapponete|4d|IT|41.457|15.956|9c|2h2
+Safenwil|zafenvil';sa fen wei er|5|CH|47.322|7.983|9x|2gx
+Zingst|cingst;qin ge si te|1d5|DE|54.436|12.689|8f|2gu
+Zalalövő||2ig|HU|46.848|16.587|8j|2gr
+Zhitnevo|zjitnevo|1fi|RU|55.342|37.915|96|2gp
+Zamudio|zamudia;zamudio-derio|7z|ES|43.286|-2.870|91|2go
+Zeytindağ|resadiye|2ka|TR|38.967|27.072|8s|2go
+Sexau|zeksau;sai ke shao|6f|DE|48.102|7.908|8f|2gi
+Zagórzyce||1qs|PL|50.017|21.675|9u|2ge
+Zamostea||25n|RO|47.867|26.200|8i|2g9
+Surberg|zurberg;su er bei ge;zwrbrg|8c|DE|47.867|12.700|8f|2g8
+Hadzhidimovo|dolna-singartiya;dolno-singartiya;khadzhidimovo;shostowo;zhostovo|a2|BG|41.522|23.869|9j|2fz
+Zaton||32|RU|53.294|83.807|5s|2fp
+Zams|cams;cha mu si|2bx|AT|47.158|10.590|9r|2fg
+Zenzeli||5f|RU|45.924|47.047|8c|2ff
+Zudilovo||32|RU|53.493|83.894|5s|2fc
+Zillah|zila;jilla;jira;qi la;zylah|2g7|US|46.402|-120.262|3o|2f6
+Zöblitz|zoeblitz;ceblic;cjoblic;ce bu li ci;tswblytz|20s|DE|50.659|13.230|8f|2f2
+Jallais|zhalle;jare;jllyth|1oy|FR|47.197|-0.867|98|2ey
+Demitz-Thumitz|demic-tumic;zemicy-tumicy;de mi ci-tu mi ci|20s|DE|51.141|14.247|8f|2ew
+Żabnica||22n|PL|49.581|19.156|9u|2eo
+Zemlyansk|zemljansk|2fe|RU|51.904|38.733|96|2ef
+Zalakomár||2ig|HU|46.538|17.181|8j|2e7
+Zalesie Górne|zalese-gurne|1ci|PL|52.028|21.037|9u|2e3
+Zürich (Kreis 1) / Rathaus|zuerich kreis 1 rathaus;rathaus|2je|CH|47.372|8.545|9x|2dv
+Zabrzeg||22n|PL|49.916|18.943|9u|2du
+Zurumbeneo|zunumbeneo|1dp|MX|19.700|-101.011|40|2dq
+Žirovnice|serowitz|141|CZ|49.253|15.188|9a|2dp
+Sankt Goar|sankt-goar;sheng ge a er;zankt ghwar;zankt gwar|1v0|DE|50.149|7.707|8f|2dn
+Bad Schandau|bad shandau;bad-shandau;badsandava;zandow;ba te shang dao|20s|DE|50.917|14.155|8f|2di
+Židlochovice|gross seelowitz;zhidlokhovice;zidlohovice;ziolochovice;ri de luo huo wei cai|yc|CZ|49.040|16.619|9a|2df
+Železniki|zeleznica|2la|SI|46.225|14.172|8y|2df
+Giurgiuleşti|dzhurdzhulesht';dzhurdzhuleshti;dzhurdzhuleshty;dzhurzhuleshty;zhurzhuleshty|de|MD|45.482|28.197|8l|2de
+Zarechnyy|pobedenka;pobedinskiy;zarechnyj;zaretsjnyj|1wh|RU|53.731|39.594|96|2d9
+Žitište|bega-szent-gyorgy;begaszentgyoergy;begej sveti durad;jitiste;sankt georgen|2f8|RS|45.485|20.550|8e|2d0
+Zaytā|zeita;zyta|0|PS|32.386|35.051|66|2cs
+Ziemetshausen|cimetsgauzen;cimetskhauzen;qi mei ci hao sen|8c|DE|48.292|10.535|8f|2cp
+Zabeltitz|cabel'tic;cabeltic;zabeltitzi vald;zabl tts|20s|DE|51.351|13.505|8f|2cn
+Zhdankovskiy|zhdankovskij;zhdanovka;zjdankovskij|2bi|RU|53.753|38.180|96|2cm
+Kalynove|chapaevka;chapayevka;kalinove;zatons'ke;zatonskoe|154|UA|49.382|30.451|8v|2ci
+Zelenets|zelenec|13f|RU|61.885|50.749|96|2cg
+Zizers|cicers;zezras;zir;zizuris;qi ce si|rt|CH|46.936|9.565|9x|2bl
+Zapopan2||xp|MX|20.717|-103.400|40|2bc
+Zaklików|zaklikov;zqlyqwb|1qs|PL|50.758|22.102|9u|2bc
+Zamora||i3|HN|15.633|-86.067|53|2bb
+Zhiletovo|zhiletova;zjiletovo|zn|RU|54.692|36.022|96|2ba
+Zubrzyca Górna|felsozubrica|175|PL|49.562|19.650|9u|2az
+Zetten||q5|NL|51.928|5.714|8a|2ax
+Zell unter Aichelberg|cel pod ajkhelbergom;cell'-unter-ajkhel'berg;ai xie er shan xia cai er|6f|DE|48.649|9.571|8f|2aw
+Zheleznodorozhnyy|gerdauen;gerdauyen;girdava;shelesnodoroshnys';zeleznodoroznas|zk|RU|54.360|21.306|8u|2aw
+Zaamslag|zaomslag;zams lyg|2iz|NL|51.313|3.913|8a|2as
+Zagórów|zagorov;zagurova;zaguruv;zgwrwb;zgwrww|rv|PL|52.168|17.896|9u|2am
+Zacualpan|zacoalpan|nx|MX|18.719|-99.776|40|2ai
+Zacazonapan||nx|MX|19.073|-100.255|40|2ag
+Zagórze||175|PL|50.094|19.404|9u|2ab
+Zirahuén||1dp|MX|19.453|-101.732|40|29q
+Zharyk|saken seifullin;saken seyfullin;zharyq|10d|KZ|48.857|72.836|5h|29o
+Geneva|zheneva|ot|US|28.740|-81.115|47|29o
+Zschornewitz||20t|DE|51.716|12.400|8f|29k
+Zielonki||175|PL|50.121|19.922|9u|29k
+Zreče||2ja|SI|46.382|15.379|8y|29j
+Zahinos||o0|ES|38.331|-6.955|91|29i
+Jonquières-Saint-Vincent|jonquiera de sent vincenc;jonquieres;vincent-du-gard;zhonk'er-sen-vensan;zhonker-sen-vensan|1m2|FR|43.828|4.563|98|29e
+Złoty Stok|zloty stok;reichenstein;rowne;zloti stok;zloti stoka|18v|PL|50.445|16.876|9u|299
+Seedorf|seedorf be;seedorf i bern;zedorf;zeedorf;sai duo fu|9b|CH|47.034|7.312|9x|294
+Urzuf|primorskoye;urzufskiye;zelenoye|lr|UA|46.916|37.100|8v|28o
+Zlatar|zlator;zi la ta er;zlatar krwasy|144|HR|46.094|16.071|9v|28n
+Selzach|zel'cakh;sai er cha he|23q|CH|47.205|7.455|9x|28k
+Zemmer||1v0|DE|49.900|6.700|8f|28k
+Zembrzyce|zambrzyce|175|PL|49.775|19.601|9u|28k
+Zhuravka||gj|UA|50.481|32.595|8v|28k
+Zhavoronki|zjavoronki|1fi|RU|55.649|37.101|96|28j
+Houston|zho|br|CA|54.400|-126.670|58|284
+Zakharovo|zakharovo pervoye|1wh|RU|54.366|39.279|96|282
+Siershahn|zirskhan;xi er si ha en|1v0|DE|50.486|7.780|8f|27z
+High Prairie|khaj preri;zhp|2q|CA|55.433|-116.486|2q|27y
+Ziesar|ciezar;cizar;qi sa er;tsyzar|be|DE|52.266|12.290|8f|27v
+Zabok||144|HR|46.029|15.915|9v|27t
+Zoquitlán||1sb|MX|18.335|-97.017|40|27l
+Seeshaupt|zeeskhaupt;zesgaupt;zeskhaupt;zeyeshaupt;sai si hao pu te|8c|DE|47.825|11.302|8f|27i
+Sagard|zagard;sa jia er de;sgrd|1d5|DE|54.526|13.554|8f|27f
+Subingen|zubingen;su bin gen|23q|CH|47.199|7.619|9x|278
+Gimont|zhimon;ji meng|1m2|FR|43.626|0.877|98|278
+Zapotlán||nx|MX|19.547|-98.903|40|275
+Zhuoyang|zhuoyang xiang;zhuo yang;zhuo yang xiang|p4|CN|26.630|119.022|78|26m
+Seeg|zeg;sai ge;zeku|8c|DE|47.650|10.600|8f|26l
+Signau|zignau;xi ge nao|9b|CH|46.919|7.724|9x|26d
+Žlutice|luditz;zhlutice;ri lu ji cai|10m|CZ|50.092|13.163|9a|269
+Zellwood||ot|US|28.731|-81.601|47|269
+Zweisimmen|cvajzimmen;zweisimmeni vald;ci wei xi men|9b|CH|46.555|7.373|9x|265
+Sibbesse|zibbesse;zibese;xi bei sai|18t|DE|52.050|9.900|8f|262
+Zoyatzingo|san antonio zoyatzingo|nx|MX|19.090|-98.784|40|25n
+Zistersdorf|cistejov;cistersdorf;qi si te si duo fu|18q|AT|48.543|16.761|9r|25k
+Zákupy|reichstadt|17b|CZ|50.685|14.645|9a|25k
+Zacaola|san miguel zacaola;zanaola|1sb|MX|18.881|-97.848|40|25j
+Zašová|zaschau|2j7|CZ|49.474|18.044|9a|25i
+Zürich (Kreis 2) / Unter-Leimbach|zuerich kreis 2 unter-leimbach;unterleimbach|2je|CH|47.334|8.514|9x|256
+Genech|zhenesh;re nei shen|u5|FR|50.531|3.217|98|24q
+Josselin|iosselina;josilin;zhoslen;zhosselen;josuran|bn|FR|47.957|-2.547|98|24k
+Sochós|sokhos;sukho;zokhos|fg|GR|40.818|23.355|8d|24c
+Zákányszék|szegi tanya|iy|HU|46.275|19.890|8j|24b
+Zunilito||25o|GT|14.613|-91.510|31|249
+Zuid-Beijerland|zuidbeierland|24g|NL|51.751|4.368|8a|244
+Murafa|staraya murafa;zhdanovo|2eu|UA|48.768|28.216|8v|243
+Zuienkerke|zuujnkerke;zuyenkerke|oo|BE|51.265|3.155|8h|240
+Gilly-sur-Isère|gilly;zhii-sjur-izer;zhiji sir izer|5y|FR|45.659|6.351|98|240
+Ždánice|steinitz;zhdanice;ri da ni cai|yc|CZ|49.067|17.028|9a|23l
+Sulzburg|zul'cburg;zulcburg;zulsburq;su er ci bao;zwltsbwrg|6f|DE|47.841|7.708|8f|23h
+Zapoapan||2e7|MX|18.840|-96.993|40|23g
+Soyen|zoen;zojen;zoyen;suo yi en;zwyn|8c|DE|48.108|12.210|8f|23c
+Karakurt|caracurt;karakourt;karakurti;zhovtneve;zhovtnevoe|1m6|UA|45.641|28.705|8v|237
+Slavonice|slavonices;zlabings;si la wo ni cai|yd|CZ|48.998|15.352|9a|236
+Zipári|zeparion;ziparion|245|GR|36.877|27.205|8d|236
+Zapotitlán|salinas;zapotitlan salinas|1sb|MX|18.330|-97.474|40|230
+Zebrzydowice||22n|PL|50.100|18.500|9u|230
+Zújar||3j|ES|37.543|-2.842|91|22z
+Zhelyabovka|andreevka;chaja;zheljabovka|5x|UA|45.399|34.758|9h|225
+Zhuravki|seit-ehli|5x|UA|45.126|35.215|9h|222
+Zilzie||1t9|AU|-23.289|150.798|82|21u
+Cybinka|cibinka;ziebingen;qi bin ka|195|PL|52.194|14.796|9u|21r
+Zona Urbana Ejido Isla Mujeres||1tf|MX|21.225|-86.854|2b|21p
+Zhukovka|zjukovka|1fi|RU|56.483|37.517|96|21j
+Zopoco|zocopo|nx|MX|19.840|-102.075|40|21e
+Sigmarszell|zigmarscel;zigmarscell';xi ge ma er si ce er|8c|DE|47.583|9.767|8f|21d
+Sengenthal|zengental;zengental';sen gen ta er|8c|DE|49.233|11.467|8f|215
+Zunzgen|cuncgen;cong ci gen|7w|CH|47.449|7.808|9x|214
+Zărand||4g|RO|46.400|21.650|8i|211
+Zbiroh|zbirog;zbirokh;zbirow;zi bi luo he|1qq|CZ|49.860|13.773|9a|20x
+Zaliztsi|zalizci;zaliztsy;zalos'tse stare;zalosce;zalozce|295|UA|49.792|25.373|8v|20k
+Biała|biala;biala prudnicka;bila;bjala;zuelz|1my|PL|50.386|17.660|9u|20d
+Zelënyy Bor|zelenyj bor|146|RU|53.622|91.615|6k|20c
+Seiffen|seiffeni vald;zajfen;sai fen|20s|DE|50.650|13.450|8f|208
+Zhilëvo|zjilevo|1fi|RU|55.014|38.011|96|208
+Zephyrhills North|zephyrhills north cdp|ot|US|28.252|-82.166|47|208
+Partyzans’ke|partizans'ke;partizanske;partizanskoye;partyzanske;zhal'bivka|l8|UA|48.587|34.809|8v|1zz
+Heidenheim|gajdengajm;haydenhaym;khajdenkhajm;zni|8c|DE|49.017|10.743|8f|1zx
+Pálairos|zavedha|2gi|GR|38.783|20.882|8d|1zx
+Pervorosiyskiy|pervorossijskoe;pervorossiyskoye;zubovka;zubovskiy|0|KZ|49.717|83.849|5h|1zr
+Samerberg|zamerberg;sa mo bei ge;zamrbrg|8c|DE|47.777|12.191|8f|1zd
+Zipiajo||nx|MX|19.794|-101.552|40|1z6
+Zoatecpan||1sb|MX|19.934|-97.620|40|1z0
+Zell||2bx|AT|47.583|12.150|9r|1yv
+Zarzecze||1qs|PL|50.528|22.195|9u|1yt
+Zolotoye Pole|cjurikhtal';dzhajlav-saraj;zolote pole;zolotoe pole|5x|UA|45.128|34.991|9h|1yn
+Gémozac|gemozak;zemozak;zhemozak;re mo zha ke|1l8|FR|45.569|-0.675|98|1ym
+Sasbachwalden|zasbakhval'den;zasbakhvalden;sa si ba wa er deng|6f|DE|48.617|8.133|8f|1yl
+Klein Wanzleben|klajn-vancleben;littjen wanzlae;littjen wanzleben;zuckerdorf klein wanzleben|20t|DE|52.070|11.366|8f|1yl
+Zalesnoye||199|UA|48.031|38.809|8v|1yj
+Zillisheim|zillisajm|rq|FR|47.696|7.297|98|1yh
+Silz|zil'c|2bx|AT|47.267|10.933|9r|1yg
+Sambo Creek|crique;sambo;sambo creeck;zambo;zambo crique|5m|HN|15.817|-86.683|53|1yc
+Néa Zíchni|ichna;nea zikhna;nea zikhni;neja zikhni;zichne|fg|GR|41.032|23.829|8d|1ya
+El Zapotal del Norte|el zapotal;zapotal del norte|io|HN|15.517|-88.050|53|1xo
+Sulzemoos|sulzermoos;zul'cemos;zulcemos;su er ce mo si;zwltsmws|8c|DE|48.291|11.264|8f|1xn
+Sauldorf|zaul'dorf;zauldorf;shao er duo fu|6f|DE|47.944|9.108|8f|1xh
+Zamostochye|zamastochcha;zamostoch'e|1e4|BY|53.820|27.869|94|1xg
+Veliki Drvenik|drivenik;drvenik;drvenik veliki;veli drvenik;zirona|252|HR|43.450|16.150|9v|1xg
+Rognan|zxm|1js|NO|67.100|15.391|97|1xf
+Zaborze||175|PL|50.022|19.241|9u|1x5
+Zacualpan|zacualpa|sh|MX|17.089|-100.326|40|1x4
+Zhongdeng|chung-teng;chung-teng-ts'un;zhongdengcun|29k|CN|39.591|117.353|78|1x1
+'t Zand|zand|1kc|NL|52.837|4.756|8a|1x1
+Zona 179||7y|IT|41.003|15.619|9c|1ws
+Zsámbok||1pl|HU|47.544|19.610|8j|1wq
+Zlataritsa|slatariza;zlatarica;zlataritza|2e3|BG|43.050|25.900|9j|1wk
+Sobotín|zoptau|1mp|CZ|50.010|17.091|9a|1wk
+Trzcińsko Zdrój|bad schonfliess;schonfliess;trzcinsko-zdroj;zdroj schonfliess|2go|PL|52.965|14.607|9u|1wi
+Princeton Junction|ztj|1if|US|40.317|-74.620|47|1wh
+Gergy|zherzhi|b6|FR|46.876|4.945|98|1we
+Zmeyka|zmejka|25b|RU|44.143|43.121|96|1w7
+Zabłudów|zabludow;zabludau;zabludiv;zabludov;zabludova|1qt|PL|53.014|23.338|9u|1w4
+Zhaogezhuang|chao-ko-chuang|29k|CN|39.784|117.196|78|1vu
+San Martín de Zula|martin de zula;zula|xp|MX|20.409|-102.728|40|1vg
+Seehausen am Staffelsee|seehausen a. staffelsee;seehausen am staffesee;zeekhauzen-am-shtaffel'zee;zegauzen-am-shtaffel'ze;zekhauzen am shtafelze|8c|DE|47.689|11.185|8f|1v4
+Sontecomapan|zontecompapan;zoutecomapan|2e7|MX|18.503|-95.035|40|1v1
+Zschortau||20s|DE|51.479|12.359|8f|1v0
+Zastávka|bozi pozehnani;segen gottes;zastavka u brna|yc|CZ|49.188|16.363|9a|1ut
+Simpelveld|zumpelveld|17n|NL|50.834|5.982|8a|1ut
+Ẕur Moshe|tsur moshe;tsur mosheh;zwr msh|fa|IL|32.298|34.913|6d|1uo
+Złotniki Kujawskie|zlotniki kujawskie;zlotniki-kujavske|14u|PL|52.899|18.146|9u|1uo
+Zaratán||19n|ES|41.660|-4.784|91|1uj
+Zau de Câmpie|mezozah|1g8|RO|46.614|24.131|8i|1uh
+Sugenheim|zugengajm;zugenhaym;zugenkhajm;su gen hai mu|8c|DE|49.603|10.436|8f|1uc
+Zlătunoaia|stanesti;zlatunoaia mare|b1|RO|47.650|27.007|8i|1ua
+Zagorá||16w|GR|39.450|23.100|8d|1u9
+Jard-sur-Mer|jard;jard-la-montagne;zhar-sjur-mer;bin hai ya er;jrd-sr-mr|1oy|FR|46.415|-1.576|98|1ts
+Žehra|schigra;sygura;zhegra;zhehgra;zhekhra|13z|SK|48.980|20.792|8g|1tk
+Ostseebad Sellin|sellin;zellin|1d5|DE|54.378|13.694|8f|1ti
+Tynset|kommun tynset;tjunset;tonset;tynsets kommun;zmx|uc|NO|62.276|10.782|97|1tg
+Zbrosławice|zbroslawice|22n|PL|50.416|18.754|9u|1t5
+Żarki-Letnisko||22n|PL|50.623|19.275|9u|1t4
+Zlatibor|kraljeva voda;kraljeve vode;partizanska voda;partizanske vode;partizanske vode sa palisadom|f6|RS|43.729|19.700|8e|1t4
+Zolotyy Potik|potok;potok zloty;zolotij potik;zolotoy potok|295|UA|48.910|25.339|8v|1t3
+Murgia|murguia;murguia zuya;zuya|7z|ES|42.957|-2.819|91|1t0
+Żelistrzewo||1r2|PL|54.678|18.417|9u|1t0
+Zhiryatino|zhirjatino;zjirjatino|by|RU|53.223|33.731|96|1sk
+Sarmenstorf|zarmenstorf;sa men si tuo fu|5|CH|47.311|8.249|9x|1si
+Zelyony Gorod|zeljonyj gorod;zielonyj gorod|1jf|RU|56.178|44.074|96|1si
+Zeltingen-Rachtig|cel'tingen-rakhtig;celtingen-rakhtig;ce er ting gen-la di xi|1v0|DE|49.950|7.017|8f|1sh
+Żurowa||175|PL|49.826|21.169|9u|1sh
+Geneva|zheneva|2g7|US|48.746|-122.402|3o|1sh
+Zurgena||3j|ES|37.342|-2.040|91|1sd
+Salmtal|zal'mtal';zalmtal;sa er mu ta er|1v0|DE|49.933|6.850|8f|1sc
+Arosa|araus;arosa bahnhof;aroza;zde;a luo sa|rt|CH|46.778|9.676|9x|1s3
+Zeddam||q5|NL|51.903|6.260|8a|1s1
+Zhuqi|chu-ch'i;chuki;zhuqi xiang;zhu qi;zhu qi xiang|p4|CN|26.149|119.102|78|1rw
+Seitingen-Oberflacht|zajtingen-oberflakht|6f|DE|48.017|8.717|8f|1ru
+Seedorf|zedorf|20y|DE|54.050|10.417|8f|1rt
+Zula|santiago zula|nx|MX|19.220|-98.889|40|1ro
+Zeilarn||8c|DE|48.300|12.843|8f|1rn
+Zevenhuizen||q5|NL|52.218|5.978|8a|1rm
+Zomba||2ac|HU|46.411|18.566|8j|1ri
+West Lafayette|zapadnyj lafajet|1mg|US|40.275|-81.751|47|1ri
+Zeiskam|cajskam;cai si ka mu|1v0|DE|49.233|8.247|8f|1rf
+Sauensiek|sounsiek;zauehnzik;zauensik;shao en xi ke;zauenjiku|18t|DE|53.383|9.600|8f|1rd
+Sayulilla|sayulita;zayulilla|1hx|MX|22.438|-105.391|3w|1r9
+Zell im Fichtelgebirge|cel im fikhtelgebirge;cel'-im-fikhtel'gebirge;cell';zell;zl aym fyshtl gbyrgh|8c|DE|50.135|11.823|8f|1r7
+Zhongchao|chung-ch'ao;chung-ch'ao-so|sj|CN|26.137|109.220|78|1qu
+Selmsdorf|zel'msdorf;zelmsdorf;sai er mu si duo fu|1d5|DE|53.882|10.860|8f|1qt
+Zuidbroek|zuidbreek;zuidbrock;zuidbruek|s0|NL|53.163|6.861|8a|1qn
+Jaux|zho;ruo zhen|u5|FR|49.391|2.778|98|1ql
+Zelenoborsk|konda|11t|RU|61.471|64.043|7p|1qk
+Zurndorf|curndorf;zurany|cg|AT|47.983|17.003|9r|1qf
+Zotoltitlán||sh|MX|17.714|-99.292|40|1qf
+Süderlügum|suederluegum;laeigem;sonder logum;ziderligum;zjuderljugum|20y|DE|54.874|8.911|8f|1qa
+Zoppola|copule|p2|IT|45.966|12.768|9c|1q9
+Karolino-Buhaz|bugaz;karalino bugaz;karolino-bugaz;zatoka|1m6|UA|46.145|30.526|8v|1q9
+Zalas|zalesie|175|PL|50.080|19.621|9u|1q8
+Nuevo Zirosto|zirasto;zirosto|1dp|MX|19.548|-102.347|40|1q7
+Sayda|zaida;zajda;zayda|20s|DE|50.711|13.422|8f|1q3
+Kholmovka|kholmivka;zalankoj|5x|UA|44.658|33.755|9h|1q2
+Zlonice|zlonitz|25m|CZ|50.288|14.092|9a|1q0
+Zeitlofs|cajtlofs;cai te luo fu si|8c|DE|50.262|9.672|8f|1pw
+Zavet-Leninskiy|kuchuk-alkaly;zavet-leninskij;zavit-lenins'kij|5x|UA|45.863|34.392|9h|1pq
+Sauta|zauta|1hx|MX|21.721|-105.142|3w|1po
+Geneston|banaleg-ar-gevred;genestonium;zheneston;re nei si tong|1oy|FR|47.056|-1.511|98|1pl
+Gièvres|zhevr;zhjevr|fs|FR|47.278|1.669|98|1pi
+Zamárdi|balatonzamardi|23t|HU|46.885|17.954|8j|1pf
+Zubovo|shol'skiy;shola;zuboyo|2fa|RU|60.318|36.971|96|1pd
+Simmersfeld|zimersfeld;zimmersfel'd;xi mei er si fei er de|6f|DE|48.617|8.517|8f|1pb
+Sölden|soelden;soeldeni vald;z'olden;zel'den;zelden|2bx|AT|46.967|11.000|9r|1p9
+Zarós||iu|GR|35.130|24.904|8d|1p9
+Žagarė|zagares;zagory;zankare;zhagare;zhagareh|2kr|LT|56.361|23.251|9s|1p5
+Tiraspolul Nou|novotiraspol'skij;novotiraspol'skiy;slobodka;zakrepostnaya slobodka|2aq|MD|46.829|29.522|8l|1p4
+Zevenhoven||24g|NL|52.182|4.779|8a|1p4
+Zaniemyśl||rv|PL|52.156|17.162|9u|1p4
+Zhuangtou||29k|CN|39.658|117.292|78|1oy
+Zámoly||of|HU|47.317|18.408|8j|1oy
+Lukićevo|martinica;sigmundsdorf;sigmundsfeld;zsigmondfalva|2f8|RS|45.338|20.499|8e|1oq
+Saffig|zaffig;zafig;sa fei xi;sffyg|1v0|DE|50.383|7.417|8f|1oo
+Zafarraya||3j|ES|36.976|-4.144|91|1ol
+Zachenberg|cakhenberg;cha heng bei ge;zakhnbrg;zchnbrg|8c|DE|48.967|13.000|8f|1od
+Andaç|alaman;alamon;alamun;cigli;zap|2ki|TR|37.355|43.264|8s|1o5
+Zwingen|cvingen;ci wen gen|7w|CH|47.438|7.530|9x|1o2
+Zelenogradskiy|zelenogradskij|1fi|RU|56.100|37.917|96|1nv
+Zielitz|cilic;qi li ci|20t|DE|52.290|11.676|8f|1nu
+Sachsenhagen|zakhsenkhagen;zaksenkhagen;sa sen ha gen;zaksnhaghn;zakusenhagen|18t|DE|52.397|9.268|8f|1nu
+Santiago Zacatepec|santiago;zacatepec|1ly|MX|17.160|-95.915|40|1nr
+Zwiefalten|cvifal'ten;cvifalten;ci wei fa er teng|6f|DE|48.234|9.462|8f|1no
+Zalamea|salamea|xp|MX|20.314|-102.510|40|1no
+Zmijavci||252|HR|43.411|17.206|9v|1ng
+Sipplingen|ziplingen;zipplingen;xi pu lin gen|6f|DE|47.797|9.097|8f|1n8
+Žitoše|zhitoshe;zitoste|ln|MK|41.420|21.291|9i|1n7
+Geneva|dzeniva;zheneva;jnyfa;jnywa nbraska|1i1|US|40.527|-97.596|2f|1n7
+Zhushi|chu-kao-t'ang;zhugaotang|vf|CN|27.088|110.677|78|1n6
+Jouy-sur-Morin|jouy;zhui-sjur-moren|2jm|FR|48.795|3.272|98|1n3
+Żerków|zerkova;zhehrkau;zherkov;zherkuv;re er ku fu|rv|PL|52.069|17.563|9u|1n3
+Zoagli|zoaggi|17g|IT|44.337|9.267|9c|1n2
+Zam|sameschdorf|vg|RO|46.000|22.450|8i|1mx
+Zagórnik||175|PL|49.837|19.379|9u|1mv
+Zoccorino-Vergo||18c|IT|45.697|9.254|9c|1mr
+Seelitz|seelitzi vald;zelic;sai li ci|20s|DE|51.033|12.817|8f|1mq
+Givenchy-en-Gohelle|givenchy;givinchy-in-gohelle;zhivanshi an goel;zhivanshi-an-goehl';zhivanshi-an-goel'|u5|FR|50.391|2.773|98|1mq
+Aups|op;ops;up;zaups;ao pu|1s4|FR|43.628|6.225|98|1mp
+Zalewo|saalfeld;zalevo;zha lai wo|2g6|PL|53.845|19.605|9u|1mo
+Zemen|belovo;bjelovo;byelovo;semen|1pj|BG|42.479|22.749|9j|1mj
+Jenkins|dzenkins;dzhenkins;jnkyns kntaky;jynkynz;zhan jin si|11f|US|37.173|-82.631|47|1mf
+Halkapınar|halkapinar;zanapa;zanape|13i|TR|37.434|34.187|8s|1md
+Żórawina|rothbach;rothsurben;zorawin;zurawin;zurawina|18v|PL|50.981|17.037|9u|1mc
+Zhadovka|zjadovka|2ce|RU|53.575|46.950|9n|1ma
+Nisiporești|nisiporesti-zapodia;nisporesti-zapodia;nistoresti;zapodia|1i0|RO|47.077|26.738|8i|1m9
+Železná Ruda|eisenstein;eisenstein markt;markt eisenstein;mestys zelezna ruda;zhelezna ruda|1qq|CZ|49.137|13.235|9a|1m8
+Zaytā Jammā‘īn|zayta;zeita|0|PS|32.137|35.186|66|1m4
+Zandobbio||18c|IT|45.686|9.858|9c|1m1
+Sandersleben|zandersleben|20t|DE|51.677|11.568|8f|1lx
+Samtens|zamtens;sa mu teng si|1d5|DE|54.355|13.293|8f|1lx
+Zuzenhausen|cucengauzen;cucenkhauzen;chu cen hao sen|6f|DE|49.296|8.823|8f|1lv
+Zirahuato de los Bernal|zirahuato|1dp|MX|19.521|-100.407|40|1ln
+Zagyvaszántó||um|HU|47.777|19.671|8j|1lf
+Zubūbah|zububa;zbwbh|0|PS|32.543|35.223|66|1lb
+Zdounky|zdounek|2j7|CZ|49.228|17.319|9a|1l3
+Freeport|friport;frybwrt;frypwrt flwryda;phriporta;zi you gang|ot|US|30.498|-86.136|2f|1l0
+Sieghartskirchen|zigkhartskirkhen;xi ge ha ci ji xing|18q|AT|48.255|16.012|9r|1kq
+Saldenburg|zal'denburg;zaldenburg;sa er deng bao|8c|DE|48.773|13.356|8f|1ko
+Sankt Andreasberg|saint-andreasberg;sankt-andreasberg;sheng an de li si bo ge;zankt andryasbrg|18t|DE|51.710|10.519|8f|1kl
+Zădăreni|gaderlach;sadarlach;saderlach;saderlak;szaderlak|4g|RO|46.133|21.218|8i|1kg
+Zion|sion|1pc|US|40.914|-77.685|47|1ke
+El Suyatal|suyatal;zuyatal|ox|HN|14.517|-87.217|53|1kb
+Zarechnoye|ajan;shumkhaj;zarechnoe;zarichne|5x|UA|44.850|34.264|9h|1k6
+Seftigen|zeftigen;sai fu di gen|9b|CH|46.788|7.539|9x|1jy
+Zambujeira do Mar||8o|PT|37.528|-8.785|8x|1jv
+Simmertal|simmern;zimertal;zimmertal';xi mei er ta er|1v0|DE|49.810|7.523|8f|1jt
+Zhaoguli|zhao gu li|29k|CN|39.167|117.242|78|1jo
+Verbier|verb'e;zky;wrbyr|2dc|CH|46.100|7.227|9x|1jk
+Zonno||2cl|GH|10.784|-0.784|1|1jk
+Zhabagly|novonikolayevka|2bq|KZ|42.438|70.478|5h|1jk
+Zawyat ech Cheïkh|zaouia ech cheikh;zavijja ash shejkh;zouiat ech cheikh|12b|MA|32.644|-5.918|d|1jk
+Nizhniy Arkhyz|nizhnij arkhyz;nizjnij arkhyz;zelenchuk|10c|RU|43.678|41.460|96|1jk
+Zahuatlán de Morelos (San José)||1sb|MX|18.983|-97.868|40|1is
+Zwolle||18n|US|31.632|-93.644|2f|1is
+Troup|troope station;troupe;zavalla|298|US|32.145|-95.121|2f|1im
+Janville-sur-Juine|janville;zhanvil'-sjur-zhuin;rui ne he pan rang wei er|2jm|FR|48.514|2.271|98|1ii
+Zizin|zajzon|bj|RO|45.637|25.779|8i|1i6
+Znamenskoye|znamenskoe;znamenskoje|1ne|RU|53.279|35.691|96|1i6
+Zináparo||1dp|MX|20.173|-101.998|40|1i3
+Zollino|tzuddhino|4d|IT|40.206|18.248|9c|1i1
+Zell|zell lu|197|CH|47.137|7.925|9x|1hz
+General Zaragoza|zaragoza|1lh|MX|23.973|-99.772|43|1hx
+Zebrzydowice||175|PL|49.890|19.673|9u|1hv
+Zamorano||1ta|MX|20.808|-100.118|40|1hu
+Žabljak|aleksandrov grad;zabliakas;zhabjaku;zhablak;zhabljak|2l8|ME|43.154|19.123|99|1ht
+Zagorskie Dali||1fi|RU|56.391|37.992|96|1hr
+Sünching|zinkhing;zjunkhing;zyunxing;xin xing;zwnshyng|8c|DE|48.879|12.351|8f|1hq
+Zahesi|zages|1fs|GE|41.825|44.754|7d|1hp
+Jonchery-sur-Vesle|jonchery;zhonsheri-sjur-vel';wei si er he pan rong xie li|rq|FR|49.290|3.813|98|1hk
+Žebrák||25m|CZ|49.876|13.897|9a|1h1
+Žandov|sandau|17b|CZ|50.714|14.396|9a|1gz
+Zacualpan||hy|MX|19.363|-103.824|40|1gx
+Zilupe|sinuoja;zilope;zilupes;ziluppe;ji lu pei|2j5|LV|56.386|28.122|9b|1gp
+Zürich (Kreis 2) / Mittel-Leimbach|zuerich kreis 2 mittel-leimbach;mittel-leimbach|2je|CH|47.325|8.514|9x|1gj
+Zbůch|zwug|1qq|CZ|49.678|13.226|9a|1gi
+Zonza|conca;dzondza|in|FR|41.749|9.171|98|1gg
+Zelenogorskoye|zelenogirs'ke;zelenogorskoe|5x|UA|45.012|34.468|9h|1g5
+Zandt|candt;cant;can te|8c|DE|49.150|12.733|8f|1g3
+Zozocolco de Guerrero|kalaxuxni;zozocolco|1sb|MX|20.104|-97.569|40|1g1
+Zâmbreasca|zabreasca;zimbreasca|28z|RO|44.317|24.983|8i|1fz
+Zeillern||18q|AT|48.130|14.808|9r|1ft
+Pontresina|pons sarisina;pontrezina;puntraschigna;zjv;peng te lei xi na|rt|CH|46.495|9.901|9x|1fr
+Zacapuato||sh|MX|18.669|-100.607|40|1fo
+Zawātā|zwata|0|PS|32.246|35.227|66|1fj
+Zawichost|zavihosta;zavikhost;zha wei huo si te;zwwyhwst|2kg|PL|50.807|21.854|9u|1fh
+Zebil|zbil|2bj|RO|44.946|28.769|8i|1fh
+Zscherndorf||20t|DE|51.611|12.268|8f|1fg
+San Andrés Zautla|zautla|1ly|MX|17.187|-96.864|40|1fg
+Zürich (Kreis 5) / Escher-Wyss|zuerich kreis 5 escher-wyss;escher-wyss|2je|CH|47.391|8.513|9x|1fa
+Oberwinterthur (Kreis 2) / Zinzikon|zinzikon|2je|CH|47.520|8.756|9x|1f6
+Zbuczyn|zbuchinka|1ci|PL|52.090|22.438|9u|1f0
+Bourg de Joué-sur-Erdre|ioseium;joue;joue-sur-erdre;yaoued;zhue-sjur-erdr|1oy|FR|47.496|-1.420|98|1ey
+Ponza|zjy|16s|IT|40.895|12.959|9c|1ev
+Zacatla||2e7|MX|19.005|-97.134|40|1eu
+Sallgast|zalgast;zalhozdz;zall'gast;sa er jia si te|be|DE|51.589|13.849|8f|1er
+White Castle|bellys estate;pemberton plantation;white castle plantation;whitecastle;zacharie plantation|18n|US|30.170|-91.147|2f|1ep
+Ziquítaro||1dp|MX|20.062|-101.890|40|1en
+Zarechnoye|kamadzhi;zarechnoe;zarichne|5x|UA|45.736|34.483|9h|1ek
+Solnhofen|solnhofa;zol'ngofen;zol'nkhofen;zolnhofen;zolnkhofen|8c|DE|48.896|10.996|8f|1eh
+Sandstedt|gemeen sands;zandshtedt;zandshtet;sang ci te|18t|DE|53.360|8.521|8f|1e8
+Zolfo Springs||ot|US|27.493|-81.796|47|1e3
+Seehausen|seehusen;sehusen;zekhauzen|20t|DE|52.103|11.292|8f|1e1
+Zhirovichi|zhirovitsy;zhyrovichy;zhyrovicy;zhyrovitse;zhyrovitsy|rz|BY|53.013|25.344|94|1e0
+Changchi|ch'ang-ch'ih;ch'ang-ch'ih-ch'ang;changchizhen;zhang chi;zhang chi zhen|22c|CN|32.164|106.658|78|1e0
+Rzekuń|zhekun'|1ci|PL|53.048|21.621|9u|1e0
+Zhemchug|baga-gorkhon;bogo-gorkhon;bokho-gorkhon;boto-gorkhon;bukhogirknon'|1un|RU|51.686|102.459|6a|1e0
+Zentlalpan|san francisco zentlalpan;san francisco zentlapa|nx|MX|19.150|-98.785|40|1ds
+Zatoka|bugaz;satoka|1m6|UA|46.070|30.463|8v|1dh
+Zorita|sorita;suo li ta;zwryta|o0|ES|39.285|-5.700|91|1df
+Zaisenhausen|cajsenkhauzen;cajzengauzen;cajzenkhauzen;cai sen hao sen|6f|DE|49.107|8.813|8f|1dc
+Zacamulpa Tlalmimilolpan|sacamulpa tlamimilolpan|nx|MX|19.389|-99.446|40|1dc
+Zeilberg|zijlberg|1k0|NL|51.455|5.819|8a|1db
+Jurien Bay|dzhurien-bej;jur;jurien;zhu li en wan|2gs|AU|-30.306|115.038|88|1d9
+Zocca||na|IT|44.346|10.993|9c|1d9
+Zacisze||18v|PL|51.123|17.075|9u|1d9
+Lófos|ziaziakon;zjazjakon|fg|GR|40.244|22.380|8d|1d8
+Żebbuġ|iz-zebbug;zebbuj;zebudzas;jebuji;zybwj gwzw|2l5|MT|36.072|14.236|92|1d6
+Zhongxinqiao|zhong xin qiao|29k|CN|39.038|117.561|78|1d4
+Zeigler||wc|US|37.899|-89.052|2f|1d1
+Zásmuky|zasmuk|25m|CZ|49.955|15.031|9a|1cz
+Zell am Ziller|cell'-am-ciller;cell'-na-cillere;zell;zell in zillerthal;qi lei he gu cai er|2bx|AT|47.233|11.883|9r|1cu
+Zicuicho|sicucho;sicuicho|1dp|MX|19.663|-102.333|40|1cr
+Zgornji Duplek||m6|SI|46.514|15.721|8y|1co
+Zutkerque|zjutkerk;ju kai er ke;zwtkyrkyw|u5|FR|50.853|2.068|98|1cl
+Jumièges|gemeticum;zhum'ezh;zhumezh|1jt|FR|49.433|0.819|98|1ck
+Zapotitlán|zapotitlan de mendez;zopotitlan de mendez|1sb|MX|20.002|-97.714|40|1cj
+Zwölfaxing|zwoelfaxing|18q|AT|48.110|16.463|9r|1cg
+Zarza de Granadilla||o0|ES|40.237|-6.048|91|1cg
+Zungri||dh|IT|38.657|15.984|9c|1cd
+Zamora Pico de Oro||go|MX|16.332|-90.766|40|1c6
+Zagnańsk||2kg|PL|50.980|20.663|9u|1by
+Zaidín|saidi|4i|ES|41.604|0.264|91|1bt
+Zoquiapan||nx|MX|19.318|-98.850|40|1bs
+Zweiflingen|cvajflingen;ci wei fu lin gen|6f|DE|49.256|9.518|8f|1bo
+Zacapalco||1fd|MX|18.639|-98.959|40|1bm
+Zapotitlán Tablas||sh|MX|17.424|-98.781|40|1bl
+Zepponami||16s|IT|42.525|12.054|9c|1bf
+Zonianá||iu|GR|35.295|24.829|8d|1bb
+Zabierzów Bocheński|zabierzow|175|PL|50.068|20.319|9u|1b8
+Ursk|barit;urskoe;urskoje;zvonchikha|11e|RU|54.454|85.400|6u|1b8
+Zarya||32|RU|52.597|85.176|5s|1b8
+Zinna||20s|DE|51.568|12.954|8f|1b4
+Zernien|cernin;cai er ning;zrnyn|18t|DE|53.068|10.883|8f|1b3
+Zubrzyca Dolna||175|PL|49.527|19.673|9u|1ay
+Cewice|zewitz|1r2|PL|54.436|17.735|9u|1av
+Santa María Zoquitlán|santa maria;zoquitlan|1ly|MX|16.559|-96.353|40|1au
+Zorlesco||18c|IT|45.200|9.616|9c|1as
+Zerf||1v0|DE|49.600|6.683|8f|1ar
+Siegelsbach|zigel'sbakh;zigelsbakh;jigerusubahha;xi ge er si ba he|6f|DE|49.270|9.090|8f|1al
+Zona Urbana Ejidal||1ly|MX|18.532|-96.589|40|1ak
+Sommerhausen|zomerhauzen;zomerkhauzen;zommergauzen;zommerkhauzen;suo mei lao sen|8c|DE|49.704|10.026|8f|1a8
+Saulgrub|saigra;zaul'grub;zaulgrub;shao er ge lu bu;zawlgrwb|8c|DE|47.666|11.025|8f|1a8
+Ziano di Fiemme||2ay|IT|46.286|11.565|9c|1a5
+Zuydcoote|zjujdkoot;zuidcoote;zuidkote;zuudkote;ju yi de ke te|u5|FR|51.061|2.493|98|1a4
+Sajan|szajan;zajan|2f8|RS|45.842|20.278|8e|19z
+Ziersdorf|cirsdorf;kiblic;qi si duo fu|18q|AT|48.530|15.927|9r|19x
+Changsha|ch'ang-sha-ch'ang;changsha zhen;chansha;zhang sha;zhang sha zhen|sj|CN|28.688|105.990|78|19x
+Atlanta|xenia;zenia|wc|US|40.259|-89.233|2f|19s
+Zaratamo||7z|ES|43.217|-2.867|91|19n
+Lyman|liman;zolokari|1m6|UA|45.673|29.744|8v|19l
+Ziltendorf|cil'tendorf;ciltendorf;qi er teng duo fu|be|DE|52.206|14.624|8f|19j
+Zavetnoye|saurchi;zavetnoe;zavitne|5x|UA|45.327|34.808|9h|198
+Zagrodno||18v|PL|51.191|15.865|9u|196
+Cedynia|cedina;cedinja;cedynja;cedzenio;zehden|2go|PL|52.879|14.202|9u|192
+Zakrzewo||rv|PL|53.412|17.155|9u|190
+Zborovice|zborowitz|2j7|CZ|49.249|17.285|9a|18z
+Zapotitlán||yr|GT|14.139|-89.826|31|18x
+Zdíkov|gross zdikau|yd|CZ|49.085|13.697|9a|18w
+Zeleneč||25m|CZ|50.134|14.661|9a|18v
+Zol’noye|zol'noe;zolnoje|1yl|RU|53.442|49.798|9d|18u
+Zscherben||20t|DE|51.336|11.970|8f|18t
+Zarubino||1lc|RU|58.735|33.476|96|18s
+Prymors’ke|jibrieni;primors'ke;primorskoe;prymorske;zhebrijani|1m6|UA|45.518|29.605|8v|18s
+Saas-Fee|saas fee;zki;zas-fe;sa si fei;sas-fyy|2dc|CH|46.108|7.927|9x|18r
+Sluderno|schledurus;schluderns;zuruderuno|2ay|IT|46.665|10.583|9c|18r
+Cerklje na Gorenjskem|cerklje;zirklach|fu|SI|46.254|14.489|8y|18o
+Kamenné Žehrovice|zehrovice|25m|CZ|50.127|14.018|9a|18m
+Sillian|zillian;xi li an|2bx|AT|46.753|12.421|9r|18k
+Zscherben||20t|DE|51.467|11.871|8f|18g
+Jouy-aux-Arches|gaudiacum;jouy;zhui-oz-arsh;ru yi ao a er xie|rq|FR|49.061|6.079|98|18e
+Sattel|sattel sz;zattel'|20z|CH|47.082|8.636|9x|18d
+Saal an der Saale|saal a. d. saale;zaal'-an-der-zaale;zaal'-na-zaale;zaali zaal;zal an der zale|8c|DE|50.317|10.358|8f|18b
+Leonárisso|leonariso;ziamet;ziyamet|o5|CY|35.469|34.139|64|189
+Zappendorf||20t|DE|51.510|11.795|8f|188
+Zarzecze||1qs|PL|49.986|22.537|9u|185
+Rzeczyca|comuna de rzeczyca;gmina rzeczyca;gmina zhechicja;zhechica|2kd|PL|51.598|20.295|9u|185
+Zhiguli|zjiguli|1yl|RU|53.358|49.301|9d|184
+Sanad|szanad;zanad|2f8|RS|45.976|20.108|8e|180
+Serrig|zerig;zerrig;sai li xi|1v0|DE|49.575|6.575|8f|17w
+Gidy|zhidi|fs|FR|47.985|1.838|98|17w
+Sabile|zabeln|27u|LV|57.046|22.573|9b|17w
+Murfreesboro|merfrisboro;murfreesborough;murfrizboro;zebulon;maraphrisbaro|4w|US|34.062|-93.690|2f|17w
+Svatava|zwodau|10m|CZ|50.192|12.625|9a|17t
+Zarpen||20y|DE|53.867|10.517|8f|17t
+Zilwaukee|zilwaukie|1do|US|43.476|-83.921|2o|17t
+Siersleben|zirsleben|20t|DE|51.604|11.543|8f|17r
+Zegge||1k0|NL|51.557|4.518|8a|17r
+Želetava|scheletau|141|CZ|49.142|15.673|9a|17p
+Zahara||3j|ES|36.841|-5.391|91|17n
+Kostomłoty Pierwsze|kostomloty pierwsze;zamlynie kostomloty|2kg|PL|50.923|20.595|9u|17n
+Zambana|cambana;dzambana;jambana;zan ba na;zanbana|2ay|IT|46.152|11.096|9c|17l
+Sankt Englmar|englmar;sankt-ehngl'mar;zankt-engl'mar;sheng en er ma er;zankt anglmar|8c|DE|49.003|12.827|8f|17k
+Zeccone||18c|IT|45.258|9.201|9c|17k
+Zlechov||2j7|CZ|49.074|17.379|9a|17j
+Quiamoloapan|quiamolapan;quiamolopan;zelandia|2e7|MX|18.062|-94.996|40|17g
+Zagarise||dh|IT|39.000|16.664|9c|175
+Zempoala||1sb|MX|20.087|-97.999|40|172
+Zaragoza||2a1|MX|19.319|-98.264|40|170
+Zgłobień|zglobien|1qs|PL|50.013|21.855|9u|16u
+Zwota||20s|DE|50.351|12.422|8f|16t
+Zell-Arzberg||18q|AT|47.952|14.793|9r|16o
+Soderstorf|zoderstorf;suo de er si tuo fu|18t|DE|53.143|10.148|8f|16o
+Zminjak||f6|RS|44.757|19.471|8e|16o
+Zäziwil|cecivil';ce qi wei er|9b|CH|46.902|7.662|9x|16n
+Zakliczyn|comuna de zakliczyn;gmina zaklichin;gmina zakliczyn;zaklichin|175|PL|49.856|20.809|9u|16m
+Süstedt|suestedt;suest;zishtet;zjushtedt;xu si te|18t|DE|52.862|8.922|8f|16l
+Zhvanets|zhvanec;zhvanec';zwaniec|121|UA|48.550|26.487|8v|16h
+Sonnen|zonen;zonnen;suo nen;zwnn|8c|DE|48.683|13.717|8f|16g
+Zaliznyy Port|zaliznij port;zaliznyi port;zhelezny port;zheleznyj port;zheleznyy port|11z|UA|46.123|32.299|8v|16g
+Genillé|zhenie;re ni lai|fs|FR|47.183|1.100|98|16e
+Zacacoyuca||sh|MX|18.250|-99.528|40|16e
+Jouy-le-Châtel|jouy;zhui-le-shatel'|2jm|FR|48.667|3.130|98|16d
+Seedorf|seedorf ur;seedorf i uri;zedorf;zeedorf;zedorufu|2cq|CH|46.882|8.616|9x|16a
+Zothé||uo|MX|20.370|-99.716|40|167
+Jullouville|julloville;julouville-les-pins;zhulluvil';rui lu wei er|1jt|FR|48.776|-1.564|98|165
+Jouet-sur-l'Aubois|jouet;jouet-sur-laubois;zhueh-sjur-l'obua|fs|FR|47.046|2.987|98|164
+Seelingstädt|seelingstaedt;seelingstaedt-bahnhof;zelingshtedt;zelingshtet;sai ling shi tai te|29g|DE|50.773|12.244|8f|161
+Mayisyan|imeni beriya;imeni zhdanova;zhdanov|4z|AM|40.157|44.092|7q|160
+Zănoaga||lm|RO|44.155|24.098|8i|15w
+Sierndorf|khjobersdorf;zirndorf;xi en duo fu|18q|AT|48.430|16.167|9r|15q
+Zacualtipanito||uo|MX|21.154|-98.800|40|15q
+Żegocina|rzegocina|175|PL|49.814|20.420|9u|15o
+Zamch|zamek|193|PL|50.317|23.028|9u|15o
+Zębowice|fohrendorf;zembowitz|1my|PL|50.763|18.344|9u|15o
+Genolier|zhenolie;re nuo li ye|2du|CH|46.435|6.218|9x|15m
+Žabčice|zabcic|yc|CZ|49.012|16.603|9a|15g
+Tziritzícuaro|nativitas;ziritzicuaro|1dp|MX|19.956|-100.459|40|15g
+Sierksdorf|zirksdorf;xi er ke si duo fu|20y|DE|54.067|10.767|8f|15d
+Dravískos|dhraviskos;zdravik|fg|GR|40.924|23.871|8d|15c
+Zygós|zigos|me|GR|41.013|24.381|8d|159
+Sgurgola|castrum sculculae;zgurgola;seuguleugolla;si gu er ge la;zugurugora|16s|IT|41.669|13.150|9c|159
+Zoquitlán||sh|MX|17.342|-98.949|40|159
+Zarza la Mayor||o0|ES|39.877|-6.862|91|155
+Zipacón||j2|CO|4.759|-74.380|27|154
+Zgornje Bitnje||142|SI|46.220|14.337|8y|154
+Zona Industriale||1bq|IT|43.262|13.488|9c|152
+Zapotitlán Lagunas||1ly|MX|17.756|-98.390|40|151
+Zhuravli|zhuravly|5x|UA|45.252|33.641|9h|14z
+Seulingen|zojlingen;suo yi lin gen;zoiringen|18t|DE|51.541|10.163|8f|14w
+Zovaber|yaydzhi|13s|AM|40.567|44.790|7q|14u
+Suchań|sechan;suhana;sukhan;sukhan';zachan|2go|PL|53.280|15.325|9u|14p
+Salgen|zal'gen;zalgen;sa er gen|8c|DE|48.131|10.479|8f|14j
+Javron-les-Chapelles|zhavron-le-shapel';ya fu long lai sha pei lai|1oy|FR|48.418|-0.337|98|14g
+Zwaanshoek||1kc|NL|52.313|4.617|8a|14f
+Palm Beach|palm-bich;zong lu hai tan|1ii|AU|-33.597|151.324|89|14a
+Sielenbach|sialabo;zilenbakh;zilenbax;jirenbahha;xi lun ba|8c|DE|48.400|11.167|8f|146
+Gerbéviller|zherbevil';zherbeviller;re er bei wei lai|rq|FR|48.496|6.511|98|143
+Zerind||4g|RO|46.617|21.517|8i|142
+Zelo Surrigone||18c|IT|45.388|8.985|9c|141
+Zavodouspenskoye|zavodouspenskoe;zavodouspenskoje|26f|RU|56.863|65.016|7p|141
+Zaječí|saitz;zajece;zajechi|yc|CZ|48.873|16.766|9a|13v
+Sommerach|zomerakh;zomerax;zommerakh;suo mei la|8c|DE|49.829|10.208|8f|13s
+Żerniki Wrocławskie|zerniki wroclawskie|18v|PL|51.033|17.057|9u|13n
+Ždralovi||a1|HR|45.876|16.875|9v|13j
+Zurow|curov;chu luo|1d5|DE|53.864|11.614|8f|13h
+Žihle|scheles|1qq|CZ|50.045|13.375|9a|13f
+Megáli Khóra|megale chora;megali chora;zapandi;zapandion|2gi|GR|38.646|21.373|8d|134
+Zamachihue||1z6|MX|22.510|-99.656|40|134
+Žitenice|schudenitz|2ju|CZ|50.555|14.157|9a|133
+Zárkos|zarko;zarkon|ij|GR|39.609|22.123|8d|133
+Nowy Żmigród|novy zmigrod;novy-zhmigrud;zmigrod nowy;nwby zmygrwd|1qs|PL|49.604|21.524|9u|132
+Jouy-le-Potier|jouy;zhui-le-pot'e;ru yi lai bo di ye|fs|FR|47.746|1.811|98|130
+Vounoplagiá|vounoplayia;zelova|ni|GR|39.692|20.786|8d|130
+Zhenhaicun|chen-hai;chen-hai-ch'eng;zhenhai;zhen hai;zhen hai cun|p4|CN|24.259|118.092|78|12w
+Givrand|zhivran;ji fu lang|1oy|FR|46.671|-1.886|98|12w
+Żyrzyn|zytzyn|193|PL|51.499|22.092|9u|12w
+Żyraków||1qs|PL|50.085|21.396|9u|12w
+Zakrzówek||193|PL|50.951|22.381|9u|12w
+Zakupne|zakupna;zakupnoye|121|UA|49.119|26.338|8v|12u
+Zapolice||2kd|PL|51.543|18.883|9u|12q
+Semriach|zemriakh;sai mu li ya he|25l|AT|47.217|15.400|9r|12o
+Dřiteň|zirnau|yd|CZ|49.143|14.346|9a|12o
+Zorak|donguzyan;zangilar|4k|AM|40.092|44.394|7q|12m
+Zoquiapa||sh|MX|17.545|-99.277|40|12m
+Zlătărei||2fm|RO|44.631|24.258|8i|12j
+Zaragoza||1ly|MX|16.669|-97.793|40|12i
+El Zapotal|zapotal|go|MX|16.750|-91.442|40|12h
+Zaragoza (Puerto de Medina)||1dp|MX|19.874|-100.118|40|12f
+Zeri|cehry;ceri;dzeri;jeri;silva cerri|2bs|IT|44.354|9.763|9c|12e
+Zapoapan de Cabañas|zapoapan|2e7|MX|18.334|-95.097|40|12e
+Bad Zell|bad-cell';zell bei zellhof;ba te ce er|2cj|AT|48.349|14.669|9r|12a
+Zbraslavice|zbraslawitz|25m|CZ|49.812|15.183|9a|12a
+Zeiselmauer||18q|AT|48.329|16.176|9r|128
+Joncherey|zhonshere;rong she lei|b6|FR|47.529|7.003|98|126
+Seybothenreuth|zajbotenrojt;zejbotenrojt;zeybotenroyt;sai bo teng luo yi te;zaibotenroito|8c|DE|49.894|11.705|8f|125
+Žrnovo||m2|HR|42.951|17.114|9v|120
+Złota|zlota|175|PL|49.881|20.693|9u|120
+Zhuravlyovka|minlerchik;zhuravlivka;zhuravljovka|5x|UA|45.177|33.997|9h|120
+Sistersville|sistersvil;sisterville;wells landing;ziggleton;systrfyl|2gp|US|39.564|-80.996|47|11y
+Zacatonal de Juárez||go|MX|17.271|-92.799|40|11t
+Zhongfang|chung-fang;zhong fang|vf|CN|27.411|109.932|78|11s
+Zangarro (Zangarro Nuevo)||s7|MX|20.858|-101.273|40|11s
+Jussy|jussy ge;jussy i sveits;zhjussi;jushi;yue xi|q6|CH|46.236|6.267|9x|11o
+Zengjia|tseng-chia-ho;zengjia zhen;zengjiahe;ceng jia;ceng jia zhen|22c|CN|32.620|106.101|78|11i
+Zadní Mostek||14e|CZ|50.497|15.698|9a|11i
+Ziesendorf||1d5|DE|53.994|12.039|8f|11i
+Siedenburg|sie'enborg;zidenburg;xi deng bao|18t|DE|52.693|8.940|8f|11h
+Zoquitipán||uo|MX|20.909|-98.432|40|11e
+Jumilhac-le-Grand|jumilhac;jumilhac lo grand;jumilhac lu grand;zhumiak-le-gran;da rui mi ya ke|1l8|FR|45.495|1.064|98|11c
+Santa María Zaniza|ceniza;santa maria;zaniza|1ly|MX|16.655|-97.338|40|11a
+Zharikovo|karikovo;zjarikovo|1s0|RU|44.588|131.728|7m|11a
+Zaječov|zajecow;zajicov|25m|CZ|49.774|13.841|9a|119
+Zarr|zar|13s|AM|40.258|44.733|7q|118
+Dzhambul|zhambyl|10d|KZ|47.206|71.395|5h|114
+Zarechnyy|zarechnyj;zaretsjnyj;zvyagino|xc|RU|57.469|42.284|96|113
+Seebergen|zebergen;zeebergen|29g|DE|50.921|10.799|8f|112
+Zărneștii de Slănic|zarnesti;zarnesti de slanic|cq|RO|45.277|26.755|8i|111
+Žulová|friedeberg;frydberk;frydeberk;zaludova;zhulova|1mp|CZ|50.309|17.099|9a|110
+Les Gets|gets;iactus;le-zhe;zhe|5y|FR|46.155|6.665|98|10z
+Ždiar|zar;zdjar;zdziar;zhd'jar;zhdjar|1rv|SK|49.271|20.262|8g|10y
+Zarzalejo||1a2|ES|40.548|-4.182|91|10v
+Jonquerettes|joncairetas;zhonkerett;rong qu ai lei te|1s4|FR|43.947|4.933|98|10t
+Znamenka|durichi;durychy|bm|BY|51.882|23.655|94|10s
+Zhankhoteko|lashkuta;zjankhoteko|yz|RU|43.564|43.211|96|10s
+Zarrit’ap’|azizbekov;pashaghu;pashalu;zaritap|2dx|AM|39.639|45.511|7q|10r
+Žiželice|zizelic|25m|CZ|50.132|15.393|9a|10q
+Geneva|buffalo;zheneva|wo|US|40.592|-84.957|37|10o
+Richky|rechki;richki;rzyczki;zhichki;zhychki|19h|UA|50.277|23.646|8v|10n
+Zacacuautla||uo|MX|20.215|-98.229|40|10l
+Zabłocie|zablocie|22n|PL|49.903|18.781|9u|10k
+Zamishevo|zamishjovo;zamisjevo|by|RU|52.539|32.013|96|10k
+Geneva|sulpher hill;sulphur hill;zheneva|wo|US|39.392|-85.720|37|10k
+Zirimícuaro||1dp|MX|19.408|-101.958|40|10j
+Zoutelande||2iz|NL|51.502|3.485|8a|10j
+Zdiby||25m|CZ|50.168|14.451|9a|10i
+Zacatula|zacapula|sh|MX|18.010|-102.179|40|10g
+Zocea|zozea|uo|MX|20.438|-99.357|40|10f
+Zhuzhoujiang Miaozuxiang|chu-chou-chiang;zhuzhoujiang|vf|CN|26.675|110.072|78|10e
+Zahara de los Atunes|saara-de-los-atunes;zahara|3j|ES|36.137|-5.846|91|10b
+Zapote de Peralta|el zapote;zapote|s7|MX|20.451|-101.395|40|10b
+Zumpango||2a1|MX|19.558|-98.224|40|108
+Zalesie i Stadion||18v|PL|51.120|17.092|9u|105
+Zopilotepe||1mn|HN|14.600|-86.267|53|104
+Zwierzyń||195|PL|52.832|15.568|9u|104
+Sypniewo|zippnow|rv|PL|53.468|16.606|9u|104
+Zyuzel’skiy|ziuzelskij;zjuzel'skij|26f|RU|56.486|60.133|7p|104
+Zürich (Kreis 1) / Lindenhof|zuerich kreis 1 lindenhof;lindenhof|2je|CH|47.372|8.540|9x|102
+Zhujiachang|chu-chia-ch'ang|sj|CN|27.358|108.938|78|zz
+Saint John|zion valley|106|US|38.002|-98.760|2f|zz
+Zdrapți|zurapti|vg|RO|46.156|22.870|8i|zy
+Sulzfeld am Main|zul'cfel'd-am-majn;zul'cfel'd-na-majne;zulcfeld na majni|8c|DE|49.707|10.132|8f|zx
+Zusamaltheim|cuzamal'tajm;cuzamal'tgajm;cuzamal'tkhajm;cuzamaltkhajm;chu sa ma er tai mu|8c|DE|48.531|10.636|8f|zu
+Želešice|schollschitz|yc|CZ|49.117|16.581|9a|zo
+Žemaičių Naumiestis|naumiescio;naumiestis taurag;nowe miasto;zhemajchju-naumestis;zhemaychyu-naumestis|132|LT|55.359|21.704|9s|zo
+Žujince|zhunice;zuince|f6|RS|42.316|21.702|8e|zo
+Dubrava|zagrebacka dubrava|2ic|HR|45.834|16.064|9v|zl
+Zamarski||22n|PL|49.783|18.670|9u|zj
+Züssow|zuessow;cisov;cjussov|1d5|DE|53.977|13.549|8f|ze
+Oberengstringen / Zentrum|zentrum|2je|CH|47.407|8.463|9x|zb
+Vápenná|setzdorf;zighartice|1mp|CZ|50.283|17.098|9a|zb
+Žleby|zleb|25m|CZ|49.890|15.489|9a|z7
+Zapuyo||1z6|MX|21.355|-98.921|40|z7
+Zgornje Pirniče||1d7|SI|46.143|14.432|8y|z7
+See|messnerhaus;see im paznaun;see im paznauntal;zee|2bx|AT|47.083|10.467|9r|z5
+Tsvitkove|cvetkovo;cvitkove;sloboda;tsvetkovo;zwitkowe|gi|UA|49.152|31.537|8v|z5
+Zaragoza la Montaña|zaragoza de la montana|go|MX|16.417|-92.205|40|z3
+Zorești||cq|RO|45.182|26.703|8i|z3
+Zimbor|zimborul;zimborul-mare;zutor|275|RO|47.000|23.267|8i|z2
+Cerkwica|zirkwitz|2go|PL|54.008|15.109|9u|z1
+Zimnicele|zimmicelele;zimnicelele|28z|RO|43.661|25.413|8i|yz
+Sustrum|zustrum;su si te lu mu|18t|DE|52.917|7.283|8f|yy
+Zoyatitla||1sb|MX|19.823|-97.818|40|yx
+Żabia Wola|comuna de zabia wola;gmina zabia wola;gmina zhabja volja;zhabja-volja|1ci|PL|52.032|20.691|9u|yw
+Aran|zoni|1br|TR|37.448|40.748|8s|yw
+Sattledt|zattledt;sa te lei te|2cj|AT|48.074|14.055|9r|yv
+Janneyrias|zhannejrja;zhanner'jas;ya nei li a|5y|FR|45.752|5.113|98|yu
+Sachsenkam|zakhsenkam;zaksenkam;sa sen ka mu;schsnkm;zaksnkam|8c|DE|47.805|11.644|8f|yr
+Żelazków||rv|PL|51.854|18.174|9u|yq
+Jougne|zhun';ru ni|b6|FR|46.763|6.388|98|yp
+Sieggraben|szikra;ziggraben;zigraben;xi ge la ben|cg|AT|47.651|16.380|9r|yo
+Zacamixtle|zacamuixtle|2e7|MX|21.248|-97.722|40|yo
+Żurawiczki||1qs|PL|50.014|22.499|9u|yn
+Zapotitlán Palmas|palmas;zapotitlan|1ly|MX|17.890|-97.818|40|ym
+Zermeghedo||2e4|IT|45.476|11.374|9c|yl
+Zuilichem|zuelichem|q5|NL|51.809|5.136|8a|yl
+Zevenbergschen Hoek|zevenbergschehoek|1k0|NL|51.672|4.679|8a|yl
+Zwaagdijk-Oost|zwaagdijk|1kc|NL|52.708|5.140|8a|yg
+Zillingdorf||18q|AT|47.850|16.333|9r|yf
+Zizicazapa||sh|MX|17.516|-99.153|40|yf
+Zocoteaca de León|zocoteaca|1ly|MX|16.638|-98.003|40|yd
+Zbytków||22n|PL|49.923|18.727|9u|yc
+Jons|zhon|5y|FR|45.808|5.081|98|yb
+Zorge||18t|DE|51.633|10.633|8f|y6
+Zell an der Pram|zell|2cj|AT|48.316|13.629|9r|y4
+Zegerscappel||u5|FR|50.883|2.400|98|y4
+San Rafael Zaragoza|san rafael;zaragoza|1fd|MX|18.642|-99.004|40|y2
+Sommerkahl|zomerkal;zommerkal';suo mei er ka er;zonmakaru|8c|DE|50.070|9.257|8f|xy
+Zybiny|arginchik;zibini|5x|UA|45.237|34.650|9h|xw
+Zoutkamp|saltkamp|s0|NL|53.339|6.304|8a|xr
+Zbraslav|zbraslau;zbraslav u brna|yc|CZ|49.222|16.294|9a|xn
+Ruoshui|jo-shui;zhoshuy|vf|CN|27.002|109.967|78|xm
+Zuoz|cuoc;zuses;zutz;zuz;chu ao ci|rt|CH|46.602|9.960|9x|xl
+Zgornja Polskava||23b|SI|46.426|15.612|8y|xk
+Schlieren / Zentrum|zentrum|2je|CH|47.398|8.448|9x|xj
+Zaliznychne|dvadtsatiletiye oktyabr';zaliznichne;zaliznichnoye|2is|UA|47.652|36.165|9w|xi
+Zdenci Brdovečki|brdovecki zdenci;zdenci|2id|HR|45.867|15.750|9v|xg
+Zequentic||go|MX|16.717|-92.827|40|xd
+Złota|zlota;comuna de zlota;gmina zlota|2kg|PL|50.382|20.594|9u|xc
+Zarzecze||175|PL|50.367|19.696|9u|xc
+Zvëzdnyy|zvezdnyj;zvjozdnyj|21e|RU|56.749|106.480|6a|xc
+Dzvinogrud|zvenigorod;zvenyhorod|19h|UA|49.733|24.250|8v|xc
+Sembach|zembakh|1v0|DE|49.512|7.867|8f|xb
+Ziroudani||1el|KM|-12.332|43.778|a1|x9
+Zagăr|zagra|1g8|RO|46.350|24.617|8i|x9
+Archontochóri|archontochorion;arkhondokhori;arkhondokhorion;zavitsa|2gi|GR|38.701|21.039|8d|x6
+Zmeu||vw|RO|47.192|27.179|8i|x1
+Sudkov|zautke|1mp|CZ|49.919|16.945|9a|wx
+Jenlain|zhanlen;rang lan|u5|FR|50.312|3.629|98|ww
+Žďár|zgar|25m|CZ|50.544|15.080|9a|wt
+Zhongfang|chung-fang|p4|CN|26.601|119.426|78|ws
+Zenting|centing;cen ting;zntyng|8c|DE|48.791|13.260|8f|wr
+Zorlenţu Mare|alsozorlenc;nagy-zorlencz;zorlencz;zorlenczmare;zorlentul mare|ej|RO|45.451|21.956|8i|wo
+Zavetnoye|janysh-takil;koep taqyl;zavetnoe;zavitne|5x|UA|45.123|36.400|9h|wn
+Zalesie||1qs|PL|50.012|22.533|9u|wj
+Zátor|seifersdorf|1fa|CZ|50.034|17.593|9a|wh
+Zoravan|kargavank;pokravan|13s|AM|40.356|44.522|7q|wf
+Zwochau|cvokhau;grebehna;zwochau vald;ci wo hao|20s|DE|51.465|12.268|8f|wf
+Zadvorsko||2ic|HR|45.720|15.909|9v|we
+Zeanuri|ceanuri;ceanuri alto;elexondo|7z|ES|43.100|-2.750|91|wb
+Zaragoza||go|MX|17.009|-91.640|40|wb
+Zăuan|szilagyzovany;zovany|275|RO|47.225|22.663|8i|wb
+Souraïde|mendialte;suraid;zuraide;su lai de|1l8|FR|43.342|-1.475|98|w9
+Sudwalde|suwohle;zudval'de;zudvalde;su de wa er de|18t|DE|52.793|8.836|8f|w7
+Zolonquiapa||1sb|MX|18.576|-98.527|40|w7
+Xayacatlán de Bravo|xayacatlan;zayacatlan de bravo|1sb|MX|18.237|-97.975|40|w4
+Zebulon||q7|US|33.102|-84.343|47|w1
+Želiv|seelau|141|CZ|49.530|15.222|9a|w0
+Zalha||275|RO|47.183|23.533|8i|w0
+Zăval|zavalu;zavalul|lm|RO|43.847|23.842|8i|vz
+Zürich (Kreis 11) / Schwandenholz|zuerich kreis 11 schwandenholz;schwandenholz|2je|CH|47.425|8.521|9x|vt
+Zellerndorf||18q|AT|48.697|15.958|9r|vs
+Zumpango||sh|MX|17.935|-98.683|40|vs
+Zürich (Kreis 12) / Auzelg|zuerich kreis 12 auzelg;auzelg|2je|CH|47.415|8.570|9x|vr
+Zacatal|el zacatal|1ly|MX|16.940|-95.203|40|vp
+Drăgoeşti-Snagov|dragoesti znagov;dragoestii-snagov;znagov|vu|RO|44.567|26.533|8i|vp
+Serfaus|zerfaus;sai er fu si;zerpausi|2bx|AT|47.040|10.603|9r|vi
+Zuccoli||1l2|AU|-12.507|131.007|85|vh
+Zakrzów||175|PL|49.826|19.650|9u|vh
+Zangakatun|chanakhchi;nizhniye chanakhchi;sovetashen|4k|AM|39.822|45.042|7q|ve
+Zarrendorf||1d5|DE|54.237|13.101|8f|vb
+Zamora|zamora caleton|2e7|MX|18.581|-95.484|40|vb
+Żabieniec||1ci|PL|52.059|21.048|9u|va
+Zerfaliu||20g|IT|39.961|8.710|9c|v9
+Zapotán||1hx|MX|21.089|-104.862|3w|v9
+Zapote de Cestao|zapote de cestau|s7|MX|20.484|-101.676|40|v9
+Jaujac|zhozhak;ruo ya ke|5y|FR|44.637|4.256|98|v8
+Zihuateutla||1sb|MX|20.251|-97.888|40|v8
+Kandersteg|kandershteg;pons kanderae;zhr;kan de si tai ge|9b|CH|46.495|7.673|9x|v7
+Gironde-sur-Dropt|gironda sau drot;senta peironelha de la reula;zhirond sir drot;zhirond-sjur-dro;de luo pu he pan ji long de|1l8|FR|44.583|-0.083|98|v6
+Zarzecze||22n|PL|49.719|19.175|9u|v5
+Zell-Markt||18q|AT|47.959|14.783|9r|v3
+Zoyatlán||sh|MX|16.709|-98.733|40|v3
+Zapotanito||1hx|MX|21.305|-104.609|3w|v0
+Sarleinsbach|zarlajnsbakh;sa lai en si ba he|2cj|AT|48.545|13.905|9r|uz
+Zvole|swoll|25m|CZ|49.935|14.418|9a|uy
+Gespunsart|gesponsart;zhepensar;zhespensar;zhespjonsar;re si pan sa er|rq|FR|49.821|4.829|98|uy
+Zhongzhai|chung-chai-ch'ang|vf|CN|27.195|109.269|78|uu
+Zelocotitlán|sotocotitlan;zolocotitlan|sh|MX|17.446|-99.106|40|ut
+Zabrušany|sobrusan|2ju|CZ|50.605|13.787|9a|us
+Sommersdorf|zomersdorf;zommersdorf;suo mei er si duo fu|20t|DE|52.167|11.083|8f|us
+Zapote de Palomas||s7|MX|20.584|-101.115|40|us
+Seinsheim|zajnsgajm;zajnskhajm;zaynshaym;sai yin si hai mu|8c|DE|49.641|10.220|8f|um
+Zarszyn||1qs|PL|49.582|22.013|9u|ul
+Potok Złoty|potok zloty;potok;zloty potok|22n|PL|50.707|19.431|9u|ul
+Zmiennica||1qs|PL|49.677|21.966|9u|uk
+Zbójna|zbujna|1qt|PL|53.243|21.788|9u|uk
+Złotniki|zlotniki|rv|PL|52.494|16.845|9u|uk
+Zacate Colorado Segundo (Fraternidad)||2e7|MX|18.683|-95.971|40|uj
+Zorkino|dulat;zorkine|5x|UA|45.548|34.710|9h|uj
+Železnice|eisenstadtl|14e|CZ|50.473|15.385|9a|ue
+Sandau|zandau;sang dao;zandaw|20t|DE|52.790|12.046|8f|ud
+Zagra||3j|ES|37.256|-4.169|91|uc
+Zorile|falcoaia;falcoianca|qn|RO|44.379|25.807|8i|uc
+Zdziechowice Drugie||1qs|PL|50.785|22.110|9u|ub
+Zürich (Kreis 1) / City|zuerich kreis 1 city|2je|CH|47.373|8.536|9x|u9
+La Zumbadora|sumbadora;zumbadora|if|HN|15.017|-88.900|53|u6
+Zenson di Piave|zenson;zenzon di piave|2e4|IT|45.680|12.489|9c|u6
+Zotoluca||uo|MX|19.611|-98.511|40|u4
+Zimmersheim||rq|FR|47.721|7.388|98|u0
+Zilacayotitlán|xilacayotitlan|sh|MX|17.295|-98.550|40|tz
+Soltendieck|zol'tendik;zoltendik;suo er teng di ke|18t|DE|52.874|10.762|8f|tw
+Zacualpa|la zacualpa;zacualpan|go|MX|15.168|-92.627|40|tw
+Zăvoiu|zavoiu orbului;zavoiul-orbului|mb|RO|44.660|25.404|8i|tw
+Zöschen|zoeschen|20t|DE|51.358|12.117|8f|tu
+Zoh-Laguna|alvaro obregon;zoh laguna|do|MX|18.593|-89.417|2b|tu
+Tzitzio|zitzio|1dp|MX|19.586|-100.925|40|ts
+Juvigny-sous-Andaine|juvigny;zhuvin'i-su-anden;rui wei ni su sang dai ne|1jt|FR|48.552|-0.509|98|tr
+Zacapala|san juan evangelista zacapala;zacalapa|1sb|MX|18.594|-98.066|40|tr
+Fort McPherson|fort-makferson;telit-zhe;zfm|1l5|CA|67.439|-134.885|5c|tp
+Zapote de Barajas||s7|MX|20.375|-101.700|40|tp
+San Juan Zapotitlán|zapotitlan|1ly|MX|17.805|-96.606|40|to
+Ginasservis|ginacervias;zhinaservi;zhinaservis;zhinasservis;ji na sai er wei|1s4|FR|43.671|5.849|98|tn
+Zoyotla||1sb|MX|19.928|-97.694|40|tm
+San Pedro Zacapa|zacapa|1zt|HN|14.750|-88.117|53|tl
+Aura im Sinngrund|aura;aura im zingrund;aura-im-zingrund;aura-im-zinngrund;zingrundi aura|8c|DE|50.178|9.575|8f|tj
+Zdenci|zdencze|2ey|HR|45.589|17.950|9v|tj
+Zalesye|zales'e;zalissja|5x|UA|44.887|34.102|9h|tj
+Zykovo||1ut|RU|54.069|45.086|96|tf
+Záhorovice|zahorowitz|2j7|CZ|49.023|17.779|9a|te
+El Zapotillo|zapotillo|go|MX|16.837|-92.952|40|te
+Zapotillo de Mogotes|zapotillo|s7|MX|20.378|-101.248|40|td
+Siggelkow|zigelkov;ziggel'kov;xi ge er ke|1d5|DE|53.387|11.938|8f|tc
+Zagavia||vw|RO|47.419|26.898|8i|tc
+Zijtaart|seitaart;sijtaard;sijtaart|1k0|NL|51.593|5.542|8a|tb
+Zernez|cernec;gumpus de ernece;zernes;ce er nei ci|rt|CH|46.699|10.093|9x|t9
+Süderstapel|suederstapel;sonder stabel;zidershtapel;ziderstapel;zjudershtapel'|20y|DE|54.350|9.219|8f|t9
+Žužemberk|obcina zuzemberk;seisenberg;zuzemperk;jujenberuku|2lg|SI|45.834|14.929|8y|t9
+Zyembin|zembin|1e4|BY|54.358|28.221|94|t5
+Estación Zamora|zamora|23v|MX|29.261|-110.887|36|t5
+Zetaquira||b9|CO|5.282|-73.169|27|t3
+Žeravice|zerawitz|yc|CZ|49.023|17.237|9a|sz
+Sehlde|zelde;sai er de|18t|DE|52.039|10.266|8f|sz
+Zapoapan de Amapan|amapan;zapoapan|2e7|MX|18.238|-95.185|40|sz
+Jidoștița|zidoscica|1da|RO|44.716|22.593|8i|sz
+Zwentendorf|zwentendorf an der donau|18q|AT|48.345|15.910|9r|sv
+Dürrenroth|djurrenrot;duerrenroth;rota;di lun luo te;zurenrotto|9b|CH|47.090|7.792|9x|st
+Palaiópyrgos|palaiopirgos;paliopirgos;zavlania|ij|GR|39.608|21.817|8d|sr
+Zeddiani||20g|IT|39.989|8.596|9c|sr
+San Marcos Zacatepec|zacatepec|1ly|MX|16.143|-97.357|40|sq
+Zacamulpa||uo|MX|20.006|-99.257|40|sq
+Mrganush|zograblu|4k|AM|40.029|44.558|7q|so
+Zasip||a3|SI|46.393|14.109|8y|so
+La Esperanza|el zapotal;zapotal|go|MX|15.451|-93.163|40|sn
+Zena||1ik|US|42.017|-74.076|47|sn
+Zagersdorf|cogrstof;zarany|cg|AT|47.765|16.514|9r|sj
+Sachsenburg|sochsenburg;zaksenburg;sa he sen bao;schsnbrg|em|AT|46.829|13.355|9r|si
+Jausiers|gauserium;jausier;zhoz'e;ruo xie er|1s4|FR|44.417|6.729|98|si
+Selzthal|zel'ctal';sai er ci ta er|25l|AT|47.550|14.312|9r|sf
+Zeme||18c|IT|45.197|8.667|9c|sf
+Zernovoye|jakubovka;zernove;zernovoe|5x|UA|45.324|34.481|9h|sf
+Xacaxomulco|zacaxomulco;zacaxumulco|1sb|MX|19.189|-97.147|40|se
+Zarzal|el zarzal|1ly|MX|17.014|-95.037|40|se
+Zangberg|cangberg;cang bei ge;zangbrg|8c|DE|48.275|12.423|8f|sd
+Ignacio Zaragoza|zaragoza|m7|MX|25.136|-103.384|43|sb
+Zhaludok|zheludok;zholudok;zoludek|rz|BY|53.597|24.983|94|s9
+Zidurile|domnita balasa;zidul;ziduri|mb|RO|44.582|25.555|8i|s8
+Senftenberg|imbakh;zenftenberg;sen fu teng bei ge|18q|AT|48.452|15.545|9r|s7
+Zarech’ye|zarech'e|zn|RU|53.731|35.632|96|s5
+Zoquiopan|zoquiapan|1sb|MX|20.009|-97.596|40|s4
+Ziertheim|cirtajm;cirtgajm;cirtkhajm;qi er tai mu;tsyrthaym|8c|DE|48.652|10.399|8f|s3
+Suchohrdly|zuckerhandl|yc|CZ|48.868|16.095|9a|s2
+Zacalaca||1tf|MX|20.062|-88.596|2b|s2
+Zoelen||q5|NL|51.913|5.403|8a|s2
+Donja Zdenčina|zdencina|2id|HR|45.667|15.767|9v|s1
+Zabukovica||2l9|SI|46.214|15.160|8y|s1
+Zelenikovo|stanica zelenikovo;zeleznicka stanica zelenikovo|2j0|MK|41.873|21.603|9i|rx
+Zaborze||22n|PL|49.873|18.804|9u|rx
+Zánka||2ed|HU|46.871|17.685|8j|rv
+Žlutava||2j7|CZ|49.200|17.490|9a|rt
+Zencani|zancani;zenconi;zenkan|tr|RO|46.927|25.334|8i|rt
+Zaleszany||1qs|PL|50.648|21.891|9u|rs
+Zimino|perecfel'd;zimine|5x|UA|45.508|33.514|9h|rs
+Zinasco Vecchio|zinasco|18c|IT|45.128|9.030|9c|rc
+Sinabelkirchen|zinabel'kirkhen;xi na bo er ji xing|25l|AT|47.102|15.828|9r|r9
+Zhemchuzhina|choty|5x|UA|45.275|34.658|9h|qz
+Zagvozd|zagost|252|HR|43.398|17.057|9v|qy
+Zatory||1ci|PL|52.599|21.183|9u|qy
+Zheleznodorozhnoye|zaliznichne;zheleznodorozhnoe|5x|UA|44.717|33.804|9h|qy
+Zawidz|zawidz koscielny|1ci|PL|52.827|19.874|9u|qk
+Zabór|fursteneich;saabor|195|PL|51.952|15.717|9u|qe
+Zernovoye|zernove;zernovoe|5x|UA|45.288|33.864|9h|q8
+Trinidad Zaachila|trinidad;trinidad de zaachila;zaachila;zoochila|1ly|MX|16.921|-96.764|40|py
+Zillingtal|celindrof;cillingtal';voelgyfalva|cg|AT|47.814|16.409|9r|px
+Zibello|jiberro|na|IT|45.018|10.130|9c|pa
+Simbario|simbarium;zimbariu;shinbario;xin ba liao|dh|IT|38.612|16.336|9c|o9
+Zwettl an der Rodl|zwettl|2cj|AT|48.466|14.271|9r|o6
+Żarnów||2kd|PL|51.246|20.175|9u|o6
+Zone||18c|IT|45.763|10.116|9c|o3
+Zerbolò||18c|IT|45.207|9.014|9c|nx
+Obsza|zamch-zamosty obsza|193|PL|50.315|22.957|9u|nx
+Shemgang|shamgong dzong;shangong dzong;zhemgang|2j2|BT|27.217|90.658|7f|no
+Zbójno|comuna zbojno;comuna de zbojno;gmina zbojno;gmina zbujno;zbujno|14u|PL|53.008|19.157|9u|nd
+Silbertal|silberthal;zil'bertal';xi bei ta er|2fd|AT|47.094|9.983|9r|n6
+Suchy Dąb|zugdam|1r2|PL|54.208|18.767|9u|n4
+Zuheros|zuheres|3j|ES|37.543|-4.315|91|mz
+Żółkiewka|zolkiewka;zolkiewka-osada|193|PL|50.910|22.835|9u|ly
+Santok|zantoch|195|PL|52.738|15.410|9u|lo
+Zaccanopoli|cakkanopoli;dzakanopoli;zaccanopuli;zachanopolis;zambrone|dh|IT|38.665|15.929|9c|ln
+Zungoli||dn|IT|41.128|15.203|9c|l1
+Ziarat||70|PK|30.382|67.726|6g|kd
+Zöbern|zoebern|18q|AT|47.515|16.131|9r|k9
+Ginestra|dzhinestra;genestrum;jinestra;xhinestra;zhura|7y|IT|40.931|15.735|9c|jn
+Zumaglia||1q5|IT|45.594|8.089|9c|j6
+Zławieś Wielka|zlawies wielka;comuna de zlawies wielka;gmina zlaves'-vel'ka;gmina zlawies wielka;zlaves'-vel'ka|14u|PL|53.096|18.329|9u|iy
+Žminj|comuna zminj;geminium;gimino;zhmin|x8|HR|45.143|13.909|9v|is
+Zontecomatlán de López y Fuentes|zontecamatlan;zontecomatlan|2e7|MX|20.762|-98.343|40|io
+Zemlyanichnoye|ortalan;zemljanichne;zemljanichnoe|5x|UA|44.974|34.836|9h|ic
+Sigmundsherberg|zigmundskherberg;xi meng de si he er bei ge|18q|AT|48.683|15.750|9r|hn
+Zacualpan||2e7|MX|20.433|-98.348|40|hl
+Zell am Moos|cell'-am-mos;cell'-na-mose;zell;zhao ze fu jin ce er|2cj|AT|47.900|13.317|9r|hj
+Zakrzew|zakrzow|193|PL|50.890|22.591|9u|hi
+Sitzendorf an der Schmida|sitzendorf;zitcendorf-an-der-shmida;shi mi da he pan xi cen duo fu|18q|AT|48.598|15.943|9r|ha
+Zautla|santa cruz;santiago zautla|1sb|MX|19.715|-97.671|40|h2
+Zarza de Montánchez|zarza|o0|ES|39.258|-6.032|91|gw
+Seckau|seccovia;zekkau;sai kao|25l|AT|47.267|14.783|9r|gp
+Žirovnica|obcina zirovnica|2lf|SI|46.405|14.140|8y|gp
+Zederhaus||1yi|AT|47.156|13.506|9r|g7
+Ziano Piacentino|ziano|na|IT|45.000|9.395|9c|fy
+Zotes del Páramo||19n|ES|42.273|-5.736|91|fw
+Zgornje Jezersko||y7|SI|46.394|14.507|8y|fs
+Zambrone||dh|IT|38.699|15.990|9c|fi
+Zarzuela del Pinar||19n|ES|41.260|-4.185|91|fd
+Semmering|semmering-kurort;zemeringas;zemmering;sai mo ling;zmryng|18q|AT|47.633|15.830|9r|f4
+Zgornja Kungota|ober sankt kunigund;zgornja spodnja kungota;zgornja sveta kungota|14p|SI|46.639|15.616|8y|ev
+Seibersdorf|zajbersdorf;sai bo er si duo fu|18q|AT|47.959|16.518|9r|et
+Pieve di Zignago|zignago|17g|IT|44.278|9.746|9c|eb
+Zarzuela del Monte||19n|ES|40.809|-4.336|91|e6
+Zavattarello|zavattarello-valverde|18c|IT|44.868|9.267|9c|dw
+Zadzim|zajym|2kd|PL|51.777|18.849|9u|dw
+Zgornje Gorje||8t|SI|46.380|14.069|8y|dw
+Sonntagberg|zontagberg;song ta ge bei ge|18q|AT|47.996|14.761|9r|dk
+Żelechlinek||2kd|PL|51.712|20.035|9u|d6
+Zuglio|zui|p2|IT|46.458|13.026|9c|cn
+Zettling||25l|AT|46.952|15.434|9r|cc
+Zarra||2de|ES|39.092|-1.075|91|ca
+Zerbo||18c|IT|45.110|9.396|9c|c3
+Zimone||1q5|IT|45.449|8.037|9c|bs
+Załuski|zaluski|1ci|PL|52.512|20.529|9u|b6
+Žetale|obcina zetale;jetare|2lc|SI|46.274|15.827|8y|aw
+Zellberg||2bx|AT|47.233|11.850|9r|an
+Zapotillo||2e8|PA|8.005|-81.507|4e|af
+Santiago Zoochila|santiago;zoochila|1ly|MX|17.221|-96.242|40|ae
+Zambrana|zanbrana|7z|ES|42.661|-2.879|91|a7
+Zerlach||25l|AT|46.946|15.651|9r|a1
+Zubiena||1q5|IT|45.493|7.996|9c|9l
+Zumpano||dh|IT|39.311|16.293|9c|9j
+Zakrzew|zakrzow|1ci|PL|51.441|21.001|9u|9f
+Zuclo||2ay|IT|46.034|10.751|9c|92
+Zubieta||1hu|ES|43.125|-1.742|91|84
+Zelyonoye|tatar-osman;zelene;zeljonoe|5x|UA|44.596|34.009|9h|7s
+Zuccarello|sucare;zuccarrello|17g|IT|44.110|8.118|9c|7r
+Zazuar||19n|ES|41.695|-3.555|91|7h
+Zarza de Tajo||eu|ES|40.016|-3.129|91|7f
+Zoppè di Cadore||2e4|IT|46.386|12.174|9c|7d
+Zarzuela||eu|ES|40.259|-2.110|91|7a
+Zorita de la Frontera||19n|ES|41.015|-5.197|91|74
+Zarratón||15t|ES|42.516|-2.881|91|6w
+Zöblen|zoeblen|2bx|AT|47.508|10.480|9r|6f
+Zugarramurdi||1hu|ES|43.270|-1.541|91|6b
+Heugraben|khojgraben;zarnovica|cg|AT|47.118|16.190|9r|60
+Zeutschach||25l|AT|47.067|14.367|9r|5x
+Sgonico|zgonik;zugoniko|p2|IT|45.736|13.747|9c|5k
+Zucaina|sucaina|2de|ES|40.117|-0.417|91|5g
+Zaorejas||eu|ES|40.762|-2.201|91|5f
+Zell am Pettenfirst||2cj|AT|48.080|13.599|9r|5d
+Zúñiga||1hu|ES|42.692|-2.300|91|5b
+Zamayón||19n|ES|41.149|-5.831|91|5a
+Junction|dzankshon;jankshn ywta;jnkshn;zhang ke shen|2ct|US|38.237|-112.220|2n|53
+Zelbio||18c|IT|45.905|9.181|9c|51
+Sittersdorf|zitara vas;zitaraves;zittersdorf;xi te er si duo fu|em|AT|46.544|14.606|9r|4t
+Sigüés|siguees;siguehs;zigoze;syghwys;xi ge si|4i|ES|42.630|-1.012|91|4q
+Cihuri|zihuri|15t|ES|42.565|-2.923|91|4q
+Zafra de Záncara||eu|ES|39.892|-2.558|91|4p
+Sauris di Sotto|sauris;zahre|p2|IT|46.466|12.709|9c|4h
+Zapardiel de la Cañada||19n|ES|40.606|-5.338|91|4d
+Zovencedo||2e4|IT|45.429|11.504|9c|4a
+Zenevredo||18c|IT|45.054|9.327|9c|3x
+Zamarra|samarra|19n|ES|40.519|-6.452|91|3s
+Zorita del Maestrazgo|sorita;zorita|2de|ES|40.728|-0.167|91|3o
+Zafrilla||eu|ES|40.200|-1.617|91|3i
+Zael||19n|ES|42.106|-3.826|91|3i
+Zapardiel de la Ribera||19n|ES|40.356|-5.328|91|3f
+Sulztal an der Weinstraße|sulztal an der weinstrasse;stolzl;sulztal;zul'c|25l|AT|46.683|15.550|9r|36
+Zarapicos||19n|ES|41.038|-5.845|91|33
+Zorita de los Canes||eu|ES|40.331|-2.888|91|2r
+Zavrč||2ix|SI|46.392|16.050|8y|25
+Zolla|col;monrupino;repentabor;zolla monrupino;zolla di monrupino|p2|IT|45.717|13.810|9c|1w
+Zuñeda||19n|ES|42.605|-3.226|91|1p
+Zerba||na|IT|44.666|9.288|9c|1o
+Zorraquín||15t|ES|42.326|-3.039|91|1h
+Zarzuela de Jadraque||eu|ES|41.068|-3.044|91|1d
+Zarzosa||15t|ES|42.183|-2.343|91|e
+Zorkot|vulusvali-zorkot;woludwali zorkot;woluswali zorkot;woluswali zurkowt;wuleswali zor kot|125|AF|33.541|69.734|6e|0
+Zurmat|bazar-e zurmat;zarmal;zormat;bazar zrmt;zrmt|1o6|AF|33.438|69.028|6e|0
+Zaybāk|zebak;zeybak;zibak;zybak|6e|AF|36.529|71.344|6e|0
+Zīārat-e Shāh Maqşūd|sah agha;shab maqsud;shah agha;shah maksud;shah maqsud|zy|AF|31.985|65.474|6e|0
+Zamtō Kêlay|zamto;zamto kalay;zamtukalay;zmtw;zmtw kly|zy|AF|32.373|66.177|6e|0
+Zargarān|zrgran|z0|AF|34.788|69.059|6e|0
+Zerok-Alakadari|zerok alagadari;zerok alaqadari;ziruk|1o7|AF|33.158|69.313|6e|0
+Zīrakī|zyrky|6e|AF|37.592|70.558|6e|0
+Zhepë|xhepa;xhepe;zhepa|98|AL|40.678|20.287|9m|0
+Zerqan|arta;zergjan;zergjani;zerqani;zrchani|kq|AL|41.502|20.361|9m|0
+Zavalinë|zavalin;zavalina|0|AL|40.981|20.281|9m|0
+Zapod|zagoti;zapodi;zapot;zapoti|14i|AL|42.051|20.552|9m|0
+Zall-Reç|rec;reci;zali;zall;zall-reci|kq|AL|41.876|20.320|9m|0
+Zall-Dardhë|zali;zall i dardhes;zall-dardha;zalli i dardes;zalli i dardhes|kq|AL|41.807|20.336|9m|0
+Gjegjan|gjegjani;zhezhan|225|AL|41.938|20.011|9m|0
+Zharrëz|shareza;sharreza;zarez;zareza;zhareza|oi|AL|40.709|19.650|9m|0
+Zejmen|zejmani;zejmeni;zojmen;zojmendi|176|AL|41.708|19.689|9m|0
+Zall-Herr|zall i herrit;zall-herri;zalle-herraj;zallherraj;zalli i herit|29u|AL|41.389|19.828|9m|0
+Zall-Bastar|zall-bastari|29u|AL|41.430|19.930|9m|0
+Cakran|cakrani;cakrrani;zakran|oi|AL|40.603|19.626|9m|0
+Zitenga||1qi|BF|12.748|-1.310|1a|0
+Sebba|xse;zebba|1x1|BF|13.436|0.530|1a|0
+Zelenikovo|amzalare;amzulare;hamzalare;khamzalare;selenikowo|1qo|BG|42.400|25.083|9j|0
+Zagnanado|zangnanado|2j9|BJ|7.221|2.383|1b|0
+Zoukougbeu|zoukougbe|20j|CI|6.762|-6.864|0|0
+Zouan-Hounien|zoum hounien;zoun-hounien|l3|CI|6.919|-8.207|0|0
+Zongga|chi-lung;gyirong;jilong xian;jongka dzong;jongkha dzong|2hd|CN|29.000|85.250|78|0
+Zito|lo-lung;luolong xian;tzu-t'o;zituo;zituo zhen|2hd|CN|30.739|95.836|78|0
+Zhowagoin|jigong;zhuwagen;zhuwagen zhen;ji gong;zhu wa gen|2hd|CN|28.659|97.451|78|0
+Zhedao|che-tao;che-tao-chen;liang-ho;lianghe;zhe dao|2i4|CN|24.819|98.276|78|0
+Zhangfeng|chang-feng-cheh;chang-feng;chang-feng-chieh;changfengkai;hsanghawng|2i4|CN|24.221|97.787|78|0
+Zhamog|bomi;bomi xian;bowo;cha-mu;po-mi|2hd|CN|29.867|95.759|78|0
+Zhadong|cha-tung-tsung;chung-pa;t'e-la-to-mu;t'e-la-to-mu-tsung;tradom|2hd|CN|29.650|84.167|78|0
+Zepu|po-ssu-ch'ia-mu;po-ssu-k'an;posgam;poskam;pozgham-bazar|2hc|CN|38.189|77.271|7j|0
+Zaindainxoi|so-hsien;so-k'o-tsung-ch'eng;so-tsung;sog gomba;sogxian|2hd|CN|31.850|93.667|78|0
+Wangda|tso-kung;wang-ta;wangda zhen;zogang;zuogong xian|2hd|CN|29.674|97.837|78|0
+Nansan|chen-k'ang;feng-wei-pa;fengwei;fengweiba;zhenkang|2i4|CN|23.796|98.804|78|0
+Zhaosu|chao-su;chao-su-ch'eng;chao-su-hsien;kalmak-kure;kalmuk kuree|2hc|CN|43.123|81.076|7j|0
+Beigang|beigang jiedao;zhonglou qu;bei gang;bei gang jie dao;zhong lou qu|27o|CN|31.797|119.879|78|0
+Zuitou|t'ai-pai;t'ai-pai-ch'u;ta-pai;taibai xian;tsui-t'ou|21i|CN|34.062|107.313|78|0
+Zuitai|chiu-k'ang-hsien;k'ang;k'ang-hsien;k'ang-hsien-ku-chih;kangxian|pr|CN|33.331|105.605|78|0
+Zongyang|ts'ung-yang;ts'ung-yang-chen;zongyang xian;cong yang;cong yang xian|3s|CN|30.699|117.204|78|0
+Ziyang Chengguanzhen|tzeyan-hsien;tzeyang;tziyanghsien;tzu-yang;tzu-yang-hsien|21i|CN|32.519|108.532|78|0
+Wenchang|tsu-t'ung;tzetung-hsien;tzu-t'ung;tzu-t'ung-hsien;zitong|22c|CN|31.636|105.155|78|0
+Zitong|t'ung-nan;t'ung-nan-hsien;tongnan xian;tunnan;zitong jiedao|h7|CN|30.178|105.830|78|0
+Ziketan|hsing-hai;tzu-k'o-t'an;xinghai;xinghai xian;zeketan zhen|1t2|CN|35.586|99.988|78|0
+Zhuyang|dazhu;ta-chu;ta-chu-ch'eng;ta-chu-hsien;zhu yang|22c|CN|30.737|107.201|78|0
+Zhuxi Chengguanzhen|chu-ch'i;chu-ch'i-hsien;chu-hsi;chuki;chuki-hsien|vc|CN|32.326|109.723|78|0
+Zhushan Chengguanzhen|chu-shan;chu-shan-hsien;zhushan;zhu shan cheng guan zhen|vc|CN|32.222|110.236|78|0
+Zhouqu Chengguanzhen|chou-ch'u;chou-ch'u-hsien;hsi-ku;hsi-ku-hsien;hsi-ku-hsien-ch'eng|pr|CN|33.784|104.363|78|0
+Zhoukou|chou-k'ou;chou-k'ou-chen;chowkow;chzhoukou;peng'an|22c|CN|31.035|106.401|78|0
+Zhongzhou|chung;chung-hsien;chungchou;chungchow;chzhunsyan'|h7|CN|30.294|108.033|78|0
+Zhongxin|chiu-hua-p'ing;chung-hsin-chen;hua-p'ing-chiu-chih;hua-p'ing-hsien;hua-p'ing-ku-chih|2i4|CN|26.617|101.272|78|0
+Zhongwei|chung-wei;chung-wei-hsien;chzhunvehj;chzhunvey;cung-wej|1j7|CN|37.511|105.191|78|0
+Zhongshu|huancheng;lu-liang-hsien;luliang;zhong shu|2i4|CN|25.027|103.663|78|0
+Zhongshan|chung-saan;chung-shan;chung-shan-chen;chung-shan-hsien;fu-chung|s9|CN|24.533|111.300|78|0
+Zhongmu Chengguanzhen|chung-mou;chung-mou-hsien;chungmow;zhongmou;zhong mou cheng guan zhen|ug|CN|34.711|113.966|78|0
+Zhonghe|hsiu-shan;hsiu-shan-hsien;siushan;siushan-hsien;zhonghe zhen|h7|CN|28.450|108.989|78|0
+Zhongduo|yu-yang;yu-yang-hsien;yuyangchow;zhongduo zhen;zhong duo|h7|CN|28.847|108.764|78|0
+Zhongba|chiang-chang;chiang-yu;chiang-yu-hsien;chung-pa;chzhunba|22c|CN|31.778|104.739|78|0
+Zhong’an|chung-an-chen;fuyuan;p'ing-i;p'ing-i-hsien;pingyi-hsien|2i4|CN|25.667|104.233|78|0
+Zhijin|chih-chin;chih-chin-ch'eng;chih-chin-hsien;chihkin;chihkin-hsien|sj|CN|26.667|105.768|78|0
+Zhijiang|chih-chian;chih-chiang;chih-chiang-hsien;chihkiang;chihkiang-hsien|vf|CN|27.458|109.659|78|0
+Zhifang|chih-fang;chih-fang-shih;jiangxia qu;wuchang;wuchang xian|vc|CN|30.350|114.317|78|0
+Zhenyuan Chengguanzhen|chen-yuan;chen-yuan-hsien;tschon-yuan-hien;zhencheng;zhenyuan|pr|CN|35.678|107.196|78|0
+Zhenping Chengguanzhen|chen-p'ing;chen-p'ing-hsien;chengguan zhen;zhenping;zhen ping|ug|CN|33.033|112.233|78|0
+Zhenyang|cheng-yang;cheng-yang-hsien;zhengyang;zhen yang|ug|CN|32.604|114.383|78|0
+Zhecheng Chengguanzhen|che-ch'eng;che-ch'eng-hsien;zhecheng;zhe cheng cheng guan zhen|ug|CN|34.105|115.318|78|0
+Zhaxi|cha-hsi;cha-hsi-chen;wei-hsin;wei-hsin-hsien;weisin-hsien|2i4|CN|27.851|104.969|78|0
+Zhaozhen|chao-chen;chao-chia-tu;chaokiatu;chin-t'ang;chzhaotszyadu|22c|CN|30.856|104.436|78|0
+Zhaoren|ch'ang-wil;ch'ang-wu-hsien;ch'ang-wu-hsien-ch'eng;chan'u;changwu|21i|CN|35.207|107.791|78|0
+Zhaoping|chao-p'ing;chao-p'ing-chen;chao-p'ing-hsien;zhao ping|s9|CN|24.172|110.787|78|0
+Zhangjiapan|chang-chia-fan;chang-chia-p'an;ching-pien;jingbian;jingbian xian|21i|CN|37.602|108.797|78|0
+Zhangjiachuan|chang-ch'uan;chang-ch'uan-chen;chang-chia-ch'uan;chang-chia-ch'uan-chen;chzhantszyachuan'|pr|CN|34.988|106.209|78|0
+Zhangguizhuang|chang-kuei-chuang;dongli;dongli qu;zhangguizhuang jiedao;dong li|29k|CN|39.090|117.307|78|0
+Zhanggu|chang-ku;chzhangu;danba;danba xian;rimochegotyu|22c|CN|30.869|101.888|78|0
+Zhangcheng|inghok;inghokhsien;ingtao;intaihsien;yongtai|p4|CN|25.847|118.937|78|0
+Zagunao|hsing-lung-ch'ang;li;li xian;li-hsien;lixian|22c|CN|31.446|103.177|78|0
+Zhihe|yonghe;yonghe xian;yung-ho;yung-ho-hsien;yung-ho-hsien-ch'eng|21s|CN|36.780|110.640|78|0
+Zhushan|hsuan-en;hsuan-en-hsien;i-en;suan-en-hsien;suanen|vc|CN|29.995|109.479|78|0
+Zijin|hsi-hsia;hsi-hsia-k'ou;hsi-hsia-kou-chi;sisiakow;xixia|ug|CN|33.289|111.474|78|0
+Xiongshan|cheng-ho;cheng-ho-hsien;chiu-cheng-ho;xiongshan zhen;zhenghe|p4|CN|27.364|118.857|78|0
+Zhongcheng|hingwen;hingwenhsien;hsing-wen;hsing-wen-hsien;xingwen|22c|CN|28.310|105.231|78|0
+Xincheng|chao-chiao-hsien;chao-chio;chao-chueh;chaokioh;zhaojue|22c|CN|28.015|102.842|78|0
+Zhangwan|xiangfanbei;xiangyang qu;xiangzhou qu;zhangwan zhen;xiang fan bei|vc|CN|32.083|112.167|78|0
+Ziyang|wu-yuan-hsien;wuyuan;wuyuan xian;ziyang zhen;wu yuan xian|ya|CN|29.250|117.855|78|0
+Zhangjiang|t'ao-yuan-hsien;taoyuan;taoyuan xian;zhangjiang zhen;tao yuan|vf|CN|28.911|111.480|78|0
+Sui’an|chang-p'u;chang-p'u-ch'eng;chang-p'u-hsien;chanpuhs;zhangpu|p4|CN|24.087|117.609|78|0
+Zherong|che-jung;che-jung-hsien;che-jung-hsien-ch'eng;che-yang;shuangcheng|p4|CN|27.240|119.894|78|0
+Zhouning|chou-ning;chou-ning-hsien;chou-tun;chou-tun-chen;chowtun|p4|CN|27.107|119.335|78|0
+Chongyang|shang-ts'ai-hsien;shangcai;shangtsai;shantsay;zhong yang|ug|CN|33.259|114.242|78|0
+Zhaoyu|ch'i;ch'i-hsien;ch'i-hsien-ch'eng;kihsien;qi xian|21s|CN|37.355|112.317|78|0
+Nanzhao|chao-an;chao-an-hsien;nanzhao zhen;zhao'an;nan zhao|p4|CN|23.720|117.171|78|0
+Nancun|nan-ts'un;nancun zhen;zezhou xian;nan cun;nan cun zhen|21s|CN|35.464|112.796|78|0
+Lukou|chu-chou;chu-chou-hsien;lu-k'ou-shih;lukow;zhuzhou|vf|CN|27.703|113.152|78|0
+Jingyang|ching-yang;zhenba xian;jing yang;zhen ba xian|21i|CN|32.517|107.883|78|0
+Zhangping|chang-p'ing;chang-p'ing-hsien;chang-p'ing-hsien-ch'eng;jingcheng;qingcheng jiedao|p4|CN|25.300|117.415|78|0
+Zishui|guangshan;guangshan chengguanzhen;guangshan xian;kuang-shan;kuang-shan-hsien|ug|CN|32.008|114.901|78|0
+Ziyuan|dahe;ta-fou-t'ou;tzu-yuan;zi yuan|s9|CN|26.037|110.641|78|0
+Zhiqing Songduo|chih-ch'ing-sung-to;chiu-chih;chugqensumdo;jigzhi;jiuzhi|1t2|CN|33.433|101.433|78|0
+Changning|zhang ning|21r|CN|31.217|121.421|78|0
+Bao’an|chih-tan;pao-an;paoanhsien;zhidan;zhidan xian|21i|CN|36.829|108.758|78|0
+Zhongzhan|li-feng;zhong zhan|ug|CN|35.241|113.160|78|0
+Zhongyuanlu|hualong qu;zhongyuanyoutian;hua long qu;zhong yuan lu|ug|CN|35.768|115.061|78|0
+Chang’an|chang'an zhen;zhang an|s8|CN|22.806|113.803|78|0
+Zhize|zhize zhen;zhi ze;zhi ze zhen|s8|CN|21.755|111.614|78|0
+Xingsha|changsha xian;xing sha;zhang sha xian|vf|CN|28.240|113.088|78|0
+Yunxing|tso-yun;tso-yun-hsien;tszoyun';yunxing zhen;zuoyun xian|21s|CN|39.999|112.698|78|0
+Zunhua|tsun-hua;tsun-hua-ch'eng-kuan;tsun-hua-hsien;tsunhwa;zun hua|ub|CN|40.179|117.959|78|0
+Zhuozishan|cho-tzu;cho-tzu-shan;chotzushanchen;zhuozi;zhuozi xian|wq|CN|40.899|112.560|78|0
+Zhuolu|cho-lu;cho-lu-ch'eng-kuan;pao-an;zhuo lu|ub|CN|40.369|115.216|78|0
+Zhangbei|chang-pei;chang-pei-ch'eng-kuan;chang-pei-hsien;changpeh;hsing-ho-ch'eng|ub|CN|41.153|114.708|78|0
+Zhongcheng|suijiang xian;sui jiang xian;zhong cheng|2i4|CN|28.591|103.940|78|0
+Zhongshan|chung-san-su;chzhunshan';cung-san;dzungshan;jongshen shehiri|s8|CN|22.523|113.379|78|0
+Zhaoxian|wanli qu;zhaoxian zhen;wan li qu;zhao xian;zhao xian zhen|ya|CN|28.706|115.736|78|0
+Zhongshan Donglu|zhongshan donglu jiedao;zhong shan dong lu;zhong shan dong lu jie dao|21i|CN|34.380|107.146|78|0
+Xuejiawan|jungar qi;xuejiawan zhen;zhunge'er qi;xue jia wan;xue jia wan zhen|wq|CN|39.867|111.221|78|0
+Shangdu|shangdu zhen;zhenglan qi;shang dou;shang dou zhen;zheng lan qi|wq|CN|42.250|116.008|78|0
+Xinghua|xinghua jiedao;zhalantun shi;xing hua;xing hua jie dao;zha lan tun shi|wq|CN|48.014|122.698|78|0
+Zhengdonglu|jingkou qu;zhengdonglu jiedao;jing kou qu;zheng dong lu;zheng dong lu jie dao|27o|CN|32.193|119.471|78|0
+Zhugang|yuhuan xian;zhugang zhen;yu huan xian;zhu gang;zhu gang zhen|2j1|CN|28.138|121.226|78|0
+Fengcheng|changshou qu;fengcheng jiedao;feng cheng;feng cheng jie dao;zhang shou qu|h7|CN|29.828|107.064|78|0
+Zhongshanlu|yongchuan qu;zhongshanlu jiedao;yong chuan qu;zhong shan lu;zhong shan lu jie dao|h7|CN|29.357|105.904|78|0
+Xiangyang|xiangyang jiedao;zhifu;zhifu qu;xiang yang;xiang yang jie dao|21q|CN|37.532|121.394|78|0
+Zhanqian|qianjin qu;zhanqian jiedao;qian jin qu;zhan qian;zhan qian jie dao|ud|CN|46.800|130.375|78|0
+Zhonghualu|anding qu;an ding qu;zhong hua lu|pr|CN|35.605|104.597|78|0
+Damatou|ziyang qu;da ma tou;zi yang qu|vf|CN|28.618|112.337|78|0
+Zhangyelu|chengguan qu;cheng guan qu;zhang ye lu|pr|CN|36.058|103.823|78|0
+Changjianglu Jiedao|zhang jiang lu jie dao|21q|CN|35.966|120.173|78|0
+Jianshelu|zhongyuan;zhongyuan xiang;jian she lu;zhong yuan;zhong yuan xiang|ug|CN|34.753|113.606|78|0
+Zapotal|san antonio|s6|CR|10.000|-85.300|2h|0
+Zufre||3j|ES|37.833|-6.333|91|0
+Zas||pl|ES|43.099|-8.916|91|0
+Zaldibia|zaldivia|7z|ES|43.037|-2.151|91|0
+Zaldibar|zaldivar;zaldua|7z|ES|43.167|-2.533|91|0
+Zizurkil|cizurquil|7z|ES|43.199|-2.074|91|0
+Ziordia|ciordia|1hu|ES|42.871|-2.230|91|0
+Zestoa|cestona|7z|ES|43.240|-2.258|91|0
+Zerain|cerain|7z|ES|43.012|-2.273|91|0
+Zegama|cegama|7z|ES|42.976|-2.291|91|0
+Tsageri|cageri;ts'ageri;zageri gwesso|1tp|GE|42.651|42.770|7d|0
+Kéa|zea|245|GR|37.633|24.350|8d|0
+Káto Nevrokópi|kato nevrokopion;zernova;zirnovon|me|GR|41.350|23.867|8d|0
+Žumberak|comuna zumberak;zhumberak;zsumberk|2id|HR|45.750|15.433|9v|0
+Sveti Ivan Zelina|sveti-ivan-zelina;szentivanzelina;zelina;sheng yi wan ze li na;swty aywan zlyna|2id|HR|45.956|16.246|9v|0
+Žakanje||0|HR|45.600|15.350|9v|0
+Zadvarje|duare;duari;zadvorje|252|HR|43.431|16.890|9v|0
+Sveti Križ Začretje|zacretje|144|HR|46.081|15.911|9v|0
+Sveti Ivan Žabno|zabno|13l|HR|45.946|16.613|9v|0
+Zemunik Donji|donji zemunik;zemonico;zemonico inferiore;zemunik;zemuniki|2i9|HR|44.107|15.381|9v|0
+Zagorska Sela||144|HR|46.097|15.635|9v|0
+Serui|seroei;zri|1oh|ID|-1.880|136.243|6c|0
+Sarmi|sarmo;zrm|1oh|ID|-1.853|138.751|6c|0
+Zāwītah|zawete;zawita;zawita-i zheri;zawite;zawytt|li|IQ|36.905|43.145|5o|0
+Zaxu|qada' zakhu;zakho;zakhu;zakhu qadha';zaxo|li|IQ|37.142|42.682|5o|0
+Zarrīnābād|zarinabad;zryn abad|2in|IR|36.426|48.282|7e|0
+Zarrīn Shahr|riz;riz-e lanjan;zryn shhr|wy|IR|32.390|51.377|7e|0
+Zehak|deh-e zahak;zahak;zhk|231|IR|30.894|61.680|7e|0
+Zābolī|magas;mehrestan;mhrstan;zably|231|IR|27.131|61.674|7e|0
+Zentsujichó|shan tong si;shan tong si ding|z5|JP|34.227|133.778|7g|0
+Shima|zhi mo;zhi mo shi|1dv|JP|34.333|136.833|7g|0
+Mobetsu|naka-mobetsu;wen bie;zao bie|uw|JP|44.271|143.360|7g|0
+Sado|japonija;zuo du|1j2|JP|38.025|138.359|7g|0
+Nagaoka|zhang gang;zhang gang jing|159|JP|34.931|135.692|7g|0
+Taketa|zhu tian|2ke|JP|32.959|131.367|7g|0
+Nagakute|zhang jiu shou|17|JP|35.173|137.057|7g|0
+Munakata|zong xiang|p6|JP|33.796|130.559|7g|0
+Chikugo|zhu hou|p6|JP|33.205|130.492|7g|0
+Nakatsu|zhong jin|2ke|JP|33.462|131.142|7g|0
+Maniwa|zhen ting|1mj|JP|35.106|133.720|7g|0
+Shūnan|zhou nan|2hi|JP|34.081|131.826|7g|0
+Chūō|zhong yang|2hk|JP|35.595|138.503|7g|0
+Ak-Suu|zambarych|85|KG|39.899|69.372|5u|0
+Zghartā|ezgharta;zagharta;zghrta|1k9|LB|34.397|35.895|5t|0
+Zelmeņi|bites;sovkhoz brivays-tsel'sh|2c3|LV|56.452|23.352|9b|0
+Zoumi|zumi|284|MA|34.803|-5.345|d|0
+Zinat|ercouiene;ercoulene;jinat;sinat|284|MA|35.430|-5.400|d|0
+Saddina|zatdina|284|MA|35.614|-5.452|d|0
+Taouloukoult|taoulokoult;zaouia taouloukoult|1wy|MA|31.222|-9.079|d|0
+Tamorot|tamorote;zoco es sebtz de tamorot|284|MA|34.936|-4.779|d|0
+Sidi Rahhal|sidi rahal;zaouia sidi rahal;zaouia sidi rahhal;zaouia sidi rahkal|1wy|MA|31.650|-7.473|d|0
+Selouane|zelaun;zelouan;zelouane;zeluan|15j|MA|35.073|-2.942|d|0
+Moulay Brahim|zaouia moulay brahim;zaouiat moulay brahim|1wy|MA|31.288|-7.968|d|0
+Zerkten|had zerektene;had-zerekten;zerekten;zerektene|1wy|MA|31.445|-7.392|d|0
+Zawit Al Bour||5b|MA|30.675|-8.174|d|0
+Dzelter|tsagaannuur;tushig;zehltehr|214|MN|50.316|105.046|7i|0
+Zoogocho|san bartolome;san bartolome zoogocho;zoogoche|1ly|MX|17.240|-96.243|40|0
+Zurmi||2ik|NG|12.777|6.784|u|0
+Zonkwa|zankuwa;zenkuwa|z2|NG|9.785|8.291|u|0
+Zing|zinna|287|NG|8.991|11.748|u|0
+Zakirai||105|NG|12.100|8.885|u|0
+Zangüengas|la zanguenga;zanguenga|1oa|PA|8.956|-79.870|4e|0
+Sapalache|zapalache;zapalache ciudad|1qb|PE|-5.151|-79.435|3n|0
+Zapatero||1z9|PE|-6.530|-76.493|3n|0
+Zurite|surite|j5|PE|-13.455|-72.256|3n|0
+Zepita||1sg|PE|-16.500|-69.100|3n|0
+Sañayca|sanaica;zanaica|4e|PE|-14.207|-73.336|3n|0
+Zumarraga||83|PH|11.639|124.842|6r|0
+Zalesie||193|PL|52.037|23.364|9u|0
+Žitorađa|zitoraga;zhitoradzha;zhitoraxhe;zitorada;ri tuo la gu|f6|RS|43.190|21.713|8e|0
+Žagubica|opshtina zhagubica;opstina zagubica;zhagubica;zagwbycha;zhagbyka|f6|RS|44.197|21.788|8e|0
+Žabari|opstina zabari;zabar;zabare;zhabari;zabary|f6|RS|44.356|21.215|8e|0
+Zvezdara|opstina zvezdara;zi wei zi da la|f6|RS|44.775|20.532|8e|0
+Zvony||1s7|RU|56.624|28.816|96|0
+Az Zarbah|ez zerbe;zarbah;zerbe;alzrbt;zrbt|2s|SY|36.068|36.980|5z|0
+Zafarobod|ayni;imeni ayni;zafapobod;zafarabad;zafarabod|25x|TJ|40.176|68.847|63|0
+Yeşilyazı|yesilyazi;havacor;zeranik;zerenik;zeronik|2bm|TR|39.335|39.081|8s|0
+Yaygın|yaygin;migdi;ziyaret|1gi|TR|38.897|41.306|8s|0
+Yanarsu|garzan;zok|22j|TR|38.036|41.552|8s|0
+Süleymanlı|suleymanli;zeytunfirnis|z8|TR|37.873|36.817|8s|0
+Murat|ziro|69|TR|39.673|43.240|8s|0
+Elbaşı|elbasi;zamanti|117|TR|38.674|35.968|8s|0
+Dilektepe|minar;zeligar|22j|TR|38.075|41.827|8s|0
+Çatalçam|zevker|nm|TR|39.974|38.848|8s|0
+Bozova|zivint|42|TR|37.216|30.286|8s|0
+Albayrak|der;serelbak;sikefti;zapbasi|2do|TR|38.143|44.201|8s|0
+Zeytinlik|sirya;zejtinlik|54|TR|41.110|41.858|8s|0
+Zeytinbağı|zeytinbagi;tirilya;trilia|ci|TR|40.391|28.796|8s|0
+Zigopor|sarigoel;sarigol;taskiran;zapor;zigapor|54|TR|40.947|41.495|8s|0
+Hemşin|ortakoy;zugaortakoy|1vp|TR|41.048|40.898|8s|0
+Kırcasalih|kircasalih;zalif;zalof|mw|TR|41.390|26.795|8s|0
+Karayaka|karajaka;karakaya;zidi;zigdi;zigri|2a6|TR|40.744|36.590|8s|0
+Doğantepe|zara|3a|TR|40.598|35.604|8s|0
+Zurzuna|cildir|4p|TR|41.121|43.130|8s|0
+Çağlayan|cambur;zambur|2an|TR|40.900|39.712|8s|0
+Ezinepazarı|ezinepazari;aydinca;ehzjnepazary;zigala|3a|TR|40.570|36.139|8s|0
+Alaçam|alacham;zalecus;zaliscus|1yq|TR|41.606|35.598|8s|0
+Akdağ|cigdemlik;zana|3a|TR|40.712|35.976|8s|0
+Zhubei|chu-pei;chupei;chzhubehj;cu-pej;hung-mao|1hk|TW|24.838|121.008|7b|0
+Zhydachiv|jidaciv;jydatchiv;schydatschiw;zhidachev;zhidachiv|19h|UA|49.385|24.143|8v|0
+Zarichne|imeni kirova;kirova;kirove;kirovo;kirovs'k|lr|UA|49.023|37.932|8v|0
+Zombo||1l1|UG|2.514|30.909|q|0
+Ziyodin Shaharchasi|kala-ziadin;pakhtakor;ziadin;ziaeddin;ziatdin|1ym|UZ|40.031|65.666|76|0
+Zarbdor Shaharchasi|komakino;lomakino;zarbdar;zarbdor|yj|UZ|40.081|68.165|76|0
+Zafarobod Shaharchasi|zafarabad;zafarobod|yj|UZ|40.389|67.822|76|0
+Zea||1go|VE|8.377|-71.784|2c|0
+Ḑawrān|zuran;dwran|0|YE|13.774|44.442|5g|0
+Z̧almah al ‘Ulyā|zalmat hubaysh;zulmah;zlmt hbysh|vy|YE|14.102|44.094|5g|0
+Zarājah|garaaz;zaraja;zrajt|kn|YE|14.867|44.379|5g|0
+Az Zāhir|zahir;alzahr|1x|YE|13.967|45.483|5g|0
+Az Zuhrah|az zurah;ez-zohrah;zahira;zahire;zohra|20|YE|15.724|42.996|5g|0
+Az Zaydīyah|az zadiyah;ez-zaidiyyah;zaida;zaidiya;zaydiyah|20|YE|15.330|43.006|5g|0
+Ḑubāh|zabah;dbah;zbt|kn|YE|14.491|44.131|5g|0
+Zakhim|zkhm|1x|YE|14.295|44.685|5g|0
+Izingolweni|zingolweni|14x|ZA|-30.784|30.123|o|0
+Zell||em|AT|46.472|14.389|9r|0
+Zoundweogo Province||fr|BF|11.583|-1.000|1a|0
+Zé Doca||1bp|BR|-3.226|-46.057|2u|0
+Zabelê||1on|BR|-8.076|-37.056|2u|0
+Zortéa||1zu|BR|-27.497|-51.509|4u|0
+Zacarias||26v|BR|-21.117|-50.062|4u|0
+Zhabinkawski Rayon||bm|BY|52.167|24.083|94|0
+Zavodski Rayon||1e3|BY|53.862|27.662|94|0
+Zhlobinski Rayon||qz|BY|52.750|29.833|94|0
+Zapallar||2dm|CL|-32.554|-71.458|4s|0
+Zhongshan Prefecture||s8|CN|22.554|113.376|78|0
+Zhangye Shi||pr|CN|39.122|99.925|78|0
+Zhumadian Shi||ug|CN|32.994|114.062|78|0
+Zhangjiakou Shi||ub|CN|40.833|114.933|78|0
+Zhuzhou Shi||vf|CN|27.825|113.082|78|0
+ZhenJiang||y9|CN|32.132|119.434|78|0
+Zhangjiawo||29k|CN|39.057|117.036|78|0
+Zapayán||1aa|CO|10.118|-74.691|27|0
+Zona Bananera||1aa|CO|10.764|-74.157|27|0
+Žďár nad Sázavou Druhy||141|CZ|49.587|15.932|9a|0
+Zerouala||22e|DZ|35.242|-0.522|3|0
+Zadie||1ma|GA|0.926|13.908|a|0
+Zestap’oni||wh|GE|42.110|43.053|7d|0
+Zlatar Bistrica||144|HR|46.048|16.085|9v|0
+Zrinski Topolovac||a1|HR|46.021|16.755|9v|0
+Zažablje||m2|HR|43.011|17.657|9v|0
+Župa dubrovačka||m2|HR|42.627|18.195|9v|0
+Záhonyi Járás||26p|HU|48.349|22.189|8j|0
+Zirci Járás||2ed|HU|47.286|17.884|8j|0
+Zalaegerszegi Járás||2ig|HU|46.800|16.830|8j|0
+Zalaszentgróti Járás||2ig|HU|46.921|17.101|8j|0
+Zagheh-ye Anuch||tk|IR|34.148|48.554|7e|0
+Zagheh-ye Tasbandi||tk|IR|34.604|48.811|7e|0
+Zaghlijeh||tk|IR|35.153|49.376|7e|0
+Zamanabad-e Mohammadabad||tk|IR|34.413|48.642|7e|0
+Zangeneh-ye Sofla||tk|IR|34.147|49.017|7e|0
+Zapon||tk|IR|34.384|48.189|7e|0
+Zaramin-e Sofla||tk|IR|34.194|48.300|7e|0
+Zarrin Bagh||tk|IR|34.295|48.052|7e|0
+Zeraq||tk|IR|35.071|49.169|7e|0
+Zirabiyeh||tk|IR|34.413|48.617|7e|0
+Zaidie Gardens||1x2|JM|18.026|-76.810|3h|0
+Zama Shi||zv|JP|35.488|139.409|7g|0
+Zushi Shi||zv|JP|35.299|139.591|7g|0
+Zentsūji Shi||z5|JP|34.226|133.777|7g|0
+Zhambyl||10d|KZ|47.207|71.397|5h|0
+Zenon||241|LC|13.860|-61.034|51|0
+Zomba District||24x|MW|-15.430|35.418|9|0
+Zirándaro||sh|MX|18.364|-101.190|40|0
+Zapotlán El Grande Municipality||xp|MX|19.704|-103.465|40|0
+Zula||xp|MX|20.409|-102.728|40|0
+Ziracuaretiro||1dp|MX|19.419|-101.909|40|0
+Zoquiapan||1sb|MX|20.007|-97.597|40|0
+Zentla||2e7|MX|19.072|-96.754|40|0
+Zumarraga||mt|PH|11.667|124.867|6r|0
+Zaragoza||8|PH|16.387|119.944|6r|0
+Zaragoza||13|PH|15.453|120.791|6r|0
+Zhob District||70|PK|31.364|69.207|6g|0
+Ziārat District||70|PK|30.436|67.510|6g|0
+Zimți||1g8|RO|46.760|25.049|8i|0
+Zăpodea||1g8|RO|46.541|24.118|8i|0
+Zarinskiy Rayon||32|RU|53.917|85.333|5s|0
+Zav’yalovskiy Rayon||32|RU|52.917|81.000|5s|0
+Zavitinskiy Rayon||3f|RU|50.167|129.500|7n|0
+Zeyskiy Rayon||3f|RU|54.500|128.500|7n|0
+Zhiryatinskiy Rayon||by|RU|53.250|33.583|96|0
+Zhukovskiy Rayon||by|RU|53.500|33.833|96|0
+Zavolzhskiy Rayon||xc|RU|57.500|42.083|96|0
+Zol’skiy Rayon||yz|RU|43.750|42.917|96|0
+Zhizdrinskiy Rayon||zn|RU|53.667|34.750|96|0
+Zhukovskiy Rayon||zn|RU|55.083|36.750|96|0
+Zolotukhinskiy Rayon||14t|RU|52.083|36.500|96|0
+Zadonskiy Rayon||17s|RU|52.417|38.917|96|0
+Zvenigovskiy Rayon||1bt|RU|56.250|47.750|96|0
+Zubovo-Polyanskiy Rayon||1ut|RU|54.000|42.750|96|0
+Zakharovskiy Rayon||1wh|RU|54.417|39.250|96|0
+Zhigansky District||1y5|RU|66.750|123.250|7n|0
+Zainskiy Rayon||1uv|RU|55.300|52.000|96|0
+Zelenodol’skiy Rayon||1uv|RU|55.917|48.750|96|0
+Znamenskiy Rayon||27y|RU|52.333|41.333|96|0
+Zaokskiy Rayon||2bi|RU|54.667|37.500|96|0
+Zubtsovskiy Rayon||2bw|RU|56.167|34.583|96|0
+Zalarinskiy Rayon||21e|RU|53.167|101.500|6a|0
+Zhigalovskiy Rayon||21e|RU|55.000|105.500|6a|0
+Ziminskiy Rayon||21e|RU|55.833|101.667|6a|0
+Zav’yalovskiy Rayon||2c8|RU|56.833|53.083|9d|0
+Zombodze Ikhundla||223|SZ|-27.227|31.338|o|0
+Zhytomyr Raion||2j3|UA|50.250|28.583|8v|0
+Zaporiz’ka Mis’krada||2is|UA|47.846|35.168|9w|0
+Z·hurivs’kyy Rayon||154|UA|50.472|31.794|8v|0
+Zabaro-Davidivka||1r0|UA|50.970|27.453|8v|0
+Zadovga||1r0|UA|49.279|33.911|8v|0
+Zakrinichchia||1r0|UA|50.400|27.284|8v|0
+Zalissia||1r0|UA|51.264|29.198|8v|0
+Zaliznia||1r0|UA|50.150|28.522|8v|0
+Zaluzhne||1r0|UA|50.238|27.968|8v|0
+Zapadnia||1r0|UA|50.191|29.329|8v|0
+Zarichchia||1r0|UA|49.711|29.229|8v|0
+Zarudintsi||1r0|UA|49.653|29.192|8v|0
+Zavodske||1r0|UA|50.400|33.391|8v|0
+Zbranki||1r0|UA|51.298|28.646|8v|0
+Zdorovets||1r0|UA|50.907|27.886|8v|0
+Zherdeli||1r0|UA|49.899|28.970|8v|0
+Zhitintsi||1r0|UA|49.914|27.572|8v|0
+Zhovte||1r0|UA|50.404|27.822|8v|0
+Zhovtii Brid||1r0|UA|50.284|28.106|8v|0
+Zhupanivka||1r0|UA|50.928|28.355|8v|0
+Zhurbintsi||1r0|UA|49.979|28.716|8v|0
+Zhytomyr||1r0|UA|50.254|28.658|8v|0
+Zinkiv||1r0|UA|50.208|34.367|8v|0
+Zlobichi||1r0|UA|50.856|28.691|8v|0
+Zoriane||1r0|UA|49.649|29.244|8v|0
+Zorokiv||1r0|UA|50.394|28.624|8v|0
+Zosimivka||1r0|UA|50.739|27.649|8v|0
+Zubivshchina||1r0|UA|50.959|28.817|8v|0
+Zvizdal||1r0|UA|51.174|29.247|8v|0
+Ziebach County||24b|US|44.980|-101.666|2n|0
+Zapata County||298|US|27.001|-99.169|2f|0
+Zavala County||298|US|28.866|-99.761|2f|0
+Zomin||yj|UZ|39.961|68.396|7c|0
+Zingibar||d|YE|13.134|45.430|5g|0
+Zamakh wa Manwakh||t9|YE|17.203|47.703|74|0
+Zululand District Municipality||14x|ZA|-27.811|31.294|o|0
+Zvishavane District||1du|ZW|-20.303|30.075|n|0

@@ -1,0 +1,23 @@
+{
+  "name": "tarabolo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "apps/site"
+  ],
+  "scripts": {
+    "test": "npm run test -w @tarabolo/engine && npm run test -w @tarabolo/core && npm run test -w @tarabolo/api",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "web": "npm run web -w mobile",
+    "api": "npm run dev -w @tarabolo/api",
+    "ci": "npm run typecheck && npm test",
+    "site": "npm run build:all -w @tarabolo/site",
+    "site:build": "npm run build -w @tarabolo/site",
+    "site:start": "SITE_DIR=apps/site/dist npm run start -w @tarabolo/api"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

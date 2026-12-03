@@ -1,0 +1,16 @@
+{
+  "name": "@tarabolo/geo-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Worldwide birth-place gazetteer (GeoNames cities1000 + country-state-city), sharded by first letter.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "cities-with-1000": "1.0.4",
+    "country-state-city": "3.2.1",
+    "tz-lookup": "6.1.25"
+  },
+  "main": "data/meta.json"
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="%LANG_ISO_CODE%">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="theme-color" content="#041236" />
+    <title>%WEB_TITLE%</title>
+    <link rel="artifact-thumbnail" href="thumb.png" />
+    <script>
+      // Remember where the app is hosted before the router rewrites the URL,
+      // so data files (places/…) load correctly when served from a sub-path.
+      window.__AV_BASE__ = new URL('.', window.location.href).href;
+      // Handwriting font for the roadmap letter (Latin + Devanagari), loaded from the app's own files.
+      (function () {
+        var b = window.__AV_BASE__, st = document.createElement('style');
+        st.textContent = "@font-face{font-family:'Kalam';font-weight:400;font-display:swap;src:url('" + b + "fonts/Kalam_400Regular.ttf') format('truetype')}"
+          + "@font-face{font-family:'Kalam';font-weight:700;font-display:swap;src:url('" + b + "fonts/Kalam_700Bold.ttf') format('truetype')}";
+        document.head.appendChild(st);
+      })();
+    </script>
+    <style id="expo-reset">
+      html, body { height: 100%; background: #0B0A1F; }
+      body { overflow: hidden; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run Tara Bolo.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

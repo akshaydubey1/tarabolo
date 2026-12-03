@@ -1,0 +1,2432 @@
+Jakarta|batavia;big durian;cakarta;d'akarta;daerah khusus ibukota jakarta;djakarta;djogkarta;dki jakarta;dzakarta;dzhakarta;dzhakartae;gakarto;giacarta;iacarta;jkt;jacarta;jayakarta;jogkarta;nga-ka-that su-tu thit-khi;sunda kelapa;tzakarta;xacarta;xhakarta;yajgyadaz;yakarta;zhakarta;g'qrth;jakaleuta;jakarata;jakartta;jakaruta;jkarta;ya jia da|jh|ID|-6.215|106.845|6b|531ll
+Chongqing|ckg;cchung-cching;ch'ung-ch'ing;ch'ung-ch'ing-shih;chongqing - zhong qing;chongqing shi;chuncin;chungking;congcing;congcingas;congcingo;csungking;cuncjina;pa;pa-hsien;trung khanh;tshung-khin;tsjoengking;yu-chou;yuzhou;caungakiga;ceancin;chng ching;chungching si;chwng kyng;chwngchng;congachinga;congkinga;conkin;tshwnghtshyngh;z'wngz'yng;zhong qing;zhong qing shi|h7|CN|29.563|106.553|78|4fubk
+Yangon|dagon;gian'nkon;jangon;jangon khot;jangona;jangono;jangun;ngiong-kong;rgn;rangon;rangoon;rangoun;rangum;rangun;rangunas;yangjgvangh;yanqon;iangoni;iyanguna;raguna;ranguna;rngwn;yang guang;yang-gon;yanghwn;yangkung;yanguna;yangwn;yankon|2hm|MM|16.805|96.156|7o|2nyyu
+Kunming|con minh;gvwnhmingz;k'un-ming-hsien;k'un-ming-shih;kmg;kchun-ming;khun-beng-chhi;kong-ming;kounmink;kuenming;kun'min;kun'min shaary;kun'min';kunmin;kunmina;kunming shi;kunmingas;kunmingo;yun-nan;yunnanfu;kanamiga;khunh ming;kun ming;kun ming shi;kunaminga;kunming si;kunminga;kwnmng;kwnmyng;kwnmyngh;qwnmyng|2i4|CN|25.039|102.718|78|2amsy
+Yokohama|iokogama;jokohama;jokohamo;jokokhama;yok;yokohama-shi;yokohamashi;heng bang;heng bang shi;heng bin shi;yoa koa ha ma;yokohama si;ywkwhama;ywqwhmh|zv|JP|35.433|139.650|7g|24m23
+Ibadan|iba;ibadan shaary;ibadana;ibadanas;ibadano;abadan;aybadan;yi ba dan|1o2|NG|7.378|3.906|u|24eus
+Ningbo|chiang-pei-an;leng-pho-chhi;ngb;nen-po-su;ninbo;ning-hsien;ning-po;ning-po-shih;ningbo shi;ningpo;ninh ba;yin-hsien;hning paw;nangbw;ning bo;ning bo shi;ningbo si;nngbw;nynghbw|2j1|CN|29.878|121.549|78|22u4t
+Taiyuan|daiyienz;t'ai-yuan-shih;tyn;tai-nguong;taigiouan;taijuan;taijuana;taiyuan shi;taiyuan-fu;taiyuenum;tajjuan';tajjuean;tajjuen;tajuanas;tajuano;tayyuan;tchaj-juean;thai nguyen;thai-goan-chhi;yang-ch'u;yangku;yanka;ta'iyu'ana;tai yuan;tai yuan shi;taiwian si;tay ywan;tayy ywan;tayywan;thayyu'ana;thi hywn|21s|CN|37.869|112.560|78|21fx3
+Jeddah|chidda;cidda;ciddae;cidde;djedda;djeddah;djidda;dschidda;dzeda;dzedda;dzhida;dzhidda;dzhiddae;dzhiddat;dzhidde;dzhyda;dzida;dzidd;dzidda;dzsidda;dzudda;gedda;gidda;gido;iedda;jed;jaddah;jedda;jida;jidda;jiddah;jidde;judah;juddah;tzenta;yida;yidda;zhidda;gdh|1ao|SA|21.490|39.186|74|1pgja
+Yunfu|hun-phu-chhi;hung-pu;juen-fu;jun'fu;tung-an;van phu;wanfow;yun-ch'eng;yun-ch'eng-chen;yun-fou;yun-fou-hsien;winpu si;yanfw;ynfw;yun fu;yun fu shi;ywnfw|s8|CN|22.928|112.040|78|1k01s
+Toronto|taronta;torontas;torontu;torontum;yto;duo lun duo;roranro;taronto;teareantea;tho rxn to;tolonto;toramto;toranto;twrntw;twrwntw|1mw|CA|43.700|-79.416|56|1jq68
+Osaka|osa;osaacke;osaca;osaca - da ban shi;osaka-shi;osako;oszaka;awsaka;awzaka;da ban;da ban shi;oosakashi;osaka si;xo sa ka;ywsaka|2kf|JP|34.694|135.502|7g|1jkbh
+İzmir|azmir;esmirna;izm;ismir;izmira;izmiras;izmiro;smirne;smyrna;smyrne;yazmir;azmyr;izmiri;izumiru;yi zi mi er|2ka|TR|38.413|27.138|8s|1hlh7
+Houston|chiouston;hou;hiu-su-tun;hiustonas;hjuston;hjustona;houston city;hustonia;hyuston;kh'juston;khjustn;khjustan;khjuston;hi'ustana;hiws tan;hiyustan;hou si dun;husatana;hyuseuteon;hyustan;hyustana;hyusuton;hywstn;hywstwn;xiu si dun;ywstwn|298|US|29.763|-95.363|2f|1d7s0
+Johannesburg|egoli;giochanesmpournk;igoli;ijohannesburg;ioannesburgum;jnb;jo'anna;joanesburgo;joburg;jog'annesburg;joganesburg;jogannesburg;johanesburgas;johanesburgo;johannesarborg;johannesbourg;johannesburga;johannesburgo;johannesburgu;jokhanesburg;jokhanezburg;jokhannesburg;xohanesburgo;yohannesburg;yohannesburq;yok-hon-ni-su-pau;yoxannesburg;cohannes beirk;iohanesburgi;johanisabaraga;johannesbarga;johansabarga;jokanasperk;jwhansbrgh;yohaneseubeogeu;yohanesuburugu;yue han nei si bao;yue han ni si bao;ywhnsbwrg|px|ZA|-26.202|28.044|o|17fmt
+Kowloon|chiu-lung;czjulun;kaulunas;koulun;jiu long;julung;yi fa ban|0|HK|22.317|114.183|68|17aa5
+Jilin|cat lam;chi-lin;chi-lin-shih;chi-ling;ciudad de jilin;csilin;czilin';dzilin;dzilinas;gek-ling;gilino;girin;girin khot;jil;jilin ceety;jilin city;jilin hiria;jilin shi;jilin i jilin;jilinstad;kiat-lim-chhi;kilin;kirin;kota jilin;ti-lin;yung-chi;yung-chi-hsien;yung-chi-shih;yungki;gylyn;ji lin;ji lin shi;jilin si;jilina|yf|CN|43.851|126.560|78|14c55
+Indore|idr;indaur;indor;indore madhya pradesh;induras;andwr;ayndwr;idaura;indaura;indoleu;indora;indori;indoru;indura;intor;yin duo er|19y|IN|22.718|75.833|6j|13dgx
+Iztapalapa|delegacion iztapalapa;delegazione iztapalapa;istapalapa;ixtapalapa;iztaoalaoa;iztapalapan;yi si ta pa la pa|hq|MX|19.355|-99.062|40|12x2i
+Montréal|lungsod ng montreal;monreal;monreal';monreala;monrealis;monreyal;mons regius;mont-real;montreal - montreal;montreal city;montreali;montrealo;ymq;meng te li er;monreali;monteuliol;montorioru;mwntral;mwntryal|1t8|CA|45.509|-73.588|56|yakg
+Kunshan|con son;k'un-shan-ch'eng;k'un-shan-hsien;kvn;kan-shan;kun'shan';kunsanas;kunshan shi;yushan;yushan zhen;kun shan;kun shan shi;kunsan si;kwnshan;yu shan;yu shan zhen|27o|CN|31.378|120.954|78|yakg
+Isfahan|aspadana;dakbayan sa esfahan;esfahan;esfahano;esfehan;ifn;isfachan;isfahana;isfahanas;isfahanum;isfahon;isfakhan;isfehan;ispahan;iszfahan;kota isfahan;spahan;yspyhan;asfhan;aysfahan;esaphahana;esufahan;icupakan;isafahana;iseupahan;isphahana;xis fa han;yi si fa han|wy|IR|32.652|51.675|7e|x5ss
+Asunción|asu;asounsion;asounsyon;asounthion;assumptio;assuncao;assuncion;asunciono;asuns'jon;asuns'on;asunsaun;asunsion;asunsjon;asunsjona;asunsjonas;asunson;asunsyon;asunsyun;gunung berapi asuncion;paraguay;acunciyon;asnshn;asunshion;asunsioni;asunsiyona;asusi'ona;aswnsywn;xa sun si xxng;ya song sen|0|PY|-25.286|-57.647|1y|vro8
+Kathmandu|catmandu;catmandum;ktm;kantipur;kantipura;katemandu;kathmandau;kathmandou;katmando;katmandoe;katmandou;katmandu;katmanduo;katmantou;khatmandu;jia de man dou;kateumandu;kath manthu;kathamadaum;kathamadaum mahanagarapalika;kathamadu;kathamandu;katmandw;katmandww;katmantu;katomanzu;qtmndw;yem jilla|fj|NP|27.702|85.321|6h|uwv3
+Puebla|angelopolis;byen puebla;cuetlaxcoapan;ehroika-puehbla-deh-saragosa;heroica puebla de zaragoza;lungsod ng puebla;pbc;pouempla;puebl;puebla city;puebla de saragosa;puebla de zaragoza;puebla de los angeles;puehbla-de-saragosa;puehblae-de-saragosae;yucha nchu'u;bwybla;pu ai bu la;pu'aibala;pu'ebla;puebeulla;puebura;pwybla pwybla;pwybla. pwybla|1sb|MX|19.038|-98.203|40|uqj2
+Bursa|boursa;brossa;broussa;brousse;brusa;brussa;burs;bursae;burso;prousa;yei;bu er sa;buleusa;bur sa;burusa;bwrsa;bwrsh;bwrst|ci|TR|40.196|29.060|8s|ua1p
+Yekaterinburg|catharinoburgum;ekaterimburgo;ekaterinbourg;ekaterinburg;ekaterinburgo;jekaterinburg;jekaterinburga;jekaterinburgas;jekaterinenburg;jekaterynburg;jekatyerinburg;svx;sverdlovsk;sverolovsk;ekaterinburuku;ye ka jie lin bao;yekatelinbuleukeu;yqtrynbwrg|26f|RU|56.852|60.612|7p|sxho
+Medina|al madina;al madinah;al madinah al munawwarah;al medina;el medina;lathrippa;med;madina;madinah;madinah al-munawwarah;madinat;maedinae;mediina;medin;medinae;medine;medino;medyna;medzina;yathrib;almdynt;almdynt almnwrh;almdynt almnwrt;ma di nah;mai de na;matina;mdynh|26|SA|24.469|39.614|74|rv34
+Yaoundé|giaounte;jande;jaunde;jaundeh;jaundeo;yao;yaunde;yawunde;iaunde;ya wen de;ya'unde;yavunte;yawndy;yaxunde;yaywndh;ye wen de|fn|CM|3.867|11.517|j|rull
+Amman|amm;ama;aman;amanas;amani;amano;amans;ammana;ammon;philadelphia;rabbah;rabbath ammon;am'man;am'mana;amana;an man;anman;xam man;yamman|3d|JO|31.955|35.945|5i|rcgh
+Adana|ada;adane;adhanah;antiocheia;edene;a da na;adnt;xa da na;yadana|k|TR|36.986|35.325|8s|qrq4
+Yueyang|juee-jang;juehjan;juejang;ngok-yong-su;nhac duong;yug;yya;yochau;yochow;youchou;youchow;weyang si;yue yang shi|vf|CN|29.375|113.095|78|ppxc
+Yerevan|ayrivan;djerevan;evn;eireavan;ereban;erehvan;ereun;erevan;erevan osh;erevana;erevano;erevanum;erewan;erivan;eriwan;erywan;gierevan;ierevan;iravan;jerevan;jerevanas;jerevani;jerewan;jerjewan;revan;yervandavan;yiriwan;ayrwan;erevani;iyerebhana;shhr ayrwan;ye li wen;yeleban;yeravana pranta;yere wan;yerevana;yerevhana;yryfan;yrywan|2hu|AM|40.181|44.514|7q|nfql
+Amritsar|atq;amricar;amritsar - amritasara;amritsara;amritsaras;amritszar;a mu li ze;amlichaleu;amritasara;amritcar;amrtasara;amrtasarah;amrtsr;amrytsar;amrytsr;amuritosaru;xm vt sar;yamrytsar|1sf|IN|31.622|74.875|6j|nexu
+Yono||1y3|JP|35.883|139.633|7g|n3ky
+Donetsk|dok;daneck;donec'k;doneck;doneck osh;donecka;doneckas;donecko;donesk;donetk;donetsk i ukraina;donezk;donieck;donietsk;donjeck;hughesovka;jusowka;juzivka;juzovka;ntonetsk;stalin;staline;stalino;yuzovka;yuzovo;deanerrsk;do net skh;donecheukeu;donetska;dun nie ci ke;dwntsk;dwnytsk;dwnzq;tonetsk|lr|UA|48.023|37.802|8v|lynw
+Calgary|calgaria;kalgari;kalgario;kalgaris;kalgary;kalnkari;kalqari;kelgery;yyc;ka er jia li;ka jia li;kaelgeoli;kailagari;kalghary;kalgry;kalkari;karugari;kelgari;klgry;kyalgari;kylgry;qlgry|2q|CA|51.050|-114.085|2q|luzq
+Jieyang|chieh-yang;chieh-yang-hsien;chieh-yung;chien yang;czejan;giek-iong;kiat-iong-chhi;kiehyang;kityang;kityang-hsien;rongcheng;swa;tie-jang;yet duong;jie yang;jie yang shi;jieyang si;jy yang;jyyyang|s8|CN|23.542|116.366|78|lh4x
+Port Elizabeth|ibhayi;plz;port elisabeth;port elizabet;port elizabetas;port elizampeth;port-ehlizabet;port-elizabet;portelizabeta;porto elizabeth;portus elisabethae;puerto elizabeth;bwrt alyzabyth;phxrt xe li sabeth;porta elijhabetha;porta elizabetha;poteuellijabeseu;pwrt alyzabt;yi li sha bai gang|mm|ZA|-33.961|25.615|o|kqnx
+Jodhpur|codpur;dzhodkhpur;dzodhpur;dzodhpura;dzodhpuras;dzodpur;dzsodhpur;godhpur;jdh;jodhpur city;tzontchpour;cotpur;gwdpwr;jiao te bu er;jodeupuleu;jodhapura;jodhapuram;jodopuru;jwdapwr;jwdbwr;jwdpwr;yodapura;yodhapura|1tw|IN|26.268|73.006|6j|jr0k
+Wenzhou|on chau;un-chiu-chhi;ung-ciu;uundzhou;vehn'chzhou;ven'chzhou;vencsou;vendzou;vengou;vun-chu-su;wnz;wen-chou;wen-chou-shih;wen-cou;wenchow;wenchow-fu;wenju shehiri;wentsjou;wenzhou shi;yung-chia;yung-chia-hsien;yungkai;yungkia;yungkia-hsien;wen zhou;wen zhou shi;wntshw;wnzhw;wonjeou si|2j1|CN|27.999|120.667|78|ijyg
+San Francisco|franciscopolis;frisco;kapalakiko;khiu-kim-san;lungsod ng san francisco;new albion;sf;sfo;san franciscu;san francisko;san fransisco;san fransiskas;san fransisko;san frantzisko;san phransisko;san-francisko;san-francyska;san-fransisko;sanfrancisko;sao francisco;yerba buena;can pirancisko;jiu jin shan;saenpeulan;saenpeulansiseuko;saina pharansisako;saina phransisko;san f ran si s ko;san fan shi;san fransskw;san fransyskw;sana phransisako ka'unti;sana phransisko;sanfuranshisuko;sena phransisko;sn prnsysqw;syana phransisko|dj|US|37.775|-122.419|3o|ijao
+Indianapolis|ind;indianapoles;indianapoli;indianapolisa;indijanapolis;indiyanapolis;indyjanapalis;andyanabwlys;ayndyanapwlys;idi'anapolisa;indiaenapolliseu;indianaporisu;indiyanapolisa;intiyanapolis;yin di an na bo li si|wo|US|39.768|-86.158|37|hs7q
+Ilorin|ilr;illorin;ilorinas;iloryn;alwrn;illolin;irorin;yi luo lin|150|NG|8.497|4.542|u|hg8g
+Ottawa|atava;otava;otavo;otawa;ottaba;ottahua;ottava;ottavae;yow;atawa;atoya;attava;awtawa;wo tai hua;xxttawa|1mw|CA|45.411|-75.698|56|hen5
+Nanning|lam-leng-chhi;nng;nam ninh;nam-nen-su;namzningz;nan'nin;nan-ning;nan-ning-shih;nang-ning;nanin;naning;naningas;naningo;nannin;nannina;nanning shi;yung-ning;yung-ning-hsien;hnan hning;nan ning;nan ning shi;nananinga;nanning si;nannyng;nanyng;nanyngh|s9|CN|22.817|108.317|78|h87g
+Johor Bahru|baru;bharu;dzhokhor bakhru;dzhokhor-baru;dzohor baru;dzokhor bakhru;jhb;jahore bahru;johor;johor baharu;johore;johore bahru;johore baru;johore bharu;sin-san-su;joholeubalu;johora baru;johorubaru;jokur paru;jwhr bhrw;jwhwr bhrw;xin shan;ya hor bah ru|yk|MY|1.466|103.758|6l|h77d
+Antalya|ayt;adalia;antal'ja;antalia;antalija;antaliya;antaliyah;antalja;antayla;atali;attalea;attaleia;attalia;olbia;satalia;an ta li ya;antallia;antaruya;yantalya|42|TR|36.908|30.696|8s|g90s
+N'Djamena|fort-lamy;indschamina;ingamina;injamina;lamy;ndj;ndjamena;ndjemena;ndzamena;ndzhamena;nigamina;njameno;tzamena;yamena;anjamna;anjamyna;anjmyna;en jia mei na;eunjamena;fwr lamy;ng'mnh;njamena;njamyna;njmyna|0|TD|12.107|15.044|17|fge1
+Yantai|cheefoo;chefoo;chifu;ian-tai-chhi;ieng-dai;jan'taj;jantai;jantaj;jen-tchaj;ynt;yen gjai;yen-t'ai;yen-t'ai-shih;yan tai;yan tai shi;yantay;yantayy;yentai si;yeondae;yeontae|21q|CN|37.476|121.441|78|ff1g
+Edmonton|edmontona;edmontonas;edmontono;edmundopolis;edmuntun;ehdmantan;ehdmonton;entmonton;yea;admwntwn;ai de meng dun;aidamatana;edamantana;edeumeonteon;edomonton;etmantan;xe dman tan|2q|CA|53.550|-113.469|2q|f9on
+Ipoh|iph;ipo;ipoha;ipohas;ipokh;yi-po-su;aybwh;aypw;aypwh;ippo;xi poh;yi bao|1pe|MY|4.584|101.083|6l|efja
+Athens|ath;afina;afini;afiny;an aithin;ateena;atehny;aten;atena;atenai;atenas;atenas - athena;atene;atenes;ateni;ateno;atenoj;ateny;athen;athena;athenae;athenai;athene;athenes;atheny;athina;athinai;athinia;atina;kota athena;lungsod ng athina;atene si;athensa;athyna;atn;etens;xethens;ya dian|5p|GR|37.984|23.728|8d|e8dq
+Krasnodar|ekaterinodar;krr;krasnodara;novorosyisk;yekaterinodar;ke la si nuo da er;keulaseunodaleu;kurasunodaru;qrsnwdr|145|RU|45.045|38.976|96|dxff
+Yogyakarta|di yogyakarta;diy;daerah istimewa yogyakarta;djogjakarta;djokja;djokjakarta;dzhodzhakarta;dzhok'jakarta;dzhokjakarta;dzogdzakarta;dzogjakarta;gionkiakarta;jog;jogjakarta;jogjakarto;jogyakarta;jokjakarta;jokyakarta;kota yogyakarta;kuta yogyakarta;kutha ngayogyakarta;special region of yogyakarta;jogujakaruta shi;ri re;yog-yakaleuta;ywgyakarta;ywjyakrta;yxk ya kar ta|jg|ID|-7.801|110.365|6b|dn90
+Winnipeg|gouinipenk;uinipeg;uinnipeg;vinipeg;vinipega;vinipegas;vinipego;vinnipeg;vinnipega;vinnipeq;wpg;winnipeg city;ywg;vinipaiga;vinippek;wen ni bo;win ni phek;winipeg;wny pyg;wnypg;wynybygh;wynypg|1be|CA|49.884|-97.147|5a|djpb
+Izhevsk|ijk;ijevsk;ischewsk;ishewsk;izevsk;izevska;izevskas;izewsk;izh;izhau;izhehusk;izhevs'k;izhkar;izjefsk;izjevsk;izsevszk;ustinov;ayjyfsk;ayzhwsk;azwsk;ijebseukeu;ijefusuku;yi re fu si ke|2c8|RU|56.850|53.204|9d|diwu
+Yancheng|diem thanh;jan'chehn;jancengo;jancheng;jen-ccheng;jenchun;sieng-siang;ynz;yen-ch'eng;yen-ch'eng-chen;yen-ch'eng-hsien;yan cheng;yan cheng shi;yanchng;yencheong si;ynchyng|27o|CN|33.358|120.157|78|dgwp
+Djibouti|byen djibouti;cibuti;dinas jibwti;diobuiti;djiboeti;djibouti chhi;djibuti;dschibuti;dzhibuti;dzhybuci;dzibuti;dzibutis;dzjibuty;dzsibuti;gibuti;gibuto;gibutum;ilu djibouti;jib;jabuuti;jiboti;jibouti;jibuti;lungsod ng djibouti;mbanza ya djibuti;sita jibouti;syudad han djibouti;tzimpouti;xibuti;yibuti;zhibuti shaary;ci buti;ciputti;dzsybwty;gybwty;jbwty;ji bu de shi;ji bu ti cheng;jibuchi shi|l7|DJ|11.589|43.145|i|ddeb
+Taizhou|t'ai;t'ai-chou;t'ai-chou-shih;t'ai-hsien;t'ai-hsien-ch'eng;tai-ciu;taichow;taitsjou;taizhou shi;taizhou i jiangsu;tajchzhou;tajdzhou;tajdzou;tajgou;tchaj-cou;teyju shehiri;thai chau;thai-chiu-chhi;yty;tai zhou;tai zhou shi;taijeou si;tayyzhw jyangsw;tayzhw|27o|CN|32.491|119.908|78|d4hw
+Xingtai|chin-t'ai;heng-tai-chhi;hing-dai;hinh gjai;hsing-t'ai;hsing-t'ai-hsien;hsing-tai-shih;setay;shun'de;shun-te;shunteh;shuntehfu;sing-tchaj;singtai;singtaj;sintaj;xnt;yingtaihsien;kei tai shi;shngtayy;shyngtay;singtai si;xing tai;xing tai shi|ub|CN|37.063|114.494|78|d40r
+Yaroslavl|giaroslavl;iar;iaroslavia;iaroslavl;jaraslaul';jaroslavelj;jaroslavl;jaroslavl';jaroslavl' osh;jaroslavla;jaroslavlis;jaroslavlj;jaroslavul;jaroslaw;jaroslawl;jaroszlavl;iaroslavli;ya luo si la fu er;ya ro sla fl;yaloseullabeul;yaroslava;yarosuravuri;yarwslafl;yarwslawl;yrwslbl|2hr|RU|57.630|39.874|96|d05m
+Islamabad|isb;islamabada;islamabadas;islamabade;islamabadi;islamabado;islamahbad;islamampant;iszlamabad;aslam abad;isalamabada;iseullamabadeu;islamapat;isuramabado;xislamabad;yi si lan bao;yyslamabad;yyslamyabad|x2|PK|33.721|73.043|6g|cw74
+Vancouver|ban'kouber;fankuver;vancover;vancuverium;vanguve;vankuver;vankuvera;vankuveris;vankuvero;vankuvur;venkuver;wankuwer;yvr;baenkubeo;bankuba;bankuba shi;bhyanakubhara;fankwfr;vainakuvara;vainkuvara;vankuvar;vhamkuvhara;wen ge hua;wnkwwr;wnkwwr brytysh klmbya;wnqwbr;wynkwwr|br|CA|49.250|-123.119|58|cuyo
+Yingkou|eiko;inkou;newchwang;niu-chuang;ydd;ykh;ying-k'ou-hsien;ying-k'ou-shih;yingkou shi;yingkow;ingkeou si;ying kou;ying kou shi|17a|CN|40.665|122.228|78|co53
+Irkutsk|ikt;ircutia;irkoetsk;irkotsk;irkoutsk;irkuck;irkutk;irkuts'k;irkutsc;irkutska;irkutskaj;irkutskas;irkutszk;ayrktsk;ayrkwtsk;ileukucheukeu;irakutska;irukutsuku;xir khut skh;yi er ku ci ke|21e|RU|52.298|104.296|6a|ckp3
+Oslo|asloa;osl;ohoro;osla;oslas;oslo osh;oslu;ao si lu;asalo;aslw;awslw;osalo;oseullo;oslea;osuro;xxslo;ywslw|1nk|NO|59.913|10.746|97|cfj4
+Göteborg|goeteborg;g'oteborg;got;gautaborg;geteborg;geteborga;geteborgas;gjoteborg;gjotehbarg;goeteborq;goteburg;gotemburgo;gotenburg;gothembourg;gothenburg;gothoburgum;gotnburg;gottenborg;nketempornk;ge de bao;ghwtnbrgh;gtbwrg;jwtnbrj;kx then beirk;yeteboli;yohateborya;yotebori;ywtbry|2fr|SE|57.707|11.967|9k|c9z3
+Aden|ade;adan;adehn;adem;aden khot;aden shaary;adena;adenas;adeno;aidin;anten;cadan;adana;edana;xeden;ya ding|1|YE|12.779|45.037|5g|bsui
+Orenburg|arehnburg;arenpur;chkalov;oremburgo;orenbourg;orenburg osh;orenburga;orenburgas;orenburgo;orenburgum;orenburq;orynbor;ren;tschkalow;ao lun bao;awrnbrg;awrnbrgh;awrnbwrg;awrynbwrgh;olenbuleukeu;orenabarga;orenburgi;orenburuku;xo re nburk;yrymbur;yrynbur|1n6|RU|51.773|55.099|7p|bsjg
+Yangzhou|chiang-tu;chiang-tu-hsien;duong chau;han-chiang;iong-chiu-chhi;iong-ciu;janchzhou;jancjou;jandzhou;jang-cou;jangdzou;kiangtu;yty;yang-chou;yang-chou-shih;yang-chow-fu;yangchow;yangjo shehiri;yangtsjou;yang zhou;yang zhou shi;yanghtshw;yangjeou si;yangzhw|27o|CN|32.397|119.436|78|bkg3
+Guli|yongkang;yung-k'ang;yung-k'ang-hsien|2j1|CN|28.882|120.033|78|bhkw
+Québec|altepetl quebec;bandaraya quebec;cathair quebec;ciutat de quebec;jiji la quebec;kebec vile;kebek;kebeko;kebeku;kempek;kevek tava;kota quebec;kuehbehk;kvebek;kvebeka;kvebekas;kwebek;kwebek shehiri;lungsod ng quebec;qc;quebec ceety;quebec city;quebec hiria;quebec llaqta;quebec-chhi;quebec-su;quebecborg;quebecceaster;quebecstad;quebecum urbs;siudad ti quebec;tchubec;thanh pho quebec;vila de quebec;ville de quebec;yqb;kbk;kebaika sahira;kh wibek|1t8|CA|46.812|-71.215|56|bbv7
+East London|buffalo city;els;emonti;ist-londan;ist-london;istochni london;iztochen london;londinium orientale;oos londen;oos-londen;orient-londono;tung lun-tun;yst londonas;ayst lndn;dong lun dui;iseuteuleondeon;ista landana|mm|ZA|-33.015|27.912|o|a9ck
+Yazd|azd;dakbayan sa yazd;giaznt;jazd;jazdo;jezd;jezdas;yasd;yezd;iezdi;ya ci de;yajeudeu;yazda;yazudo;yzd|2ht|IR|31.897|54.367|7e|a8r5
+Yichang|che-keou-chan;gi-chhiong-chhi;i-cchang;i-ch'ang-hsien;i-ch'ang-shih;i-chang;ican;ichan;ichang;jicang;jichang;nghi xuong;ngi-chiong;tung-hu;yih;aychang;ichang si;ychng;yi chang;yi chang shi|vc|CN|30.714|111.285|78|a7ud
+Yinchuan|gin-chhoan-chhi;ho-lan;inc;in'chuan';inchuan;incuanas;jin-cchuan;jinchuan;ngan xuyen;ngung-chiong;ning-hsia;ningsia;ningsia-hsien;ningsiafu;thanh pho ngan xuyen;yin-ch'uan-shih;yinchuan shi;yinzconh;inchwan si;mdynt ynshwan;yin chuan;yin chuan shi;ynchwan;yynchwan|1j7|CN|38.468|106.273|78|a6l9
+Atlanta|atl;atlant;atlantae;atlonta;canebrake;marthasdale;marthasville;standing peachtree;terminus;white hall;whitehall;aeteullaenta;atalanta;ateullaenta;ateullanta;atoranta;etalanta;etlanta;ya te lan da|q7|US|33.749|-84.388|47|9xxi
+Kota Kinabalu|bki;jesselton;kinabalu;kota-kinabalu;kotakinaballu;kotakinabalu;kotakinabaru;kwta kynabalw;ya bi|1wt|MY|5.975|116.072|6m|9svi
+Utsunomiya|ucunomija;utsunomiya-shi;utsunomiyashi;usseunomiya si;yu dou gong;yu dou gong shi|2a4|JP|36.567|139.883|7g|9n49
+Iquitos|iqt;ikitas;ikitos;ikitosas;ikitus;iquitum;akytws;aykytws;ikitoseu;ikitosu;xiki tos;yi ji tuo si|18h|PE|-3.749|-73.254|3n|9do4
+Yokosuka|iakosuka;jokosuka;yokosuka-chhi;heng xu he;heng xu he shi;yoa koa suk a;yokoseuka si;ywkwska knagwa;ywkwswka;ywkwswka kanagawa;ywqwswqh|zv|JP|35.284|139.667|7g|970g
+East Jerusalem|aust-jerusalem;baitulmuqaddis timur;dogu kudues;ekialdeko jerusalem;gjong jerusalem;gerusalemme est;ida-jeruusalemm;istochen erusalim;istocni jerusalem;istocni jeruzalem;iztochen jerusalim;jerusalem east;jerusalem est;jerusalem oriental;jerusalem-est;jerusalen este;oestra jerusalem;oost-jeruzalem;orienta jerusalemo;ost-jerusalem;ostjerusalem;skhidnij erusalim;urselime rocvetisi;uskhodni ierusalim;vostochnyj ierusalim;vychodni jeruzalem;wschodnia jerozolima;yerusalem timur;yerusalem wetan;yerusalemu ya mashariki;yerushalayim oryentala;alqds alshrqyt;dong ye lu sa leng;dong-yelusallem;dongerusaremu;kilakku erucalem;mshrqy yrwshlm;mzrh yrwslym;qds shrqy|0|PS|31.783|35.234|66|96hc
+Ibagué|ibe;ibage;ibageh;abajy;yi wa ge|2aa|CO|4.439|-75.232|27|91dh
+Ivanovo|iwa;ivanava;ivanova;ivanovas;ivanovo shaary;ivanovo-voznesensk;iwanowo;ayfanwfw;aywanwfw;aywanww;ibanobo;xi wa no wo;yi wan nuo wo|xc|RU|56.997|40.971|96|90pz
+Auckland|akl;aucland;aucopolis;awklanda;okland;oklandas;oklant;oklend;oklenda;tamaki-makau-rau;akland;aklant;ao ke lan dou hui qu;awkland;awklnd;okalanda;okalenda;okeullaendeu;oklainda;okurando;yavkland|5t|NZ|-36.849|174.763|a9|8ygm
+Yangquan|duong tuyen;iong-choan-chhi;iong-ciong;jancjuan;jancjuan';jang-cchuean;jangcuen;yang-ch'uan;yang-ch'uan-chan;yang-ch'uan-shih;yangquan shi;yang quan;yang quan shi;yangchwan;yangchwian si;yangkwan|21s|CN|37.858|113.563|78|8uz6
+Yangjiang|chiang-ch'eng-chen;duong giang;iong-gong;iong-kang-chhi;janczjan;jang-tiang;jiangcheng;liang-yang;yang-chiang;yang-chiang-hsien;yeungkong;yeungkong-hsien;yong-kong-su;yang jiang;yang jiang shi;yang jyang;yangjang si;yangzhyang;yngjyang|s8|CN|21.856|111.963|78|8kfr
+New Orleans|bagong orleans;big easy;cene orlean;crescent city;la nouvelle-orleans;msy;n'ju-orlean;n'ju-orleans;nola;naujasis orleanas;nawlins;nea orleani;neu orleans;neuva orleans;nieuw orleans;nju orleans;nju orliuns;nog orlean;nor orlean;nouvelle orleans;nov-orleano;nov-orleans;nova aurelia;nova orleaes;nova orleans;novij orlean;novy arlean;novyj orlean;nowy orlean;nowy uorlean;nueva orleans;nuoba orleanes;nuorleana;nyu-orlean;orleans parish;the big easy;u orlean;uz orlean;yancuic orleans|18n|US|29.955|-90.075|2f|8cmp
+Irapuato|irapuatas;iraputa;ayrabwatw;ayrapwatw;ayrpwatw gwankhwatw;yi la pu a tuo|s7|MX|20.677|-101.356|40|85xp
+Halifax|galifaks;yhz|1la|CA|44.646|-63.573|34|7p3b
+Etobicoke|ehtobikok;etobiko;etopikok;itobiko;yi tao bi gu|1mw|CA|43.654|-79.567|56|7gh8
+London|landona;londonas;londono;yxu;leondeon;lndn;lndn antaryw;londoni;lun dui;lun dun;lwndwn;rondon|1mw|CA|42.983|-81.233|56|7fkd
+Nur-Sultan|ak-mola;akmola;akmolins'k;akmolinsk;aqmola;astana;astano;asztana;cilinograd;noer-soeltan;nour-soultan;nur-soltan;nur-sultano;ostona;qaraotkel;tse;tselinograd;a si ta na;aseutana;astanh;astant;asutana;nwr sltan;nwrsltan;nwrswltan;yastana|1ln|KZ|51.180|71.446|5h|7eo4
+Iligan|dakbayan sa iligan;ign;iligan city;iligan lakanbalen;lungsod ng iligan;illigan;irigan;yi li gan|91|PH|8.229|124.243|6r|7cd6
+Aksu|a-k'o-su;a-k'o-su-chen;a-k'o-su-hsien;a-k'o-su-hsin-ch'eng;aku;ak su yangi shahr;akesu;akesu shi;akoso;aksou;aksu new city;aqsu;aqsu new city;aqsu yangi shahr;ciudad de aksu;new aksu;yangi-shahr;a ke su;a ke su shi;akeossu si;aksw snkyang;aksw zynjyang;akusu;akusu shi;aqsw|2hc|CN|41.184|80.279|7j|7ad0
+Bauru|jtc;yvauru;ba wu lu;ba'uru|26v|BR|-22.315|-49.061|4u|76i8
+Wŏnsan|gensan;genzan;genzan hu;onsan;vonsan;vonsanas;wos;wensen;yuenchan;yuensan;wonsansi;yuan shan shi|103|KP|39.153|127.444|70|720n
+Yanji|chu-tzu-chieh;chu-tzu-kai;dien cat;jan'czi;ynj;yang-chi-t'eng;yen-chi;yen-chi-shih;yan ji shi;yangzhy;yanjy;yenji si;yeongil|yf|CN|42.907|129.508|78|70a5
+Islington|district londonien d'islington;islinqton;izlingtan;ayzlyntn;ijeullingteon;izurinton;yi si ling dun|nd|GB|51.536|-0.103|8z|6u93
+Iaşi|copou;copou-targ;galata;ias;iasio;iassium;ilasi;jasai;jash;jashi;jasi;jassenmarkt;jassi;jassy;jasy;jaszvasar;munteni;pacurari;pacuret;podgoria;socol;socola;yas;yashi;yasi;yassi;yassy;ayashy;ya xi;yach;yasa;yash|vw|RO|47.167|27.600|8i|6tdo
+New Delhi|dellium novum;dilli;n'ju-deli;neo delchi;neu-delhi;nev deli;new dilli;nju delkhi;nov-delhio;nova delhi;nova deli;nova deli - na'i dilli;nova-delhi;nove dilli;nueba deli;nueva delhi;nuova delhi;nyja deli;nyu deli;yeni delhi;dlhy aljdydt;na'i dilli;naya dilli;niu-deli;niwde li;nyudelli;nyuderi;nyw dlhy;nywdlhy;putu tilli;xin de li|k9|IN|28.636|77.224|6j|6t7p
+Koshigaya|koshigaja;kosigaja;kosigaya-chhi;kosyigaya;gosigaya si;khoa chi nga ya;kwshygaya saytama;kwshygaya sayytama;kwshyghaya;yue gu;yue gu shi|1y3|JP|35.890|139.789|7g|6sxp
+Bauchi|bcu;baucis;bauczi;yakoba;yakubu;bao qi|8a|NG|10.310|9.844|u|6rxx
+Ganja|elisavetpol;elizavetpol';gaencae;gaendz;gaendzjae;ganca;gandja;gandza;gandzha;gandzhe;ganga;ganjak;gence;gendzakh;gendze;gjandzha;gjanzha;gyandzha;kvd;kirovabad;kirowabad;nkantza;yelizavetpol';gngh;gnjh;gyanja;jnja;knjh;zhan gu|pq|AZ|40.683|46.361|5q|6pqs
+Wusong|t'ung-ling;t'ung-ling-hsien;tongling;yuan-hsien-ch'eng;tong ling;tong ling shi;wu song|3s|CN|30.950|117.783|78|6p70
+Oshawa|osava;oshava;qwa;yoo;ao sha hua;awshawa;osyawa|1mw|CA|43.900|-78.850|56|6mbv
+Valledupar|vup;val'edupar;valedupar;valjeduparas;ba ye du pa er;twrbw;wylydwpar;yedupaleu|fz|CO|10.463|-73.253|27|6lu5
+Irbid|arbela;irbidas;qir;arbd;ileubideu;irubido;yi er bi de|wv|JO|32.556|35.850|5i|6l94
+Yangshuo|jansho;yang-shuo-chen;yang-shuo-hsien;yangso;yangso-hsien;yang shuo|s9|CN|24.781|110.490|78|6fhc
+Yokkaichi|jokaichi;jokaici;jokkaichi;jokkaiti;yokkaiti;yokkaiti-chhi;yokkaitsi;si ri;si ri shi shi;yk ki chi;yoskaichi si;ywkaychy myh;ywkaytshy;ywkychy myy|1dv|JP|34.967|136.617|7g|6c9t
+Yeosu|josu;rsu;yoch'on;yosu;iosu;li shui shi;yeosusi;ywsw;yywsw|24i|KR|34.761|127.662|77|6c1e
+Foz do Iguaçu|fos do iguasu;fos-du-iguasu;foz de iguassu;foz de iguazu;foz do iguassu;foz do iguasu;igu;iguassu;fwz dw ayghwasw;fwz dw lwachw;phoja do iguraaku;poseudu-iguasu;yi gua su|1om|BR|-25.548|-54.588|4u|6ahf
+Utrecht|gemeente utrecht;magaalada utrecht;outrechte;owtrext;traiectum ad rhenum;utc;utert;utrech;utrechtas;utrehkht;utreht;utrehta;utrei;utrekht;utrekht khot;utreque;utrext;awtrkht;utrekhta;witeuleheuteu;wu de lei zhi;yu the rkt;yutorehito;ywtrkht;ywtrykht|2cw|NL|52.091|5.122|8a|6869
+Victoria|viktori;viktoria;viktoria vretanikis kolomvias;viktorija;viktorio;viktoriya;wiktoriye;yyj;bigtolia;bikutoria;fktwrya;vhiktoriya;vikatori'a;wei duo li ya;wiktxreiy;wyktwrya brytysh klmbya;wyqtwryh|br|CA|48.436|-123.352|58|67h5
+Adapazarı|adapazari;ada bazar;adapazaris;adapazaru;adapazary;antapazari;sakar'ja;sakarya;tarsia;a da pa zha lei;adabazary;adapajali;yadapazary|1y4|TR|40.781|30.403|8s|65ab
+Ismailia|al-isma'iliyah;ismailieh;ismailija;ismailiya;ismailiyah;ismailiye;ismayilia;ismoiliya;iszmailija;qiv;iseumaillia;isma'iliya;isumairia;xis me xi li xa;yi si mei li ya|x3|EG|30.604|32.272|c|63rh
+Ichihara|ichikhara;icihara;itihara-chhi;itikhara;aychyhara chyba;aytshyhara;ichihala si;shi yuan shi;xi chi ha ra;yuan|gq|JP|35.517|140.083|7g|62rv
+Iksan|iri;riri;aksan;ayksan;igsansi;iksani;yi shan shi|1ke|KR|35.944|126.954|77|62r1
+Nha Trang|inhatrang;kanh-hoa;nha;nacana;nga-tsong-su;niacangas;nja chang;njachang;nateulang;nha tranj;nha trng;nyachan;nyajjang;ya cang;ya zhuang;ya zhuang shi|12a|VN|12.245|109.194|67|62pd
+Newark|ewr;milford;n'juark;new worke;nieworke;niouark;niuarkas;njuark;novarcum;nuarka;nyuark;youngs point;n'yu'arka;n'yurka;nevark;niu hua ke;nuvark;nwrk;nyuaku;nyueokeu;nywark;nywark nyw jrsy;nywark nywjrsy|1if|US|40.736|-74.172|47|61js
+Itagüí|itaguei;itagoui;atagwy;aytagwyy;yi ta gui|43|CO|6.185|-75.599|27|61h9
+Ichinomiya|ichinomija;itinomija;itinomiya;itinomiya-chhi;owari-ichinomiya;achynwmya aychy;aychynwmya aychy;aytshynwmya;ichinomiya si;xi chi noa mi ya;yi gong;yi gong shi|17|JP|35.300|136.800|7g|60az
+Yoshkar-Ola|iochkar-ola;ioshkar ola;jok;joschkar-ola;joshkar-ola;josjkar-ola;joskar-ola;joszkar-ola;tsarevokokshaysk;yosikaleuolla|1bt|RU|56.639|47.891|96|5zcs
+Windsor|uindzur;uinsor;vindzor;vindzoras;yqg;u'indasara;uindzori;uinza;wen sha;winjeo;wndswr;wyndzwr;wynzr antaryw|1mw|CA|42.300|-83.017|56|5yil
+Ichalkaranji|icalkarandzi;aychalkaranjy;aychl krnjy;aychlkyrnjy;icalakaranaji;icalakaranji;icalkaranji;yi qie er ge lun ji|1ae|IN|16.691|74.461|6j|5vpr
+Yao|jao;yaocho;ba wei;ba wei shi|2kf|JP|34.617|135.600|7g|5ut9
+Linyi|i-chou;ichow;ichowfu;lyi;lam nghi;lan-shan;lim-ki-chhi;lin'i;lin-i;lin-i-hsien;lin-i-shih;ling-gi;linji;liuyihsien;yichow;lin yi;lin yi shi;lin-i si;lnyy;lynyay|21q|CN|35.063|118.343|78|5sul
+Chengzhong|chengzhong jiedao;ying-ch'eng-hsien;yingcheng;cheng zhong;cheng zhong jie dao;ying cheng|vc|CN|30.945|113.553|78|5p5q
+Aachen|aah;aakhen;aaxen;achen;achenas;ahene;aix-la-chapelle;aken;akhen;akisgran;akwizgran;aoke;aquae grani;aquisgra;aquisgran;aquisgrana;aquisgrano;aquisgranum;axhe;axin;cachy;kreisfreie stadt aachen;lungsod ng aachen;oche;oochen;a chen;aakheni;achn;ahen;ahkan;akhana;akhn;xa khein;ya chen|1kk|DE|50.777|6.083|8f|5omw
+Aral|a-la-erh;ala'er;ala'er shi;aral'skoe;a la er;a la er shi;yaral|2hc|CN|40.542|81.266|7j|5km8
+Yamagata|gaj;jamagata;yamagata-shi;yamagatashi;shan xing;shan xing shi|2hh|JP|38.233|140.367|7g|5gei
+Kropyvnytskyi|elisavet;elisavetgrad;elizavetgrad;jelisawetgrad;jelizawietgrad;kgo;kiravagrad;kirovo;kirovograd;kirovogrado;kirovohrad;kirovohrada;kirovohradas;kirovohrado;kirovoqrad;kirowo;kirowograd;kirowohrad;kropivnic'kij;kropivnickij;kropywnycki;kropywnyzkyj;sinowjewsk;yelisavetgrad;yelizavetgrad;yelizavety;zinov'evs'k;zinov'evsk;zinov'yevsk;zinovievsk;zinowjewsk;ji luo wo ge lei;kiloboheuladeu;kyrwwhrad;qrwpybnyzqy;qyrwbw;qyrwbwgrd;ylysbtgrd;zynwbyybsq|12t|UA|48.513|32.260|8v|5cha
+Ica|ika;aka pyrw;ayka prw;yi ka|vz|PE|-14.068|-75.729|3n|5ags
+Yibin|gi-pin-chhi;hsu-chou;i-pin;i-pin-hsien;i-pin-shih;ibin;ibin';jibin;nghi tan;ngi-bing;suchow;suifu;xufu;xuzhou cheng;ybp;yibin shi;ayblyn;ibin si;xu fu;xu zhou cheng;ybyn;yi bin;yi bin shi|22c|CN|28.759|104.640|78|56tb
+Yuci|yu-tz'u;yu-tz'u-hsien;yu-tz'u-shih;yuci qu;yutzehsien;yu ci;yu ci qu|21s|CN|37.680|112.732|78|521l
+Yakutsk|d'okuuskaj;jakutsk;yks;yerkutsk;yakucheukeu|1y5|RU|62.034|129.733|7n|51sg
+Ibb|ibas;ab;ibbu;ibeu;yi bo|vy|YE|13.967|44.183|5g|5179
+Linfen|lfq;lam phan;lim-hun-chhi;lin'fehn';lin'fyn';lin-fen;lin-fen-hsien;linfen shi;ling-hung;pingyang;pingyangfu;saratsi;yaodu qu;lin fen;lin fen shi;linpeon si;lynfn;lynfyn;ping yang;ping yang fu;yao dou qu|21s|CN|36.089|111.519|78|4zg6
+Sejong|sedzong;yeongi;shi zong|211|KR|36.592|127.292|77|4xpz
+Ipatinga|ipn;ipachinga;yi pa ting jia|1e0|BR|-19.468|-42.537|4u|4wi2
+Iquique|iqq;ikike;akwyykyw;yi ji ke|28a|CL|-20.213|-70.150|4s|4vjf
+Fendou|fendou jiedao;jang-hu-lu;ranghulu;ranghulu qu;ya-hu-lu-p'ao;fen dou;fen dou jie dao;rang hu lu;rang hu lu qu|ud|CN|46.641|124.863|78|4um2
+Adıyaman|adiyaman;adf;adiaman;adijaman;adijamanas;adityman;adiyamanska;adujaman;adyjaman;antigiaman;carbanum;hisnumansur;husnimansur;husnumansur;perre;pordonnium;semsur;a de ya man;a de ya man sheng;adiamani;adiyamana;adyaman;adyyamyn;yadyyama|q|TR|37.764|38.276|8s|4sn4
+Imperatriz|imp;imperatris;imperatrisas;vila nova de imperatriz;imaperatrija;yin pei la te li si|1bp|BR|-5.526|-47.492|2u|4oai
+Alor Setar|aor;alor setaras;alor star;alor-setar;alor-star;alostar;alur setar;saiburu;thai;alloleuseutaleu;alwr star;alwr sytar;arosuta;xlxrstar;ya luo shi da|11a|MY|6.121|100.360|6l|4nq0
+Jacareí|jacarehy;zhakarei;jakare'i;ya ka lei yi|26v|BR|-23.305|-45.966|4u|4kfq
+Eindhoven|aintchofen;ajndkhoven;ajntoven;ein;ehjndkhoven;ehjndkhoven khot;eindhove;eindhovena;eindhovenas;eindovia;ejndgoven;eyndhoven;a'indahovana;ai yin huo wen;aintohofen;ayndhwfn;ayndhwwn;eindhoveni;einteuhobeon;xind ho wen;yan hao fen|1k0|NL|51.441|5.478|8a|4hqs
+Yamunanagar|abdullahpur;abdullapur;jamna nagar;yamuna nagar|tt|IN|30.128|77.284|6j|4h7n
+Itabuna|itn;yi ta bu na|6l|BR|-14.786|-39.280|20|4eos
+Yiyang|heshan;i-yang;i-yang-ch'eng;i-yang-hsien;i-yang-shih;i-yeng;ijan;yiyang-hsien|vf|CN|28.589|112.328|78|4cc0
+Yuncheng|an-i-hsien;anyi;anyihsien;juen-ccheng;jun'chehn;juncheng;ong-siang;van thanh;ycu;yun'chen;yun-ch'eng-chen;yuncheng shi;an yi;wincheong si;yangchng;yun cheng;yun cheng shi;ywnchyng|21s|CN|35.023|110.993|78|4btq
+Yonkers|ionkers;jonkers;jonkersas;jonkurs;yonckers;yang ke si;yankrz;yongkeoseu;yonkazu;ywnkrz;ywnkrz nyw yark;ywnkyrs;ywnqrs|1ik|US|40.931|-73.899|47|4b6k
+Yanbu|ynb;yambo;yanbu al-bahar;yanbu' al bahr;yenbo|26|SA|24.090|38.062|74|4ag1
+Saskatoon|saskatoun;saskatun;saskatuna;saskatunas;saskatuno;yxe;caskatun;sa si ka tong;saeseukeotun;saskatwn;ssqtwn|20i|CA|52.132|-106.669|4p|49im
+Changji|ch'ang-chi;ch'ang-chi-chen;ch'ang-chi-hsien;chanczi;changji shi;changki;chanki;chantszi;ning-pien-i;sandzhi;sanji;yan'an beilu;chang ji shi;sanjy;yan an bei lu|2hc|CN|44.008|87.305|7j|49dk
+Aberdeen|a-pak-ten;abz;aberdin;aberdina;aberdins;aberdon;aberdonia;aberdynas;aberdzin;aburdijn;aiberdeen;amperntin;devanha;obar dheathain;a bo ding;abadin;aberdini;abrdyn;aebeodin;ebaradina;ya ba dian|210|GB|57.144|-2.098|8z|47r2
+İzmit|astacus;cocaeli;ismid;ismit;isnimid;izmid;kodja-eli;koja-ili;nicomedia;nicomedie;nikomedeia;nikomedia;izumitto;yi zi mi te|135|TR|40.765|29.929|8s|47ob
+Americana|amerikana;qwj;vila americana;villa americana;amrykna sayw paywlw;ya mei li jia na|26v|BR|-22.739|-47.331|4u|4792
+Yamoussoukro|ask;giamoussoukro;jamusukra;jamusukras;jamusukro;jamusukro khot;yamosukro;yamousoukro;yamoussokro;yamoussoukrou;yamussukro;yamusukro;ya mu su ke lei;ya mu su ke luo;ya mussu kor;yamucukro;yamusasutro;yamusukaro;yamusukeulo;yamusukuro;yamwsswkrw;yamwswkrw;ywmwswkrw|164|CI|6.821|-5.277|0|463m
+Itami|itami-chhi;itan;atamy;aytamy hywgw;itami si;xi ta mi;yi dan;yi dan shi|vi|JP|34.784|135.401|7g|45bo
+Uji|udyi;udzhi;udzi;udzis;ugi;uji-cho;uzi-chhi;awjy kywtw;uji si;xu ci;yu zhi;yu zhi shi;ywjy|159|JP|34.890|135.803|7g|44v1
+Salt Lake City|cathair salt lake;civitas lacus salsi;kota salt lake;lungsod ng salt lake;slc;sallaga urbo;salt lake;salt lake ceety;sol lek siti;solt leik sites;solt leik siti;solt leik sitis;solt lejk siti;solt leyk siti;solt-lehjk-sici;solt-lejk-siti;soltleiksitija;thanh pho salt lake;calt lek nakaram;salata leka siti;salt lek siti;salt lyk;salt lyk syty;salta leka siti;solta leka siti;solteuleikeusiti;sorutoreikushiti;swlt lyyq syty;sxltleksiti;yan hu cheng|2ct|US|40.761|-111.891|2n|44o0
+Laizhou|i-hsien;lai-chou;lai-chow-fu;laichow;weichanglu;weichanglu jiedao;ye xian;yeh;yehsien;yixian;lai zhou;lai zhou shi;wen chang lu;wen chang lu jie dao|21q|CN|37.181|119.942|78|4128
+Patan|lalitapura;lalitpur;manigal;yala|fj|NP|27.677|85.314|6h|3xfy
+Itaboraí|itaborahy;itabora'i;yi ta bo la yi|1vd|BR|-22.744|-42.859|4u|3wte
+Barrie|bari;baris;barri;berri;ylk;ba li;baeli;bary;bry antaryw|1mw|CA|44.400|-79.666|56|3wgp
+Atyrau|aterau;atirau;atirav;atiraw;atorau;aturau;atyraou;atyraw;chapayev;guw;gur'yev;gurev;guriev;a te lao;atilau;atyrayw qzaqstan;yatraw|5r|KZ|47.117|51.883|5n|3uw0
+Yasenevo|jasenevo|1fh|RU|55.607|37.520|96|3uw0
+Yangju|jandzhu;yangju-gun;yang zhou shi;yangjusi;yangjw|su|KR|37.833|127.062|77|3utv
+Indaiatuba|indajatuba;inda'iyatuba;yin da ya tu ba|26v|BR|-23.088|-47.212|4u|3utj
+Qianjiang|ch'ien-chiang;ch'ien-chiang-hsien;chien-kou;jqj;juan'lin';tsienkiang;yuanlin;yuanlin jiedao;yuan lin;yuan lin jie dao|vc|CN|30.421|112.892|78|3u6f
+Ipswich|gippevicum;ipw;ipsuich;ipsvicas;ipsvich;abswtsh;aypswyych;ibseuwichi;ipsuichi;ipsvic;xips wich;yi pu si wei qi|nd|GB|52.059|1.155|8z|3tzn
+Yuzhno-Sakhalinsk|ioujno-sakhalinsk;iujno-sahalinsk;iujno-sakhalinsk;joezjno-sachalinsk;jujno-sahalinsk;juschno-sachalinsk;juzhna-sakhalinsk;juzhno-sakhalins'k;juzhno-sakhalinsk;juzhnosakhalinsk;juzjno-sachalinsk;juzjno-sakhalinsk;juzno sachalinskas;juzno-sachalinsk;juzno-sahalinsk;juzno-sahhalinsk;juznosachalinsk;juznosahalinska;juzsno-szahalinszk;suvisahalinsk;toekhara;toyohara;toyokhara;uus;urajimirofuka;yujno-sahalinsk;yujno-saxalinsk;yuzhno-sajalinsk;nan sa ha lin si ke;yujeunosahallinseukeu;yujhno-sakhalinska;yujinosaharinsuku;ywjnw-sakhalynsk;ywzhnw-sakhalynsk;ywzhnw-skhalnsk;ywzhnwskhalynsk;ywznw-shlynsq|1y6|RU|46.954|142.736|75|3s6c
+Regina|redzaina;redzajna;redzhajna;redzhajnae;regina i saskatchewan;regino;rehdzhajna;rejayna;rengina;ridzaina;ridzhajna;urbs reginae;yqr;li gu na;li jia na;lijaina;rejaina;rejina;rgyynh;rija'ina;rjayna;ryjayna;ryjyna saskchywan|20i|CA|50.450|-104.618|4p|3rxz
+Zhenzhou|i-chang;i-cheng;i-cheng-hsien;i-tcheng;icheng ku;yangtzehsien;yicheng;yizheng shi;zhenzhou zhen;yi zheng shi;zhen zhou;zhen zhou zhen|27o|CN|32.280|119.170|78|3rt2
+Ube|ubj;ube-chhi;ubi;awbh yamagwchy;ube si;xu bea;yu bu;yu bu shi;ywby|2hi|JP|33.943|131.251|7g|3q1x
+Khān Yūnis|hanut yona;jan yunis;khan younes;khan younis;khan yumus;khan yunus;khan-junis;yunas;yunus;khan ywns|0|PS|31.340|34.306|65|3pmn
+Isparta|sparta;baris;hamid;hamid-abad;hamitabat;ise;isbarta;ispartah;izbarta;izparta;sparte;ysparta;asbrtt;asparta;iseupaleuta;usuparuta;yi si pa er ta|x5|TR|37.764|30.552|8s|3oz2
+Nanping|lam-peng-chhi;nam binh;nam-phin-su;nan'pin;nan-p'ing-hsien;nan-p'ing-hsien-ch'eng;nan-p'ing-shih;nan-pching;nang-bing;nenping shehiri;yenping;yenping-fu;nan ping;nan ping shi;nanping si;nanpng;nanpyng|p4|CN|26.645|118.174|78|3ogq
+Jacobabad|dzhejkobabad;jag;jacobadad;khangarh;jakobabada;jykb abad;ya ge bu a ba de|22s|PK|28.282|68.438|6g|3nmk
+Fuyang|fug;fou-yang;fou-yang-hsien;fowyang;fowyang-hsien;fu-jang;fu-yang-shih;fujan;fuyan;hu-iong-chhi;inchzhou;paiu-iong;phu duong;puyanghsien;ying-chou;yingchow;yingchow-fu;fu yang;fu yang shi;fwyang;puyang si|3s|CN|32.900|115.817|78|3n6v
+Jaffna|dzafn;dzafna;dzhafna;jaf;jaffna town;gu fu na;jafna;jafuna;japeuna;japhana;japhna;japna;yalppanam|1kz|LK|9.668|80.007|5y|3mha
+Eugene|eug;eugine city;judzhijn;judzhin;judzhyn;judzin;judzinas;you jin;yujin;ywgyn;ywjyn;ywjyn awrgn|1n4|US|44.052|-123.087|3o|3i4k
+İskenderun|alejandreta;aleksandretta;alessandretta;alexandretta;alexandrette;alexandria ad issum;iskandariyah;iskanderun;iskendehrun;iskenderon;iskenderunas;lissandretta;myriandrus;askndrwn;askndrwnt;iseukendelun;yi si ken de lun|tv|TR|36.587|36.173|8s|3ffh
+Greater Sudbury|bol'shoj sadberi;gran sudbury;grand sudbury;granda sudbury;sadberi;sadberis;sudbury;veliki sadberi;ysb;catpari perumpakam;da sa de bo li;ghrytr swdbwry;gryytr sdbry;sadbry bzrg;sadobari;seodeubeli|1mw|CA|46.490|-80.990|56|3dsx
+Yichun|i-cchun;i-chhun-chhi;i-chung;ichun';lds;y xuan;yichun i heilongjiang;ichun si;ichuni;yaychan;yi chun;yi chun shi|ud|CN|47.721|128.875|78|3c6q
+Itajaí|itajahi;itajahy;itazhai;itaja'i;yi da gu yi|1zu|BR|-26.908|-48.662|4u|3c5g
+Ilhéus|ios;il'eus;ileus;ilheos;iljeusas;sao jorge dos ilheos;ilahe'usa;ileusi;iryeusu;yi lie wu si|6l|BR|-14.794|-39.039|20|3bzf
+York|aebura;eabhrac;eabhraig;eboracum;efrog;eoforwic;everoui;evrek;giork;jork;jorka;jorkas;jorvik;qqy;yark;yokeu;yoku;yorka;yue ke;ywrk;ywrq;yxrk|nd|GB|53.958|-1.083|8z|3alx
+Enschede|ens;eanske;ehnskhede;ehnskhedeh;ensjedee;enskede;enskhede;ensxeyde;ynskedee;anskhdh;anskhydh;en si he de;enseuhedeo;ensuhede;xen s kede|1o1|NL|52.218|6.896|8a|3ak7
+Yangchun|ch'un-ch'eng-chen;chuncheng;yang-ch'un-hsien;yeungchun;yang chun|s8|CN|22.167|111.783|78|3ah7
+Alexandria|aleksandri;aleksandrija;alexandria city;allexandria;belhaven;belle haven;bellhaven;chincoteague creek;gincatic creek;guicatic run;alaskndryt;alksandrya wyrjynya;allegsandeulia;arekusandoria;ya li shan de li ya|2ex|US|38.805|-77.047|47|3ag7
+Yichun|gi-chhun-chhi;i-cchun;i-ch'un;i-ch'un-chen;i-ch'un-hsien;ichun';nghi xuan;ngi-chung;ni-chhun-su;yic;yichun shi;yichun i jiangxi;yuan-chou;yuanchow;yuen-chow-fu;ichun si;ychan;yi chun;yi chun shi;yyshwn jyangshy|ya|CN|27.833|114.400|78|39ex
+Abbotsford|abotsford;abotsfordas;yxx;abottsufodo;abwtsfwrd;abwtsfwrd brytysh klmbya;aebeocheupeodeu;ya bo si fu|br|CA|49.058|-122.253|58|391f
+Chillán|yai|2jo|CL|-36.607|-72.103|4s|381o
+Urganch|novo-urgench;ourguentch;ugc;urgench;urgentj;yrgench;uleugenchi;urugenchi|2he|UZ|41.550|60.633|76|37tq
+Yulin|giok-lim-chhi;jue-lin;jujlin';ngiuk-lim-su;ngoc lam;nguk-ling;watlam;watlam-hsien;ylx;yo-ling;yoglinz;yu-lin-chen;yu-lin-hsien;wilin si;yu lin;yu lin shi;ywlayn;ywln;ywln gwangshy|s9|CN|22.633|110.150|78|36kl
+Aktau|akhtau;aktaou;aktauskiy;aktav;aqtau;aqtaw;sco;shevchenko;a ke tao;agtau;aktaw;akutau;aqata'u;yaqtaw|1b8|KZ|43.650|51.167|5k|35rn
+Aix-en-Provence|aex-in-profentse;aikso provenca;ais de provenca;aix;aix-an-provans;aquae sextiae;ehks-an-provans;eks an provans;eks-an-provans;eksanprovansa;provanso eksas;qxb;aks awn brwfans;aks-an-prwans;ayks ayn prwns;egsangpeulobangseu;pu luo wang si de qu ai ke si;ya sang pu fang|1s4|FR|43.528|5.450|98|35ad
+Savannah|sav;sarannah;savana;savanah;savanna;sawanna;yamacraw;sa fan na;saban'na;sabhana;safana;savhana;sawana jwrjya;seobaeneo;sha wa na|q7|US|32.084|-81.100|47|34ei
+Yamaguchi|jamaguci;jamaguti;yamaguchi-shi;yamaguchishi;yamaguti;shan kou;shan kou shi;yamaghwtshy;yamaguchi si|2hi|JP|34.183|131.467|7g|34a3
+Sanya|syx;sam-a-chhi;sama;samah;san'ja;san-ah;san-ja;san-ya-chen;san-ya-chiang;san-ya-chiang-shih;sang-a;sanj;senya shehiri;tam a;ya xian;ya-hsien;yai-hsien;yehsien;san ya;san ya shi;ssan-ya si|tc|CN|18.243|109.505|78|33ox
+Lárisa|larissa;yenisehir|16w|GR|39.637|22.418|8d|33m3
+Elektrostal’|ehlektrostal';elektrostal;elektrostalj;yellegteuloseutal|1fi|RU|55.790|38.447|96|33er
+Urayasu|urajasu;urayasu-chhi;awrayasw chyba;pu an shi;ulayaseu si;xu ra yasu;ywrayasw chyba;ywraysw|2a8|JP|35.671|139.889|7g|32xa
+Saguenay|sagene;sagenej;sagne;ybg;sa ge nai;sageune;saghynyh;sagune;sagwnh kbk|1t8|CA|48.417|-71.066|56|32vg
+Amiens|am'en;amen;amian;amians;amien;amijen;amjen;amjena;amjenas;amyen;anmyin;qam;samarobriva;amiaeng;amieni;amiyam;amyan;xa meiyng;ya mian|u5|FR|49.900|2.300|98|32em
+Yuen Long Kau Hui|yuan lang jiu xu|0|HK|22.450|114.033|68|31ho
+Yonago|jonagas;jonago;ygj;yonago-chhi;ionago;mi zi;mi zi shi;yonago si;ywnaghw;ywnaghw twtwry;ywnagw twtwry|2aj|JP|35.433|133.333|7g|312w
+Īlām|elam;iil;ailam;aylam;ylam|w9|IR|33.637|46.423|7e|30r0
+Altay|a-erh-t'ai;a-le-t'ai;a-lo-t'ai;a-lo-t'ai-chen;a-lo-t'ai-hsien;a-shan;aat;aletai;aletai zhen;altai;altai-sharasume;altaj;altajskaja;ch'eng-hua;ch'eng-hua-hsien;ch'eng-hua-ssu;cheng-hua-sze;chenghwa;chenghwasze;chenkhua;shara-sumu;sharasume;t'u-lo-t'a;tulta;a lei tai;a lei tai shi;a lei tai zhen;aleotai;altay qalasy;yaltay|2hc|CN|47.849|88.134|7j|2zil
+Kariya|karija;kariya-chhi;kariya-cho;galiya si;karya aychy;karyya;karyya aychy;yi gu;yi gu shi|17|JP|34.983|136.983|7g|2zdj
+Jacmel|jak;jakmel;yaquimo;zhakmel';zhakmele;jakeumel;jakumeru;jkml;ya ke mei lei|25s|HT|18.234|-72.535|4i|2yge
+Itu|qtu;ytu;ytua;yi tu|26v|BR|-23.264|-47.299|4u|2y5u
+Irákleion|candia;candie;erakleion;her;heracleum;heracliao;heraclion;herakleion;heraklion;iraclio;iraclion;irakleio;irakleio kritis;iraklija;iraklio;iraklion;kandiye;khandax;megalokastro;megalokastron;hrqlywn;irakurion;yi la ke li weng|iu|GR|35.328|25.143|8d|2xtu
+Léogâne|leogan;leyogan;ville de leogane;yaguana;lai ao gan;reogan|1nw|HT|18.511|-72.633|4i|2vji
+Innsbruck|inn;innschbruck;insbruc;insbruk;insbruka;insbrukas;insmprouk;inzbruk;pons aeni;ansbrwk;anzbrk;aynsbrwk;insabruka;inseubeulukeu;insuburukku;xin s brukh;yin si bei lu ke;yin si bu lu ke|2bx|AT|47.263|11.395|9r|2u8d
+Zhalantun|butha qi;cha-lan-tun;chzhalan'tun';chzhalantun;cjalanjtunj;nzl;pu-t'e-ha-ch'i;tsa-lan-t'un;xinghua;xinghua jiedao;ya-lu;ya-lu-hsien;zalantun;zhalantun shi;bu te ha qi;xing hua;xing hua jie dao;zha lan tun;zha lan tun shi|wq|CN|48.009|122.737|78|2u0w
+St. Catharines|saint catharines;sankta katarino;sent katerinsas;sent ketrins;sent-katarins;sent-kataryns;sent-keterins;ycm;sant kathrynz;seinteukaeseolinseu;sentokyasarinzu;sheng kai se lin si;snt katrynz antaryw|1mw|CA|43.171|-79.243|56|2tud
+Isesaki|iseaki;isehsaki;isesaki-chhi;isezaki;asysaky;asysaky gwnma;isesaki si;xi sea saki;yi shi qi;yi shi qi shi|so|JP|36.317|139.200|7g|2suc
+Sherbrooke|serbrukas;shehrbruk;sherbruk;ysc;she bu lu;she bu lu ke;sheruburukku;shrbrwk;shyrbrwk;syeleubeulukeu|1t8|CA|45.400|-71.899|56|2rvr
+Elizabeth|ehlizabeht;ehlizabet;elizabet;elizabetas;elizabeth town;elizabeth towne;elizabethtown;elizabets towne;alyzabt nywjrsy;alyzabyth;ellijabeseu;erizabesu;yi li sha bai|1if|US|40.664|-74.211|47|2rjj
+Idlib|idleb;idlibas;idlip;adlb;idaliba;ideullibeu;idoribu;mhafzt adlb;yi de li bo|w2|SY|35.931|36.634|5z|2rew
+Yavatmal|yeotmal|1ae|IN|20.393|78.132|6j|2qwf
+Yevlakh|avlakh;evlakh;jewlach;ylv;yevlax|2hv|AZ|40.618|47.150|5q|2qaw
+Huaihua|chuaj-chua;hjj;hoai hoa;hoai-hoa-chhi;huai-hua;khuajkhua;yu-shu-wan-chen;yushuwan;huai hua;huai hua shi;hwaihwa si|vf|CN|27.563|110.004|78|2q8q
+Ueda|oweda;ueda-chhi;uehda;awyda naganw;shang tian;shang tian shi;ueda si;ywyda|1gx|JP|36.403|138.282|7g|2pou
+Itapetininga|itapetinga;ztp;yi ta pei di ning jia|26v|BR|-23.592|-48.053|4u|2per
+Kelowna|kelouna;ylw;ji long na;kellona;kerouna;klwna;kylwna;kylwwna;qlwnh|br|CA|49.883|-119.486|58|2oj9
+Yushu|jujshu;ku-yu-shu;yu-shu-chen;yu-shu-hsien|yf|CN|44.800|126.533|78|2o8w
+Yuanlin|t'ai-chung;t'ai-chung-hsien;yuan-lin;yuan lin|gc|TW|23.957|120.576|7b|2o8l
+Ubon Ratchathani|changwat muang ubon;changwat ubon ratchathani;muang ubol;muang ubon;muang ubon ratcha-thani;muang ubun;mueang ubon ratchathani;oubon;ubp;ubol;ubol rachatani;ubol rajadhani;ubolrajdhani;ubon;ubon rachatani;ubon rachpani;ubon ratczathani;ubonrajathani;ubonrajdhani;ubonrajthani;ubonratcathanis;ubonratchatkhani;awbwn ratshathany;thesbal nkhr xublrachthani;ubonlaschatani;wu wen le cha ta ni;xublrachthani;ywbwn ratchatany|2c6|TH|15.238|104.849|5r|2mjp
+Jiayuguan|ch'ia-hsu-kuan;chia-yu-kuan;chiayukwan;czjajujguan';ga-uk-guang;gia duc quan;jgn;jiayuguan ceety;jiayuguan city;jiayuguan lakanbalen;ka-iok-koan-chhi;kia-yu-kuan;kiayukwan;tia-jue-kuan;tseyasyuyguan';yumen;jawigwan si;jia yu guan shi;jyaywgwan|pr|CN|39.811|98.286|78|2mfw
+Nobeoka|nobeoka-chhi;nobe-oka si;nwbywka;yan gang;yan gang shi|1eg|JP|32.583|131.667|7g|2m3h
+Noda|noda-shi;noda-chhi;noa da;noda si;nwda;nwda chyba;ye tian;ye tian shi|gq|JP|35.949|139.868|7g|2loj
+Olmaliq|almalik;almalyk;almalykas;a er ma lei ke;almallikeu;almalyq;almalyq azbkstan;arumariku;yalmalyq|28k|UZ|40.845|69.598|7c|2liv
+Yaizu|jaidzu;jaizu;jajdzu;yaidu;yaisu;yaizu mati;yaizu-chhi;shao jin;shao jin shi;yaijeu si;yayzw;yayzw shyzwywka;yyzw shzwka|224|JP|34.869|138.320|7g|2lep
+Trois-Rivières|troa rivier;troa rivjer;trua rivjeras;trua-riv'er;trua-river;trua-ryuer;urbs trifluvianensis;yrq;san he shi;teulualibieleu;torowaribieru;trw-rywyayr;trwa ryfyyr;trwa rywyr|1t8|CA|46.345|-72.548|56|2kct
+Jaú|jahu;zhau;ja'u;ya wu|26v|BR|-22.296|-48.558|4u|2jza
+Iguala de la Independencia|iguala;iguala-de-la-independensija;aygwala;yi gua la zi zhi shi|sh|MX|18.345|-99.541|40|2jes
+Eastbourne|istborn;istbornas;isutobon;yi si te ben|nd|GB|50.769|0.285|8z|2j7v
+Exeter|caerwysg;ext;ehkseter;ekseter;eksetera;ekseteris;eksetur;exanceaster;exonia;karesk;ai ke sai te;akstr;akztr;egseoteo;ekuseta;xek se texr;xek si texr;ya xi te|nd|GB|50.724|-3.528|8z|2iv7
+Longjing|liu-tao-kou;lung-ching;lung-ching-chen;lung-ching-chieh;lung-ching-shih;lung-ching-ts'un;luntszintsun;ryuseison;yanji;yen-chi-hsien;yonjontsuon;long jing|yf|CN|42.771|129.423|78|2if5
+Qingzhou|ch'ing-chou;cinchzhou;i-tu;i-tu-hsien;tsingchow;tsingchowfu;yidu;yitu|21q|CN|36.697|118.480|78|2ibk
+Athens|ahn;atens;atensas;athens i georgia;athens-clarke county;atina;atuns;cedar shoals;aeseonseu;asenzu;athensa;athyna;atn jwrjya;atynz jwrjya;ethensaklarka ka'unti;ya dian|q7|US|33.961|-83.378|47|2i22
+Yelahanka|yalahanka;ye la han ka|10n|IN|13.101|77.596|6j|2hun
+Yakeshi|hsi-kuei-t'u;jakehshi;shih-k'o-ya;xingong jiedao;xuguit qi;ya-k'o-shih;yakeshi shi;xi gui tu qi;xin gong jie dao;ya ke shi;ya ke shi shi|wq|CN|49.283|120.733|78|2hq4
+Cherkessk|batalpashinsk;cerkesk;cerkessk;cherkes kuala;cherkessk shakhar;czerkiesk;shehrdzhehs kualeh;sherkesh shakhar;tscherkessk;tserkessk;tsjerkessk;yezhovo-cherkessk;zhezhoro-cherkessk;cheleukeseukeu;cherukesuku;zrqsq|10c|RU|44.223|42.058|96|2hog
+Yelets|elec;elec';elecum;elet;ielets;jalec;jelec;jelecas;jelets;jelez;eretsu;ye lie ci;yellecheu;ylts;yylyts;yylz|17s|RU|52.624|38.502|96|2h9k
+Kingston|cataraqui;kingstan;kingstonas;kingstun;ygk;jin si dun;jing shi dun;kingseuteon;kingusuton;kynghstwn;kyngstwn antaryw|1mw|CA|44.230|-76.481|56|2g43
+Yuyao|ju-kao;jujao;yyp;yu yao|2j1|CN|30.050|121.149|78|2g3l
+Erzincan|arzanjan;aziris;erc;ehrzindzhan;ersindjan;ersingan;ersingjan;erzincam;erzindjan;erzindzan;erzindzanas;erzindzhan;erzingan;erzinjan;erznka;ezirgan;yerznka;ai er jin zhan;arznjan;arzynjan;eleujinjan;erajikana;erzinjani;xer sin can|nm|TR|39.739|39.490|8s|2fzf
+Songyuan|sunujuan';ysq;sangywan;song yuan;ssung-wian si|yf|CN|45.129|124.828|78|2fnv
+Iringa|iri;irin'nka;ayrynga;ayryngha;iling-ga;yi lin jia|ww|TZ|-7.767|35.700|h|2ea4
+Inglewood|inglvud;inglvudas;ingulud;anghlywwwd;aynglwwd kalyfrnya;in'gelavuda;ing-geul-udeu;inguruuddo;ying ge er wu de|dj|US|33.962|-118.353|3o|2e5u
+Hikone|khikoneh;yan gen;yan gen shi|21y|JP|35.250|136.250|7g|2dl9
+Encheng|ehn'pin;en-p'ing-chen;en-p'ing-hsien;encheng jiedao;enping;yan-ping-hsien;yanping;yin ping;en cheng jie dao;en ping;si cheng|s8|CN|22.187|112.304|78|2dl5
+Yenangyaung|yaynangyoung;yenangyoung|1ab|MM|20.465|94.871|7o|2dax
+Zhongxiang|an-lu;anlu;anlufu;chung-hsiang;chung-hsiang-hsien;chungsiang;yingzhong|vc|CN|31.166|112.583|78|2c0j
+Iwatsuki|yan gui|1y3|JP|35.965|139.696|7g|2bz5
+Dehui|chang-chia-wan;te-hui;te-hui-chen;tszhantszyavan';yao-men|yf|CN|44.533|125.700|78|2byq
+Moncton|mon'kton;monkton;monktonas;monktono;yqm;meng ke dun;meongkeuteon;monkuton;mwnktwn;mwnqtwn;mx ngk tan|1ic|CA|46.095|-64.796|42|2bt8
+Yên Vinh||1ir|VN|18.667|105.667|67|2ami
+Elista|esl;ehlista;ehlst;elist;eliszta;elst;stepnoi;stepnoy;ai li si ta;alysta;aylysta;erisuta;yelliseuta|1uq|RU|46.308|44.256|96|2ajf
+Yevpatoriya|eupatoria;eupatorio;evpatorija;evpatorya;jevpatorija;jewpatorija;kezlev;ybptwryh|5x|UA|45.201|33.367|9h|29y2
+Sydney|baile shidni;sidni;sydney nova scotia;yqy;shidoni;sydny. nwa askwshya|1la|CA|46.135|-60.183|2v|29rk
+Universal City|juniversal-siti;junivursul siti;huan qiu shi;yunibeoseolsiti;ywnyfrsal syty;ywnywrsal syty kalyfrnya|dj|US|34.139|-118.353|3o|290o
+Douliu|douliou;doulju;gjau luc;tau-lak-chhi;teu-liuk-su;tou-liou;tou-liu;tou-liu-chieh;yun-lin;yun-lin-hsien;deoulyu si;dou liu;dou liu shi;dwlyw|2i3|TW|23.709|120.543|7b|28sz
+Jena|ena;iena;zjs;jyna;ye na;yena;yna;yyna;yynh|29g|DE|50.929|11.590|8f|28so
+Honmachi|jacushiro;jacusiro;jatsushiro;yatsushiro;yatsusiro;yatusiro;yatusiro-chhi;ba dai shi;ben ding;iatsusiro;yasseusilo si;yatswshyrw;yatswshyrw kwmamwtw|14k|JP|32.504|130.600|7g|28id
+Yenakiyeve|enakieve;enakievo;ordshonikidse;ordzhonikidze;rykovo;yenakiieve;yenakiyevo|lr|UA|48.233|38.211|8v|28bp
+Iwakuni|iwk;ivakuni;iwakuni-chhi;ngam-koet-su;awakwny;aywakwny yamagwchy;iwakuni si;yan guo;yan guo shi|2hi|JP|34.163|132.220|7g|2890
+Yuxi|giok-khe-chhi;hongta;hongta qu;hsin-hsing;jue-si;jujsi;ngoc khe;nguk-ka;sinhing;sinhingchow;yu-ch'i;yu-ch'i-hsien;yu-hsi;yuki;yuki-hsien;zhoucheng;hong ta;hong ta qu;wisi si;ygzy;yu si;yu xi;yu xi shi|2i4|CN|24.355|102.542|78|2845
+Isehara|yi shi yuan|zv|JP|35.399|139.310|7g|27s9
+Tartu|derpt;dorpat;tay;tarbatum;tartto;terbata;yur'yev;yurev;taleutu;trtw|28g|EE|58.381|26.725|9l|2604
+Qinzhou|cchin-cou;ch'in;ch'in-chou;ch'in-chou-chen;ch'in-hsien;chinchow;cin'chzhou;ginhcouh;kham chau;khim-chiu-chhi;khim-chu-su;king-ciu;yamchow;yamhsien;chinjeou si;chnzhww;kynzhw;qin zhou;qin zhou shi|s9|CN|21.973|108.626|78|25xg
+Itaguaí|itaquahy;itaguraa'i;yi ta gua yi|1vd|BR|-22.852|-43.775|4u|25qo
+Zhangye|campichu;cang-jie;chang-i;chang-yeh;chang-yeh-hsien;chang-yeh-shih;changyen;chzhanue;diong-ik;dzhanie;ganzhou;kan-chou;kanchow;truong dich;yzy;zhangye shi;zhanue;gan zhou;jang-ye si;zhang ye;zhang ye shi|pr|CN|38.934|100.452|78|255s
+Jaffa|giaffa;iope;jafa;jafo;joppa;joppe;yafa;yafah;yaffa;yaffo;yafo;ypw|28v|IL|32.050|34.752|6d|255s
+Itabira|itabira de mato dentro;itabira de matto dentro;presidente vargas;yi ta bi la|1e0|BR|-19.619|-43.227|4u|24rs
+Thunder Bay|tander bej;tander bejus;tander-bej;tundurbej;yqt|1mw|CA|48.382|-89.250|54|24na
+Yasuj|jasudz;jasudzh;yes;yasooj;yasuc|139|IR|30.668|51.588|7e|22oi
+Yên Bái|jenbaj;yen bay|2i5|VN|21.723|104.911|67|22ho
+Yola|jola;yol;yolla;yora;yue la|j|NG|9.208|12.481|u|222u
+Yicheng|i-ch'eng-chen;i-hsing;i-hsing-ch'eng;i-hsing-hsien;ihing|27o|CN|31.361|119.820|78|21pm
+Ducheng|dosing;ducheng zhen;tu-ch'eng;tu-ch'eng-hsu;yunan|s8|CN|23.242|111.528|78|21ph
+Aqaba|aqj;akaba;akabe;al-'aqabah;ya ke ba|4f|JO|29.527|35.008|5i|21c8
+Yonezawa|jonedzava;jonehdzava;jonezava;yonesawa;yonezawa-chhi|2hh|JP|37.910|140.117|7g|20wm
+Yongchuan|jungchunghsien;yongchang;yung-ch'uan;yung-ch'uan-hsien;yungchwan|h7|CN|29.354|105.894|78|20w1
+Yilan|ciudad de yilan;gi-lan-chhi;i-lan;i-lan-hsien;i-lan-shih|2hx|TW|24.757|121.753|7b|20oc
+Yuma|arizona;arizona city;colorado city;doonysio;juma|4v|US|32.725|-114.624|4h|20mz
+Yishui|i-shui;i-shui-hsien|21q|CN|35.785|118.628|78|20mb
+Yakima|jakima;jakimo;north yakima;ykm;ya ji ma|2g7|US|46.602|-120.506|3o|20at
+Yala|amphoe mueang yala;amphoe yala;ban yala;changwat yala;jala|2hf|TH|6.540|101.281|5r|206u
+Ginowan|chinon;jinon;ginowan si;yi ye wan;yi ye wan shi|1mk|JP|26.263|127.761|7g|1yu0
+Longquan|i-men;i-men-hsien;longquan zhen;luncjuan';yimen|2i4|CN|24.672|102.161|78|1ymm
+Yatou|jung-ch'eng;jung-ch'eng-hsien;rongcheng;rongcheng shi;yai-t'ou|21q|CN|37.157|122.438|78|1ym5
+Yaroslavskiy|jaroslavskij;malyye mytishchi|1fh|RU|55.883|37.717|96|1y7s
+Yulinshi|du lam;jiu-lim-chhi;jue-lin;jujlin';u-ling|21i|CN|38.292|109.738|78|1y46
+Körfez|yaremdji;yarimca|135|TR|40.767|29.783|8s|1xw4
+Itanhaém|itan'jaehn;itanhaen;itanahayema;yi ta ni ya en|26v|BR|-24.183|-46.789|4u|1xqp
+Yaritagua||2ho|VE|10.081|-69.124|2c|1x6m
+Yiwu|choucheng;i-wu;i-wu-hsien;iu;yiw|2j1|CN|29.315|120.077|78|1x5p
+Yingchuan|yu;yu-hsien;yuchow;yuxian;yuzhou|ug|CN|34.163|113.464|78|1vvd
+Yozgat|gioznkat;jozgat;jozgatas;saralus;yozgad|2i0|TR|39.820|34.804|8s|1vt5
+Yeysk|eik;eisk;ejs'k;ejsk;ieisk|145|RU|46.706|38.274|96|1vra
+Yanjiang|czyjan;tszoyan;tzeyang;tzeyang-hsien;tzu-yang|22c|CN|30.121|104.648|78|1vfs
+Yotsukaidō|si jie dao;si jie dao shi|gq|JP|35.650|140.167|7g|1uwd
+Novi Pazar|novi pazaras;novi-pazar;pazari i ri;yeni pazar;yenipazar|f6|RS|43.137|20.512|8e|1ucs
+Ituiutaba|itijutaba;ituyutaba;itu'i'utaba;yi tu you ta ba|1e0|BR|-18.974|-49.462|4u|1tup
+Yegor’yevsk|egor'ev;egor'evsk;egorievsk;jegorjevsk;jegorjewsk|1fi|RU|55.383|39.032|96|1tqo
+Nanaimo|nanajmo;ycd;na nai mo;nanaymw;nanaymw brytysh klmbya|br|CA|49.166|-123.940|58|1tih
+Laojunmiao|lao-chun-miao;laojunmiao zhen;yu-men-shih;yu-men-yu-k'uang-ch'u;yumen|pr|CN|39.833|97.733|78|1tep
+Eisen|eishu;yeongju;yongju|1ka|KR|36.822|128.631|77|1tap
+Itaperuna|itp;xi tapi ru na;yi ta pei lu na|1vd|BR|-21.205|-41.888|4u|1t5f
+Yurga|jurga;yuruga|11e|RU|55.723|84.886|6u|1szg
+Gotenba|gotemba;kyu-gotemba;yu dian chang|224|JP|35.319|138.943|7g|1snm
+Yangp'yŏng|tohei;yangp'yongumnae;yangpyeong;yanp'yong;yangpyeong-gun|su|KR|37.490|127.491|77|1sbr
+Yachimata|jachimata;jatimata;yatimata-chhi;ba jie;ba jie shi|gq|JP|35.650|140.317|7g|1sai
+Yuanping|yuanping shi;yuan ping;yuan ping shi|21s|CN|38.715|112.757|78|1ryb
+Yacuiba|byc;jakuiba|28c|BO|-22.016|-63.678|3m|1rw3
+Pizhou|p'ei-hsien;peixian;yun-ho;yun-ho-ch'e-chan;yun-ho-chen|27o|CN|34.311|117.950|78|1rrl
+Yima|i-ma;jimy|ug|CN|34.738|111.884|78|1rnx
+Itajubá|itazhuba;yi ta ru ba|1e0|BR|-22.426|-45.453|4u|1r66
+Yudong|baxian;chi-chia-t'o;jujdun;pa;pa-hsien|h7|CN|29.385|106.519|78|1qtc
+Yashio|ba chao|1y3|JP|35.823|139.839|7g|1qrl
+Yessentuki|essentuki;jessentuki;yessentaki|25b|RU|44.044|42.861|96|1qif
+Emmiganur|emmiganuru;yemmiganur|3l|IN|15.772|77.483|6j|1qg5
+Yagoua|gxx;jagua;yagua|o6|CM|10.341|15.233|j|1pwr
+Dashiqiao|dashiqiao shi;ta-shih-ch'iao;ta-shih-ch'iao-chen;tashihkiao;yingkou|17a|CN|40.637|122.503|78|1pwf
+Yambol|iambol;jam;jambol;jamboli;yampolis|2hl|BG|42.483|26.500|9j|1ptg
+Yanta|hsin;hsin-hsien;hsin-hsien-ch'eng;shen-hsien;shenxian|21q|CN|36.241|115.667|78|1p3w
+Youhao|youhao jiedao;youhao qu;yu-hao;you hao;you hao jie dao|ud|CN|47.853|128.836|78|1ohu
+Linping|lin-p'ing-chen;linpingzhen;yu-hang hsien;yuhang;lin ping|2j1|CN|30.422|120.297|78|1obo
+Ipiales|ipi;ip'jales;ipijales;ipjalesas;yi pi ya lai si|1hp|CO|0.825|-77.640|27|1nz5
+Itaúna|ita'una;yi ta wu na|1e0|BR|-20.075|-44.576|4u|1nq0
+Yanzhou|ch'ie-fou;tzeyang;tzu-yang;tzu-yang-ch'eng;tzu-yang-hsien|21q|CN|35.553|116.829|78|1nmk
+Yalta|ialta;jalta;jalto;ya er ta;yaruta|5x|UA|44.502|34.166|9h|1nez
+Chilliwack|ycw|br|CA|49.166|-121.953|58|1new
+Yuktae-dong|rokudaito-ri;yuktae-nodongjagu;yuktaedong-ni;yuktaetong-ni|24f|KP|40.025|128.160|70|1myz
+Yangliuqing|yang-liu-ch'ing;yang-liu-ch'ing-chen;yang liu qing|29k|CN|39.138|117.000|78|1mxv
+Fort McMurray|fort makmari;fort-makmerrej;fort-makmerrey;ymm;fotomakumare|2q|CA|56.727|-111.381|2q|1mn4
+Peterborough|piterboro;ypq;bi de bao;bytyrbwrwgh;pitaboro|1mw|CA|44.300|-78.316|56|1mjp
+Yinzhu|chiao-nan;wang-ko-chuang;wanggezhuang;yin zhu|21q|CN|35.879|119.975|78|1mdk
+Yanggu|jang;yang-ku;yang-ku-hsien|21q|CN|36.111|115.775|78|1lnp
+Nanma|i-yuan;nanma zhen;yiyuan;nan ma;nan ma zhen|21q|CN|36.185|118.155|78|1leu
+Yunyang|chiu-nan-chao;jiunanzhao;nan-chao;nan-chao old city;nan-chao-chiu-chiu|ug|CN|33.447|112.714|78|1l1e
+Ifrane|ifran;ifranas;afran;ipeulan;yi fu lan|p9|MA|33.527|-5.110|d|1kxi
+Red Deer|red dir;red dyras;red-dir;yqf;hong lu shi|2q|CA|52.267|-113.802|2q|1ks9
+Yelabuga|alabuga;elabuga;jelaboega;jelabuga|1uv|RU|55.761|52.065|96|1k1v
+Sarnia|sarnija;yzr;carniya;sa ni ya shi;sania|1mw|CA|42.979|-82.404|56|1jnh
+Yangsan|jangsan;jansan;ryosan;ryozan;liang shan shi|24e|KR|35.342|129.034|77|1ji8
+Yüksekova|dize;gever;juksekova;yko;yueksekova|th|TR|37.574|44.287|8s|1jch
+Yawata|jauata;javata;yahata;yahatanosho;yahatasho|159|JP|34.870|135.703|7g|1jag
+Saint-Jean-sur-Richelieu|sen zhan sir rishele;sen-zhan-sjur-rishel'e;sen-zhan-sjur-rishel'jo;yjn;san jan swr ryshlyw|1t8|CA|45.307|-73.263|56|1j99
+Yumbo||2di|CO|3.582|-76.491|27|1j4c
+Yalova|gialova;jalov;jalova;pythiae thermae;yaluva|2hg|TR|40.655|29.277|8s|1j09
+Yukuhashi|jukukhashi;jukukhasi;yukihashi;yukuhasi-chhi;yukuhasyi|p6|JP|33.729|130.983|7g|1izx
+Ijuí|iju;ijuhy;izhui;iju'i;yi ru yi|1vc|BR|-28.388|-53.915|4u|1ixu
+Yilan|i-lan;i-lan-chen;i-lan-hsien;san-hsing;sang-hsing|ud|CN|46.316|129.555|78|1ix8
+Yongfeng|shuangfeng;yung-feng;yung-feng-chen;yung-feng-shih;yungfengsze|vf|CN|27.455|112.169|78|1im7
+Lethbridge|letbric;letbridz;letbridzas;letbridzh;yql|2q|CA|49.700|-112.819|2q|1ihl
+Jaboticabal|zhabotikabal;jabotikabala;ya bo di ka ba er|26v|BR|-21.255|-48.322|4u|1hjm
+Jiehu|chieh-hu;chieh-hu-chi;i-nan;yinan|21q|CN|35.543|118.455|78|1hfh
+Giurgiu|gjurgevo;gyurgyevo;yergogu|qn|RO|43.887|25.963|8i|1haj
+Kamloops|kamlups;yka;kaimalupasa;kamlwbs;kamlwps|br|CA|50.666|-120.319|58|1h0q
+Yorba Linda|jorba linda;jorba-linda;jorbalinda;yobalinda;yobarinda|dj|US|33.889|-117.813|3o|1gg5
+Tamano|tamano-chhi;damano si;tamanw;tamanw awkayama;yu ye|1mj|JP|34.517|133.946|7g|1gay
+Yafran|gasr iefren;iefren;jafran;jefren;yaefraeniaen|xj|LY|32.063|12.529|1d|1g6u
+Pingzhuang|p'ing-chuang;pingzhuang zhen;yuanbaoshan qu;ping zhuang;ping zhuang zhen|wq|CN|42.037|119.289|78|1fwp
+Yuba City|juba siti;juba-siti;kota yuba;thanh pho yuba;yuba lakanbalen|dj|US|39.140|-121.617|3o|1fnh
+Sault Ste. Marie|sault sainte marie;sault-sainte-marie;su sent mari;su-sent-mari;yam|1mw|CA|46.517|-84.333|56|1f61
+Qionghu|yuan-chiang;yuan-chiang-hsien;yuanjiang shi;yuankiang;yuankiang-hsien|vf|CN|28.841|112.374|78|1f1d
+Zhangjiagang|sha-chou;shazhou;yang-she-chen;yang-she-ying;yangshe|27o|CN|31.865|120.539|78|1eyf
+Prince George|prins dzordz;prins-dzhordzh;yxs;bryns jwrj;peulinseujoji|br|CA|53.917|-122.753|58|1el2
+Yebaishou|chien-p'ing;jianping;teh-pai-shou;tszyan'pin;yeh-pai-shou|17a|CN|41.398|119.641|78|1ekg
+Yadgir||10n|IN|16.770|77.138|6j|1eg0
+Bāzār-e Yakāwlang|bazar-e yakavlang;bazar-e yekawlang;bazare yakawlang;bazari-yakavlang;yakaulang|79|AF|34.735|66.974|6e|1e5k
+Itauguá|itaugva;ytaygua;aytaywgwa;yi tao gua|f9|PY|-25.393|-57.354|1y|1e5h
+Youssoufia|louis gentil|1wy|MA|32.246|-8.529|d|1e32
+Youngstown|jangstaun;jangstauna;jongstaun;jungstaun;yng|1mg|US|41.100|-80.650|47|1dv8
+Yunmeng Chengguanzhen|yun-meng-hsien;yunmeng;yun meng cheng guan zhen|vc|CN|31.063|113.765|78|1dom
+Yangcun|wu-ch'ing;wu-ch'ing-hsien;wuqing;yang-ts'un|29k|CN|39.364|117.060|78|1d70
+Great Yarmouth|grehjt-jarmut;grejt jarmut;grejt-jarmut;yarmouth;geuleiteuyameoseu|nd|GB|52.608|1.731|8z|1cy2
+Dārāb|yek;yk|oa|IR|28.752|54.544|7e|1cuv
+Sorgun|buyukkohne;kohne;sorgune;yesilova|2i0|TR|39.810|35.186|8s|1ci6
+Yucheng|chiu-yu-t'ai;hitaihsien;jujchehn;yu-t'ai;yu-t'ai-hsien|21q|CN|34.929|116.465|78|1c4d
+Iskitim|iskicim;ayskytym;yi si ji ji mu|1le|RU|54.637|83.305|6v|1bpf
+Yingshang Chengguanzhen|yin-shang;ying-shang-hsien;yingshang;ying shang cheng guan zhen|3s|CN|32.629|116.270|78|1bnv
+Itapira|yi ta pi la|26v|BR|-22.436|-46.822|4u|1bjb
+Yopal|eyp;el yopal;jopal';jopalis;juopales|eq|CO|5.338|-72.396|27|1b39
+Yicheng|hsuan-ch'eng;i-ch'eng;i-ch'eng-hsien;tzu-chung;tzu-chung-hsien|vc|CN|31.705|112.256|78|1b37
+Irun|irun-uranzu;yi lun|7z|ES|43.339|-1.789|91|1b13
+Yanliang|yen-liang;yen-liang-chen;yan liang|21i|CN|34.659|109.229|78|1azf
+Yoshikawa|esikava;ji chuan|1y3|JP|35.892|139.842|7g|1aou
+Yuxia|yu-hsia;yu-hsia-li;yuxia zhen;yu xia;yu xia zhen|21i|CN|34.062|108.629|78|1age
+Yangiyŭl|jangijul';kaunchi|28k|UZ|41.112|69.047|7c|1aao
+Yamethin|yamethinn|1b5|MM|20.432|96.139|7o|1a6z
+Shiogama|schiogama;siogama;yan zao|1ef|JP|38.317|141.033|7g|19xi
+Rhondda|ronda;ronta;y rhondda;rwnta|2g2|GB|51.659|-3.449|8z|19ve
+Yigou|i-kou;i-kou-chen;i-kou-i;igoui|ug|CN|35.811|114.317|78|19kx
+Woodland|by hell;udlend;vudland;yolo city;uddorando|dj|US|38.679|-121.773|3o|196v
+New Westminster|n'ju-uehstminster;new westminister;nju vestminster;ybd;nyuuesutominsuta|br|CA|49.207|-122.911|58|196d
+Imarichō-kō|imari;imarimachi;yi wan li ding jia|1wz|JP|33.274|129.879|7g|18pg
+Yantongshan|yen-t'ung-shan|yf|CN|43.292|126.009|78|18dn
+Yashan||s9|CN|22.198|109.942|78|17p1
+Oberá|yerbal viejo;ao wei la;awbra;awbyra|1e9|AR|-27.487|-55.120|1n|17m8
+Eisen|yongch'on|1ka|KR|35.968|128.931|77|177q
+Iwade|yan chu|2g1|JP|34.250|135.317|7g|16xd
+Yutan|ning-hsiang;ning-hsiang-hsien;ningsiang;ningsiang-hsien;ningxiang|vf|CN|28.258|112.560|78|16og
+Yeongam|yeong-am|24i|KR|34.801|126.697|77|16fs
+Eastleigh|istli;yi si te li|nd|GB|50.967|-1.350|8z|15u9
+Euless|jules;ywls;ywls tgzas|298|US|32.837|-97.082|2f|15u3
+Yucaipa|jukajpa;jukipa;you ka pa;yuka'ipa;yukaipa|dj|US|34.034|-117.043|3o|155c
+Wulingyuan|wulingyuan qu;yujiazui;wu ling yuan;wu ling yuan qu|vf|CN|29.349|110.544|78|14o8
+Yartsevo|jarcevo;jartsevo;yartseva|23e|RU|55.067|32.696|96|14o2
+Yūki|juki;yuki-chhi;jie cheng;jie cheng shi;yky abaraky|vx|JP|36.300|139.883|7g|13sm
+Yerba Buena||2bh|AR|-26.817|-65.317|1v|136n
+North Bay|nort bej;nort-bej;yyb;bei wan;nosubei|1mw|CA|46.317|-79.466|56|12vw
+Īstgāh-e Rāh Āhan-e Garmsār|istgah-e garmsar;istgah-e rah ahan garmsar;aystgah grmsar;aystgah rahahn garmsar;ystgahi garmsar|217|IR|35.235|52.309|7e|126r
+Cornwall|kornvol;ycc;kang wo er;karnwal;kon-wol|1mw|CA|45.018|-74.728|56|11o5
+Iwakura|yan cang|17|JP|35.283|136.867|7g|111j
+Jacobina|jcm;zhakobina;jakobina;ya ke bi na|6l|BR|-11.181|-40.514|20|10r9
+Vernon|yve;fu nong;fyrnwn;wrnn brytysh klmbya|br|CA|50.267|-119.273|58|10h6
+Yeola|yevale;yewle|1ae|IN|20.042|74.489|6j|102y
+Yeovil|giuela;jeovil';jouvil;jouvilis;yobil|nd|GB|50.942|-2.632|8z|zbs
+Tamana|tamana-chhi;tamano;damana si;tamana kwmamwtw;yu ming|14k|JP|32.947|130.574|7g|z8d
+Yefremov|efremov;iefremov;jefremov;jefremow;jefriemow|2bi|RU|53.148|38.099|96|z3t
+Youkaichi|yokaichicho;yokkaichi|21y|JP|35.116|136.198|7g|yze
+Aksu|aqsu;ermak;yermak|1ox|KZ|52.040|76.927|5h|yko
+York|jork;thv;yarrick;yokeu;yoku|1pc|US|39.963|-76.728|47|xy0
+Yellandu|yellandlapad;yellandrapad|28w|IN|17.591|80.321|6j|xsb
+Timmins|timins;yts;di ming si;timinseu;timinzu|1mw|CA|48.467|-81.333|56|x6d
+Yendi|jendi|1kt|GH|9.443|-0.010|1|x5o
+Yautepec|yautepec de zaragoza|1fd|MX|18.882|-99.067|40|wyz
+Iwanuma|yan zhao|1ef|JP|38.105|140.859|7g|wq3
+Rimouski|rimuski;yxk;rymwsky|1t8|CA|48.449|-68.524|56|wlc
+Yaguajay||1zj|CU|22.327|-79.236|35|wkq
+Yurimaguas|jurimaguas;yms;yurimahuas|18h|PE|-5.902|-76.122|3n|w9v
+Irbit|ehrbet;irmpit;ayrbyt;yi er bi te|26f|RU|57.671|63.071|7p|w4v
+Yuta|jatta;yatta;yattah;yta|0|PS|31.446|35.094|66|vyp
+Yeonil|eijitsu;enjitsu;yonil;yeon-il|1ka|KR|35.995|129.352|77|vis
+Yelizovo|elizovo;jelizovo;pkc|zo|RU|53.189|158.381|6f|vec
+Yabrūd|gebru;jabrud;jebru;jebrud;yabroud|1v9|SY|33.969|36.657|5z|v92
+Yanagawa|janagava;yanagawa-chhi;liu chuan;liu chuan shi;yanagawa si|p6|JP|33.167|130.400|7g|v5u
+Yei|ej;jej;jejus;yey;iei|0|SS|4.094|30.676|p|v5q
+Yambio|jambio;yambiyo;yambyw|0|SS|4.571|28.394|p|v5q
+Nyaungdon|nyanngdon;nyaung-dun;yandoon;yandun|62|MM|17.045|95.640|7o|uxo
+Yagry|jagry|4y|RU|64.594|39.810|96|uv4
+Umi|yu mei|p6|JP|33.568|130.510|7g|uos
+Afşin|efsus;yarpus;yarpuz|z8|TR|38.248|36.914|8s|ukd
+Yuzhnoukrains'k|juzhnoukrains'k;juzhnoukrainsk;yuzhnoukrainsk|1gl|UA|47.818|31.183|8v|ufa
+Yesan|esan;jesan;reisan;reizan;yosan|24a|KR|36.678|126.843|77|uep
+Uto|udo;yu tu|14k|JP|32.683|130.667|7g|u9u
+Yuzhnoural’sk|juzhnoural'sk;juzjnouralsk;nizhne-uvel'skoye;yuzhnoural'skiy|gh|RU|54.442|61.254|7p|u8w
+Yokote|jokote;yokotemachi;heng shou;heng shou ding|1l|JP|39.317|140.550|7g|u8a
+Yalvaç|jalvach|x5|TR|38.296|31.178|8s|u7d
+Ilopango|ylopango|1zd|SV|13.702|-89.109|2s|u0a
+Yorii|ji ju|1y3|JP|36.116|139.194|7g|tvh
+Jasło|jaslo;jasla;jaslas;jasto;yaslo|1qs|PL|49.745|21.473|9u|t7f
+Isfara|asfrh;asfrt;iseupala;isufara;yi si fa la|25x|TJ|40.126|70.625|63|t4a
+Penticton|pentikton;yyf;byntyktwn;peng di ke dun|br|CA|49.481|-119.586|58|t3t
+Yolöten|yoloeten;iolotan';joljoten;yolotan|1c7|TM|37.299|62.360|5m|t3d
+Yasynuvata|iasinovataia;iasinuvata;jasinoevata;jasinovataja;jasinuvata|lr|UA|48.130|37.859|8v|t0g
+Yeoju|reishu;rishu;yoju|su|KR|37.296|127.634|77|sxe
+Yeadon|yeadon i west yorkshire|nd|GB|53.864|-1.687|8z|sub
+Yanam|janam;yanaon|3l|IN|16.733|82.214|6j|sgw
+Yirga ‘Alem|abosto;agraria;dalle;irgalem;yirgalem|24s|ET|6.750|38.417|2|s04
+Yaita|jaita;yaita-chhi;shi ban;shi ban shi;yaita si|2a4|JP|36.800|139.933|7g|rzn
+St. Thomas|saint thomas;sent tomas;yqs;sant twmas;sentotomasu|1mw|CA|42.774|-81.180|56|rv2
+Yalutorovsk|jalutorovsk|2by|RU|56.654|66.301|7p|rp0
+Jagodina|giankontina;svetozarevo;ya ge ding na;yaghwdyna;yaghwdynh|f6|RS|43.977|21.261|8e|rgl
+Yangambi|yan|2bd|CD|0.768|24.440|y|rez
+Date|nishi-mombetsu;yi da;yi da shi|uw|JP|42.468|140.868|7g|r8l
+Yerköy||2i0|TR|39.638|34.467|8s|r8e
+Prince Albert|prins albert;prins-al'bert;saskatoon;ypa;ai bo te qin wang cheng|20i|CA|53.200|-105.768|4p|r32
+Ieper|iper;ipr;ipra;ipro;yper|oo|BE|50.851|2.886|8h|r2p
+Yecla|ekla;iecla;ye ke la;ykla mrsyt|1g7|ES|38.614|-1.115|91|r0x
+Uelzen|il'cen;ilcen;ulyssea;awyltsn;yu er cen|18t|DE|52.966|10.561|8f|r04
+Jonava|ionava;janow;jonavos miestelis;juonava;yonava|10z|LT|55.083|24.283|9s|r01
+Trëkhgornyy|trjokhgornyj;yuryuzan'|gh|RU|54.815|58.459|7p|qmc
+Yate|yath|nd|GB|51.541|-2.418|8z|qjq
+Artëmovskiy|artemovsk;artemovski;artemovskij;artjomovskij;yegorshina|26f|RU|57.355|61.869|7p|q04
+Yuzawa|judzava;juzava;yuzawa-chhi;tang ze;tang ze shi|1l|JP|39.167|140.500|7g|pvk
+Yablonovskiy|jablonovka;jablonovs'kij;jablonovski;jablonovskij;jablonowski|1ul|RU|44.989|38.943|96|psn
+Campbell River|kampel river;kehmpbell-river;kembel river;kempbell-river;ybl|br|CA|50.016|-125.245|58|psm
+Istra|voskresensk;iseuteula;yi si te la|1fi|RU|55.920|36.869|96|pri
+Yarīm|jarim;yerim;yrym|vy|YE|14.298|44.378|5g|pi2
+Esik|issok;issyk;yesik|2y|KZ|43.355|77.452|5h|pgj
+Marks|baronsk;marksshtadt;marksstadt;marx;yekaterinenshtadt|20e|RU|51.711|46.749|9g|pep
+Yaval||1ae|IN|21.168|75.698|6j|pdd
+University Place|belmarlow;juniversiti plejs;junivursiti plejs;da xue cheng;yunibashitipuresu|2g7|US|47.236|-122.550|3o|pca
+Courtenay|kortni;kurteneh;yca;kao te ni;kwrtny|br|CA|49.687|-124.994|58|pax
+Yōkaichiba||gq|JP|35.700|140.550|7g|p6z
+Yangiyer|jangier;ungi-yere;yangier|22y|UZ|40.275|68.823|7c|p6k
+Iława|ilawa;deutsch eylau;ilava;ylava;yi wa wa|2g6|PL|53.596|19.568|9u|p4d
+Yubileyny|ioubileiny;iubileini;jubileiny;jubileinyi;jubilejnaj|1fi|RU|55.933|37.833|96|p30
+Yamaga|jamaga;yamaga-chhi;shan lu;shan lu shi;yamaga si|14k|JP|33.017|130.689|7g|ox6
+Yanai|janai;liu jing|2hi|JP|33.967|132.117|7g|ov9
+Moose Jaw|mus dzo;mus-dzho;muus-dzho;ymj;mu si qiao|20i|CA|50.400|-105.534|4p|oti
+Yeşilli|rismil|1br|TR|37.338|40.817|8s|oqw
+Yamoto|shi ben|1ef|JP|38.427|141.215|7g|opo
+IJmuiden|ehjmjojden;ijmond;imuiden;ymuiden|1kc|NL|52.460|4.610|8a|omt
+Yavné|jamnia;javne;jawne;kefar yavne;kfar yavne|fa|IL|31.878|34.740|6d|oim
+Lloydminster|llojdminster;lojdminster;yll;lao ai de ming si te;lwydmnstr|2q|CA|53.272|-110.023|2q|o88
+Valdepeñas|val'depen'jase;yaldepenas|eu|ES|38.762|-3.385|91|o17
+Hayama|khajama;ye shan|zv|JP|35.277|139.577|7g|o0w
+Yaring|amphoe yamu;amphoe yaring;ban yamu;jaring;muang yaring|1ov|TH|6.866|101.369|5r|o07
+Yugorsk|jugorsk;komsomol'skij;komsomol'skiy|11t|RU|61.312|63.331|7p|ntq
+Yany Kapu|jani kapu;krasnoperekops'k;krasnoperekopsk;or qapu|5x|UA|45.957|33.794|9h|nos
+Jaraguá|zaragua;zharagua;ya la gua|qw|BR|-15.757|-49.334|4u|ngp
+Yanamalakuduru|yenamalakuduru|3l|IN|16.485|80.667|6j|n5c
+Ypenburg||24g|NL|52.041|4.370|8a|n5c
+Yemanzhelinsk|emanzelinsk;emanzhalinsk;emanzhelinka;emanzhelins'k;emanzhelinsk|gh|RU|54.755|61.321|7p|n15
+Baie-Comeau|be komo;be-komo;ybc;bay kamyw;bh-kwmw|1t8|CA|49.217|-68.149|56|n00
+Elizabethtown|ekx;ehlizabettaun;elizabettaun;alyzabttawn kntaky;yi li sha bai|11f|US|37.694|-85.859|47|mwe
+Imatra|imatra linn;aymatra;imateula;imatora;yi ma te la|24j|FI|61.172|28.752|8q|mun
+Alma|al'ma;ytf;alma kbk;alma kybk|1t8|CA|48.550|-71.649|56|ms6
+Yasugichō|yasugi;an lai ding|21z|JP|35.421|133.242|7g|mns
+Yehud-Monosson||28v|IL|32.028|34.880|6d|mm8
+Kamogawa|ya chuan|gq|JP|35.097|140.100|7g|mgv
+Yara|poblado yara|rs|CU|20.275|-76.951|35|mc0
+Yerres|jer|2jm|FR|48.718|2.493|98|map
+Yakuplu|tarakatya|x7|TR|40.989|28.676|8s|m8b
+Igrejinha|igrezhin'ja;igrejinaha;yi ge lei ri ni ya|1vc|BR|-29.574|-50.790|4u|m4n
+Yenişehir|yei|ci|TR|40.264|29.653|8s|m40
+Hammamet|gidjel;khammamet;youks-les-bains;youks-les-banins|2c1|DZ|35.449|7.952|3|m0o
+Yangiqo‘rg‘on|yangikurgan;yangiqurghon|1hd|UZ|41.195|71.724|7c|lxi
+Ubud|oeboed;abwd;ubuda;ubudo;ywbwd|6x|ID|-8.510|115.265|6q|lw5
+Yanaul|janaul|1um|RU|56.275|54.934|7p|lkr
+Yaguachi Nuevo|yaguachi|se|EC|-2.097|-79.695|32|lkb
+Erraguntla|yerraguntla|3l|IN|14.639|78.540|6j|lia
+Giannitsá|enidze vardar;janica;pazar;yannitsa;yenitsa|fg|GR|40.792|22.407|8d|lgp
+Aracataca|arakataka;a la ka ta ka;yarkataka|1aa|CO|10.592|-74.190|27|ldk
+Yugawara||zv|JP|35.150|139.067|7g|l9r
+Jarrow|dzharrou;gyruum;jarrow-on-tyne;jarw tayn w wr;ya luo|nd|GB|54.980|-1.484|8z|l1c
+Yong Peng||yk|MY|2.014|103.066|6l|kxu
+University Park|juniversiti park;juniversiti-park;yunibharsiti parka|ot|US|25.746|-80.368|47|ktv
+Iba|ibra;ayba zambalys;yi ba|ff|PH|15.328|119.978|6r|ks7
+Yylanly|il'yaly;ilyanli;iyanli|k4|TM|41.833|59.650|5m|kr9
+Flint|flintas;y fflint;fu lin te|2g2|GB|53.245|-3.132|8z|kei
+Izegem|iseghem;izzegem;yzegem;ayzzhm;yi ze hai mu|oo|BE|50.914|3.214|8h|kcu
+Erzin|ehrzin;yesilkent|tv|TR|36.953|36.198|8s|kb0
+Bayanhongor|byn;bajankhongor;dzaluuchuud;youth city|8h|MN|46.194|100.718|7i|k98
+Brandon|branton;brehndon;brendon;ybr;bu lan deng|1be|CA|49.847|-99.953|5a|k8q
+Elamanchili|yellamanchili;yellamanchilli|3l|IN|17.549|82.857|6j|k74
+Mashiko|yi zi|2a4|JP|36.467|140.100|7g|k3h
+Didim|didimy;yenihisar;yoran|61|TR|37.385|27.256|8s|k28
+Yukon|jukon;aywkan aklahma;yu kong;ywkwn|1ml|US|35.507|-97.763|2f|jz8
+Rhyl|ril;rilis;y rhyl;lai er|2g2|GB|53.319|-3.492|8z|jyq
+Almansa|al'mansa;a er man sa;almnsy;yan man sha|eu|ES|38.869|-1.097|91|jun
+Jarocin|jarochin;jarocina;jarocinas;jrwkn;ya luo qin|rv|PL|51.973|17.503|9u|jsx
+Yoshii||so|JP|36.250|138.983|7g|jsn
+Yehud|al yahudiya;el yehudiye;jekhud;kefar yehud;yahud|fa|IL|32.033|34.891|6d|jr4
+Val-d'Or|val d'or;val'-d'or;yvo;fal dwr kybk;wal-dwr|1t8|CA|48.097|-77.797|56|jph
+Yoshida-kasugachō|yoshida;ji tian chun ri ding|1j2|JP|37.683|138.883|7g|joc
+Neietsu|yongwol;yeong-wol|pp|KR|37.184|128.468|77|jlx
+Yarmouth|jarmaus;mattacheeset;yarmouth village;yarmwt masachwst|1cj|US|41.706|-70.229|47|jh7
+Yuriria|villa yuriria|s7|MX|20.211|-101.132|40|jgg
+Lockport|lokport;runyontown;yankee settlement;lakaporta;lwkbwrt|wc|US|41.589|-88.058|2f|jfb
+Yamazakichō-nakabirose|yamasaki;shan qi ding zhong guang lai|vi|JP|35.000|134.550|7g|jdn
+Yangirabot|yangirabad;yangirabod|1hv|UZ|40.025|65.961|76|jb7
+Yahyalı|yahyali;gazibenli;jakh'jaly|117|TR|38.102|35.357|8s|jaz
+Yŏnmu||24a|KR|36.129|127.100|77|jav
+Yuzhne|juzhne;juzhnyj|1m6|UA|46.622|31.101|8v|jag
+Ilha Solteira|ilb;il'ja-soltejra;ilaha solate'ira;yi li ya suo er tai la|26v|BR|-20.433|-51.343|4u|jad
+Yangiobod|jangiabad;yangiabad|28k|UZ|41.119|70.094|7c|j7o
+Gagarin Shahri|erjar;gagarin;yerzhar|yj|UZ|40.665|68.168|7c|j6g
+Uniondale|east meadow;juniondejl;turtle hook;union dale;you ning dai er|1ik|US|40.700|-73.593|47|j3r
+New Yekepa|lamco;lamco community;yekepa|1j4|LR|7.579|-8.538|15|j1z
+Yazman||1sf|PK|29.121|71.745|6g|iys
+Navan|an uaimh;an-uav';navanas;yn ooive;na wen|16x|IE|53.653|-6.681|8n|ixt
+Hakui|hagui;yu za|wz|JP|36.883|136.783|7g|ixd
+Kamojimachō-jōgejima|kamojima;kamoshima;ya dao ding shang xia dao|2a7|JP|34.068|134.350|7g|it2
+Yenagoa|yenegoa|8j|NG|4.927|6.268|u|irz
+Yumbe||1l1|UG|3.465|31.247|q|ir0
+Yeongdong|eido;yong-dong|1k4|KR|36.175|127.776|77|imy
+Ibi|alby;ayby;yi wei|2de|ES|38.625|-0.572|91|ilt
+Ytrebygda||v0|NO|60.305|5.282|97|ijw
+Yanggu|yang-gu;yang-gugun|pp|KR|38.106|127.989|77|ijf
+Icod de los Vinos|icod;ikod-de-los-vinos;akwd dy lws fynws;aykd d ls byns;yi ke de luo si wei nuo si|dq|ES|28.372|-16.712|7t|ijc
+Dokuchayevs’k|dokuchaevs'k;dokuchaevsk;dokuchayevsk;yelenovskiy kar'yer;yelenovskiye kar'yery|lr|UA|47.750|37.679|8v|ifw
+Jawor|jauer;javor;javora;javoras;ya wo er|18v|PL|51.051|16.193|9u|iex
+Yurécuaro||1dp|MX|20.336|-102.284|40|ieb
+Iguape|bom jesus da ribeira;iguapi;iguraape;yi gua pei|26v|BR|-24.708|-47.555|4u|ico
+Yverdon-les-Bains|aebura;eburodunum;iverdon le ben;iverdon-le-ben;iverdonas|2du|CH|46.779|6.641|9x|iae
+Yershov|ershov;ersov;ierchov;ierxov;jarshou|20e|RU|51.351|48.277|9g|i9t
+Langley|ciudad de langley;langley british columbia;langli;yly;laeng-geulli|br|CA|49.101|-122.659|58|i7q
+Rouyn-Noranda|ruehn-noranda;ruen-noranda;ruin noranda;yuy;rwwan nwranda|1t8|CA|48.237|-79.023|56|i4w
+Yanacancha|yanacocha|vb|PE|-10.241|-76.646|3n|hvr
+Motomachi|biboro;biholo;bihoro;biporo;yuan ting|uw|JP|43.826|144.096|7g|hq4
+Yako|jako|1jn|BF|12.959|-2.261|1a|ho8
+Illapel|il'japel';iljapelis;yi ya pei er|ig|CL|-31.633|-71.170|4s|hls
+Yoichi|minatomachi;yoichicho;yoiti|uw|JP|43.204|140.770|7g|hl0
+Yahotyn|jagotin;yagotin|154|UA|50.280|31.762|8v|hkr
+Yŏnan-ŭp|enan;yonan|24h|KP|37.909|126.161|70|hhl
+Owen Sound|ouehn-saund;oven saund;yos;awwn sawnd;awyn sawnd|1mw|CA|44.567|-80.943|56|hgh
+Sept-Îles|set il;set-il';yzv;sat ayl;st-ayl kbk|1t8|CA|50.200|-66.382|56|hfa
+Yarumal||43|CO|6.963|-75.417|27|h9c
+Yatsuomachi-higashikumisaka|yatsuo;ba wei ding dong ge ban|2al|JP|36.567|137.133|7g|h4t
+Ylöjärvi|yloejaervi;ylajarvi|0|FI|61.556|23.596|8q|h30
+Yŏnggwang-ŭp|goro-ri;oro;oro-ri;oro-up;yongwang|24f|KP|40.018|127.455|70|gvu
+Yasothon|amphoe muang yasothon;amphoe yasodhom;amphoe yasodhorn;amphoe yasothon;ban nai muang|2hs|TH|15.794|104.145|5r|gp7
+Yucca Valley|juka vali;si lan gu;yka wyly kyly fwrnya;yukabaelli;yukka bhyali|dj|US|34.114|-116.432|3o|go0
+Yashiro||vi|JP|34.917|134.967|7g|gmq
+Yanykurgan|janykurgan;yani-kurgan;yany-kurian;zhanakorgan;zhangaqorghan|158|KZ|43.907|67.246|73|ggr
+Isla Cristina|isla-kristina;asla krystyna;yi si la ke li si di na|3j|ES|37.200|-7.317|91|ggc
+Illescas|il'eskas;ilyeskas;ayyskas;yi lie si ka si|eu|ES|40.122|-3.847|91|geo
+Yarovoye|jarovoe;jarovoje;yarovoy|32|RU|52.927|78.580|5s|gcr
+Jirkov|gorkau;jirkovas;yi er ke fu;yyrkw|2ju|CZ|50.500|13.448|9a|g8w
+Alaplı|alapli;yukaridogancilar;yukaridogncilar|2j8|TR|41.181|31.385|8s|g4a
+Yanagawamachi-saiwaichō|janagava;yanagawa;yanakawa;liang chuan ding xing ding|p7|JP|37.850|140.600|7g|g1z
+Port Alberni|port almperni;port-alberni;ypb;ai bo ni gang;bwrt albyrny|br|CA|49.241|-124.803|58|fzc
+Takanosu|ying chao|1l|JP|40.223|140.366|7g|fum
+Yigo Village|yigu|0|GU|13.536|144.889|am|fuj
+Darende|yarpus|1au|TR|38.546|37.506|8s|fqc
+Yaypan|bazar-yaypan;jajpan;yaipan|og|UZ|40.376|70.816|7c|fos
+Yauco|coayuco;jauko;ya'uko;yao ke|0|PR|18.035|-66.850|4l|fnr
+Yateley|yatly|nd|GB|51.343|-0.830|8z|fli
+Shiozawa|yan ze|1j2|JP|37.038|138.849|7g|fki
+Alor Gajah|alor gajeh;alur gajah;alor kaja;alwr gaja;ya luo ya ye|1aq|MY|2.380|102.209|6l|fk3
+Yamada|jamada;yamatamachi|xe|JP|39.467|141.950|7g|fjk
+Hadim|khadim;yukari hadim|13i|TR|36.988|32.457|8s|fim
+Coconut Grove|bay heights;cocoanut grove;ye lin|ot|US|25.713|-80.257|47|fho
+Eustis|justis;awstys flwryda;you si di si;yustisa;ywstys|ot|US|28.853|-81.685|47|ff6
+Yessentukskaya|essentukskaja;jessentukskaja|25b|RU|44.033|42.881|96|fec
+Ypsilanti|ipsilanti;aypsylanty myshygan;ibsillaenti;ipushiranti;ybsylanty|1do|US|42.241|-83.613|2o|fe1
+Yeniseysk|eie;eniseisk;enisejsk;jeniseiskas;jenisejk|146|RU|58.449|92.180|6k|fdc
+Yeonggwang|reiko;yonggwang;yeong-gwang|24i|KR|35.278|126.512|77|fd1
+Yur’yev-Pol’skiy|jur'ev-pol'skij;jurjev-polskij;yurev polski|2f4|RU|56.503|39.679|96|fcy
+Yomra|dirona|2an|TR|40.953|39.855|8s|f96
+Inza|insa;inzej osh;anza;aynza;yin zha|2ce|RU|53.857|46.356|9n|f89
+Yaransk|jaransk|12s|RU|57.303|47.886|8w|f39
+Yuzhnyy|juzhnyj;juzjnyj|32|RU|53.254|83.694|5s|f23
+Terrace|teras;yxt;tyras|br|CA|54.516|-128.603|58|f03
+North Battleford|nort betlford;nort-betlford;yqw;bei bei te er fu de;nwrth batlfwrd|20i|CA|52.780|-108.297|4p|f00
+Yellapur||10n|IN|14.964|74.709|6j|exb
+Yelizavetinskaya|elizavetinskaja;jelisawetinskaja;jelizavetinskaja|145|RU|45.046|38.795|96|ewa
+Taşova|tashova;yemisenbuku|3a|TR|40.760|36.322|8s|eut
+Jakobstad|jakobstadas;pietarsaari;pietasaari;yakobstad;jkwbstad|1nm|FI|63.675|22.703|8q|eue
+Izalco|isal'ka;isal'ko;izalko;yzalco;yi sa er ke|23w|SV|13.745|-89.673|2s|et9
+Yarm|yarm on tees|nd|GB|54.504|-1.358|8z|esw
+Yatağan|ahikoy|1gh|TR|37.340|28.143|8s|eoc
+Ystad|istad;istadas;justad;ystadium;ystao|237|SE|55.430|13.820|9k|eie
+Corner Brook|korner-bruk;ynf;karnr brwk;ke na bu lu ke;konaburukku|1il|CA|48.950|-57.952|4x|ef9
+Cranbrook|kranbruk;yxc;ke lan bu lu ke;kranbrwk;krnbrwk|br|CA|49.500|-115.769|2q|ecy
+Rivière-du-Loup|riv'er-dju-lu;river-dju-lju;rivjer di lu;yri;ryfry dw lwb|1t8|CA|47.827|-69.542|56|eca
+Yorkville|bristol;jorkvil;ywrkfyl|wc|US|41.641|-88.447|2f|e8j
+Kamogatachō-kamogata|kamogata;kamokata;ya fang ding ya fang|1mj|JP|34.537|133.590|7g|e7g
+Wakuya|yong gu|1ef|JP|38.545|141.135|7g|e5a
+Miramichi|miramishi;ych|1ic|CA|47.029|-65.502|42|dzl
+Yasnogorsk|jasnogorsk;laptevo|2bi|RU|54.481|37.699|96|dwm
+Yegorlykskaya|egorlykskaja;jegorlykskaja;yegorlkskaya|1w2|RU|46.566|40.656|96|dve
+Kızılcahamam|kizilcahamam;kizicahamam;kyzyldzhakhamam;yabanabat;ke zi lei gu ha ma mu|3u|TR|40.470|32.651|8s|dvb
+Amos|amo;yey;amws;amws kbk;amws kybk|1t8|CA|48.567|-78.116|56|dtq
+Józefów|jozefov;juzefova;juzefuv;yue se fu wu;ywzpwb|1ci|PL|52.137|21.236|9u|dti
+Yagoona||1ii|AU|-33.905|151.020|89|dtg
+Ascot|askot;askut;askwt;ya shi gu|nd|GB|51.411|-0.675|8z|dt7
+Vĩnh Yên|vieh yen;yen|2fv|VN|21.309|105.605|67|dsk
+Yabēlo|iavello;yabalo;yavello;yavelo;yeabelo|1nc|ET|4.883|38.083|2|dqz
+Yelenendorf|elenendorf;gjojgjol';goeygoel;goygol;helenendorf|rf|AZ|40.586|46.319|5q|dqw
+Squamish|yse;seukwomisi;skwamysh|br|CA|49.699|-123.156|58|dkj
+Itapemirim|itapemirin;itapemirima;yi ta pei mi lin|nu|BR|-21.011|-40.834|4u|dj4
+Yovon|jovon;yavan;yovan|11w|TJ|38.314|69.038|63|dhb
+Yorosso|joroso|22k|ML|12.358|-4.777|5|dgn
+Fort St. John|fort sent dzon;fort-sent-dzhon;yxj;fwrt sant jwn;fwrt snt jan|br|CA|56.250|-120.853|2m|dfe
+Yasnyy|jasnyj|1n6|RU|51.033|59.874|7p|de7
+Arcueil|arkej;aleukei;arukuiyu;ya jie|2jm|FR|48.800|2.333|98|dcs
+Sevan|sevanas;sewan;ssewan;yelenovka;sai fan|q3|AM|40.547|44.942|7q|d6j
+Yuza|yusa;yusamachi;yuzamachi;you zuo|2hh|JP|39.016|139.929|7g|d6i
+Isfana|isfina;asfnh;yi si fa na;yysfana|85|KG|39.839|69.528|5u|d2w
+Yecapixtla|yacapitztla;yecapixilac|1fd|MX|18.883|-98.865|40|cyz
+Jędrzejów|comuna de jedrzejow;endzhejuv;gmina endzhejuv;gmina jedrzejow;yendzheyev|2kg|PL|50.639|20.305|9u|cyg
+Lemont|athens;keepatau;limont;palmyra;yankee settlement|wc|US|41.674|-88.002|2f|cyc
+Yajalón||go|MX|17.173|-92.333|40|ctq
+Yanqul|ynql|i|OM|23.586|56.540|6s|ct3
+Yujing|chiao-pa-nien;yu-ching;yu-ching-chuang;yu-ching-ts'un;yu jing|27l|TW|23.125|120.461|7b|ct1
+Illertissen|ilertisen;ilertiseno;alrtysn;aylrtysn;yi lai er di sen|8c|DE|48.223|10.103|8f|cqy
+Uvalde|juvalde;juvaldi;uva;afayld;you wa er di|298|US|29.210|-99.786|2f|cpo
+Yemva|emva;zheleznodorozhnyj;zheleznodorozhnyy;zjeleznodorozjnyj|13f|RU|62.590|50.859|96|cno
+Azor|azur;yazir;yazor;yazur;azwr|28v|IL|32.024|34.806|6d|ci1
+Al Yāmūn|al yamoun;alyamoun;el yamun;yamun;alyamwn|0|PS|32.486|35.230|66|ch0
+Yunguyo||1sg|PE|-16.250|-69.083|3n|cgc
+Yeni Suraxanı|yeni suraxani;imeni kirova;kirov adina;kirova;poselok imeni kirova|6t|AZ|40.430|50.036|5q|cfz
+Ilave|ylave|1sg|PE|-16.083|-69.667|3n|cdd
+Petawawa|ywa|1mw|CA|45.895|-77.280|56|cc4
+Fort Erie|fort iri;fort-eri;fotoeri;fwrt ayry;yi li bao|1mw|CA|42.900|-78.933|56|cb5
+Young|jang;jangas;yang;iangi;yang ge|1wj|UY|-32.698|-57.627|44|cac
+Yellowknife|cultellus flavus;elaunajf;ellounajf;geloounaif;jehllounajf|1l5|CA|62.454|-114.372|5c|c8p
+Ichinohe|ehinohe;ichinobe;itinohe;itschinohe;yi hu|xe|JP|40.220|141.290|7g|c7l
+Ljungby|jungbi;jungbis;jungbju;lywnbh;yong bi|14c|SE|56.833|13.941|9k|c6h
+Yoro|oro|2hz|HN|15.137|-87.128|53|c66
+Janakkala|janakkala vald;jnakkala;ya wei ka la|28p|FI|60.900|24.600|8q|c42
+Yorkton|jorkton;yqv;yue ke dun;ywrktn;ywrktwn|20i|CA|51.217|-102.468|4p|c39
+Yutz|jeutz;jjus;juc;yutz haute;yi yu te|rq|FR|49.356|6.193|98|c2z
+Pembroke|yta|1mw|CA|45.817|-77.116|56|bzz
+Illzach|il'zak;iruzakku;yi er zha ke|rq|FR|47.774|7.352|98|bxd
+Yashkino|jaschkino;jashkino|11e|RU|55.874|85.427|6u|bq5
+Yelan’|elan';jelan|2f9|RU|50.949|43.738|9t|bpp
+Kenora|yqk;ken nuo la;knwra;kynwra|1mw|CA|49.767|-94.490|5a|bnc
+Kocaali|kocali;yukari kocaali|1y4|TR|41.053|30.853|8s|bms
+Ialoveni|jaloveny;kutuzov;ploreny;ploveny;yaloven'|vv|MD|46.943|28.782|8l|bib
+Gaspé|ygp;gasph kbk;gasupe;ghasbyh;gysp|1t8|CA|48.833|-64.482|56|bfn
+Matane|matan;yme;matan kybk|1t8|CA|48.829|-67.522|56|bfg
+Summerside|samersajd;ysu;sa mo sai de;samrsayd|1s1|CA|46.396|-63.788|34|bfc
+Johnson City|dzhonson siti;dzonson siti;lestershire;janswn syty;yue han xun cheng|1ik|US|42.116|-75.959|47|bed
+Yarraville||2eh|AU|-37.817|144.900|87|bd9
+Alexander City|alx;aleksander siti;aleksander-siti;alexander;youngsville|2k|US|32.944|-85.954|2f|bcu
+Prince Rupert|prins rupert;prins-rupert;ypr;bryns rwbyrt;lu po te wang zi gang|br|CA|54.315|-130.321|58|bck
+Swift Current|svift karent;svift-kerrent;yyn;si wei fu te ka lun te;swyft kwrnt|20i|CA|50.283|-107.801|52|bcf
+Yuzha|juzha;juzja|xc|RU|56.583|42.012|96|bbq
+Itambacuri|iti;itambacury;itambakuri;yi tan ba ku li|1e0|BR|-18.031|-41.685|4u|bb0
+Krylovskaya|jekaterinowskaja;krylovskaja;yekaterinovskaya|145|RU|46.319|39.971|96|b9p
+Ismaning|aysmanyng;yi si ma ning|8c|DE|48.233|11.683|8f|b9g
+Yankton|jankton;ykn;yang ke dun;yenkatana;ynktwn dakwtay jnwby|24b|US|42.871|-97.397|2f|b8d
+Yashikira|yashikera|150|NG|9.768|3.398|u|b5i
+Yeşilhisar|karahisar|117|TR|38.352|35.089|8s|b2q
+Yermentau|erejmentau;ereymentau;ermentau;yereymentau|1n|KZ|51.624|73.103|5h|axl
+Williams Lake|columetza;uil'jams lejk;vilijams lejk;williams;ywl|br|CA|52.142|-122.145|58|axk
+Hyannis|hya;hyannis port;iyanoughs land;khajanis;yannos|1cj|US|41.653|-70.283|47|aw8
+Yangi Marg‘ilon|gorchakovo;komsomol'skiy;stantsiya gorchakovo|og|UZ|40.427|71.719|7c|aw2
+Yunak||13i|TR|38.814|31.732|8s|aua
+Llanes|l'janes;li ya nei si;ryanesu;yans;yanys|0|ES|43.420|-4.755|91|at9
+Jever|geverae;ye fei er;yfr;yfyr|18t|DE|53.574|7.898|8f|ar5
+Sivers’k|seversk;yama|lr|UA|48.867|38.100|8v|aq4
+Quesnel|kvenel;kvesnel;yqz;kwyznl;kynyl|br|CA|52.978|-122.493|58|an0
+Yeşilyurt|cirmikti;ismetpasa|1au|TR|38.296|38.245|8s|ame
+Alexándreia|alexandria;gida;gidha;gidhas;yidha|fg|GR|40.627|22.444|8d|ajl
+Yahualica de González Gallo|yahualica|xp|MX|21.180|-102.886|40|ajb
+Ivanava|ivanovo;janow;yanov;yanuv|bm|BY|52.145|25.537|94|ai6
+Esil|yesil'|1n|KZ|51.955|66.408|5h|af4
+Ya‘bad||0|PS|32.446|35.168|66|aed
+Yonggang-ŭp|chinji-ri;shinchi-ri;shinchido;yonggang|24m|KP|38.856|125.424|70|adc
+Yzeure|isodrus;izer;izjor;yi ze er|5y|FR|46.566|3.354|98|ad7
+Yuryuzan’|jurjuzan;jurjuzan'|gh|RU|54.863|58.422|7p|acw
+Yang Talat|amphoe ban bang talat;amphoe ban yang talat;amphoe yangtalat;ban bang talat;ban yang talat|ze|TH|16.400|103.368|5r|ab4
+Skuratovskiy|skuratovka;skuratovo;skuratovskij;yuzhnyy|2bi|RU|54.102|37.604|96|aa5
+Jüterbog|jueterbog;iutrebocum;jiterbog;jjuterbog;yuterbog|be|DE|51.996|13.080|8f|a98
+Yokadouma|youkadouma|md|CM|3.517|15.050|j|a93
+Yeppoon|eppun|1t9|AU|-23.127|150.744|82|a91
+Yaya|jaja;ya ya|11e|RU|56.206|86.440|6u|a7q
+Yelwa||1qg|NG|8.833|9.633|u|a7m
+Oakland|oklend;oukland;yaughpaugh;yawpaw;awklnd nywjrsy|1if|US|41.013|-74.264|47|a5p
+Ylivieska|ilivieska;yli|1ky|FI|64.083|24.550|8q|a5j
+Jurbarkas|georgenburg;jurbarka;jurbarko;jurbork;yurbarkas|28o|LT|55.076|22.764|9s|a3y
+Bŭston|bustan;yantak|25x|TJ|40.523|69.333|63|a2b
+Yavoriv|iavoriv;javoriv;javoriva;javorov;jaworiw|19h|UA|49.939|23.383|8v|a1c
+Portage la Prairie|portedzh-la-preri;portidz la preri;portidzh-la-preri;ypg;prtagy la prayry|1be|CA|49.973|-98.293|5a|9zx
+Altpınar|altpinar;torunlar;yenicik|3u|TR|39.204|32.748|8s|9z1
+Dolbeau-Mistassini|dolbo mistasini;ydo;dwlbw mystasyny kybk;dwlbw-mystasyny kbk|1t8|CA|48.879|-72.231|56|9ys
+Joure|de jouwer;ywrh|p1|NL|52.966|5.803|8a|9ye
+Salmon Arm|sehlmon-arm;ysn|br|CA|50.700|-119.302|58|9xn
+York Beach||1ah|US|43.171|-70.609|47|9x2
+Jaroměř|jaromerzas;jaromerzh;jaromjerzh;ya luo mei ri|14e|CZ|50.356|15.921|9a|9wf
+Powell River|pauel river;ypw;bwyl ryfr|br|CA|49.833|-124.524|58|9uz
+Yakhroma|jakhroma|1fi|RU|56.300|37.483|96|9ru
+Yongsan-dong|yongsandong|21a|KR|37.544|126.984|77|9qc
+Eufaula|euf;eufala;irwinton;jufola;you fu la|2k|US|31.891|-85.145|2f|9pw
+Ski|kommun ski;shi;si;ski kommun;yvs|1k|NO|59.719|10.836|97|9nl
+Elliot Lake|eliot lejk;yel;alywt layk;alywt lyk;eriottoreiku|1mw|CA|46.383|-82.633|56|9ng
+Thompson|tompson;yth;tang pu sen;twmbswn|1be|CA|55.743|-97.856|5a|9mb
+Petukhovo|yudino|14s|RU|55.069|67.902|7p|9jj
+Ierápetra|hierapetra;ierapitna;kasteli;yerapetra;yirapetra|iu|GR|35.012|25.742|8d|9j7
+Yakymivka|akimivka;akimovka;akimowka;jakimivka|2is|UA|46.700|35.159|9w|9j5
+Issum|isum;yi su mu|1kk|DE|51.533|6.433|8f|9g9
+Ilsede|il'zede;yi er sai de|18t|DE|52.263|10.199|8f|9g1
+Überherrn|iberkhern;jubergern;ueberherrn;awbrhrn;yu bo hei en|1wr|DE|49.242|6.698|8f|9bb
+Yelbarga||10n|IN|15.615|76.012|6j|99z
+Jork|gemeen joerk;yoruku;yue er ke|18t|DE|53.532|9.681|8f|99q
+Yemetsk|emeck|4y|RU|63.472|41.780|96|99c
+Youngsville|le blanc;royville|18n|US|30.100|-91.990|2f|989
+Haymana|hamam;sivrihamam;yaban|3u|TR|39.432|32.497|8s|96g
+Yeraliyev|eraliev;kuryk;quryq;yeraliyevo;yeraly|1b8|KZ|43.180|51.681|5k|94s
+Novo Selo|jenikej;jenikoj;yenikoey;yenikoj|1ld|MK|41.415|22.882|9i|94a
+Enumclaw|inumklo;anamk law washyngtn;anwmklaw;inamukuro;yi na mu ke luo|2g7|US|47.204|-121.992|3o|8yh
+Cold Lake|kold leikas;kold lejk;kold leyk;kold-lejk;yod|2q|CA|54.465|-110.182|2q|8y3
+Yamasá|villa de yamasa|1f2|DO|18.773|-70.026|4t|8y3
+Tavas|yarangum;yarangume;ta wa si;tawas|kh|TR|37.574|29.071|8s|8xs
+Urbana|urbana city;urbanna;e ba na;wrbana awhayw;ywrbana|1mg|US|40.108|-83.752|47|8wr
+Kostyantynivka|konstantinovka;konstantinovka yedionkhta;kostjantinivka;yedinokhta|2is|UA|46.817|35.423|9w|8wk
+Uxbridge|uksbridzh;ywksbrydj|1mw|CA|44.100|-79.116|56|8wb
+Yeadon||1pc|US|39.939|-75.255|47|8w3
+Yulee||ot|US|30.632|-81.606|47|8v7
+Yur’yevets|jur'evec;jurjevets;yurevets|xc|RU|57.320|43.104|96|8v4
+Yenifakılı|yenifakili;fakili;karafakili|2i0|TR|39.211|35.000|8s|8um
+Yokine||2gs|AU|-31.901|115.853|88|8ro
+Newtown|neapolis;niutaunas;njutaun;tre-newydd;y drenewydd|2g2|GB|52.517|-3.300|8z|8rh
+Yol||uq|IN|32.164|76.196|6j|8qa
+Yazoo City|hanans bluff;jazu siti;jazuu siti;queen city of the delta;yazw syty|1ed|US|32.855|-90.406|2f|8od
+Yvetot|iveto;yvetot-la-montagne;ywtwt|1jt|FR|49.617|0.758|98|8o0
+Yorktown||wo|US|40.174|-85.494|37|8nz
+Yalıkavak|yalikavak;jalykavak;ortakent|1gh|TR|37.105|27.297|8s|8nv
+Yengema|wye|mq|SL|8.714|-11.171|l|8np
+Hirson|irson;urchon;yi er song|u5|FR|49.923|4.083|98|8l9
+Yumbel|jumbel';yun bei er;ywmbl|9m|CL|-37.098|-72.561|4s|8kn
+Ymittos|imittos;ymetto;ymittos attikis;amytws|5p|GR|37.953|23.749|8d|8hk
+Maltby|yew|2g7|US|47.805|-122.113|3o|8cu
+Dawson Creek|doson krik;doson-krik;ydq;dao sen ke li ke;dawswn kryk|br|CA|55.760|-120.240|2m|8c2
+Yemel’yanovo|emel'janovo;jemeljanovo|146|RU|56.168|92.675|6k|8c0
+Immingham|aymyngham;yi ming han mu|nd|GB|53.614|-0.216|8z|8am
+Yadrin|jadrin|hh|RU|55.941|46.206|96|8a7
+Yeghvard|eghvard;egvard;ehvard;jeghward;jegvard|13s|AM|40.325|44.486|7q|89d
+Yuzhno-Sukhokumsk|ioujno-soukhokoumsk;jujno-suhokumsk;juschno-suchokumsk;juzhna-sukhakumsk;juzhno-sukhokums'k|1uo|RU|44.658|45.644|96|889
+Yayva|jajva|1ph|RU|59.335|57.259|7p|86v
+Eureka|ehureka;ehvrika;jurika;ywryka;ywryka myzwry|1ee|US|38.503|-90.628|2f|86i
+Union City|junion siti;junion-siti;ucy;ywnywn syty;ywnywn syty tnsy|293|US|36.424|-89.057|2f|85p
+Nishon Tumani|yangi-nishan;yangi-nishon|1sy|UZ|38.694|65.675|76|85a
+Imst|imscht;imusuto;yi mu si te|2bx|AT|47.245|10.740|9r|83s
+Bures-sur-Yvette|bir sir ivet;bjur-sjur-ivett;bures;bures-orsay;yi wei te he pan bi er|2jm|FR|48.700|2.171|98|817
+Eunice|junis;seeleyville;uce;aywnys lwyyzyana;you ni si|18n|US|30.494|-92.418|2f|7ye
+Yatton|jatton|nd|GB|51.388|-2.824|8z|7wr
+Ystalyfera|ystalfera|2g2|GB|51.767|-3.781|8z|7vu
+Yekaterinoslavka|ekaterinoslavka;jekaterinoslavka;kaganovich;yekaterinoslovka|3f|RU|50.373|129.110|7n|7uq
+Young|nga|1ii|AU|-34.313|148.301|89|7u8
+Yermolino|ermolino;jermolino|zn|RU|55.195|36.595|96|7sk
+Isbergues|iberque;isberg;asbyrjws;yi si bei ge|u5|FR|50.623|2.459|98|7rn
+Mold|moldas;mould;yr wyddgrug;mo er de;moldeu|2g2|GB|53.167|-3.141|8z|7re
+Ineu|borosjeno;janopol;jenopole;yanova;aynyw|4g|RO|46.434|21.840|8i|7r7
+Yel’nya|el'nja;elna;elnya;jelnja|23e|RU|54.579|33.184|96|7r6
+Yaroslavskiy|jaroslavskij|1s0|RU|44.186|132.229|7m|7q2
+Uniontown|beesons-town;juniontaun;union-town;you ning dui;ywnywntawn|1pc|US|39.900|-79.716|47|7pi
+Villebon-sur-Yvette|vil'bon-sjur-ivett;villebon;yi fu te he pan wei lei bang|2jm|FR|48.706|2.240|98|7pb
+Yantzaza||2il|EC|-3.833|-78.761|32|7oy
+Borçka|borchka;yeniyol|54|TR|41.358|41.666|8s|7o6
+Estevan|ehstevan;yen;astyfn|20i|CA|49.133|-102.984|4p|7n4
+Yukhary-Dashkesan|dashkasan;dashkesan;dashkezan;daskasan;verkhniy dashkesan|jz|AZ|40.524|46.082|5q|7n0
+Hinton|khinton;yjp|2q|CA|53.400|-117.586|2q|7mp
+Sangsŏng-ni|ku yangdok;tongyang;tongyang-ni;toyo;yangdok|24m|KP|39.169|126.886|70|7mo
+Alexandria|aleshandrija;alksandrya ryw grnd dw nwrt;ya li shan da|1vb|BR|-6.412|-38.016|2u|7jd
+Jajce|iaicia;jaice;jajca;jajceh;ya yi cai|oe|BA|44.342|17.271|9f|7j7
+Whitchurch|whitchurch i shropshire;yr eglwys wen|nd|GB|52.967|-2.683|8z|7hq
+Trail|trejl;yzz;trayl|br|CA|49.100|-117.702|58|7hn
+Ypacarai|ipacarai;ypacaray|f9|PY|-25.408|-57.289|1y|7g7
+Yŏngbyŏn|neihen;nyongbyon;yongbyon-up|1kj|KP|39.813|125.804|70|7e8
+Yuli|anguri|8a|NG|9.697|10.274|u|7d9
+Igrim|irm;igrimskiye;yurty igrim|11t|RU|63.191|64.416|7p|7d5
+La Tuque|la tik;la-tjuk;ylq;la tu ke;latak|1t8|CA|47.433|-72.782|56|7bz
+Yŏmju-ŭp|chonggo-dong;teisha;teisha-do;yomju;yeomju|1kj|KP|39.893|124.598|70|7a5
+Yershovo|ershovo|1fi|RU|55.769|36.859|96|787
+Verkhneyarkeyevo|jarkejewa;verkhnejarkeevo;verkhnejarkejevo;verxneyarkeevo;yarkeyevo|1um|RU|55.450|54.315|7p|77x
+Ivančice|eibenschitz;ivanchice;yi wan qi cai|yc|CZ|49.101|16.378|9a|77u
+Shijiang|shih-hsia-chiang;shixiajiang;yu-hsia-chiang|vf|CN|27.082|110.793|78|776
+Pleasant Hill|youngstown|wu|US|41.584|-93.520|2f|76q
+Roberval|yrj|1t8|CA|48.517|-72.232|56|75z
+Kapuskasing|kapaskazing;kapuskejsing;yyu;kabwskasyngh|1mw|CA|49.417|-82.433|56|74o
+Yaxley||nd|GB|52.518|-0.259|8z|72u
+Sheffield|sheffild;shefild;york bluff;sephaphilda;shfyld|2k|US|34.765|-87.699|2f|710
+Yauya||2jg|PE|-8.983|-77.300|3n|70k
+Alexandria|aleksandrija;alaskndryt;alksandrya kntaky;ya li shan de li ya|11f|US|38.960|-84.388|47|6y9
+Yepocapa|san pedro yepocapa|gt|GT|14.502|-90.954|31|6wx
+La Malbaie|la malbe;yml;la malbh kbk;lamalbay;malby|1t8|CA|47.654|-70.153|56|6wv
+Balakirevo|parakirevo;yasnaya polyana|2f4|RU|56.506|38.843|96|6w4
+Yermakovskoye|ermakovskoe;jermakovskoje;yermakovskoe|146|RU|53.275|92.400|6k|6vi
+Makhambet|yamanka;yamankhalinka;yamankhalinski;yamankhalinskiy|5r|KZ|47.667|51.583|5n|6vd
+Yelandur|jagir|10n|IN|12.046|77.030|6j|6v9
+Mont-Tremblant|mon tramblan;mon-tramblan;ytm;montoranburan;mwn-trwmblan kbk|1t8|CA|46.213|-74.584|56|6v0
+Smiths Falls|ysh|1mw|CA|44.905|-76.023|56|6ut
+Sechelt|yhs|br|CA|49.475|-123.759|58|6tc
+Yoshino-chō|ji ye ting|1hn|JP|34.396|135.858|7g|6t9
+Yairipok||1bc|IN|24.678|94.048|6j|6sd
+Yaiza|jaisa|dq|ES|28.957|-13.765|7t|6rt
+Whitecourt|vajtkort;yzu|2q|CA|54.150|-115.685|2q|6rf
+Ağva|agva merkez;agvah;yesilcay|x7|TR|41.138|29.857|8s|6r2
+Castlegar|kaslgar;ycg;ka si er jia;kaslghar;kslgr brytysh klmbya|br|CA|49.323|-117.658|58|6q3
+Jarny|zharni;ya er ni|rq|FR|49.159|5.876|98|6ps
+Yutsa|dzhutskiy;juca;jutsa;vodopadskiy;vodopadskoye|25b|RU|43.956|43.013|96|6pq
+Jalasjärvi|jalasjaervi;yalas'yarvi|24t|FI|62.500|22.750|8q|6om
+Yelanskiy|elanskij;jelanskij|26f|RU|56.842|62.501|7p|6od
+Yeroẖam|kefar yeroham;kfar yeroham;yeruham;yrhm;yrwhm|24p|IL|30.988|34.932|6d|6nr
+Moe|moi;yallourn|2eh|AU|-38.178|146.261|87|6n3
+Yarmolyntsi|jarmolinci;jarmolincy;yarmolintsy|121|UA|49.192|26.837|8v|6mf
+Yanchep|yancher|2gs|AU|-31.547|115.632|88|6m3
+Yaycı|yayci;yaji-ye azarbayjan;yaydzhi;yaydzhy;yajy adhrbayjan|1h2|AZ|38.941|45.732|5q|6k4
+Ichenhausen|ikhengauzen;ikhenkhauzen;ixenhauzen;ashnhawzn;yi xing hao sen|8c|DE|48.371|10.307|8f|6k3
+Judenburg|you deng bao;yudenbuleukeu;yudenburuku;ywdnbwrg;ywdnbwrgh|25l|AT|47.167|14.667|9r|6jl
+Indian Harbour Beach|indijan kharbor bich;andyan harbr bytsh;ayndyn harbr bych flwryda;indiyana harbara bica;yin du gang kou hai tan|ot|US|28.149|-80.588|47|6jb
+Yongning|yung-ning|p4|CN|24.680|118.690|78|6j0
+Unieux|jun'e;unieux-firminy;yu ni e|5y|FR|45.404|4.271|98|6iw
+Jastrowie|jastrove;jastrovje;jastrow;ya si te luo wei|rv|PL|53.420|16.818|9u|6is
+Yelm|jelm;ye mu;ylm;ylm washyngtn|2g7|US|46.942|-122.606|3o|6ia
+Yeed|iet;yed;yeid|6s|SO|4.550|43.033|14|6i5
+Dauphin|dofen;dofin;ydn;duo fen|1be|CA|51.149|-100.050|5a|6hu
+Yerbabuena||s7|MX|20.963|-101.274|40|6hb
+Yotoco|yataco|2di|CO|3.860|-76.384|27|6ga
+Yayladağı|yayladagi;ordu;yayladgi|tv|TR|35.903|36.063|8s|6es
+Ilsfeld|il'sfel'd;irusuferuto;yi er si fei er de|6f|DE|49.055|9.246|8f|6c6
+Yeghegnadzor|egegnajor;eghegnazor;ehegnadzor;ekhegnadzor;jechegnadzor|2dx|AM|39.764|45.332|7q|6bs
+Yagunovskiy|davydova;ishanova;jagunovskij|11e|RU|55.283|85.978|6u|6br
+Dryden|yhd|1mw|CA|49.783|-92.750|5a|6bn
+Yavuzeli|cingife;yarimca|q0|TR|37.318|37.568|8s|6ay
+Yvoir|ivoar;ivuar;uwar;aywwar;yi wa er|2g3|BE|50.328|4.881|8h|6ax
+Şavşat|shavshat;yenikoy|54|TR|41.240|42.361|8s|6af
+Yarega|jarega|13f|RU|63.435|53.577|96|68s
+Imielin|imelin;imelina;imjelin;imyerin;yi mei lin|22n|PL|50.145|19.186|9u|67t
+Pivdenne|pivdennoe;pivdennoye;pivdennyy;yuzhniy;yuzhnyy|11u|UA|49.883|36.068|8v|67p
+York|fergus cross roads;fergusons cross roads;jork;yorkville;yark jnwby kyrwlayna|248|US|34.994|-81.242|47|66h
+Yenotayevka|ekataevsk;enotaevka;jenotajevka;yenotayevsk|5f|RU|47.246|47.028|8c|65t
+Edson|yet|2q|CA|53.583|-116.436|2q|65j
+Youkounkoun||ai|GN|12.531|-13.122|f|64w
+Yukhnov|jukhnov|zn|RU|54.744|35.230|96|64e
+Fort Frances|fort franses;yag;fotofuranshisu;fu lang xi si bao;fwrt fransys|1mw|CA|48.617|-93.400|5a|64b
+Yurgamysh|jurgamysh;jurgamysj|14s|RU|55.375|64.462|7p|634
+Giánnouli|yiannouli|16w|GR|39.667|22.396|8d|631
+York|jork;new york;yark nybraska;yue ke;ywrk nbraska|1i1|US|40.868|-97.592|2f|62g
+Yavas|javas|1ut|RU|54.416|42.849|96|607
+Yugo-Kamskiy|jugo-kamskij|1ph|RU|57.703|55.590|7p|603
+Kirkland Lake|kirkland lejk;ykx;keokeullaendeuleikeu;kyrkland lyk|1mw|CA|48.145|-80.038|56|5zz
+Yandev||95|NG|7.363|9.042|u|5za
+Yuto||yn|AR|-23.643|-64.472|1o|5ys
+Yasinya|jasina;jasinja;kereshmeze;yasina|2if|UA|48.279|24.360|9o|5y4
+Jalhay|djalhe;zhale;ya lai;zhlh|2g3|BE|50.559|5.968|8h|5xk
+Slave Lake|slejv lejk;yzh|2q|CA|55.283|-114.769|2q|5wt
+Yallahs|yallahs bay;yallahs village|1y0|JM|17.875|-76.562|3h|5wc
+Géri|yeri|1iz|CY|35.106|33.420|6t|5w7
+Yarrawonga|jarravonga|2eh|AU|-36.019|146.000|89|5vy
+Yreka|rkc;siy;shasta butte city;thompson dry diggings;thompson's dry diggings|dj|US|41.735|-122.634|3o|5v1
+Urrugne|jurrjun';urruna;urrunha;awrwny;yu er lu ni|1l8|FR|43.362|-1.700|98|5uk
+Happy Valley-Goose Bay|yyr|1il|CA|53.304|-60.326|2x|5uc
+Chibougamau|shibugamo;ymt;chbwgamaw;shybwghamw;shybwkamw|1t8|CA|49.917|-74.366|56|5u3
+Yabassi|jabassi;yabasi;yabazi|17y|CM|4.457|9.968|j|5u0
+Yaremche|jaremche;jaremcze;yaremcha|xb|UA|48.452|24.554|8v|5ty
+Hinojosa del Duque|inokhosa-del'-duke;hynwkhwsa dyl dwkwy qrtbt;yi nuo huo sa de er du ke|3j|ES|38.501|-5.147|91|5tv
+Yorkshire||2ex|US|38.793|-77.448|47|5th
+Revelstoke|revelstouk;yrv;ryfylstwk|br|CA|50.997|-118.195|58|5t9
+Zoryns’k|yelenovka;zorins'k;zorinsk|199|UA|48.412|38.624|9w|5t8
+Yondó|casabe|43|CO|7.006|-73.910|27|5ss
+Banff|banf;banfas;yba;baenpeu;ban fu|2q|CA|51.176|-115.570|2q|5se
+Yarmouth|jarmut;yqi;yameoseu;yarmwt|1la|CA|43.833|-66.116|34|5sc
+Joshua Tree|dzoshua tri;josuva tri;josyuateuli;yue shu ya shu|dj|US|34.135|-116.313|3o|5py
+Uckange|jukanzh;ueckingen;akynj;yu kang ge;ywkng|rq|FR|49.303|6.149|98|5p5
+Ýpsonas|ipsona;ipsonas|17l|CY|34.688|32.962|6t|5o4
+Yuvacık|yuvacik|135|TR|40.688|29.967|8s|5nu
+Yangebup||2gs|AU|-32.121|115.816|88|5n4
+Ikaalinen|ikaalineni linn;ikalis;aykalynn;yi ka li ning|0|FI|61.770|23.066|8q|5n1
+Yssingeaux|issenzho;issingeaux;sinjau;aysynzhw;issanjo|5y|FR|45.143|4.124|98|5me
+Ljusdal|jusdal;jusdal';ywsdal|sw|SE|61.829|16.091|9k|5ln
+Yashkul’|jaschkul;jashkul';jasjkul;peschanoye;yashkuly|1uq|RU|46.171|45.343|96|5k3
+Yampil’|jampol';yampol'|269|UA|51.948|33.788|8v|5k0
+Yardville|jardville;sand hill;sand hills;sandtown|1if|US|40.181|-74.664|47|5jm
+Yaguarón|yaquaron|1ok|PY|-25.561|-57.283|1y|5jh
+Merritt|merit;ymb;myryt|br|CA|50.112|-120.794|58|5jf
+Juva|jockas;yuva;you wa|24y|FI|61.900|27.850|8q|5j1
+Yar|jar|2c8|RU|58.246|52.105|9d|5hu
+Jenbach|enbakh;jenbakh;yan ba he|2bx|AT|47.392|11.772|9r|5hs
+Yamrat||8a|NG|10.112|9.826|u|5h6
+Jesteburg|gemeen jesborg;ye si te bao|18t|DE|53.310|9.953|8f|5ga
+Ytyk-Kyuyël’|ityk-kel;ytyk-kel';ytyk-kjuel;ytyk-kjujol'|1y5|RU|62.361|133.560|7n|5f3
+Jockgrim|jokgrim;yue ke ge li mu|1v0|DE|49.093|8.275|8f|5dm
+Yabucoa||0|PR|18.051|-65.879|4l|5d4
+Yarkovo|jarkovo|2by|RU|57.404|67.064|7p|5cd
+Greenwood|yzx|1la|CA|44.974|-64.932|34|5c3
+Yamba||1ii|AU|-29.438|153.359|89|5c1
+Yehualtepec|san simon|1sb|MX|18.795|-97.662|40|5br
+Yajiwa|yajua;yajuao|ax|NG|11.386|12.720|u|5b4
+Yoshitomi||p6|JP|33.602|131.176|7g|5az
+Youghal|eochaill;jol;yoal;ioli;ywghl|1g3|IE|51.950|-7.851|8n|5as
+Jettingen-Scheppach|ettingen-sheppakh;jetingen-shepakh;ye ting gen-she pa|8c|DE|48.390|10.438|8f|5ap
+Yeşilyurt|ciprek;sargon;sargun|2a6|TR|40.328|36.351|8s|5ak
+Yeniçağa|resadiye;yenicag|al|TR|40.771|32.034|8s|5ac
+Yusufeli|ahalt;jusufeli;iusupeli|54|TR|40.820|41.537|8s|5a7
+Igis|eigias;ovinae;yi ji si|rt|CH|46.945|9.572|9x|59o
+Martignas-sur-Jalle|martignas;martignas-sur-dalle;martin'jas-sjur-zhal';martinhas;ya er he pan ma er di ni ya|1l8|FR|44.845|-0.783|98|58z
+Yeşilova|satilar;satirlar|ce|TR|37.508|29.755|8s|589
+Kincardine|kinkardin;ykd;jin ka ding;kynkardyn|1mw|CA|44.183|-81.633|56|56t
+Salat|salatiulya;sinan;yukarisalat;yukary-salat|l5|TR|37.842|40.886|8s|55h
+Yacimiento Río Turbio|rio turbio;yacimientos de rio turbio|1zw|AR|-51.573|-72.351|1r|54q
+Río Turbio|ryo;yacimientos rio turbio|1zw|AR|-51.536|-72.337|1r|54q
+Youngtown|youngstown|4v|US|33.594|-112.303|4h|53p
+Sulakyurt|konur;sehsamikebir;sulakujurt;yukari seyh sami|15g|TR|40.157|33.716|8s|534
+Mont-Joli|mon zholi;yyy;mwn-zhwly;mwnt jwly|1t8|CA|48.584|-68.192|56|52g
+Ii|ii vald;iio;ij;ijo;yi zhen|1ky|FI|65.317|25.373|8q|51u
+Yangī Qal‘ah|yangi kala;yangi qala|27s|AF|37.466|69.611|6e|51p
+Yerseke|erseke;ijerseka;iersake;ierseke;iese|2iz|NL|51.492|4.050|8a|51p
+Yorketown||1if|US|40.308|-74.338|47|51j
+Rocky Mountain House|yrm|2q|CA|52.367|-114.919|2q|51b
+Kimberley|kimberli;yqe;kymbyrly|br|CA|49.671|-115.978|2q|50x
+Yenipazar|distretto di yenipazar;enipazar;ynpzar ydyn|61|TR|37.823|28.196|8s|50x
+Yona Village|yo' na|0|GU|13.410|144.777|am|504
+Yuzhno-Kurilsk|dee;furukamappu;furukamapu;hurukamappu;hurukamapu|1y6|RU|44.027|145.861|75|4zl
+Yass|jass|1ii|AU|-34.840|148.910|89|4za
+Yeppoon city centre||1t9|AU|-23.130|150.736|82|4ys
+Yekaterinovka|ekaterinovka;jekaterinovka|20e|RU|52.051|44.345|9g|4yr
+Ilomantsi|ilomants;ilomantsi vald;yi luo man qi|1kf|FI|62.672|30.933|8q|4y0
+Yapraklı|yaprakli;tuht|2ji|TR|40.758|33.778|8s|4xm
+Cavan|an cabhan;kavan;kavanas;yn cavan;ka wen|2cd|IE|53.991|-7.361|8n|4xg
+Eudora|judora;aywdra kanzas;ywdwra|106|US|38.943|-95.099|2f|4x6
+Huningue|hueningen;juneng;uning;yu nan gai;yunangu|rq|FR|47.605|7.578|98|4x3
+Yeronga||1t9|AU|-27.516|153.016|82|4ws
+Yermolayevo|ermolaevo;jermolajevo;yermolayevka|1um|RU|52.717|55.800|7p|4wi
+Ilsenburg|il'zenburg;ilzenburg;alsnbwrgh;aylznbrg;yi er sen bu er ge|20t|DE|51.867|10.678|8f|4vq
+Parry Sound|pari saund;parri-saund;ypd;pa li wan;parisaundo|1mw|CA|45.347|-80.035|56|4vl
+Talakan|yakutskoye|3f|RU|50.264|130.268|7n|4uu
+Stephenville|yjt|1il|CA|48.550|-58.582|4x|4ue
+Isenbüttel|isenbitel;isenbuettel;izenbjuttel';ayznbtl;yi sen bi te er|18t|DE|52.433|10.583|8f|4ud
+Los Yébenes|yebenes|eu|ES|39.582|-3.871|91|4sw
+Ivano-Frankove|imeni ivana franko;ivana franko;ivano-frankovo;janow;yanov|19h|UA|49.920|23.729|8v|4sv
+Jablanica|ya bu la ni cha|oe|BA|43.660|17.762|9f|4sh
+Hjo|hiovia;ju;ywa|2fr|SE|58.301|14.288|9k|4sb
+Yetkul’|etkul';jetkul|gh|RU|54.822|61.588|7p|4r7
+Yalıhüyük|yalihuyuk|13i|TR|37.301|32.085|8s|4pw
+Drayton Valley|drejton vali;drejton-valli;ydc|2q|CA|53.217|-114.985|2q|4pf
+Ulysses|julisiz;new ulysses;uliss;aywlysyz kanzas;ywlysys|106|US|37.581|-101.355|2f|4pd
+The Pas|de pa;de-pa;le pas;yqd|1be|CA|53.825|-101.254|5a|4o7
+Union Gap|junion gap;juniun gap;yakima;yakima city;lian meng xia|2g7|US|46.557|-120.475|3o|4np
+Yolombó||43|CO|6.598|-75.011|27|4nl
+Yoakum||298|US|29.288|-97.152|2f|4n4
+Yakoruda|jakoruda;johurut;jokoruda;yokoruda|a2|BG|42.025|23.684|9j|4mw
+Ispringen|yi si pu lin gen|6f|DE|48.917|8.667|8f|4mv
+Bonnyville|bonivil;yby|2q|CA|54.267|-110.735|2q|4mr
+Flin Flon|flin-flon;yfo;fln flwn;flyn flwn|1be|CA|54.767|-101.874|5a|4mq
+Ganges|ygg|br|CA|48.853|-123.500|58|4mo
+Yung Shue Wan|rongshu wan;yung shu wan;rong shu wan|0|HK|22.226|114.112|68|4mo
+Yonedacho Sendo||vi|JP|34.776|134.826|7g|4mo
+Yanahuanca||1os|PE|-10.517|-76.499|3n|4mg
+Welshpool|uelshpul;velspulas;y trallwng;wei er shen pu er;welsipul|2g2|GB|52.660|-3.147|8z|4l8
+Immendingen|imendingen;yi men ding gen|6f|DE|47.933|8.733|8f|4l5
+Yaphank|millville|1ik|US|40.837|-72.917|47|4l5
+Yazykovo|jazykovo|1um|RU|55.220|56.135|7p|4kp
+Yanda Bayo|yando bayo|8a|NG|11.507|10.746|u|4kn
+Ilok|ujlak;aylk;iroku;yi luo ke|2fk|HR|45.222|19.377|9v|4km
+Saint-Priest-en-Jarez|saint-priest;sen-prie-an-zhare;ya lei de qu sheng pu li ye si|5y|FR|45.474|4.377|98|4kk
+San Marcos Yachihuacaltepec|yachihuacaltepec|nx|MX|19.323|-99.679|40|4kd
+Ingelfingen|ingel'fingen;anghlfynghn;aynglfyngl;ingerufingen;yin ge er fen gen|6f|DE|49.300|9.653|8f|4ka
+Yurty|jurty|21e|RU|56.050|97.635|6a|4jy
+Yarmouth|jarmaus;jarmaut;pumgustuck;yarmouth village;yarmouthville|1ah|US|43.801|-70.187|47|4j1
+Jassans-Riottier|jassans;zasan riotie;zhassan-riot'e;jasan-ghywtyyr;ya sang-li ao di ye|5y|FR|45.981|4.761|98|4i7
+Tselinnoye|celinnoe;tselinnoje;yaminskoye|32|RU|53.078|85.654|5s|4i4
+Union|ehnion;junion;anywn kntaky;ywnywn|11f|US|38.946|-84.680|47|4gz
+Jablunkov|jablonkow;jablunkau;jablunkova;jblnkww;ya bu lun ke fu|1fa|CZ|49.577|18.765|9a|4gm
+Jilemnice|yi lai mu ni cai|17b|CZ|50.609|15.507|9a|4gh
+Southold|southoule;yennecock|1ik|US|41.065|-72.426|47|4fo
+Yaguará||ve|CO|2.664|-75.518|27|4f0
+Llerena|l'erena;ljerena;lyerena;lie lei na;yrna|o0|ES|38.233|-6.017|91|4es
+Yuni|ibabang yuni|1m1|PH|13.412|122.485|6r|4eq
+Igersheim|igersgajm;igerskhajm;igasuhaimu;yi ge er si hai mu|6f|DE|49.494|9.817|8f|4ec
+Ocean Shores|oushan shors;oushun shors;awshn shwrz;awshn shwrz washyngtn;yang bin shi|2g7|US|46.974|-124.156|3o|4eb
+New Carlisle|carlisle;monroe;york|1mg|US|39.936|-84.025|47|4e5
+Yura|balneario de yura|4q|PE|-16.252|-71.680|3n|4dy
+La Ronge|la rondzh;yvc|20i|CA|55.100|-105.284|4p|4dj
+Yayas de Viajama|las yayas;las yayas de viajama|64|DO|18.607|-70.928|4t|4dh
+Uetendorf|itendorf;utendorf;yu he duo fu|9b|CH|46.774|7.573|9x|4d2
+Itteville|ittvil';yi te wei er|2jm|FR|48.515|2.344|98|4cy
+Jedlicze|edliche;jedlice;jedliche;ye de li qie|1qs|PL|49.717|21.649|9u|4cd
+Villeneuve-sur-Yonne|vil'nev-sjur-ionn;villeneuve;yue ne he pan wei er na wo|b6|FR|48.082|3.297|98|4cb
+Yuncos||eu|ES|40.086|-3.871|91|4bz
+Yaguate|villa de yaguate|1yx|DO|18.335|-70.181|4t|4bu
+Iargara|iagara;jargara;poselok yargora;yargara;yargora|dx|MD|46.425|28.427|8l|4bk
+Yanga|san lorenzo;san lorenzo yanga;san lorenzo de cerralvo|2e7|MX|18.833|-96.798|40|4bi
+Ylistaro||24t|FI|62.940|22.513|8q|4b0
+Johanngeorgenstadt|johanngeorgenstate;jokhangeorgenshtadt;jokhangeorgenshtat;yue han ge ao er gen si ta te;ywhanghywrghnshtat|20s|DE|50.433|12.711|8f|4at
+Yelovo|elovo;jelovo|1ph|RU|57.054|54.921|7p|4aq
+Yantarnyy|jantarnas;jantarnyj;pal'mnikken;palmnicken;palmniken|zk|RU|54.871|19.940|8u|49j
+Yalta|jalta|lr|UA|46.963|37.274|8v|49b
+Juankoski|juankoski linn;stroemsdal;you an ke si ji;ywankwsky;ywn kho ski|1qa|FI|63.067|28.350|8q|496
+Ivanec|ivanci;ivanec';ivanecz;aywants;yi wan nei ci|10l|HR|46.223|16.120|9v|47p
+Yapton||nd|GB|50.821|-0.613|8z|47n
+Yaroslavskaya|jaroslavskaja;yaroslavskoye|145|RU|44.611|40.464|96|47m
+Smithers|yyd;smydhrz|br|CA|54.780|-127.174|58|472
+Yerofey Pavlovich|erofei pavlovich;erofej pavlovich;erofey-palvovich;jerofej pavlovitsj;yerofei pavlovich|3f|RU|53.963|121.958|7n|469
+Yolbaşı|yolbasi;keferallap|1br|TR|37.387|41.318|8s|460
+Eureka|ehvrika;jurika;yureka;ywrka;ywryka aylynwy|wc|US|40.721|-89.273|2f|45d
+Isaccea|isakcha;aysakchh;yi sa ke qia|2bj|RO|45.267|28.467|8i|45b
+Yumaguzino|jumaguzino|1um|RU|52.904|56.393|7p|44p
+Peace River|pis river;pis-river;riviere-la-paix;ype;pi si li fu|2q|CA|56.237|-117.292|2q|44c
+Yarmouth Port|yarmouthport|1cj|US|41.702|-70.249|47|43s
+San Rafael del Yuma|san rafael de yuma;yuma|15k|DO|18.430|-68.674|4t|42t
+Yelan’-Koleno|elan'-koleno|2fe|RU|51.152|41.231|96|42e
+Yoko|joko|fn|CM|5.533|12.317|j|42d
+Ühlingen-Birkendorf|ilingen-birkendorf;julingen-birkendorf;uehlingen-birkendorf;yu lin gen-bi ken duo fu|6f|DE|47.717|8.317|8f|42d
+Yungay||2jg|PE|-9.138|-77.744|3n|42d
+Meadow Lake|medou lejk;ylj;medoureiku|20i|CA|54.133|-108.435|4p|42a
+Eaton Rapids|iton rapids;aytwn rabydz;yi dun la pi de|1do|US|42.509|-84.656|2o|415
+Ingå|inga vald;ingo;inkoo;yin jia|2d0|FI|60.046|24.005|8q|40l
+Yenişarbademli|bademli|x5|TR|37.708|31.386|8s|40e
+Jordanów|jordanov;jordanova;jordanuv;yue er da nu fu|175|PL|49.649|19.830|9u|40a
+Jestetten|eshtetten;jeshteten;jeshtetten;ye si te teng|6f|DE|47.650|8.567|8f|3zn
+Yazıhan|yazihan|1au|TR|38.593|38.173|8s|3z8
+Yarkovo|jarkovo;yarkova|1le|RU|54.806|82.599|6v|3z1
+Enoggera|yi nuo gei la qu|1t9|AU|-27.428|152.975|82|3yl
+Iraquara|irakara;joao pessoa;irakuraara;yi la kua la|6l|BR|-12.249|-41.619|20|3yj
+Iłża|ilza;ilzha;yi wu zha|1ci|PL|51.163|21.240|9u|3y9
+Jacou|jacon;zhaku;jkw;ya ku|1m2|FR|43.661|3.912|98|3xz
+Ylitornio|badje-duortnus;julitornio;oevertornea;ylitornio vald;shang tuo er ni ao|16l|FI|66.309|23.677|8q|3xs
+Ulsteinvik|ul'stejnvik;ulstajnvik;ulsteinvikas;ulstejnvik;yu er si tai yin wei ke|1gp|NO|62.343|5.849|97|3xr
+Shannon|yoy|1t8|CA|46.880|-71.515|56|3xa
+Yakakent|gemenue;gumenuz|1yq|TR|41.633|35.529|8s|3xa
+Yasnaya Polyana|jasnaja poljana|25b|RU|44.023|42.754|96|3wo
+Iconha|ikon'ja;ikonia;ikonaha;yi ke ni ya|nu|BR|-20.793|-40.811|4u|3wb
+Yakovlevka|jakovlevka|1s0|RU|44.426|133.474|7m|3us
+Iffezheim|ifeckhajm;iffecgajm;iffeckhajm;yi fei ci hai mu|6f|DE|48.822|8.143|8f|3uc
+Yingdu|ying-nei;ying-tu|p4|CN|24.972|118.244|78|3ts
+Yosemite Lakes||dj|US|37.191|-119.773|3o|3tk
+Yavlenka|javlenka|1kg|KZ|54.345|68.457|5h|3td
+Utica|jutika;uiz;utika;ywtyka;ywtyka myshygan|1do|US|42.626|-83.034|2o|3ta
+Yumbing||91|PH|9.239|124.658|6r|3sy
+Marolles-en-Hurepoix|marol'-an-jurepua;marolles;yu lei pu wa de qu ma luo lei|2jm|FR|48.562|2.299|98|3sp
+Yazykovo|jazykovo|2ce|RU|54.292|47.389|9n|3sm
+Yarkoye Pole|jarke pole;jarkoe pole;krasnyj terchek|5x|UA|45.206|35.198|9h|3si
+Zeytinliova|palamut;yavakoy;yayakoy|1bd|TR|38.991|27.676|8s|3s9
+Uchte|ukhte;ufute;wu te;ywcht|18t|DE|52.500|8.909|8f|3rw
+Yar-Sale|jar-sale|2hj|RU|66.865|70.838|7p|3rp
+Jarnac|iarnacum;zharnak;jrnak;ya er na ke|1l8|FR|45.682|-0.173|98|3ri
+Yasenskaya|iasenskaia;jasenskaja;stanitsa yasenskaya;yasenka|145|RU|46.359|38.269|96|3qv
+Yamanto||1t9|AU|-27.660|152.739|82|3qm
+Yarqā|yerqa;yrqa|71|JO|31.976|35.696|5i|3oy
+Akıncılar|akincilar;akyndzhilar;ezbider;yukari ezbider|232|TR|40.072|38.343|8s|3or
+Yuty||d7|PY|-26.615|-56.246|1y|3om
+Yepes|epes;ye pei si;yybys|eu|ES|39.902|-3.625|91|3o0
+Kalininaul|kalininaoul;shircha-ehvla;yurt-aukh;klynn awl|1uo|RU|43.071|46.567|96|3o0
+Hearst|kherst;yhf|1mw|CA|49.684|-83.667|56|3nu
+Yashalta|esto-khaginka;esto-khaginskoe;jashalta;jasjalta;stepnoye|1uq|RU|46.340|42.276|96|3n7
+Gugark’|gugark;meghrut;megrut;yagublu|18i|AM|40.805|44.540|7q|3mp
+Yrghyz|irgiz|1q|KZ|48.617|61.267|5l|3lt
+Igensdorf|igensudorufu;yi gen si duo fu|8c|DE|49.623|11.231|8f|3l1
+Ybycuí|ibycuy;ybycul|1ok|PY|-26.017|-57.050|1y|3kl
+Yurginskoye|jurginskoe;jurginskoje;korginskoye;yurga|2by|RU|56.819|67.392|7p|3jy
+Deer Lake|ydf|1il|CA|49.167|-57.432|4x|3ju
+Hope|goup;yhe;he pu;hwb|br|CA|49.383|-121.441|58|3jq
+Yermish’|ermish';jermisj|1wh|RU|54.768|42.271|96|3jq
+Novaya Maka|ashaga-maka;novaja maka;yanankala|1uo|RU|41.772|48.361|96|3i9
+Fort Nelson|yye;fwrt nlswn|br|CA|58.805|-122.700|2t|3he
+San Sebastián de Yalí|yali|yg|NI|13.305|-86.186|3r|3he
+Yuzhnyy||145|RU|45.002|40.475|96|3h4
+Yaonahuac||1sb|MX|19.871|-97.466|40|3gp
+Yanino-1|jaanila;koloniya yanina;koloniya yanino;nikol'skoe;nikol'skoye|172|RU|59.948|30.559|96|3fo
+Ihrlerstein|ihrlerstoa;irlershtajn;irlerstayn;yi er lai er si tai yin|8c|DE|48.933|11.867|8f|3er
+Iphofen|ipgofen;ipkhofen;abhwfn;ayphwfn;yi fu fen|8c|DE|49.702|10.260|8f|3el
+Yffiniac|iffin'jak;ilfinieg;yffnak;yi fei ni a ke|bn|FR|48.484|-2.676|98|3e0
+Red Lake|red lejk;yrl|1mw|CA|51.017|-93.827|5a|3da
+Fíliro|filiron;filiros;filyro;jalidzik;yalijik|fg|GR|40.692|23.005|8d|3d6
+Iniesta|in'esta;aynysta;yi nie si ta|eu|ES|39.433|-1.750|91|3cw
+Yeniköy||ci|TR|40.536|29.354|8s|3cw
+Yakovlevskoye|jakovlevskoe;jakovlevskoje;yakovlevskaya;yakovleyskoye|1fi|RU|55.442|37.948|96|3ca
+Youngstown||ot|US|30.364|-85.438|2f|3c4
+Inzell|incel;incel';incell';ynzell;ayntsl|8c|DE|47.763|12.751|8f|3c0
+Jemnice|emnice;jamnitz;ye mu ni cai|141|CZ|49.019|15.570|9a|3br
+Ybbs an der Donau|ibbs;ibosa do danubio;ibs-an-der-donau;ibs-na-dunae;ipozonalco|18q|AT|48.167|15.083|9r|3bq
+Yukamenskoye|jukamenskoe;jukamenskoje|2c8|RU|57.888|52.245|9d|3au
+Kindersley|yky|20i|CA|51.467|-109.168|4p|3a1
+Jargeau|jargolium;zharzho;jrgw;ya er ruo|fs|FR|47.863|2.126|98|39p
+Maniwaki|manivaki;ymw;manywaky;manywaky kbk|1t8|CA|46.383|-75.966|56|39o
+Yeranos|eranos|q3|AM|40.204|45.192|7q|39l
+Yermekeyevo|ermekeevo;ermeneevo;yermikeyevo;yyrmykyyfw|1um|RU|54.076|53.671|7p|392
+Yauhquemehcan|san dionisio;san dionisio yauhquemehcan|2a1|MX|19.407|-98.182|40|38s
+Yurino|jurino|1bt|RU|56.294|46.304|96|38n
+Yushala|jushala;jusjala|26f|RU|57.076|64.260|7p|37t
+Yallambie||2eh|AU|-37.725|145.094|87|37m
+Yerky|ehrki;erki;yerki|gi|UA|48.991|30.988|8v|37j
+Vermilion|yvg;wrmylywn albrta|2q|CA|53.354|-110.858|2q|37b
+Yinglin||p4|CN|24.632|118.581|78|37a
+Yasky|iaski;jas'ki;jasky;yasko;ya xi ji|1m6|UA|46.510|30.076|8v|375
+Invergordon|inbhir ghordain;yin fu ge deng|210|GB|57.689|-4.167|8z|36q
+Santiago Yaitepec|yaitepec;yautepec|1ly|MX|16.226|-97.270|40|36g
+Yemanzhelinka|emanzhelinka;emanzhelinsk;jemanzjelinsk;yemanzhelinskiy|gh|RU|54.801|61.299|7p|36d
+Yelan’-Kolenovskiy|elan'-kolenovskij|2fe|RU|51.163|41.151|96|368
+Üchtelhausen|ikhtel'khauzen;ikhtelkhauzen;jukhtel'gauzen;uechtelhausen;yu xi te er hao sen|8c|DE|50.092|10.269|8f|355
+Joutsa|joutsa vald;jwtsa;yue cha|fc|FI|61.733|26.117|8q|34s
+Yurla|jurla;yurlya|1ph|RU|59.325|54.328|7p|34q
+Yalkhoy-Mokhk|jalhoj-mohk;jalkhoj-mokhk;tlyadal|gg|RU|43.105|46.190|96|34q
+Yağlıdere|yaglidere|sy|TR|40.544|39.528|8s|34q
+Tumble|y tymbl|2g2|GB|51.784|-4.110|8z|348
+Jegenstorf|ye gen si tuo fu|9b|CH|47.048|7.508|9x|33v
+Grande Cache|grand kesh;ygc|2q|CA|53.883|-119.136|2q|33t
+Yelantsy|elancy;jelantsy|21e|RU|52.803|106.405|6a|33d
+Chirk|cerkas;churk;y waun|2g2|GB|52.936|-3.057|8z|33b
+Yardımlı|yardimli;iardymly;jardymly;yardymly|2hp|AZ|38.908|48.241|5q|338
+Saint-Paul-en-Jarez|saint-paul;sen-pol'-an-zhare;valdorley;syn-pal-yn-jrz;ya lei de qu sheng bo|5y|FR|45.485|4.571|98|32i
+Yago||1hx|MX|21.836|-105.065|3w|325
+Jasper|dzasper;dzhasper;yja;gu si po;jaeseupeo|2q|CA|52.879|-118.080|2q|31o
+Yarensk|jarensk;severnyy|4y|RU|62.168|49.092|96|315
+Jiříkov|georgswalde;jirzhikov;yi ri ke fu|2ju|CZ|50.995|14.569|9a|312
+Yayladere|conek;holhol;jajladere;xorxol|9l|TR|39.226|40.069|8s|311
+Youngtown||28m|AU|-41.483|147.171|86|30z
+Yagodnoye|jagodnoe;jagodnoje;yagodnoy;yagodnyy|1a8|RU|62.524|149.628|6p|30x
+Union Springs|junion springs;junion-springs;lian meng quan;yuniyana springas;ywnyn sprngz alabama|2k|US|32.144|-85.715|2f|30v
+Yanaoca||j5|PE|-14.218|-71.432|3n|30p
+Ichtershausen|ikhterskhauzen;yi xi te er si hao sen|29g|DE|50.876|10.970|8f|30m
+Yalí||43|CO|6.675|-74.834|27|30k
+Shahumyan|sahumyan;shahumian;shaumjan;shaumyan;yuva|4k|AM|39.942|44.572|7q|30h
+Xıllı|xilli;khilly;yukhary-khylly|1i2|AZ|39.430|49.102|5q|308
+Yertsevo|ercevo;ertsevo;jertsevo|4y|RU|60.797|40.086|96|2z8
+Kolossi|burciu;burclu;kolos;yunus|16n|CY|34.669|32.934|6t|2yu
+Cowbridge|koubridzh;pontfaen;y bont-faen|2g2|GB|51.460|-3.442|8z|2xo
+Ubay|ywbay bhl|82|PH|10.056|124.473|6r|2xj
+Yellow Springs|forest village;forrest village;jelou springs;ludlow;yellow spring|1mg|US|39.806|-83.887|47|2xd
+Yeşilalan|barman|1br|TR|37.461|40.784|8s|2xb
+Páno Polemídia|pano polemidhia;pano polemidya;polemidia;yukari binatli;yukari polemitya|17l|CY|34.706|32.993|6t|2x1
+Kýmina|junchii;kimina;yunjidhes|fg|GR|40.614|22.693|8d|2wv
+Yenifoça|foggia nova;naes foyes;yenice;yenicefoca|2ka|TR|38.733|26.833|8s|2vy
+Jemgum|jemmingen;ye mu gu mu;ymjwm|18t|DE|53.267|7.383|8f|2vr
+Yangezhuang|yen-ko-chuang|29k|CN|39.996|117.690|78|2ve
+Yoshib||go|MX|16.845|-92.446|40|2ve
+San Agustín Yatareni|yelateni|1ly|MX|17.082|-96.666|40|2v1
+Yenice||ci|TR|39.761|28.907|8s|2v0
+Umatilla|jumatila;awmatyla;awmatyla flwryda;umatila;you ma di la|ot|US|28.929|-81.666|47|2uu
+Yelat’ma|elat'ma;jelatma|1wh|RU|54.968|41.751|96|2us
+Yavaros|isla las viejas;yabaros|23v|MX|26.705|-109.521|36|2uk
+Yenice|yenicekoy|ci|TR|40.088|29.422|8s|2u0
+Jeßnitz|jessnitz;jesnic;ysnyz|20t|DE|51.683|12.300|8f|2tv
+Yakoucun|yakou;yakow;ya kou;ya kou cun|p4|CN|24.672|118.637|78|2to
+Mount Gilead|gilead;maunt gilijad;whetsom;whetstone;youngstown|1mg|US|40.549|-82.827|47|2th
+Yangzhong|yang-chung|p4|CN|26.706|119.374|78|2t4
+Yelverton||nd|GB|50.493|-4.084|8z|2sr
+Hareid|indre hareid;midtre hareid;ytre hareid|1gp|NO|62.370|6.029|97|2sq
+Yefimovskiy|efimovskij;jefimovskij;jefimowskoje;yefimova;yefimovskaya|172|RU|59.496|34.672|96|2sm
+High Level|khaj level;yoj|2q|CA|58.517|-117.136|2q|2sl
+Yomou||1lv|GN|7.567|-9.263|f|2se
+Yarrabilba||1t9|AU|-27.809|153.112|82|2s8
+Yuma|juma;you ma;ywma;ywma klradw|i2|US|40.122|-102.725|2n|2rw
+Yonibana||1kz|SL|8.443|-12.239|l|2rp
+Icking|iking;ikking;aykyng;yi jing|8c|DE|47.950|11.433|8f|2rm
+Yeste|este;zoste;ysth;ysty|eu|ES|38.369|-2.318|91|2rg
+Rjukan|r'jukan;liukan;you kan|28x|NO|59.879|8.594|97|2r4
+Yeban Norte|yeban|dd|PH|17.022|121.942|6r|2qt
+Yekaterinovka|ekaterinovka;jekaterinovka;yekateranovka|1s0|RU|42.925|133.049|7m|2qr
+Yenişakran||2ka|TR|38.886|27.067|8s|2qo
+Gobernador Juan E. Martínez|gobernador j.f. martinez;gobernador martinez;golfo martinez;yatay|im|AR|-28.912|-58.936|1n|2q1
+Mifflinburg|mifflinsburg;miflinberg;youngmanstown|1pc|US|40.918|-77.048|47|2ps
+Yurovka|jurovka;pervomayskoye;yur'yevka|145|RU|45.115|37.419|96|2pi
+San Pedro Ixcatlán|ixcatlan;san pedro;yxcatlan|1ly|MX|18.146|-96.510|40|2pc
+Ynysybwl||2g2|GB|51.639|-3.360|8z|2pb
+Joachimsthal|ioakhimstal';joahimstale;joakhimstal;yue a xi mu si ta er;ywakhymstal|be|DE|52.979|13.745|8f|2o3
+Géfyra|topchievo;topsin;yefira|fg|GR|40.733|22.694|8d|2nv
+Issenheim|isenheim;issenajm;yi se nan|rq|FR|47.904|7.252|98|2nn
+Dompierre-sur-Yon|dampjer sir jon;domperr-sjur-ion;dompierre;yong he pan dong pi ai er|1oy|FR|46.739|-1.385|98|2nn
+Idron|idron-ousse-sendets;yi de long|1l8|FR|43.289|-0.312|98|2nj
+Ytrac||5y|FR|44.912|2.362|98|2n1
+Yandyki|jandyki|5f|RU|45.769|47.126|8c|2mr
+Jandelsbrunn|jandel'sbrunn;jandelsbrun;yandelsbrun;jndlsbrnn;yandlsbrwn|8c|DE|48.733|13.700|8f|2mo
+Yarada||3l|IN|17.659|83.274|6j|2mm
+Atikokan|yib|1mw|CA|48.757|-91.624|1z|2mg
+Ylikiiminki|ilikiminki;oeverkiminge|1ky|FI|65.083|26.250|8q|2m2
+Yaksatovo|jaksatovo|5f|RU|46.243|48.015|8c|2ls
+Ikšķile|ikshkile;ikshtile;ykskylae|w8|LV|56.834|24.497|9b|2lk
+Yguazú|colonia yguazu|35|PY|-25.462|-55.000|1y|2lf
+Iffendic|iffandik;ilfentig;yi fang di ke|bn|FR|48.130|-2.035|98|2l9
+Jevenstedt|jefenshtedt;jefenshtet;jevenshtedt;jevenshtet;ye fen si te|20y|DE|54.233|9.667|8f|2kk
+Yantikovo|jantikovo|hh|RU|55.822|47.910|96|2kj
+Gétigné|gestiniacum;yestinieg;zhetin'e;zhetine;re di nie|1oy|FR|47.077|-1.248|98|2ke
+Illerrieden|ileriden;illerriden;ilerideni;yi lai li deng|6f|DE|48.270|10.052|8f|2k8
+Yuzhnyy||145|RU|44.721|39.879|96|2k8
+Yelizavetinskoye|elizavetinskoe;jelizavetinskoje|25b|RU|45.007|43.349|96|2k4
+Yunquera||3j|ES|36.733|-4.921|91|2jm
+Lebel-sur-Quévillon|yls|1t8|CA|49.050|-76.983|56|2jd
+Pont-sur-Yonne|pon-sjur-ionn;pont;yue ne he pan peng|b6|FR|48.283|3.202|98|2iw
+Yeniköy|yenikly|86|TR|37.880|41.050|8s|2it
+Yam|jam;starry frolovskiy yam;stary yam;staryy yam|1fi|RU|55.488|37.745|96|2i4
+Yextla||sh|MX|17.604|-99.934|40|2i2
+Yizhivtsi|idzesti;izhevtsy;izivci|gk|UA|48.040|25.662|8v|2i0
+Yershichi|ershichi;jersjitsji|23e|RU|53.672|32.754|96|2hz
+Jarmen|jarmene;jeromino;ya er men;yarmn|1d5|DE|53.924|13.340|8f|2hy
+Yablanitsa|ablanitsa;iablanica;jablanica;jablaniza;jablonica|18o|BG|43.031|24.113|9j|2hx
+Yamnytsya|jamnicja;yamnitsa|xb|UA|48.990|24.707|8v|2hj
+Jonschwil|iohannisvilaris;jonshvil';yong shi wei er|254|CH|47.424|9.087|9x|2hh
+Lesogorskiy|iaski;jaaski;jaeaeski;lesogorskij;yaski|172|RU|61.045|28.929|96|2h4
+Yacopí||j2|CO|5.459|-74.338|27|2gy
+Ilaya|ylaya|23g|PH|5.815|125.227|6r|2gx
+Yoloxóchitl|yoloxochil|sh|MX|16.816|-98.686|40|2gn
+Yantian|yen-t'ien|p4|CN|26.853|119.858|78|2gm
+Isabela de Sagua|esabella;general peraza;isabela;puerto general peraza;ysabela|2er|CU|22.939|-80.012|35|2gj
+Jesewitz|jesewitzi vald;jezevic;ye sai wei ci|20s|DE|51.423|12.563|8f|2g6
+Uzerche|faubourg-egalite;juzersh;userca;usercha;yu ze er ke|1l8|FR|45.425|1.563|98|2fb
+Yelkhovka|elkhovka;jelkhovka|1yl|RU|53.867|50.283|9d|2fa
+Iwuy|ivjui;yi wei|u5|FR|50.233|3.321|98|2f8
+Marathon|marafon;maraton;ysp|1mw|CA|48.750|-86.433|56|2f6
+Isigny-le-Buat|isigny;izin'i-le-bjua;yi xi ni lai bi a|1jt|FR|48.617|-1.170|98|2f4
+Ilaya|llaya;ylaya|2ij|PH|8.546|123.431|6r|2er
+Yuzhnyy|jesau;juzhnyj;juzjnyj|zk|RU|54.548|20.598|8u|2ef
+Irschenberg|irsenberg;irshenberg;ayrshnbrg;yi er shen bei ge|8c|DE|47.833|11.917|8f|2dj
+Yerington|eyr;greenfield;jerington;jeringtun;mason valley|1ia|US|38.986|-119.163|3o|2d4
+Jelling|eling;elling;gravhoegarna;ye ling;yylyn|1uh|DK|55.756|9.426|8m|2cz
+Yarumela||15s|HN|14.333|-87.633|53|2cz
+Yecuatla||2e7|MX|19.866|-96.778|40|2co
+Itakyry|itaquyry;ytaquyry|35|PY|-24.986|-55.150|1y|2ce
+Yelizavetino|elizavetino;jelisavettina;jelizavetino|172|RU|59.492|29.782|96|2cd
+York Harbor||1ah|US|43.137|-70.646|47|2c9
+Yupiltepeque|tupiltepeque|yr|GT|14.197|-89.793|31|2c4
+Ivanivka|ivanovka;yanovka|1m6|UA|46.976|30.470|8v|2c4
+Inuvik|yev;anwyk;inubig;yin niu wei ke|1l5|CA|68.362|-133.728|3f|2by
+Hulluch|julljush;hwlwtsh;yu lu shen|u5|FR|50.490|2.812|98|2bv
+Yountville|jantvil;jauntvil;sebastopol;yang te wei er;yontabhila|dj|US|38.402|-122.361|3o|2bt
+Yaxcabá|san pedro yaxcaba|2i1|MX|20.548|-88.827|3y|2bj
+Port Hawkesbury|port-goksberi;port-khoksberi;yps;pwrt hawksbry|1la|CA|45.617|-61.349|34|2bg
+Yubilyeyny|jubilejny;yubileynyy|1e4|BY|53.819|27.521|94|2bc
+Yanis’yarvi|iyanisyarven;jaenisjaervi;janisjarvi;janisiarvi|1ur|RU|61.891|30.948|96|2bc
+Iteuil|itej;yi te yi|1l8|FR|46.488|0.311|98|2b7
+Yuganets|juganec;juganets|1jf|RU|56.251|43.231|96|2b3
+Yowie Bay||1ii|AU|-34.051|151.102|89|2au
+Javorník|jauernig;javornika;ya wo er ni ke|1mp|CZ|50.391|17.003|9a|2af
+Yeles||eu|ES|40.120|-3.805|91|2af
+Havre-Saint-Pierre|havre-st-pierre;ygv|1t8|CA|50.243|-63.603|56|2ae
+Inzigkofen|incigkofen;incigofen;incikofen;yin qi ge ke fen|6f|DE|48.070|9.180|8f|2a9
+Anamas|yuruk|x5|TR|37.767|30.800|8s|2a8
+‘Ayn Yabrūd|yabrud|0|PS|31.949|35.251|66|2a7
+Youngwood||1pc|US|40.240|-79.577|47|2a4
+Superior|hastings;supirior;supiriur;yoolgai;su bi li er|4v|US|33.294|-111.096|4h|29r
+Sioux Lookout|yxl|1mw|CA|50.067|-91.984|5a|29p
+Eufaula|ehufaula;jufola;north fork town;aywfla aklahma;ywfawla|1ml|US|35.287|-95.582|2f|29k
+Yarralumla|ya la lun la|5u|AU|-35.300|149.106|89|29e
+Yadkinville|wilson|1k2|US|36.135|-80.660|47|29b
+Yécora||gs|MX|28.372|-108.928|36|294
+Lac La Biche|ylb|2q|CA|54.767|-111.969|2q|293
+Jetzendorf|etcendorf;jecendorf;ye cen duo fu;ytsndwrf|8c|DE|48.433|11.417|8f|293
+Uehlfeld|il'fel'd;ilfeld;jul'fel'd;uhlfeld;yu er fei er de|8c|DE|49.671|10.720|8f|28s
+Yavne’el|bayt jinn;beit gan;beith gan;bet gan;bethgan|1kw|IL|32.706|35.504|6d|28k
+Yangjiapo||29k|CN|39.294|117.888|78|28j
+Ilūkste|aluksta;ilukszta;aylwkst;yi lu ke si tai|wf|LV|55.978|26.297|9b|28i
+Yatmā|ytma|0|PS|32.109|35.269|66|28h
+Yurkivka|jurkovka;urkivka;yurkovka|gi|UA|49.011|31.088|8v|287
+Jevíčko|gewitsch;jevichko;ye wei qi ke|1oo|CZ|49.632|16.711|9a|286
+Yorkeys Knob|yorkeys knob beach|1t9|AU|-16.803|145.721|82|27z
+Tisdale|ytt|20i|CA|52.850|-104.051|4p|27i
+Damal|ginya;yukaridamal|4p|TR|41.341|42.837|8s|27c
+Yarra Glen||2eh|AU|-37.658|145.374|87|278
+Ylihärmä|ylihaermae;oevre haermae|24t|FI|63.150|22.783|8q|26s
+Ins|anet;ins be;ins i sveits;ins-anet;yin si|9b|CH|47.006|7.106|9x|26i
+Yaxkukul||2i1|MX|21.061|-89.419|3y|26h
+Yook|yooc|1n8|PH|13.226|121.964|6r|26c
+Yenne|enn;epauna;jenn|5y|FR|45.704|5.758|98|268
+Ygatimi|igatimi;terecany|dt|PY|-24.124|-55.644|1y|261
+Yalkoba|yalcoba|2i1|MX|20.792|-88.037|3y|260
+Eutaw|juto;you tuo;yutah;ywtaw;ywtyw alabama|2k|US|32.841|-87.888|2f|24u
+Yakamia||2gs|AU|-35.004|117.878|88|24o
+Judenbach|judenbakh;you deng ba he|29g|DE|50.396|11.221|8f|23u
+Hay River|yhy|1l5|CA|60.816|-115.800|5c|23s
+Yala|yala station|229|KE|0.094|34.536|16|23f
+Yeşildere||q0|TR|36.973|37.495|8s|231
+Saint-Léonard|saint leonard;st. leonard;ysl|1ic|CA|47.163|-67.925|42|230
+Yarrawarrah||1ii|AU|-34.054|151.036|89|22r
+Jaunciems|yauntsiyems|1va|LV|57.039|24.174|9b|22k
+Yaxe||1ly|MX|16.726|-96.472|40|22j
+Bonaventure|yvb|1t8|CA|48.046|-65.493|56|229
+Hienghène|hiengherie;yengen|0|NC|-20.683|164.933|aw|224
+Yakimovo|jakimovo;kotenovtsi;progorelets;voynitsi|1f0|BG|43.635|23.354|9j|221
+University Park|juniversiti park;aywnwrsyty park mrylnd;ywnyfrsyty bark|1c8|US|38.970|-76.942|47|221
+Ivry-la-Bataille|ivri-la-bataj;ivry;ivry-la-hauteur;yi fu li la ba tai er|1jt|FR|48.883|1.459|98|21x
+Ypäjä|ypaejae|28p|FI|60.800|23.283|8q|21v
+Jesberg|esberg;ye si bei ge|ul|DE|51.000|9.150|8f|21r
+Yacuanquer|yacauquer;yaquanquer|1hp|CO|1.116|-77.402|27|21f
+Yushan|yu-shan-chieh;yu shan|p4|CN|26.909|118.567|78|21c
+Burns Lake|ypz|br|CA|54.230|-125.761|58|217
+Yorkville||1ik|US|43.113|-75.271|47|216
+Ingoldingen|ingol'dingen;ingoldingeni;yin ge er ding gen|6f|DE|48.026|9.742|8f|214
+Yakovlevo|jakovlevo|8r|RU|50.860|36.448|96|211
+Trosna|efratovo;yefratovo|1ne|RU|52.445|35.779|96|20z
+Inzlingen|inclingen;yin ci lin gen|6f|DE|47.589|7.691|8f|20j
+Wawa|vova;yxz|1mw|CA|47.989|-84.774|56|20i
+Yarma||13i|TR|37.811|32.883|8s|209
+Yalizava|elizovo;jalizava;oktyabr';yelizovo|1ej|BY|53.399|29.005|94|208
+Yolağzı|yolagzi;derindip;dirindip|86|TR|37.526|41.353|8s|208
+Skålevik|skaalevig;ytre skalevik|2eb|NO|58.080|8.016|97|207
+Yaniklar|janyklar|1gh|TR|36.708|29.051|8s|206
+Chetwynd|ycq|br|CA|55.700|-121.636|2m|1zv
+Jübek|juebek;jibek;jydbaek;yu bei ke|20y|DE|54.557|9.398|8f|1zp
+Jüri|jueri;yuri|ts|EE|59.354|24.894|9l|1zp
+Yarrabah|yarrabah aboriginal community|1t9|AU|-16.995|145.897|82|1zn
+Iggingen|igingen;igingeni;yi jin gen|6f|DE|48.832|9.879|8f|1yp
+Yarnton||nd|GB|51.804|-1.311|8z|1yp
+Yanghou||p4|CN|26.641|118.508|78|1ya
+Yarra Junction||2eh|AU|-37.782|145.614|87|1y2
+Ustupo|concepcion;utu;ustupo ogobsucun;yantupo|sn|PA|9.131|-77.926|4e|1xu
+Uder|adr;wu de er;ywdr|29g|DE|51.362|10.072|8f|1xp
+Yumani|estancia yumani;isla del sol|15s|BO|-16.036|-69.148|3m|1xg
+Yolotepec||uo|MX|20.388|-99.073|40|1x3
+Ytre Arna||v0|NO|60.462|5.433|97|1x0
+Eagle Lake|igl lejk;aygl lyk flwryda;ayjl lyk;igala leka;ying hu|ot|US|27.978|-81.756|47|1wq
+York|jork;jorko|2gs|AU|-31.888|116.768|88|1wo
+Yagunovo|jagunovo;yagunova|11e|RU|55.246|86.011|6u|1wn
+Johanniskirchen|joganniskirkhen;jokhaniskirkhen;jokhanniskirkhen;yohaniskirxen;yue ha ni si ji er xing|8c|DE|48.533|12.950|8f|1wm
+Jagstzell|jagscel;jagstcell';jgstzll;ya ge si ce er|6f|DE|49.031|10.098|8f|1wm
+Yuncler||eu|ES|40.041|-3.900|91|1wj
+Ittlingen|itlingen;ittoringen;yi te lin gen|6f|DE|49.191|8.931|8f|1w9
+Yapak|japak|44|PH|11.950|121.933|6r|1w2
+Eureka|ehvrika;jurika;ywryka;ywryka kanzas|106|US|37.824|-96.289|2f|1w2
+Huriel|jur'el';jurel';uriac;uriat;yu li ye|5y|FR|46.373|2.477|98|1vx
+Yardley|howells ferry;jardli;johnsons ferry;the boatyard;yardley ferry|1pc|US|40.246|-74.846|47|1vt
+Jengen|engen;yan gen|8c|DE|47.999|10.726|8f|1vl
+Yunquera de Henares|yunquera;yunqueria de henares|eu|ES|40.751|-3.163|91|1v8
+Józefów|jozefov;juzefova;juzefuv;yue se fu wu;ywzpwb|193|PL|50.481|23.054|9u|1v6
+Uniontown|juniontaun;woodville;you ning dui;yuniyanata'una;ywnywntawn|2k|US|32.450|-87.514|2f|1v3
+Yug|jug;yugovskiy;yugovskoy;yugovskoye|1ph|RU|57.729|56.172|7p|1v0
+Ássiros|yuvesna|fg|GR|40.821|23.030|8d|1ux
+Gestel|yestael|bn|FR|47.804|-3.442|98|1ur
+Yvonand|yi wo nan|2du|CH|46.800|6.742|9x|1up
+York|jork;york station|2k|US|32.486|-88.296|2f|1un
+Yanıqlı|yaniqli;vezirly;yanykhly|2ak|AZ|40.843|45.680|5q|1uj
+Yalyalup||2gs|AU|-33.675|115.414|88|1uf
+Illmitz|il'mic;ill'mic;illmic;uemitz;yi er mi ci|cg|AT|47.761|16.800|9r|1u9
+Yantal’|jantal;jantal'|21e|RU|56.847|105.254|6a|1u7
+Yubo||44|PH|10.390|123.069|6r|1tx
+Yelshanka|elshanka;jelsjanka|20e|RU|51.814|46.400|9g|1tw
+Yuscarán||n3|HN|13.944|-86.853|53|1tv
+Yandina||1t9|AU|-26.562|152.956|82|1ts
+Villahermosa Yaluma|yaluma|go|MX|16.334|-92.078|40|1ts
+Yantarnoye|jantarne;jantarnoe;tashly-dair;tasly dajyr|5x|UA|45.435|34.221|9h|1ts
+Fort Smith|thebacha;ysm|1l5|CA|60.004|-111.889|5c|1to
+Jennersdorf|enersdorf;ennersdorf;gyanafalva;jenersdorf;ye nei er si duo fu|cg|AT|46.938|16.142|9r|1ti
+Yvrac||1l8|FR|44.881|-0.462|98|1th
+Łyse|lyse|1ci|PL|53.364|21.565|9u|1ta
+Rankin Inlet|rankin-inlet;yrt|1ll|CA|62.809|-92.085|4n|1su
+Forestville|yfe|1t8|CA|48.738|-69.085|56|1st
+Ilanz|glion;ilanc;iliande;aylanz;yi lan ci|rt|CH|46.774|9.205|9x|1sh
+Yepifan’|epifan';epufan;jepifan;yepinfan'|2bi|RU|53.825|38.552|96|1s6
+Urville-Nacqueville|jurvil'-nakevil';urville;urville-hague;yu er wei er na qu ai wei er|1jt|FR|49.674|-1.737|98|1s3
+Jerichow|jerikhov;ye li xiao fu;yryshw;yyryshw|20t|DE|52.500|12.024|8f|1rl
+Y Felinheli|felinheli;port dinorwic|2g2|GB|53.187|-4.205|8z|1rg
+Yuzhnyy-Kospashskiy|juzhnyj kospashskij;juzhnyj-kospashskij;juzjnyj kospasjskij|1ph|RU|58.972|57.759|7p|1r7
+Eatonville|itonvil;itonvill;aytwnfyl;itanabhila;yi dun wei er|ot|US|28.615|-81.381|47|1r3
+Yotholin||2i1|MX|20.328|-89.454|3y|1qz
+Yalagüina||1a3|NI|13.484|-86.493|3r|1qx
+Ysselsteyn|ijsselstein|17n|NL|51.490|5.897|8a|1qs
+Yulara|julara|1l2|AU|-25.241|130.989|85|1qc
+Hilsenheim|hilse;il'senajm;hylsynhym;hylznhaym;yi er se nan|rq|FR|48.288|7.563|98|1qc
+Goravan|gorovan;yenikend|4k|AM|39.908|44.733|7q|1q6
+Yli-Ii|ili-i;oeverijo|1ky|FI|65.372|25.846|8q|1q3
+Yāşīd|yasyd|0|PS|32.297|35.278|66|1pu
+Irgoli|irgoli di galtelli;irgolis;irugori;yi er ge li|20g|IT|40.410|9.631|9c|1pp
+Yerville||1jt|FR|49.667|0.896|98|1po
+Weiwangzhuang|yin-chuang-tzu;wei wang zhuang|29k|CN|39.025|117.441|78|1pi
+La Magdalena Yancuitlalpan|la magdalena yancuitlapan;yancuitlalpan|1sb|MX|18.911|-98.589|40|1pe
+Ilmmünster|il'mmjunster;ilminster;aylmwnstr;yi er ming si te er|8c|DE|48.483|11.500|8f|1p8
+Jedwabne|edvabne;jedvabnas;jedvabne;ydwwbnh;ye de wa bu nei|1qt|PL|53.286|22.304|9u|1p8
+Eumundi|yumandi|1t9|AU|-26.477|152.951|82|1oy
+Jumprava|yumprava|1md|LV|56.676|24.972|9b|1oh
+Yorito||2hz|HN|15.067|-87.283|53|1o9
+Inwil|invil';inwil lu;yin wei er|197|CH|47.125|8.349|9x|1o3
+Ipsheim|ipsgajm;ipshaym;ipskhajm;yi pu si hai mu|8c|DE|49.528|10.482|8f|1o2
+Hirsingue|hirsingen;irseng;yi er sang ge|rq|FR|47.588|7.253|98|1nw
+Ilchester|lindinis;yi er qie si te|nd|GB|51.006|-2.680|8z|1nt
+Yläne|ylaene;yulyane|oj|FI|60.883|22.417|8q|1no
+Yorktown|lower town|298|US|28.981|-97.503|2f|1nl
+Ueberstorf|uberstorf;yu bo shi tuo fu|p0|CH|46.866|7.310|9x|1n9
+Iggensbach|igensbakh;igensbax;iggensbakh;aygnsbakh;yi gen si ba he|8c|DE|48.730|13.142|8f|1n8
+Yapeyú|san martin|im|AR|-29.469|-56.818|1n|1n0
+Union|junion;juniun;ywnyn awrygwn;ywnywn;ywnywn awrgn|1n4|US|45.208|-117.865|3o|1mw
+Yataity Calle|yatayti calle|im|AR|-29.019|-58.908|1n|1mq
+Santiago Yeché|yeche|nx|MX|19.709|-99.712|40|1mn
+Atlantis|atlantys;atlantys flwryda;etlantisa;ya te lan di si|ot|US|26.591|-80.101|47|1mi
+Eudora|judora;adwra;yudora;ywdwra|4w|US|33.110|-91.262|2f|1me
+Yel’digino|el'digino;shkol'nyy|1fi|RU|56.117|37.817|96|1mc
+Yhú|ihu|d6|PY|-25.058|-55.923|1y|1m4
+Illschwang|il'shvang;ill'shvang;ilshvang;ilsvang;yi er shi wang|8c|DE|49.450|11.683|8f|1m3
+Eureka Springs|jurika springs;arka aspryngz;yureka springsa;yurekasupuringusu;ywryka sbrynghz|4w|US|36.401|-93.738|2f|1lv
+Yarram|jarram|2eh|AU|-38.565|146.676|87|1lk
+Port McNeill|ymp|br|CA|50.590|-127.086|58|1lc
+Yablochnyy|jablochnyj;jablotsjnyj;randomari;rantomari|1y6|RU|47.152|142.057|75|1la
+Cuba City|craiglaw;cuba;western;yuba|2h3|US|42.606|-90.430|2f|1l3
+Digby|ydg;dygby|1la|CA|44.622|-65.759|34|1l0
+St. Anthony|yay;sentoansoni|1il|CA|51.370|-55.597|4x|1kx
+Yudomari|judomari;yutomari|z7|JP|30.235|130.479|7g|1ki
+Illmensee|il'menzee;ill'menze;ilmenze;yi er men sai|6f|DE|47.862|9.372|8f|1ke
+Yerbogachen|erg;erbogachen;jerbogatsjen|21e|RU|61.280|108.015|6a|1k3
+Yalakdere|merdigoz;yalakdera;yalakderekoy|135|TR|40.606|29.562|8s|1jz
+Yemişli||2ki|TR|37.367|43.077|8s|1jv
+Gimli|ygm;gimali|1be|CA|50.634|-96.991|5a|1jt
+Yimnón|gymno;gymnon|fe|GR|38.440|23.884|8d|1js
+Yanceyville|caswell court house;jansivil;yansyfyl;yansywyl karwlynay shmaly;yynsywyl shmaly kyrwlayna|1k2|US|36.404|-79.336|47|1jo
+Igel|igel';igeli;yi ge er|1v0|DE|49.710|6.555|8f|1jn
+Ińsko|in'sko;ins'ko;nierbarg;norenberg;yin si ke|2go|PL|53.436|15.550|9u|1jm
+Yeyskoye Ukrepleniye|ejskoe ukreplenie|145|RU|46.706|38.612|96|1jk
+Boca de Yuma|boca del yuma;yuma|15k|DO|18.378|-68.609|4t|1jb
+Juodupė|yuodupe|1od|LT|56.087|25.607|9s|1j9
+Yablunytsya|jablonitza;jablunica;jablunicja;yablonitsa|xb|UA|48.317|24.484|8v|1j6
+Páno Defterá|deftera pano;pano dheftera;yukari deftera|1iz|CY|35.078|33.266|6t|1j3
+Yátova|iatova|2de|ES|39.383|-0.800|91|1j2
+Ydes|eidas;hisde;id;yds;yi dai|5y|FR|45.347|2.437|98|1j0
+Bala|y bala|2g2|GB|52.911|-3.597|8z|1iu
+Matagami|ynm;matagamy;mataghamy|1t8|CA|49.750|-77.633|56|1im
+Dingle|an daingean;daingean ui chuis;dingl;dinglis;yn dein|1g3|IE|52.141|-10.269|8n|1il
+Esso|ehsso;onovgai;onovgay;ornovgay;yesso|zo|RU|55.927|158.707|6f|1il
+Jacobsdorf|jakobsdorf;yakobsdorf;jkwbsdwrf;ya ke bu si duo fu|be|DE|52.333|14.350|8f|1ig
+Izeaux|izeaux-aux bois;izo;yi zuo|5y|FR|45.335|5.425|98|1ia
+Uxegney|iksene;juksen'e;uxegny;yu ke sai gai yi|rq|FR|48.197|6.370|98|1i4
+Felipe Yofré|yofre|im|AR|-29.102|-58.338|1n|1i3
+Jaunjelgava|fridrikhshtadt;friedrichstadt;jaunelgava;yaun-yelgava;yaunelgava|xt|LV|56.613|25.083|9b|1hu
+Genisséa|genisea;yenidje;yenidze;yenisaia;yenisea|me|GR|41.062|24.962|8d|1hr
+Seredeyskiy|seredejskij;yermolovo|zn|RU|54.051|35.232|96|1hj
+Youngstown|jangstaun;ywnghstwn;ywngstwwn nyw yark|1ik|US|43.247|-79.050|47|1hd
+Yangjinzhuang||29k|CN|39.885|117.398|78|1h7
+Yorklyn||1pc|US|39.992|-76.646|47|1h4
+Jutrosin|jutrosina;you te luo xin|rv|PL|51.650|17.170|9u|1h0
+Silverstone|sil'verstoun;silverstonas;sylfrstwn;yin shi|nd|GB|52.092|-1.026|8z|1gz
+Yale||1do|US|43.130|-82.798|2o|1gx
+Ýdra|hydra;idhra|5p|GR|37.350|23.466|8d|1gs
+Inta|ina;int;anta;aynta;yin ta|13f|RU|66.032|60.166|96|1gs
+Ully-Saint-Georges|julli-sen-zhorzh;ully;yu li sheng ruo er re|u5|FR|49.279|2.281|98|1gm
+Yashanal||go|MX|16.829|-92.452|40|1gl
+Yeerongpilly||1t9|AU|-27.531|153.009|82|1gk
+Verkhnetulomskiy|verkhnetulomskij;ylae-tuuloma|1g9|RU|68.607|31.796|96|1gh
+Jembke|yan bu ke|18t|DE|52.500|10.767|8f|1ge
+Santiago Yolomécatl|santiago;yolomecatl|1ly|MX|17.472|-97.570|40|1g7
+Yaté-Barrage||0|NC|-22.150|166.883|aw|1fz
+Yamkino|jamkino|1fi|RU|55.921|38.404|96|1ft
+Yasha||go|MX|16.391|-92.069|40|1fq
+Immelborn|imelborn;immel'born;yi mei er bo er en|29g|DE|50.792|10.278|8f|1fo
+Iwonicz-Zdrój|ivonich-zdroj;ivonich-zdruj;ivoniczdroja;iwonicz zdroj;yi wo ni qi-zi de lu yi|1qs|PL|49.563|21.790|9u|1fo
+Urt|ahurti;jurt;liberte;yu er|1l8|FR|43.494|-1.291|98|1fm
+Great Yeldham|yeldham|nd|GB|52.013|0.565|8z|1f8
+Villa Hidalgo|hidalgo;hidalgo yalalag;villa hidalgo yalag;yalalag|1ly|MX|17.184|-96.178|40|1f8
+Verkhniy Dashkesan|verin-karagat;verkh.dashkesan;yuxari daskasan|jz|AZ|40.494|46.072|5q|1f1
+Bourg de Joué-sur-Erdre|ioseium;joue;joue-sur-erdre;yaoued;zhue-sjur-erdr|1oy|FR|47.496|-1.420|98|1ey
+Santa Ana de Yusguare|yusguare|h5|HN|13.301|-87.114|53|1en
+Izernore|izernor;ysernodurum;azyrnwr;yi ze er nuo er|5y|FR|46.214|5.552|98|1em
+Yobain||2i1|MX|21.234|-89.115|3y|1ek
+Yayvantepe|kartmin;katmin|1br|TR|37.301|41.521|8s|1ed
+San José Yocnajab|jocnajab;yocnajab|go|MX|16.254|-92.087|40|1e9
+Yarkoye|bij-su-kovche;jarke;jarkoe|5x|UA|45.691|34.263|9h|1e7
+Jersbek|ye er si bei ke|20y|DE|53.733|10.217|8f|1e4
+Yakovlevo|jakovlevo;mustamaeki;mustamaki;mustamyaki|172|RU|60.294|29.488|96|1e0
+Yesman’|chervone;chervonoye;esman';luzhki|269|UA|51.770|34.067|8v|1e0
+Jünkerath|juenkerath;jinkerat;junkerat;yin ke la te;yunkerato|1v0|DE|50.344|6.581|8f|1dz
+Yabluniv|abluniv;jablonow;jabluniv;yablonov;yablonuv|xb|UA|48.404|24.939|8v|1dy
+Ashcroft|yza;ashkrwft|br|CA|50.724|-121.282|58|1dw
+Sisavan|yengidzha|4k|AM|39.908|44.667|7q|1dt
+IJzendijke|iezendieke;ysendyck|2iz|NL|51.322|3.617|8a|1dl
+Yorktown Heights|underhill|1ik|US|41.271|-73.778|47|1dh
+Ihlienworth|gemeen helmworth;ilienvort;ilinvort;yi lin wo er te|18t|DE|53.733|8.917|8f|1df
+Yèvres|aebura;evr;evra;yi ai fu lei;yywrs|fs|FR|48.211|1.187|98|1de
+Yedisu||9l|TR|39.433|40.534|8s|1d7
+Ágios Geórgios|ayios yeoryios;yiannissa|fg|GR|40.602|22.194|8d|1d3
+Yackandandah||2eh|AU|-36.314|146.840|87|1cz
+Huelgoat|an uhelgoad;juel'goa;yu ai er ge a|bn|FR|48.361|-3.746|98|1cv
+Ytteresse|ala-aehtaevae|1nm|FI|63.622|22.995|8q|1cu
+Juist|jui;jjust;just;yawst;you yi si te|18t|DE|53.678|6.996|8f|1cn
+Itingen|yi ting gen|7w|CH|47.467|7.785|9x|1cm
+Yvré-le-Pôlin|ivre-le-polen;yvre|1oy|FR|47.822|0.156|98|1cj
+Yeghegnut|badal;egegnut;ekhegnut;molla badal;yekheknut|4z|AM|40.089|44.167|7q|1ci
+Mys-Kamennyy|kamennyy;mys-kamennyj;ymk|2hj|RU|68.460|73.590|7p|1ch
+Youngsville||1pc|US|40.781|-75.477|47|1c4
+Innernzell|inerncel;innerncel';innerncell';aynrntsl;yi nei er en ce er|8c|DE|48.852|13.275|8f|1bu
+Ybbsitz|ibzic;yi bu xi ci|18q|AT|47.947|14.892|9r|1bt
+Yustis|yuste|s7|MX|20.582|-100.864|40|1bl
+Manitouwadge|ymg|1mw|CA|49.122|-85.840|56|1bg
+Yaviza|pyv;yavisa|jx|PA|8.158|-77.693|4e|1b8
+Yacolt||2g7|US|45.866|-122.406|3o|1au
+Yonakuni|jonaguni;yonaguni|1mk|JP|24.467|123.000|7g|1as
+Jonen|yue nen|5|CH|47.297|8.393|9x|1ar
+Javené|yaoueneg|bn|FR|48.319|-1.216|98|1aq
+Yealmpton||nd|GB|50.349|-3.999|8z|1al
+Lenox|lenoks;lenuks;linoks;yokun;lnaks masachwst|1cj|US|42.356|-73.285|47|1aj
+Yelyzavethradka|ehlizavetgradka;elizavetgradka;yelisavetgradka;yelizavetgradka|12t|UA|48.804|32.405|8v|1ah
+Youngsville||1pc|US|41.852|-79.319|47|1a9
+Yaltem|yalten|go|MX|16.844|-92.791|40|1a8
+Hudson Bay|yhb|20i|CA|52.850|-102.384|4p|1a5
+Yubileynyy|jubilejnyj|1ph|RU|58.779|57.782|7p|1a0
+Tofino|yaz;tu fen nu|br|CA|49.153|-125.907|58|19z
+Novoselivka|enichioi;enikioj;novosjolovka;novosselivka;yenikueue|1m6|UA|45.676|29.265|8v|19r
+Yoxall||nd|GB|52.767|-1.791|8z|19i
+Øystese|oystese;oysteso|v0|NO|60.388|6.193|97|19e
+Yaxhachen||2i1|MX|20.052|-89.566|3y|19d
+Richmond|mount ephraim;richmont;yokun town;rychmwnd masachwst|1cj|US|42.373|-73.368|47|19c
+Narkevychi|narkevici;yasne|121|UA|49.517|26.642|8v|19b
+Ejido Yucatán|yucatan|6p|MX|32.604|-115.094|55|198
+Arevshat|arevsat;yekan;yekanlar|221|AM|40.653|44.044|7q|193
+Yuxarı Aran|yuxari aran|9e|AZ|39.734|47.655|5q|193
+Ychoux||1l8|FR|44.328|-0.958|98|193
+Yambirno|jambirno;yambirino|1wh|RU|54.123|42.091|96|193
+Yarragon|jarragon|2eh|AU|-38.205|146.061|87|191
+Yertarskiy|ertarskij;jertarskij;yertarkoye;yertarskoye|26f|RU|56.790|64.300|7p|18s
+Yennora||1ii|AU|-33.862|150.969|89|18o
+Yāsūf|yasouf;yaswf|0|PS|32.108|35.238|66|18k
+Yelizavetinka|elizavetinka;jelisawetinka;jelizavetinka;yelizavetinski;yelizavetinskiy|1n6|RU|51.767|59.742|7p|187
+Yanmen|yen-men|vf|CN|27.855|109.740|78|186
+Yaylı|yayli;kavs;kavuz|1br|TR|37.203|40.754|8s|17x
+Yaoshi||vf|CN|26.293|110.789|78|17w
+Yaroomba||1t9|AU|-26.551|153.097|82|17v
+Uchaux|jusho;uchau;achaks;yu shao;yusho|1s4|FR|44.217|4.800|98|17s
+Ucluelet|gioukloulet;juklulet;you ke lu li te;ywklwlt|br|CA|48.942|-125.546|58|17i
+Yzernay||1oy|FR|47.022|-0.703|98|17h
+Järvsö|jaervsoe;jarfso;jarwsw;yarfsw|sw|SE|61.717|16.167|9k|179
+Yea|ia|2eh|AU|-37.211|145.428|87|175
+Yzeures-sur-Creuse|izer sir krez;izer-sjur-krez;yzeures;ke lei si he pan yi ze lei|fs|FR|46.786|0.872|98|172
+Watson Lake|uotson-lejk;yqh|2i2|CA|60.063|-128.709|58|16z
+Antonovo|poljana;poljane;polyana;polyane;yayla-k'oy|28b|BG|43.150|26.167|9j|16v
+Yarrambat||2eh|AU|-37.638|145.135|87|16u
+Yekimovichi|ekimovichi;jekimovitsji|23e|RU|54.113|33.296|96|16m
+Young America (historical)||1e2|US|44.783|-93.914|2f|16i
+Santa María Yucunicoco|santa maria;yacunicoco|1ly|MX|17.238|-97.917|40|15z
+Kotayk’|kotajk;yelgovan|13s|AM|40.278|44.664|7q|15y
+Attawapiskat|yat|1mw|CA|52.928|-82.417|56|15p
+Jagsthausen|jagstauzen;jagstgauzen;jagstkhauzen;ya ge si tao sen;yakusutohauzen|6f|DE|49.311|9.468|8f|15o
+Yallourn North||2eh|AU|-38.161|146.364|87|15g
+Yenda||1ii|AU|-34.245|146.203|89|15c
+Yaprakbaşı|yaprakbasi;bari|l5|TR|37.654|40.546|8s|157
+Jesenwang|ezenvang;jezenvang;ye sen wang;yznwang|8c|DE|48.167|11.133|8f|154
+San Miguel Yuxtepec|san miguel yustepec;yustepec|nx|MX|19.541|-99.713|40|14x
+Zovaber|yaydzhi|13s|AM|40.567|44.790|7q|14u
+Youguzhuang|hsi-lung-ko-chuang|29k|CN|39.906|117.246|78|14u
+Yaurel||0|PR|18.027|-66.057|4l|14s
+Usson-du-Poitou|jusson-dju-puatu;usson;yu song di pu wa tu|1l8|FR|46.278|0.528|98|14g
+Javron-les-Chapelles|zhavron-le-shapel';ya fu long lai sha pei lai|1oy|FR|48.418|-0.337|98|14g
+Huismes|juim;yu yi si mei|fs|FR|47.233|0.251|98|14g
+Yaguacire||ox|HN|14.017|-87.217|53|149
+Gérgeri|yeryeri|iu|GR|35.133|24.950|8d|144
+Yuguzhuang||29k|CN|39.640|117.359|78|142
+Yemtsa|emca;jemtsa|4y|RU|63.073|40.333|96|141
+Yerri||1hu|ES|42.702|-1.938|91|13w
+Uriménil|jurimenij;yu li mo ni|rq|FR|48.101|6.400|98|13n
+Ubachsberg|de berg;ubagsberg;abachsbrg;ywbachsbrg|17n|NL|50.853|5.949|8a|13g
+Charlotte Hall|ye coole springs|1c8|US|38.481|-76.778|47|13g
+Shilo|shilo cfb-bfc;ylo|1be|CA|49.805|-99.632|5a|13f
+Ylämaa|ylaemaa;juljamaa|24j|FI|60.800|28.000|8q|13b
+Askós|jakina;yiakinia|fg|GR|40.751|23.387|8d|132
+Moosonee|musoni;ymo;musuni|1mw|CA|51.279|-80.635|56|131
+Il’ichëvo|il'ichjovo;ilitsjevo;jalkala;yalkala|172|RU|60.268|29.752|96|12w
+Üxheim|ikskhajm;uxheim-ahutte;yu ke si hai mu|1v0|DE|50.350|6.750|8f|12v
+Akrolímni|golo selo;golo-selo;gymna;yimna|fg|GR|40.680|22.265|8d|12u
+Yahualica|yahualca|uo|MX|20.954|-98.380|40|12u
+Jicayán de Tovar|xicayan;xicayan de tovar;yxicayan|sh|MX|17.127|-98.236|40|12t
+Yataity del Norte||1zb|PY|-24.833|-56.350|1y|12o
+Jieznas|eznas;iyeznas;jeznas;jezno;yeznas|10z|LT|54.599|24.176|9s|12m
+Yosphí||1ta|MX|20.171|-99.952|40|12i
+Yaroslavka|iaroslava;jaroslava;jaroslavka;ya luo si la fu ka|1m6|UA|46.076|29.872|8v|128
+Yébleron||1jt|FR|49.633|0.537|98|126
+Krithiá|bogorodica;krithea;yeni-koi|fg|GR|40.842|22.983|8d|126
+Yemelyanovka|dzhajtamgaly;emel'janovka;omeljanivka|5x|UA|45.533|34.896|9h|126
+Yatunpu|ya-t'un-pao;yatunbu;yatunpu xiang|vf|CN|26.155|109.627|78|122
+Yalding||nd|GB|51.224|0.429|8z|11x
+Yalaha|yallaha|ot|US|28.739|-81.809|47|11w
+Yetla||sh|MX|16.994|-100.003|40|11v
+Yungaburra||1t9|AU|-17.271|145.583|82|11p
+Jussy|jussy ge;jussy i sveits;zhjussi;jushi;yue xi|q6|CH|46.236|6.267|9x|11o
+Yaoshi|yao-shang;yao-shih|vf|CN|27.639|109.530|78|11i
+Sámi|aigialos;aiyialos;gialos;samos;yialos|wt|GR|38.251|20.647|8d|11f
+Yeraskhahun|erasxahun;kuru-araz;yeraskhaun|4z|AM|40.072|44.219|7q|11e
+Irsee|irze;irzee;irzey;iruze;yi er sai|8c|DE|47.908|10.572|8f|11d
+Yatala||1t9|AU|-27.717|153.217|82|112
+Yermolino|ermolino;opytnoye khozyaystvo yermolino|1fi|RU|56.149|37.491|96|112
+Yates Center|bath;chellis;kalida|106|US|37.881|-95.733|2f|10z
+Uintah|east weber;easton;juinta;uinta;you yin ta|2ct|US|41.144|-111.923|2n|10w
+Young Harris|jang kharis;mctyeire;yang harys jwrjya;yanga hyaris;ywngh harys|q7|US|34.933|-83.847|47|10t
+Irrel|irel;irrel';iareru;yi lei er|1v0|DE|49.845|6.457|8f|10s
+Geráki|gerakion;ybraki;yeraki;yerakion|1p4|GR|36.992|22.707|8d|10r
+Pangnirtung|pangnirtang;yxp;png nrtng nnawt|1ll|CA|66.146|-65.700|4f|10o
+Dawson City|altepetl dawson;dawson;douson;douson-siti;yda|2i2|CA|64.060|-139.433|2l|10n
+Yahil’nytsya|jagel'nica;jagielnica;jagil'nicja;yagel'nitsa;yagielnitsa|295|UA|48.942|25.744|8v|10i
+Ifta|yi fu ta|29g|DE|51.067|10.183|8f|10d
+Kugluktuk|coppermine;yco;kg lk tk nnawt;ku ge lu ke tu ke|1ll|CA|67.827|-115.096|29|106
+Nyaungshwe|n'onshueh;nyaung shwe;yawnghwe|1b5|MM|20.661|96.934|7o|104
+Yushkozero|jushkozero;jusjkozero;jyskyjaervi;jyskyjarvi|1ur|RU|64.752|32.103|96|104
+Géfyra|yefira|1p4|GR|36.687|23.035|8d|103
+Gerakaroú|yerakarou|fg|GR|40.627|23.216|8d|zx
+Yenipazar|kirka|9j|TR|40.178|30.520|8s|zx
+Daixi|tai-hsi;yang-k'ou|p4|CN|26.813|119.114|78|zu
+Yonghe|yonghecun|29k|CN|39.075|117.476|78|zq
+Yibeljoj||go|MX|16.957|-92.504|40|zq
+Yerazgavors|aralykh;erazgavors|221|AM|40.695|43.747|7q|zp
+Chalkiádes|khalkiadhes;yeorgousioi|ni|GR|39.160|20.933|8d|zo
+Santiago Yogana|yogana|1ly|MX|16.461|-96.788|40|zo
+Jerxheim|jerkskhajm;ye er ke si hai mu|18t|DE|52.082|10.898|8f|zj
+Yukarı Taşyalak|yukari tasyalak|2kh|TR|36.963|40.132|8s|z8
+Strai|ytre strai|2eb|NO|58.189|7.928|97|z6
+Susitna North|y census designated place|2n|US|62.161|-149.851|1h|z0
+Yetla de Juárez||1ly|MX|17.666|-97.991|40|yy
+Enisala|yeni sala|2bj|RO|44.880|28.819|8i|yy
+Janneyrias|zhannejrja;zhanner'jas;ya nei li a|5y|FR|45.752|5.113|98|yu
+Santiago Yosondúa|santiago;yosondua;yosonoua|1ly|MX|16.876|-97.576|40|yu
+Yamachiche|yamashysh kbk|1t8|CA|46.267|-72.832|56|yg
+Yoogali||1ii|AU|-34.299|146.084|89|yc
+Yarove|diulmeni;djul'men';gjulmjan;jarove;jarovoe|1m6|UA|46.045|29.096|8v|ya
+Ygos-Saint-Saturnin|ygos|1l8|FR|43.977|-0.738|98|xz
+Yale||1ml|US|36.114|-96.699|2f|xz
+Yeghegnavan|egegnavan;ekhegnavan;shidlu|4k|AM|39.839|44.620|7q|xx
+Youngsville|pacific|1k2|US|36.025|-78.474|47|xt
+Yutan||1i1|US|41.245|-96.397|2f|xo
+Jimramov|ingrowitz;yi mu la mo fu|141|CZ|49.637|16.226|9a|xj
+Verkhniy Yasenov|jasienow;verkhnij jasenov;yasenuv gurny|xb|UA|48.162|24.945|8v|xh
+Yëlkino|elkino;jelkino;jolkino|26f|RU|58.692|59.832|7p|xc
+Uzein|juzen;usenh;yu zan|1l8|FR|43.400|-0.433|98|x1
+Yamaranguila||wr|HN|14.283|-88.250|53|wz
+Yaropolets|jaropolec;jaropolets|1fi|RU|56.133|35.833|96|ww
+Yorkshire|yorkshire corners|1ik|US|42.530|-78.473|47|ws
+Red Lake|yrl|1mw|CA|51.067|-93.734|5a|wp
+Union Springs|junion springs;ywnyn sprngz nyw yark;ywnywn sbrynghz|1ik|US|42.840|-76.693|47|wn
+Fáros|gerali;pharos;yerali;yeralion|fe|GR|38.400|23.623|8d|wj
+Yetlancingo||sh|MX|17.721|-99.115|40|wh
+Yellville|jelvil;shawneetown;yelbhila;ylfyl;ylwyl|4w|US|36.226|-92.685|2f|wh
+Yedrovo|edrovo;jedrovo;jedrowo|1lc|RU|57.913|33.620|96|we
+Rivers|yyi|1be|CA|50.031|-100.240|5a|wd
+Işıklar|isiklar;yusufharabasi|2kh|TR|36.994|40.126|8s|wc
+Jevišovice|jevishovice;ye wei shao wei cai|yc|CZ|48.987|15.990|9a|wa
+Isques|isk;askywys;yi si ke|u5|FR|50.674|1.654|98|wa
+Yeghegnut|egegnut;ekheknut;kamyshkut;yegegnut;yekhegnut|18i|AM|40.903|44.632|7q|w2
+Yainville|envil';yynwyl|1jt|FR|49.454|0.829|98|vy
+Ysper|isper;yspertal|18q|AT|48.289|15.061|9r|vx
+Yaxcopoil|yaxcopeel|2i1|MX|20.745|-89.722|3y|vx
+Haines Junction|yht|2i2|CA|60.752|-137.511|59|vw
+Yutanduchi de Guerrero|yutandachi;yutanduchi|1ly|MX|17.040|-97.298|40|vw
+Yerrinbool||1ii|AU|-34.369|150.538|89|vu
+Bulutlu|yalintas|2kh|TR|36.736|39.394|8s|vu
+Yangtou|yang-t'ou-ssu|sj|CN|27.689|109.414|78|vt
+Insingen|inzingen;injingen;yin xin gen|8c|DE|49.300|10.167|8f|vs
+Yegros||d7|PY|-26.450|-56.400|1y|vo
+Jenaz|enac;gianatsch;ye na ci|rt|CH|46.929|9.713|9x|ve
+Yves||1l8|FR|46.019|-1.048|98|vc
+Ippesheim|ipeskhajm;ippesgajm;ippeskhajm;yi pei si hai mu|8c|DE|49.602|10.226|8f|v9
+Youyupu|yu-yu-p'u;you yu pu|sj|CN|27.552|109.135|78|v8
+Yvignac-la-Tour|ivin'jak-la-tur;ivinieg;yi wei ni ya ke la tu|bn|FR|48.350|-2.183|98|v8
+Saint-Yan|syt;yan-l'arconce|b6|FR|46.411|4.039|98|uw
+Yerbabuena||1z6|MX|21.686|-100.767|40|uu
+Yecapixteca||1fd|MX|18.882|-98.903|40|uu
+Gjoa Haven|uqsuqtuuq;yhk|1ll|CA|68.626|-95.878|29|ut
+Yaganiza|san pablo;san pablo yaganiza|1ly|MX|17.145|-96.230|40|us
+Yetminster||nd|GB|50.896|-2.580|8z|up
+Yaruchel||1m4|HN|14.533|-88.817|53|up
+Yeniköy|haraberes;harabresik;kharabreshik|2ki|TR|37.271|42.425|8s|uo
+Yaren|giaren;inu;jarehn;jaren;jarena|2hq|NR|-0.551|166.925|at|uk
+Łyszkowice|lyszkowice|2kd|PL|51.986|19.907|9u|uk
+Łysomice|lysomice|14u|PL|53.086|18.620|9u|uk
+Yedogon|edogon;jedogon|21e|RU|54.255|100.239|6a|uk
+Yenipınar|yenipinar;asagi keferzo;ashagy-keferzo|86|TR|37.843|41.301|8s|uk
+Provatás|geni kioi;genikio;neochori;yenikoi|fg|GR|41.068|23.390|8d|uj
+Jameln|jamel'n;jmln;ya mei er en;yamln|18t|DE|53.050|11.083|8f|uf
+Yamhill|north yamhill|1n4|US|45.342|-123.187|3o|ue
+Yarravel||1ii|AU|-31.043|152.762|89|ud
+Narganá|ngn;rio diablo;rio diablo village;yandup|sn|PA|9.444|-78.587|4e|ua
+Jühnde|juehnde;barlissen;jinde;junde;yu he en de|18t|DE|51.467|9.800|8f|u6
+Yarrow Point|yarrow|2g7|US|47.646|-122.217|3o|u1
+Salluit|ysw|1t8|CA|62.204|-75.643|56|tv
+Yanishpole|jaenispelto;jaenispuoli;janishpole;janisjpole;yanezh-pole|1ur|RU|62.111|34.270|96|tp
+Irvillac|irvijak;irvilhag;irvillak;yi er wei la ke|bn|FR|48.370|-4.212|98|tk
+Ymare||1jt|FR|49.351|1.179|98|tg
+Delevan|yorkshire center|1ik|US|42.489|-78.481|47|te
+Uzemain|juzmen;yu ze man|rq|FR|48.086|6.344|98|tb
+Yoncalla||1n4|US|43.598|-123.283|3o|t9
+Hornepayne|yhn|1mw|CA|49.215|-84.776|56|t6
+Yeagertown||1pc|US|40.643|-77.581|47|t6
+Imsbach|imsbakh;yi mu si ba he|1v0|DE|49.583|7.883|8f|t5
+Xagacía|santo domingo xagacia;yagacia|1ly|MX|17.154|-96.268|40|t3
+Yeghegis|alagyaz;alayaz;artabuynk;egegis;erdapin|2dx|AM|39.872|45.350|7q|t1
+Yarraman||1t9|AU|-26.842|151.981|82|t1
+Yopi||1sb|MX|19.827|-97.380|40|t1
+Yorkville||1mg|US|40.155|-80.710|47|t0
+Yport|ipor|1jt|FR|49.737|0.315|98|sx
+Santiago Yancuictlalpan|yancuitlalpan|1sb|MX|20.061|-97.472|40|sx
+Youx||5y|FR|46.145|2.799|98|sw
+Hiersac|ersak;jersak;ye er sa ke|1l8|FR|45.669|0.004|98|st
+Överkalix|oeverkalix;ylikainuu|1ju|SE|66.328|22.844|9k|ss
+Yosemite Valley|yosemite valley cdp|dj|US|37.741|-119.578|3o|sr
+Yallingup|yallingup caves|2gs|AU|-33.646|115.035|88|sq
+Jaunpils|jaunpils muiza;yaunpils|xu|LV|56.731|23.012|9b|sl
+Norman Wells|norman-uehls;yvq|1l5|CA|65.282|-126.833|5c|sj
+Igon|aigon;yi gong|1l8|FR|43.160|-0.232|98|si
+Verkhniye Osel’ki|verkhnie osel'ki;ylae osselki|172|RU|60.249|30.449|96|si
+Youlgreave||nd|GB|53.174|-1.690|8z|sa
+Clyde River|ycy|1ll|CA|70.472|-68.590|3g|s9
+Yoe||1pc|US|39.909|-76.637|47|s3
+Yinliu||29k|CN|39.983|117.396|78|rz
+Maysville|cross roads;youngs;youngs cross roads|1k2|US|34.905|-77.231|47|rw
+Santo Domingo Yanhuitlán|santo domingo;yanhuitlan|1ly|MX|17.529|-97.343|40|ru
+Yarkoye Pole|jarke pole;jarkoe pole|5x|UA|45.613|34.318|9h|qc
+Yarmouth|jarmut;yarmouth pa isle of wight;yameoseu;yarmwth jzyrh wayt|nd|GB|50.705|-1.499|8z|pc
+Yermakovo|ermakove;ermakovo;totaj|5x|UA|45.854|34.486|9h|p9
+San Carlos Yautepec|san carlos;yautepec|1ly|MX|16.497|-96.106|40|og
+Trashigang|benkar;tashi gang dzong;tashigang;yon|2as|BT|27.333|91.554|7f|o8
+Magdalena Yodocono de Porfirio Díaz|yadocono de porfirio diaz;yodocono;yodocono de porfirio diaz|1ly|MX|17.385|-97.355|40|o6
+San Juan Yaee|san juan yae;yae|1ly|MX|17.430|-96.284|40|mk
+Irdning|yi er de ning|25l|AT|47.505|14.102|9r|m2
+San Pedro Yólox|san pedro;yolox|1ly|MX|17.589|-96.552|40|l7
+Yasnopolyanskoye|jasnopoljans'ke;jasnopoljanskoe|5x|UA|45.941|34.353|9h|k3
+Wick|y wig|2g2|GB|51.439|-3.549|8z|je
+New Quay|y cei newydd|2g2|GB|52.215|-4.359|8z|ja
+Inez|ajnez;eden;anyz;aynz kntaky;yi nei ci|11f|US|37.866|-82.539|47|j0
+Wernstein am Inn|vernshtajn-na-inne;wernstein;yin he pan wei en shi tai yin|2cj|AT|48.508|13.461|9r|hx
+San Bartolo Yautepec|san bartolo;yautepec|1ly|MX|16.429|-95.974|40|h2
+Eureka|eue;jurika;awryka;you li ka;ywrka nwada|1ia|US|39.513|-115.961|3o|gy
+Illano|eilao;il'jano;ayanw;ayyanw;yi li ya nuo|0|ES|43.334|-6.866|91|fp
+Göstling an der Ybbs|goestling an der ybbs;gjostling-an-der-ibs;gostling;ibstajnbakh;yi bu si he pan ge shi te ling|18q|AT|47.807|14.938|9r|fg
+Yucuita|san juan yucuita|1ly|MX|17.511|-97.270|40|ed
+Yebra|aebura|eu|ES|40.357|-2.966|91|eb
+Santa María Yavesía|yavesia|1ly|MX|17.235|-96.431|40|c8
+Irschen|irshen;yi er shen|em|AT|46.757|13.025|9r|by
+San Andrés Yaá|yaa|1ly|MX|17.293|-96.154|40|bx
+San Juan Yatzona|yatzona|1ly|MX|17.402|-96.169|40|bw
+Yalina|santa maria;santa maria yalina|1ly|MX|17.240|-96.262|40|9u
+Yecla de Yeltes|yecla|19n|ES|40.959|-6.489|91|97
+San Pedro Mártir Yucuxaco|yucuxaca;yucuxaco|1ly|MX|17.432|-97.611|40|7o
+Koloni|yolustu|1og|CY|34.749|32.466|6t|7c
+Yesa||1hu|ES|42.620|-1.204|91|77
+Santa María Yucuhiti|san juan;san juan jucuita;san juan yucuita;santa maria yuchiti;yucuite|1ly|MX|17.019|-97.770|40|70
+La Yesa|la iesa;yesa|2de|ES|39.883|-0.950|91|6y
+Yebes||eu|ES|40.532|-3.108|91|6u
+Yanguas de Eresma||19n|ES|41.072|-4.239|91|5m
+Yaroslavichi|jaroslavichi;vil'hal;vilhala|172|RU|60.493|34.508|96|5k
+Yorktown|jorktaun;yorktown i virginia;yokeutaun;yokutaun;yue ke zhen|2ex|US|37.239|-76.510|47|5f
+Oberhofen am Irrsee|oberhofen;oberkhofen-am-irrzee;oberkhofen-am-irze;yi er hu pan shang huo fen|2cj|AT|47.950|13.300|9r|4t
+Yatzachi|san baltasar yatzachi el bajo;san baltazar yatzachi el bajo;yatzachi el bajo|1ly|MX|17.226|-96.221|40|4q
+Yape||n8|PA|8.098|-77.598|4e|4q
+Yebra de Basa|aebura|4i|ES|42.486|-0.282|91|4l
+Hiendelaencina|endelaensina;iendelaehnsina;yan de lai en xi na|eu|ES|41.084|-3.003|91|3z
+Yanguas|janguas;jangvas;yangua;yi an gua si|19n|ES|42.102|-2.340|91|3l
+Yélamos de Arriba||eu|ES|40.640|-2.843|91|3b
+Yélamos de Abajo||eu|ES|40.631|-2.858|91|29
+Yésero||4i|ES|42.619|-0.250|91|24
+Yelo||19n|ES|41.217|-2.517|91|1l
+Hinojosa del Campo|hinojosa de campo;inokhosa-del'-kampo;hynkhsa dl kampw;yi nuo huo sa de er kan bo|19n|ES|41.738|-2.099|91|14
+Yémeda||eu|ES|39.767|-1.717|91|q
+Yaḩyá Khēl|ya khel;yahya kheyl;yahyakhel;yakh'yakheyl';yehyakhel|1o7|AF|32.937|68.646|6e|0
+‘Alāqahdārī Yōsuf Khēl|alakadari-yusufkheyl';yosuf khel|1o7|AF|33.052|68.650|6e|0
+Ujmisht|mem;ujmishte;ujmishte e gurit;ujmishti;ymishte-e gurit|14i|AL|41.908|20.347|9m|0
+Ituzaingó|aytwsayngw;yi tu sa yin ge|0|AR|-34.658|-58.663|1l|0
+Iruya|yi lu ya|1yf|AR|-22.792|-65.217|1s|0
+Asen|yurenlii;yurenliy|258|BG|42.650|25.200|9j|0
+Yamparáez|yamparaes;yamprayz|hf|BO|-19.189|-65.123|3m|0
+Yel’sk|el'sk;elsk;jelsk;jelskas;karalin|qz|BY|51.814|29.152|94|0
+Gamèti|rae lakes;yra|1l5|CA|64.112|-117.353|5c|0
+Yakassé-Attobrou|yakasse|169|CI|6.182|-3.651|0|0
+Yuhu|erh-yuan;eryuan;lan-ch'iung;lang-ch'iung;langkiunghsien|2i4|CN|26.107|99.983|78|0
+Yopurga|jopurga;jupoga;yo-p'u-hu;yopurgha;yueh-p'u-hu|2hc|CN|39.239|76.764|7j|0
+Yanduo|ch'a-ya;ch'a-ya-hsien;chagyab co;chaya xian;ma-kung|2hd|CN|30.657|97.573|78|0
+Xarsingma|chomo;hsia-ssu-ma;shasima;xiasima;ya-tung|2hd|CN|27.494|88.953|78|0
+Shimen|shih-men-chen;shih-men-ching;shimenzhen;yun-lung;yun-lung-hsien|2i4|CN|25.895|99.429|78|0
+Pingyuan|chao-kou;tung-fang-hung-kung-she;ying-chiang;ying-chiang-hsien;yingjiang|2i4|CN|24.736|97.914|78|0
+Laojie|ch'u-t'ung-chieh;ch'u-tung;chiu-ch'eng;kuting;yongping|2i4|CN|25.448|99.556|78|0
+Dedang|chen-k'ang;te-tang;te-tang-chen;yongde;yung-te|2i4|CN|24.012|99.240|78|0
+Youdian|changning;yu-tien;yu-tien-hsien-tso;you dian|2i4|CN|24.829|99.592|78|0
+Yumen|yu-men;yu-men-chen;yu-men-hsien;yumen shi;yumen zhen|pr|CN|40.283|97.200|78|0
+Yuli|ha-la-k'u-mu;ha-la-k'u-mu-hsin-ch'eng;hsin-p'ing;k'ung-ch'i;kara-kum|2hc|CN|41.337|86.257|7j|0
+Yuanquan|an-hsi;an-hsi-hsien;ansi;ansi xian;anxi|pr|CN|40.500|95.800|7j|0
+Yining|ghulja;gulja;i-li;i-ning;i-ning-hsien|2hc|CN|43.978|81.518|7j|0
+Yanqi|ha-la-sha-erh;k'a-la-sha-erh;k'o-la-sha-erh;kara-schahr;karachahr|2hc|CN|42.062|86.566|7j|0
+Yili|i-li ti-ch'u;ili diqu;yili hasake zizhizhou;yi li;yi li ha sa ke zi zhi zhou|2hc|CN|43.900|81.350|7j|0
+Xindu|xindu jiedao;yandu;yandu qu;xin dou;xin dou jie dao|27o|CN|33.340|120.146|78|0
+Yushan|yushan jiedao;yushan qu;yu shan;yu shan jie dao;yu shan qu|3s|CN|31.673|118.485|78|0
+Zhongduo|yu-yang;yu-yang-hsien;yuyangchow;zhongduo zhen;zhong duo|h7|CN|28.847|108.764|78|0
+Zhangcheng|inghok;inghokhsien;ingtao;intaihsien;yongtai|p4|CN|25.847|118.937|78|0
+Yuzhong Chengguanzhen|chin;chin-ch'eng;yu-chung;yu-chung-hsien;yuzhong|pr|CN|35.843|104.112|78|0
+Yuyue|chia-yu;chia-yu-hsien;jiayu;kiayu;kiayuhsien|vc|CN|30.018|113.963|78|0
+Xiushui|xiushui zhen;yu;yu xian;yu-hsien;yuhsie|21s|CN|38.104|113.389|78|0
+Yuxi|daozhen;t'u-ch'i-ch'ang;tao-chen;tao-chen-hsien;tukichang|sj|CN|28.889|107.594|78|0
+Yutian|yu-t'ien;yu-t'ien-ch'eng-kuan;yu-t'ien-hsien;yu tian|ub|CN|39.879|117.739|78|0
+Jicheng|jicheng zhen;yu-she-hsien;yushe;yushe xian;yuyshe|21s|CN|37.064|112.958|78|0
+Yuping|ching-pien;p'ing-pien;p'ing-pien-hsien;tahotzu;tsingpien|2i4|CN|22.977|103.711|78|0
+Yunxian Chengguanzhen|yun;yun-hsien;yun-yang;yun-yang-fu;yunxian|vc|CN|32.831|110.809|78|0
+Aihua|yun;yun-ch'eng-chen;yun-hsien;yunchow;yunxian|2i4|CN|24.417|100.100|78|0
+Yunxixian Chengguanzhen|yun-hsi;yun-hsi-hsien;yunsi;yunsi-hsien;yunxi|vc|CN|32.983|110.423|78|0
+Yunxi|yan'tin;yanting;yen-t'ing;yen-t'ing-hsien;yun xi|22c|CN|31.226|105.386|78|0
+Yunxi|yun-hsi;yunxi qu;yun xi;yun xi qu|vf|CN|29.473|113.246|78|0
+Yunling|yin-siao-ting;yun-hsiao;yunsiao;yunxiao;yun ling|p4|CN|23.954|117.336|78|0
+Yunhe|hao-ch'ing;hao-ch'ing-hsien;heqing;ho-ch'ing;hoking|2i4|CN|26.525|100.198|78|0
+Yuncheng|yun-ch'eng-hsien;yungchenghsien;yun cheng|21q|CN|35.598|115.935|78|0
+Yujin|chien-wei;chien-wei-hsien;kienwei;kienwei-hsien;qianwei|22c|CN|29.209|103.946|78|0
+Yueyang|an-tse;an-tse-ch'eng;an-tse-hsien;chiu-an-tse;gu xian|21s|CN|36.290|111.915|78|0
+Yuecheng|yueh-ch'un;yueh-chien;yueh-hsi;yueh-sui;yueh-sui-hsien|22c|CN|28.642|102.509|78|0
+Jiulong|iochi;yo-ch'ih;yochih-hsien;yuechi;yueh-ch'ih|22c|CN|30.536|106.437|78|0
+Yuanshan|lianping xian;lien-p'ing;lien-p'ing-hsien;lin-ping;linping-hsien|s8|CN|24.370|114.490|78|0
+Yuanmou|ma-chieh;makai;yua;yanma;yuanma|2i4|CN|25.706|101.869|78|0
+Yuanling|ch'en-chou;shenchow;shenchowfu;yuan-ling-hsien;yuanling xian|vf|CN|28.449|110.402|78|0
+Yuanjiazhuang|fo-p'ing-hsien;foping;foping xian;yuan-chia-chuang;yuanjiazhuang zhen|21i|CN|33.523|107.983|78|0
+Yuanba|yuan ba|22c|CN|32.326|105.962|78|0
+Youxian Chengguanzhen|you xian;youxian;yu;yu-hsien;yu-hsien-ch'eng|vf|CN|26.992|113.361|78|0
+Youxi Chengguanzhen|youxi;yu-ch'i;yu-ch'i-hsien;yu-ch'i-hsien-ch'eng;yu-hsi|p4|CN|26.174|118.179|78|0
+Yongxing Chengguanzhen|yongxing;yongxing xian;yung-hsin;yung-hsing;yung-hsing-hsien|vf|CN|26.124|113.129|78|0
+Yongqing|ch'ing-shui;ch'ing-shui-hsien;qingshui;qingshui xian;tsinshuy|pr|CN|34.748|106.127|78|0
+Yongning|t'ung-ku;t'ung-ku-hsien;tonggu xian;tung-k'ou;tungkuting|ya|CN|28.524|114.366|78|0
+Zhihe|yonghe;yonghe xian;yung-ho;yung-ho-hsien;yung-ho-hsien-ch'eng|21s|CN|36.780|110.640|78|0
+Yongfu|yung-fu;yung-fu-chen;yung-fu-hsien;yong fu|s9|CN|25.004|109.982|78|0
+Yongding|chu-chueh;chuchih;chucho;yongren;yung-jen|2i4|CN|26.041|101.686|78|0
+Yongding|fu-min-hsien;yong ding|2i4|CN|25.199|102.462|78|0
+Yongdeng Chengguanzhen|p'ing-fan;pinfan';pingfanhsien;yongdeng;yongdeng xian|pr|CN|36.734|103.259|78|0
+Taocheng|yongchun;yung-ch'un;yung-ch'un-hsien;tao cheng|p4|CN|25.312|118.301|78|0
+Yongchang Chengguanzhen|yongchang;yongchang xian;yunchan;yung-ch'ang;yung-ch'ang-hsien|pr|CN|38.271|102.020|78|0
+Yongbei|yongsheng;yung-pei;yung-shen;yung-sheng;yung-sheng-chen|2i4|CN|26.646|100.781|78|0
+Yong’an|feng-chieh;feng-chieh-hsien;feng-chien;fengjie xian;fengkieh|h7|CN|31.021|109.459|78|0
+Yong’an|yong'an shi;yuang an;yung-an;yung-an-hsien;yong an|p4|CN|25.980|117.364|78|0
+Yizhang Chengguanzhen|i-chang;i-chang-hsien;ichung;yizhang;yi zhang cheng guan zhen|vf|CN|25.383|112.979|78|0
+Yiyang Chengguanzhen|i-yang;i-yang-hsien;yiang;yiyang;yi yang cheng guan zhen|ug|CN|34.511|112.162|78|0
+Yitiaoshan|ching-t'ai;hung-shui;i-t'iao-shan;ityaoshan';jingtai|pr|CN|37.153|104.062|78|0
+Yisuhe|i-su-ho;yi su he|vf|CN|27.765|112.927|78|0
+Yishi|i-shih;i-shih-ch'eng;i-shih-chen;i-shih-hsien;ishi|21s|CN|35.165|110.746|78|0
+Yishan|dayishan;guanyun xian;kuan-yun;kuan-yun-hsien;ta-i-shan|27o|CN|34.299|119.254|78|0
+Yisa|honghe;hung-ho;i-sa;i-sa-chen;yisa zhen|2i4|CN|23.332|102.447|78|0
+Yinying|jiao qu;lao-hu-kou;shang-yin-ying;yangquan jiaoqu;yinying zhen|21s|CN|37.937|113.558|78|0
+Eling|yin-chiang;yin-chiang-hsien;yinjiang;yinkiang-hsien;e ling|sj|CN|28.000|108.401|78|0
+Yining|hsiu-shui;hsiu-shui-hsien;i-ning;i-ning-chen;iningchow|ya|CN|29.036|114.564|78|0
+Yingxian|insyan';jincheng;jincheng zhen;ying;ying xian|21s|CN|39.559|113.186|78|0
+Yinggen|ch'iung-chung;qiongzhong;ying-ken;ying-ken-chen;ying-ken-p'u|tc|CN|19.038|109.840|78|0
+Yingcheng|ying-te;ying-te-hsien;yingde;yingtak;yingtak-hsien|s8|CN|24.166|113.413|78|0
+Yijing|cheng qu;i-ching;i-ching-chen;yijing jiedao;yi jing|21s|CN|37.836|113.602|78|0
+Yichuan Chengguanzhen|fu-tien;i-ch'uan;i-ch'uan-hsien;nan'fudyan;nan-fu-tien|ug|CN|34.420|112.419|78|0
+Tangxing|i-ch'eng;i-ch'eng-hsien;tangxing zhen;yicheng;yicheng xian|21s|CN|35.745|111.699|78|0
+Yezhou|chien-shih;chien-shih-hsien;jianshi;jianshi xian;kien-shih|vc|CN|30.604|109.723|78|0
+Kunyang|kunyang zhen;shesyan;yeh;yeh-hsien;yexian|ug|CN|33.620|113.345|78|0
+Yaozhou|yao;yao-hsien;yao-hsien-ch'eng;yaochow;yaochzhou|21i|CN|34.905|108.970|78|0
+Yaohua|qixia qu;yaohua jiedao;yaohuamen;qi xia qu;yao hua|27o|CN|32.122|118.872|78|0
+Yaodu|chih-te;dongzhi;tung-chih;yao-tu;yao-tu-chen|3s|CN|30.100|117.017|78|0
+Yantan|yen-t'an;yan tan|22c|CN|29.274|104.874|78|0
+Yansi|an-ssu;huizhou;huizhou qu;yansi zhen;yen-ssu|3s|CN|29.824|118.338|78|0
+Anling|yanling;yen-ling;yen-ling-hsien;an ling|ug|CN|34.109|114.170|78|0
+Yanling|wei-yuan-hsien;weiyuan;yan ling|22c|CN|29.531|104.661|78|0
+Yankou|wusheng;yen-k'ou;yen-k'ou-ch'ang;yen-k'ou-chen;yan kou|22c|CN|30.351|106.287|78|0
+Yanjing|pai-yen-ching;yanyuan;yen-ching;yen-ching-hsiang;yen-yuan|22c|CN|27.427|101.510|78|0
+Yanjin Chengguanzhen|yanjin;yen-chin;yen-ching;yen-ching-hsien;yan jin cheng guan zhen|ug|CN|35.141|114.188|78|0
+Yanjing|lao-ya-kuan;lao-ya-t'an;yanjin;yanjin xian;yen-chin|2i4|CN|28.082|104.195|78|0
+Yangxin|yang-hsin;yang-hsin-hsien;yang-hsin-hsien-ch'eng;yangsin;yangsinhsien|21q|CN|37.645|117.577|78|0
+Yuanyang Chengguanzhen|po-lang;yang-wu-hsien;yangwu;yuanyang;yuan yang cheng guan zhen|ug|CN|35.052|113.964|78|0
+Yangpu|yang pu|21r|CN|31.262|121.519|78|0
+Yangling|yang-ling-chen;yangling qu;yang ling;yang ling qu|21i|CN|34.272|108.079|78|0
+Yanghe|yang-ho;yang-ho-pao;yongning;yongning xian;yung-ning|1j7|CN|38.279|106.248|78|0
+Yangcheng|fengcheng;fengcheng zhen;yang-ch'eng-hsien;yangcheng xian;feng cheng|21s|CN|35.492|112.404|78|0
+Huamachi|chiu-yen-ch'ih;hua-ma-ch'ih;yanchi;yanchi xian;yen-ch'ih|1j7|CN|37.785|107.403|78|0
+Yancheng|ch'i-ho;qihe;yancheng jiedao;yen-ch'eng;yen-ch'eng-chen|21q|CN|36.799|116.744|78|0
+Yancheng Chengguanzhen|yancheng;yen-ch'eng;yen-ch'eng-hsien;yen-hsien;yan cheng cheng guan zhen|ug|CN|33.585|113.987|78|0
+Yacha|bach sia;baisha;baisha lizu zizhixian;pai-sha;pai-sha-hsien|tc|CN|19.231|109.448|78|0
+Yucheng|ya'an;ya-an-hsien;ya-an-shih;ya-chou;yachow|22c|CN|29.985|102.999|78|0
+Xuyong|hsu-yung;hsu-yung-hsien;suyung;suyung-hsien;yongning|22c|CN|28.170|105.435|78|0
+Xuyang|jung;jung-hsien;rongxian;yung-hsien;xu yang|22c|CN|29.459|104.419|78|0
+Suohe|hsing-yang;jung-yang;jung-yang-hsien;xingyang;ying-yang|ug|CN|34.787|113.358|78|0
+Xingguo|hingkwo-fu;hingkwochow;hsin-yang;hsing-kou;yang-hsin|vc|CN|29.923|115.302|78|0
+Yaofeng|hsia-chen;hsia-hsien;hsia-hsien-ch'eng;siahsien;xia xian|21s|CN|35.139|111.212|78|0
+Xiaoxita|hsiao-hsi-t'a;hsiao-hsi-t'a-shih;i-ch'ang;xiaoxita jiedao;yichang|vc|CN|30.771|111.321|78|0
+Yancheng|uchzhay;wu-chai;wu-chai-hsien;wu-chia;wuzhai|21s|CN|38.915|111.869|78|0
+Yakou|wugang;yakou jiedao;ya kou;ya kou jie dao|ug|CN|33.296|113.524|78|0
+Wenquan|ying-hsien;ying-shan-hsien;yingshan;wen quan|vc|CN|30.849|115.699|78|0
+Weishi Chengguanzhen|wei-shih;wei-shih-hsien;weishi;yu-shih;wei shi cheng guan zhen|ug|CN|34.414|114.187|78|0
+Yuhai|t'ung-hsin;t'ung-hsin-ch'eng;t'ung-hsin-hsien;tongxin;tongxin xian|1j7|CN|36.981|105.906|78|0
+Tiantang|ya-ch'ien;ya-ch'ien-chen;yaqian;yueh-hsi;yuexi|3s|CN|30.850|116.350|78|0
+Taocheng|daxin;ta-hsin;yang-li;yang-li-hsien;tao cheng|s9|CN|22.879|107.156|78|0
+Shuangjiang|shuang-chiang;shuang-chiang-chen;shuangjiang jiedao;yunyang xian;shuang jiang|h7|CN|30.942|108.681|78|0
+Yilong|shih-p'ing;shih-p'ing-hsien;shihpingchow;shiping;yi long|2i4|CN|23.691|102.487|78|0
+Shangtang|shang-t'ang;shang-t'ang-chen;shangtang zhen;yongjia xian;yung-chia|2j1|CN|28.155|120.688|78|0
+Shangjie|hsia-chieh-hsiang;shang-chieh;shang-chieh-chen;yang-p'i;yang-p'i-hsien|2i4|CN|25.671|99.980|78|0
+Sanmao|san-mao-chen;sanmaozhen;yang-chung;yang-chung-hsien;yangzhong shi|27o|CN|32.239|119.815|78|0
+Rongjiawan|jung-chia-wan;jungchiangwan;jungkiawan;yueyang;yueyang xian|vf|CN|29.150|113.102|78|0
+Renhua|jen-hua;jen-hua-hsien;yanfa;yanfa-hsien;ren hua|s8|CN|25.091|113.744|78|0
+Renhe|jen-ho;jen-ho-chen;jen-ho-chieh;jenhokai;yung-jen|22c|CN|26.499|101.739|78|0
+Qianqiu|ch'ien-ch'iu;ch'ien-ch'iu-chen;i-ma;qianqiu zhen;yima|ug|CN|34.742|111.872|78|0
+Yongle|nan'pin;nanping;yong le|22c|CN|33.265|104.233|78|0
+Mingfeng|yuan'an;yuan-an-hsien;ming feng|vc|CN|31.062|111.643|78|0
+Luoning Chengguanzhen|lo-ning;lo-ning-hsien;luninghsien;luoning;yiungninghsien|ug|CN|34.388|111.656|78|0
+Liujiaxia|hsiao-ch'uan;liu-chia-hsia;xiaochuan;yongjing;yongjing xian|pr|CN|35.934|103.318|78|0
+Lingxi|ling-ch'i-chen;ling-hsi;yongshun;yongshun xian;yung-shun|vf|CN|29.005|109.845|78|0
+Lijiang|hsiao-yen;yuan-chiang;yuan-chiang-hsien;yuanjiang;yuankiang|2i4|CN|23.571|102.004|78|0
+Xincheng|liang-chia-yu-fang;liangjiayoufang;xincheng zhen;youyu xian;yu-yu|21s|CN|39.987|112.461|78|0
+Kuangyuan|dongfeng;i-liang;i-liang-hsien;yiliang;yiliang xian|2i4|CN|24.914|103.148|78|0
+Junlian|chun-lien;kunlien;kunlien-hsien;yun-lien;yun-lien-hsien|22c|CN|28.171|104.512|78|0
+Yangjiaping|chiu-lung-p'o;chiu-lung-p'u;jiulongpo;jiulongpo qu;jiu long po qu|h7|CN|29.505|106.501|78|0
+Yancheng|ching-yen;ching-yen-hsien;jingyan;tsingyuan;tsingyuan-hsien|22c|CN|29.651|104.067|78|0
+Jiaokui|i-liang;i-liang-hsien;yiliang;yiliang-hsien;jiao kui|2i4|CN|27.594|104.005|78|0
+Tongzilin|jiankang;yanbian;yen-pien;yen-pien-hsien;tong zi lin|22c|CN|26.700|101.851|78|0
+Jianjun|chien-chun;chien-chun-chen;jianjun zhen;ku-tun;yongshou|21i|CN|34.691|108.140|78|0
+Xiaopu|chiang-yung;jiangyong;xiaopuzhen;yung-ming;yung-ming-hsien|vf|CN|25.239|111.317|78|0
+Jiangna|chiang-na;chiang-na-chen;kiangna;yanshan;yen-shan|2i4|CN|23.609|104.373|78|0
+Yancheng|chia-chiang;chia-chiang-hsien;jiajiang;kiakiang;kiakiang-hsien|22c|CN|29.744|103.567|78|0
+Yong’an|hun-yuan-hsien;hunyuan xian;khun'yuan';yong'an zhen;hun yuan xian|21s|CN|39.696|113.687|78|0
+Huayuan|hua-yuan-chen;hua-yuan-hsien;huayuan xian;yang-sui;yung-sui|vf|CN|28.588|109.476|78|0
+Yunzhong|huai-jen;huai-jen-chen;huai-jen-hsien;huairen xian;hwaijensha|21s|CN|39.827|113.096|78|0
+Yanshi Chengguanzhen|huaimiao;yanshi;yen-shih;yen-shih-hsien;yan shi cheng guan zhen|ug|CN|34.716|112.796|78|0
+Yixing|heshun;heshun xian;ho-shun;ho-shun-hsien;kheshun|21s|CN|37.338|113.539|78|0
+Heping|heping zhen;yanhe;yanhe tujiazu zizhixian;yen-ho;yen-ho-hsien|sj|CN|28.558|108.490|78|0
+Hechuan|yongxin;yongxin xian;yun-sin;yung-hsin;yung-hsin-hsien|ya|CN|26.936|114.228|78|0
+Gongjiang|gongjiang zhen;yu-tu;yu-tu-hsien;yudu;yudu xian|ya|CN|25.957|115.410|78|0
+Yong’an|fen-hsi;fen-hsi-hsien;fen-hsi-hsien-ch'eng;fensi;fenxi|21s|CN|36.658|111.566|78|0
+Fengcheng|fengcheng zhen;yongding;yongding xian;yung-ting;yung-ting-hsien|p4|CN|24.724|116.724|78|0
+Fangcheng Chengguanzhen|fang-ch'eng-hsien;fangcheng;yu-chou;yuchow;fang cheng cheng guan zhen|ug|CN|33.253|113.001|78|0
+Enjiang|enjiang zhen;yongfeng xian;yung-feng;yung-feng-hsien;yung-feng-hsien-ch'eng|ya|CN|27.322|115.429|78|0
+Dongchuan|chien-ch'uan-chen;yao'an;yao-chou;yaochow;dong chuan|2i4|CN|25.477|101.285|78|0
+Dingcheng|dingyuan;ting-ch'eng-chen;ting-yuan;ting-yuan-hsien;yuan-t'ing|3s|CN|32.516|117.660|78|0
+Langchi|chengshou;inshan';ying-shan-hsien;yingshan;lang chi|22c|CN|31.080|106.565|78|0
+Changyuan|changyuan jiedao;jung-ch'ang;jung-ch'ang-hsien;rongchang xian;yung-ch'ang|h7|CN|29.405|105.588|78|0
+Yiyang|ch'ang-ning-hsien;changning;tschang-ning;yi yang|vf|CN|26.389|112.379|78|0
+Biyang|biyang zhen;i-hsien;xiangyang;yi xian;bi yang|3s|CN|29.929|117.946|78|0
+Yangying|yangying zhen;yang ying;yang ying zhen|21q|CN|35.818|115.948|78|0
+Dongcheng|dongcheng zhen;yangdong xian;dong cheng;dong cheng zhen;yang dong xian|s8|CN|21.882|112.010|78|0
+Yanta|yanta qu;yan ta;yan ta qu|21i|CN|34.206|108.952|78|0
+Yunxing|tso-yun;tso-yun-hsien;tszoyun';yunxing zhen;zuoyun xian|21s|CN|39.999|112.698|78|0
+Yuelai|huachuan;huachuan xian;hwachwan;khuachuan';yueh-lai|ud|CN|47.023|130.713|78|0
+Yitong|i-t'ung;i-t'ung-chen;i-t'ung-hsien;yi tong|yf|CN|43.326|125.297|78|0
+Yingshouyingzi|ying-shou-ying;ying-shou-ying-ts'un;ying-shou-ying-tzi;ying-shou-ying-tzu;yingshouyingzi zhen|ub|CN|40.551|117.662|78|0
+Yi’an|i-an;i-an-chen;t'ai-an;t'ai-an-chen;yi'an xian|ud|CN|47.889|125.304|78|0
+Yanshou|t'ung-pin;tunbin;yanshou xian;yen-shou;yen-shou-chen|ud|CN|45.453|128.327|78|0
+Yanqing|yanqing xian;yanqing zhen;yen-ch'ing;yenking;yan qing|8m|CN|40.461|115.972|78|0
+Longquan|longquan zhen;yang-chiao;yang-kao;yang-kao-hsien;yanggao|21s|CN|40.364|113.666|78|0
+Xicheng|hsi-ch'eng;hsi-ch'eng-chen;hsi-ning;yang-yuan-ch'eng-kuan;yangyuan|ub|CN|40.111|114.159|78|0
+Yuquan|t'ien-chen;t'ien-chen-hsien;t'ien-chen-hsien-ch'eng;tianzhen;tianzhen xian|21s|CN|40.443|113.974|78|0
+Kouqian|k'ou-ch'ien;yongji;yung-chi;kou qian|yf|CN|43.639|126.458|78|0
+Inder|cha-lai-t'e-ch'i;jalaid qi;yin-te-erh;yinde'er;yinde'er zhen|wq|CN|46.700|122.933|78|0
+Yunji|yun ji|vf|CN|26.693|112.667|78|0
+Yushan|changshu shi;yushan zhen;chang shu shi;yu shan;yu shan zhen|27o|CN|31.677|120.801|78|0
+Yongyang|yong yang|27o|CN|31.658|119.028|78|0
+Yongchang|beichuan xian;yong chang|22c|CN|31.666|104.437|78|0
+Yijiang|yijiang qu;yi jiang;yi jiang qu|3s|CN|31.315|118.361|78|0
+Yelin|lingshui lizu zizhixian;yelin zhen;ling shui li zu zi zhi xian;ye lin;ye lin zhen|tc|CN|18.521|110.040|78|0
+Yuanzhou|yuanzhou qu;yuan zhou;yuan zhou qu|ya|CN|27.798|114.376|78|0
+Liuxiang|liuxiang jiedao;yingze qu;liu xiang;liu xiang jie dao;ying ze qu|21s|CN|37.871|112.561|78|0
+Wenquan|a'ershan shi;arxan;wenquan jiedao;yie;a er shan shi|wq|CN|47.176|119.948|78|0
+Xingong|xingong jiedao;yakeshi shi;xin gong;xin gong jie dao;ya ke shi shi|wq|CN|49.290|120.706|78|0
+Yuanhe|xiangcheng qu;yuanhe jiedao;xiang cheng qu;yuan he;yuan he jie dao|27o|CN|31.399|120.614|78|0
+Ningnan|ningnan jiedao;yuhuatai qu;ning nan;ning nan jie dao;yu hua tai qu|27o|CN|31.985|118.781|78|0
+Yunyang|danyang shi;yunyang zhen;dan yang shi;yun yang;yun yang zhen|27o|CN|31.996|119.565|78|0
+Dongcheng|dongcheng jiedao;yongkang shi;dong cheng;dong cheng jie dao;yong kang shi|2j1|CN|28.894|120.040|78|0
+Zhugang|yuhuan xian;zhugang zhen;yu huan xian;zhu gang;zhu gang zhen|2j1|CN|28.138|121.226|78|0
+Shuangfengqiao|shuangfengqiao jiedao;yubei qu;shuang feng qiao;shuang feng qiao jie dao;yu bei qu|h7|CN|29.719|106.627|78|0
+Zhongshanlu|yongchuan qu;zhongshanlu jiedao;yong chuan qu;zhong shan lu;zhong shan lu jie dao|h7|CN|29.357|105.904|78|0
+Youganning|henan menggu zu;henan menggu zu zizhi xian;youganning zhen;he nan meng gu zu;he nan meng gu zu zi zhi xian|1t2|CN|34.736|101.611|78|0
+Xuri|xuri jiedao;yichun qu;xu ri;xu ri jie dao;yi chun qu|ud|CN|47.727|128.900|78|0
+Youyi|jiao qu;youyi jiedao;you yi;you yi jie dao|ud|CN|46.805|130.319|78|0
+Yangming|yangming qu;yang ming;yang ming qu|ud|CN|44.596|129.621|78|0
+Yanqiao|huishan qu;yanqiao jiedao;hui shan qu;yan qiao;yan qiao jie dao|27o|CN|31.689|120.278|78|0
+Guitang|yuhua qu;gui tang;yu hua qu|vf|CN|28.140|113.042|78|0
+Wangyue|wangyue xiang;yuelu qu;wang yue;wang yue xiang;yue lu qu|vf|CN|28.236|112.917|78|0
+Yinla|yinla zhen;yin la;yin la zhen|2hd|CN|29.577|94.483|78|0
+Mugala|mugala zhen;yutian xian;mu ga la;mu ga la zhen;yu tian xian|2hc|CN|36.858|81.668|7j|0
+Ailan Mubage|yining shi;ai lan mu ba ge;yi ning shi|2hc|CN|43.908|81.333|7j|0
+Yulong|tinghu;ting hu;yu long|27o|CN|33.383|120.131|78|0
+Yangzi Jianglu|saybagh;saybagh qu;shayibake;sha yi ba ke;sha yi ba ke qu|2hc|CN|43.773|87.589|7j|0
+Yanji|yanji zhen;yan ji;yan ji zhen|ug|CN|33.965|116.451|78|0
+Yuto||h3|CO|5.532|-76.635|27|0
+Geroskípou (quarter)|geroskipou;yerosibo;yerosibu;yeroskipos|1og|CY|34.756|32.449|6t|0
+Iurreta|ixorreta;yurreta|7z|ES|43.183|-2.633|91|0
+Igantzi|yanci|1hu|ES|43.225|-1.700|91|0
+Liendo|l'endo;lian duo;yyndw|dw|ES|43.401|-3.370|91|0
+Ystrad Mynach||2g2|GB|51.643|-3.236|8z|0
+Ystradgynlais|stradgunlajs;ystradgunlais|2g2|GB|51.767|-3.767|8z|0
+Yazor||nd|GB|52.117|-2.867|8z|0
+Yatton||nd|GB|51.967|-2.533|8z|0
+Ilford|aylfwrd;ilafarda;ilpeodeu;irufodo;yi er fu de|nd|GB|51.558|0.073|8z|0
+Grosmont|grosmount;y grysmwnt|2g2|GB|51.917|-2.867|8z|0
+East Ham|ayst ham;yi si te han mu|nd|GB|51.533|0.050|8z|0
+Geráni|yeranion|iu|GR|35.517|23.878|8d|0
+Jasenovac|comuna jasenovac;jasenoc;jaszenovacz;jeszenovacz;ya sai nuo wa ci|230|HR|45.272|16.912|9v|0
+Yosowilangun|jasawilangoen;josowilangoen;josowilangun|xx|ID|-8.239|113.314|6b|0
+Jepara|djapara;djepara;japara;yapara;jybara|xw|ID|-6.592|110.671|6b|0
+Oskū|uzku;yuzki;askw|mf|IR|37.915|46.123|7e|0
+Yamato-Takada|takada;takadacho;da he gao tian|1hn|JP|34.517|135.750|7g|0
+Yamakita|jamakita;shan bei;shan bei ding;yamakita jeong|zv|JP|35.363|139.080|7g|0
+Yabu|yang fu;yang fu shi|vi|JP|35.403|134.771|7g|0
+Ōuda|yu tuo|1hn|JP|34.467|135.933|7g|0
+Date|nagaoka;yi da|p7|JP|37.817|140.500|7g|0
+Choshi|chosi;tyosi;josi si;yao zi;yao zi shi|gq|JP|35.733|140.833|7g|0
+Yūbari|jubari;yubari-chhi;yuebari;xi zhang;xi zhang shi|uw|JP|43.038|141.958|7g|0
+Yachiyo|jachijo;jatijo;yatiyo-chhi;ba qian dai;ba qian dai shi|gq|JP|35.735|140.124|7g|0
+Izunokuni|yi douno guo|224|JP|35.039|138.951|7g|0
+Yurihonjō|juri-khondz'o;jurihondzso;jurikhondzjo;yurihondyo;yurihonzyo-chhi|1l|JP|39.389|140.058|7g|0
+Uonuma|juonuma;uonuma-chhi;awywnwma nygata;uonuma si;yu zhao|1j2|JP|37.245|138.962|7g|0
+Yawatahama|ba fan bang|my|JP|33.457|132.433|7g|0
+Amami|yan mei|z7|JP|28.377|129.494|7g|0
+Ikata-chō|ikatachou;yi fang ding|my|JP|33.488|132.354|7g|0
+Iga|yi he;yi he shi|1dv|JP|34.758|136.135|7g|0
+Yasu|ye zhou|21y|JP|35.101|136.018|7g|0
+Yame|ba nu|p6|JP|33.228|130.649|7g|0
+Yamatokōriyama|da he jun shan|1hn|JP|34.607|135.770|7g|0
+Yamato|da he|zv|JP|35.473|139.451|7g|0
+Yamanashi|shan li|2hk|JP|35.672|138.698|7g|0
+Hamura|yu cun|2a8|JP|35.762|139.320|7g|0
+Arida|you tian|2g1|JP|34.081|135.119|7g|0
+Yatomi|mi fu|17|JP|35.105|136.734|7g|0
+Isa|yi zuo|z7|JP|32.067|130.612|7g|0
+Usa|yu zuo|2ke|JP|33.439|131.337|7g|0
+Iki|yi qi|1gy|JP|33.783|129.721|7g|0
+Yatsushiro|ba dai|14k|JP|32.557|130.653|7g|0
+Yufu|you bu|2ke|JP|33.196|131.378|7g|0
+Echizen|yue qian|p5|JP|35.886|136.171|7g|0
+Yamagata|shan xian|qg|JP|35.583|136.758|7g|0
+Uki|yu cheng|14k|JP|32.622|130.662|7g|0
+Unzen|yun xian|1gy|JP|32.771|130.248|7g|0
+Imari|yi wan li|1wz|JP|33.290|129.890|7g|0
+Yasugi|an lai|21z|JP|35.336|133.184|7g|0
+Yoshinogawa|ji ye chuan|2a7|JP|34.039|134.292|7g|0
+Unnan|yun nan|21z|JP|35.243|132.900|7g|0
+Ryongdang|yongdang;lyongdang|1kb|KP|42.724|130.226|70|0
+Yongha||1wg|KP|41.274|127.521|70|0
+Yuseong|jujo;yusong|jk|KR|36.354|127.337|77|0
+Yonghwa|yonghwa-ri|1k4|KR|36.021|127.766|77|0
+Yeongdeok|bontoku;eitoku;tongdok;yondoku;yongdok|1ka|KR|36.414|129.370|77|0
+Yongan|ryuan;yong-an|1ke|KR|36.120|126.953|77|0
+Iyang|iyang-ni;ren-do;yon-dong|24i|KR|34.890|126.988|77|0
+Yeoncheon|rensen;yonch'on|su|KR|38.101|127.077|77|0
+Yecheon|hosen;reisen;yech'on|1ka|KR|36.657|128.455|77|0
+Yongsan||1k4|KR|36.260|127.829|77|0
+Yangsa||wl|KR|37.799|126.408|77|0
+Yuchi||24i|KR|34.802|126.839|77|0
+Yureo|yul-eo|24i|KR|34.871|127.187|77|0
+Yeomsan||24i|KR|35.218|126.372|77|0
+Youwarou|youvarou|1f7|ML|15.368|-4.263|5|0
+Yélimané|eyl|115|ML|15.119|-10.577|5|0
+Yanfolila||22k|ML|11.183|-8.150|5|0
+Chonogol|chonoyn gol;erdenetsagaan;yagutszarin-khure;yegudzeri'iin hurie;yeguudzer hiid|274|MN|45.900|115.367|5x|0
+Bugant|yoroo khoroo;yoroohoroo|214|MN|49.583|106.850|7i|0
+Yucuyachi|santiago yucuyachi|1ly|MX|17.609|-98.197|40|0
+Yelwa||118|NG|10.835|4.742|u|0
+Yabo||23o|NG|12.722|5.013|u|0
+Yana||8a|NG|11.407|10.013|u|0
+Ydstebøhamn|ydstebohamn|1vs|NO|59.062|5.402|97|0
+Yangor||1e|NR|-0.535|166.910|at|0
+Yuracyacu||1z9|PE|-5.931|-77.227|3n|0
+Yungar||2jg|PE|-9.378|-77.593|3n|0
+Yorongos||1z9|PE|-6.140|-77.144|3n|0
+Yanas||vb|PE|-9.714|-76.748|3n|0
+Yanama||2jg|PE|-9.033|-77.483|3n|0
+Yanac||2jg|PE|-8.617|-77.867|3n|0
+Yambrasbamba||3b|PE|-5.750|-77.900|3n|0
+Yamango|yamange|1qb|PE|-5.178|-79.750|3n|0
+Granada|jambajalca;yambajalca|3b|PE|-6.099|-77.627|3n|0
+Agua Blanca|agua bianca;yurac yacu|1z9|PE|-6.723|-76.696|3n|0
+Yunga||1f8|PE|-16.200|-70.683|3n|0
+Yucay||j5|PE|-13.321|-72.082|3n|0
+Yauyos||17k|PE|-12.459|-75.917|3n|0
+Yaurisque|llaurisque pueblo;yaurisqque|j5|PE|-13.667|-71.921|3n|0
+Yauli||yo|PE|-11.714|-75.475|3n|0
+Yauli||yo|PE|-11.665|-76.086|3n|0
+Yauca||4q|PE|-15.661|-74.527|3n|0
+Yarabamba||4q|PE|-16.547|-71.477|3n|0
+Yanque||4q|PE|-15.649|-71.658|3n|0
+Yangas||17k|PE|-11.695|-76.846|3n|0
+Yanaquihua|yanaquigua;yanaquinua|4q|PE|-15.774|-72.877|3n|0
+Yanahuaya||1sg|PE|-14.267|-69.200|3n|0
+Yanacancha||yo|PE|-12.200|-75.417|3n|0
+Yanaca|tapairihua|4e|PE|-14.218|-73.141|3n|0
+Echarate|escharti;ychupampa|j5|PE|-12.735|-72.616|3n|0
+Yanahuanca||1os|PE|-10.491|-76.517|3n|0
+Yuyapichis||vb|PE|-9.627|-74.977|3n|0
+Ivanjica|ivanica;aywanycha;yi wan ni cha|f6|RS|43.580|20.231|8e|0
+Aleksandrovac|alksandrawak;alyksandrwfats;alyksandrwwach;ya li shan de luo wa ci|f6|RS|43.459|21.052|8e|0
+Nova Varoš|nova varosh;yeni varos;xin wa luo shen|f6|RS|43.461|19.811|8e|0
+Yirol|yyrwl|16d|SS|6.553|30.498|p|0
+Yan Ta Khao|amphoe yan ta khao;king amphoe yan ta khao;yantakhaw|2ao|TH|7.386|99.667|5r|0
+Yang Si Surat|amphoe yang si surat;ban yang si surat;king amphoe yang si surat;yang si su rach|1ac|TH|15.684|103.103|5r|0
+Yi-ngo|amphoe yingo;ban yi-ngo;ban yigo;ban yingau;ban yingo|1ho|TH|6.403|101.706|5r|0
+Yan Nawa|yan nava;yannawa|7b|TH|13.696|100.542|5r|0
+Yang Chum Noi|amphoe yang chum noi;ban yang chum noi;king amphoe yang chum noi;yangchumnxy|228|TH|15.265|104.398|5r|0
+Yarang|amphoe yarang;kampong naeraning;king amphoe yarang;na rang;yanang|1ov|TH|6.760|101.293|5r|0
+Yaha|amphoe yaha;ban yaha|2hf|TH|6.480|101.132|5r|0
+Yumurtalık|yumurtalik;aegoe;ayas|k|TR|36.769|35.789|8s|0
+Kozak|yukaribey|2ka|TR|39.251|27.090|8s|0
+Yücebağ||86|TR|38.394|41.267|8s|0
+Yoncalı|yoncali;birik;sotik|1au|TR|39.009|38.253|8s|0
+Yolboyu|kirgali;kirkali;pirinclik|l5|TR|37.898|40.001|8s|0
+Yıldızeli|yildizeli;yenihan|232|TR|39.866|36.599|8s|0
+Yiğityolu|karbeyaz;karbeyaz bucagi|tv|TR|35.996|36.260|8s|0
+Yiğitler|yigitaliler|2jh|TR|39.867|26.611|8s|0
+Yeşilyurt||1bd|TR|38.340|28.664|8s|0
+Yeşilyurt||1gh|TR|37.193|28.275|8s|0
+Yeşilyazı|yesilyazi;havacor;zeranik;zerenik;zeronik|2bm|TR|39.335|39.081|8s|0
+Yeşilova|acem|1p|TR|38.410|33.838|8s|0
+Misli|akpinar;golcuk;yesilgolcuk|1jg|TR|38.231|34.777|8s|0
+Yeşildere|ibrala|10g|TR|37.157|33.514|8s|0
+Yerkesik||1gh|TR|37.136|28.284|8s|0
+Yenipazar||2i0|TR|39.464|35.083|8s|0
+Yenimehmetli|yenimehmet|3u|TR|39.420|32.169|8s|0
+Yeniköy||76|TR|39.779|28.003|8s|0
+Yenicekale|yenikoy|z8|TR|37.599|36.633|8s|0
+Yeniceoba||13i|TR|38.870|32.788|8s|0
+Yenice|yenice koyu|2jh|TR|39.931|27.258|8s|0
+Yenice||61|TR|37.828|28.571|8s|0
+Yenice||1dg|TR|36.977|35.052|8s|0
+Yenibaşak|ardusin|9l|TR|38.804|40.992|8s|0
+Reşadiye|yelkenli|9x|TR|38.489|42.535|8s|0
+Yeditepe|bezge|tv|TR|35.968|36.015|8s|0
+Yazyurdu|celikanliyurd;celikanliyurt;gobekviran|232|TR|38.799|36.932|8s|0
+Yaylak|baziki;hevenk|2kh|TR|37.383|38.339|8s|0
+Yayla||9l|TR|38.631|40.528|8s|0
+Yaygın|yaygin;migdi;ziyaret|1gi|TR|38.897|41.306|8s|0
+Yavu|belcik;yavi|232|TR|39.792|36.206|8s|0
+Yarpuzlu||q|TR|38.054|38.521|8s|0
+Yarpuz|cebel;cebelibereket|1nl|TR|37.048|36.431|8s|0
+Yardımcı|yardimci;cabirulensar;dzhabiryuleksar;sumatar;yardymdzhi|2kh|TR|37.021|39.005|8s|0
+Yarbasan|yarbasanisiklar|1bd|TR|38.989|28.808|8s|0
+Yanarsu|garzan;zok|22j|TR|38.036|41.552|8s|0
+Yamaç||9l|TR|38.776|40.439|8s|0
+Yalınca|yalinca;dim;dimkoy;yalinizca|2do|TR|37.857|43.522|8s|0
+Yalangöz|yalankoz|tv|TR|36.577|36.508|8s|0
+Yakapınar|yakapinar;misis|k|TR|36.973|35.620|8s|0
+Payas|aya;baiae;karacami;karsi;yakacik|tv|TR|36.756|36.214|8s|0
+Yahşihan|yahsiyan|15g|TR|39.850|33.453|8s|0
+Yağcılar|yagcilar|76|TR|39.417|28.381|8s|0
+Yeşilüzümlü|ozumlu;uzumlu|1gh|TR|36.734|29.233|8s|0
+Temelli|samutlu;yukari samutlu|3u|TR|39.727|32.355|8s|0
+Yenice|kurtgokozu;sindiran|3u|TR|39.275|32.680|8s|0
+Ortyakent Yahşi|musgebi;muskebi;ortakent-yahsi;yahsikent|1gh|TR|37.049|27.348|8s|0
+Yuntdağ|ismailli|2ka|TR|38.932|27.214|8s|0
+Yenisu|guleyan|9l|TR|38.752|40.876|8s|0
+Döşemealtı|dosemealti;yenikoy|42|TR|37.023|30.602|8s|0
+Çamlıyayla|camliyayla;namrun;yayla|1dg|TR|37.167|34.593|8s|0
+Çaltılıbük|caltilibuk;yenikoy|ci|TR|39.956|28.599|8s|0
+Beşkonak|yaris;yaris mahalle|42|TR|37.144|31.199|8s|0
+Yoğun|alos;basari|l5|TR|38.099|39.513|8s|0
+Yüreğir|juregir;jureguir|k|TR|36.974|35.359|8s|0
+Yeşilyurt|arabacimusa|2a6|TR|40.006|36.221|8s|0
+Yürük|yoruk|28u|TR|40.936|27.066|8s|0
+Yoğuntaş|beder;polos;poloz|15f|TR|41.831|27.070|8s|0
+Boztepe|yenimusluman;yildiztepe|2a6|TR|40.188|35.888|8s|0
+Yığılca|yigilca;ahmetciler;cayirliahmetciler|mc|TR|40.960|31.444|8s|0
+Yeşilvadi|alacali;heciz;hiciz;saffetiye|x7|TR|41.123|29.477|8s|0
+Yeşilce|evady;yavadi;yevadi|1n3|TR|40.536|37.796|8s|0
+Yenice|celtik|10b|TR|41.200|32.331|8s|0
+Yavuzkemal|javuzkemal';koulakkagia;kulakkaya;sihlar;sihlar sipahi|qk|TR|40.693|38.337|8s|0
+Yalnızçam|yalnizcam;sindiskom;sindizkom|4p|TR|41.064|42.501|8s|0
+Yağmurdere|kesis;kesiskoy|sy|TR|40.575|39.862|8s|0
+Yağlıdere|yaglidere;camiyani;gemiyani;jaglydere|qk|TR|40.857|38.620|8s|0
+Yenikonak|osmanli;otmanli|22w|TR|41.873|34.603|8s|0
+Ortakent|ortakoy;sisorta;yilanlica|232|TR|40.394|38.010|8s|0
+İnece|yenice;yenioe|15f|TR|41.677|27.068|8s|0
+Yarhisar|ilyasbey|9j|TR|40.217|29.871|8s|0
+Gökçekent|goekcekent;goredeibala;jukary-gerede;naipli;yukari gerdek|232|TR|40.286|38.118|8s|0
+Değirmendere|degirmendere kasabasi;yalidegirmendere|135|TR|40.720|29.781|8s|0
+Çamlıhemşin|camlihemsin;viceulya;yukarivice|1vp|TR|41.048|41.000|8s|0
+Yıldırım|yildirim|ci|TR|40.189|29.110|8s|0
+Yenişehir||l5|TR|37.941|40.138|8s|0
+Yakutiye||nn|TR|39.898|41.269|8s|0
+Yur”yivka|jur'evka;jur'ivka;yuryivka;yur'yevka;yur'yivka|l8|UA|48.737|36.020|8v|0
+Yemil’chyne|emil'chine;emil'chino;emilchin;yelmicheno;yemil'chino|2j3|UA|50.873|27.806|8v|0
+Yelanets’|elanec;elanec';yelanets|1gl|UA|47.697|31.853|8v|0
+Yats’kivka|yatskovka;yatskovo|lr|UA|49.180|37.524|8v|0
+Yampil’|jampil;jampil';jampol';yampol'|lr|UA|48.936|37.956|8v|0
+Yampil’|jampil';yampol'|2eu|UA|48.242|28.282|8v|0
+Yangi Mirishkor|mirichkar;mirishkor|1sy|UZ|38.851|65.278|76|0
+Yakkabog‘ Shahri|gorod yakkabag;yakkabogh shahri|1sy|UZ|38.977|66.689|76|0
+Yangi-Nishon Shahri|gorod yangi-nishan|1sy|UZ|38.645|65.690|76|0
+G’oliblar Qishlog’i|gholiblar;imeni yuliusa fuchika;yuliusa fuchika|yj|UZ|40.495|67.876|76|0
+Yozyovon|yazyavan;yozyowon|og|UZ|40.661|71.744|7c|0
+Yangiqo‘rg‘on|yangikurgan;yangiqurghon|og|UZ|40.554|71.147|7c|0
+Yangiqishloq Shaharchasi|yangikishlak;yangiqishloq|yj|UZ|40.415|67.179|76|0
+Yangibozor Qishlog’i|yangibazar|c7|UZ|40.006|64.374|76|0
+Yumare||2ho|VE|10.597|-68.673|2c|0
+Yaracal||o4|VE|10.970|-68.546|2c|0
+Yaguaraparo||25p|VE|10.568|-62.826|2c|0
+Yên Thành||1ir|VN|18.999|105.471|67|0
+Yên Ninh||1j8|VN|20.184|106.061|67|0
+Thị Trấn Yên Minh|yen minh|vj|VN|23.118|105.142|67|0
+Yến Lạc||d3|VN|22.237|106.181|67|0
+Yên Lạc||2fv|VN|21.236|105.573|67|0
+Yên Châu|muong vat|277|VN|21.046|104.301|67|0
+Yên Lập|huyen yen lap|1q1|VN|21.347|105.057|67|0
+Yên Phú||vj|VN|22.732|105.371|67|0
+Yên Bình||vj|VN|22.410|104.579|67|0
+Yên Cát||29b|VN|19.663|105.429|67|0
+Yên Thịnh||1j8|VN|20.162|106.007|67|0
+Yên Định|yen dinh|1hc|VN|20.201|106.296|67|0
+Yên Mỹ||vp|VN|20.886|106.036|67|0
+Yufrus|yafrus;yifrus;yfrs|279|YE|13.455|43.947|5g|0
+Yallah||1ii|AU|-34.534|150.778|89|0
+Yass Valley||1ii|AU|-34.926|148.972|89|0
+Yankalilla||246|AU|-35.494|138.342|81|0
+Yorke Peninsula||246|AU|-34.705|137.582|81|0
+Yarra||2eh|AU|-37.802|144.996|87|0
+Yarra Ranges||2eh|AU|-37.750|145.737|87|0
+Yarriambiack||2eh|AU|-36.026|142.405|87|0
+Yalgoo||2gs|AU|-28.488|117.158|88|0
+Yilgarn||2gs|AU|-30.909|119.259|88|0
+York||1mw|CA|44.000|-79.466|56|0
+Yerbas Buenas||1ct|CL|-35.750|-71.583|4s|0
+Yungay||2jo|CL|-37.117|-72.017|4s|0
+Yuzhong District||h7|CN|29.552|106.538|78|0
+Yakou||p4|CN|24.672|118.637|78|0
+Yongzhou||vf|CN|26.440|111.603|78|0
+Yueyang Shi||vf|CN|29.325|113.302|78|0
+Yanbian Chaoxianzu Zizhizhou||yf|CN|43.126|129.128|78|0
+YanCheng||y9|CN|33.201|120.501|78|0
+YangZhou||y9|CN|32.395|119.432|78|0
+Yushu Zangzu Zizhizhou||1t2|CN|34.398|94.190|78|0
+Yixingfu||29k|CN|39.199|117.211|78|0
+Yuelongzhuang||29k|CN|39.568|117.854|78|0
+Yavaraté||2dv|CO|0.828|-69.630|27|0
+Yem||24s|ET|7.833|37.500|2|0
+Yvelines||2jm|FR|48.805|1.857|98|0
+Yunyoo-Nasuan||1k8|GH|10.484|-0.009|1|0
+Yauyupe||n3|HN|13.749|-87.076|53|0
+Yarula||15s|HN|14.100|-88.080|53|0
+Yocón||1mn|HN|14.950|-86.820|53|0
+Yanam||1sa|IN|16.735|82.218|6j|0
+Yusufpur||2cx|IN|25.667|83.467|6j|0
+Yalfan||tk|IR|34.736|48.611|7e|0
+Yarom Qayah||tk|IR|35.069|49.382|7e|0
+Yaromjeh Bagh||tk|IR|35.517|48.676|7e|0
+Yeganeh||tk|IR|34.807|48.638|7e|0
+Yekanabad||tk|IR|34.874|48.454|7e|0
+Yekleh||tk|IR|34.878|49.007|7e|0
+Yeserlu||tk|IR|35.061|48.784|7e|0
+Yunes||tk|IR|34.159|48.673|7e|0
+Yunji||tk|IR|34.359|48.782|7e|0
+York||1y0|JM|17.928|-76.440|3h|0
+York Castle||1x4|JM|18.275|-77.229|3h|0
+York Town||hr|JM|17.925|-77.300|3h|0
+Yūbari-shi||uw|JP|43.043|142.111|7g|0
+Yokote-shi||1l|JP|39.284|140.544|7g|0
+Yurihonjō-shi||1l|JP|39.293|140.165|7g|0
+Yuzawa-shi||1l|JP|39.037|140.543|7g|0
+Yamagata Shi||2hh|JP|38.249|140.373|7g|0
+Yonezawa Shi||2hh|JP|37.850|140.122|7g|0
+Yūki-shi||vx|JP|36.261|139.864|7g|0
+Yaita-shi||2a4|JP|36.827|139.898|7g|0
+Yashio-shi||1y3|JP|35.809|139.847|7g|0
+Yoshikawa Shi||1y3|JP|35.895|139.861|7g|0
+Yachimata-shi||gq|JP|35.642|140.297|7g|0
+Yachiyo-shi||gq|JP|35.739|140.105|7g|0
+Yotsukaidō-shi||gq|JP|35.672|140.179|7g|0
+Yamato-shi||zv|JP|35.469|139.462|7g|0
+Yokohama Shi||zv|JP|35.462|139.576|7g|0
+Yokosuka Shi||zv|JP|35.250|139.660|7g|0
+Yamanashi-shi||2hk|JP|35.797|138.697|7g|0
+Yamagata-shi||qg|JP|35.599|136.743|7g|0
+Yaizu Shi||224|JP|34.840|138.301|7g|0
+Yatomi-shi||17|JP|35.109|136.725|7g|0
+Yokkaichi-shi||1dv|JP|34.965|136.624|7g|0
+Yasu-shi||21y|JP|35.068|136.023|7g|0
+Yawata Shi||159|JP|34.867|135.715|7g|0
+Yao-shi||2kf|JP|34.626|135.601|7g|0
+Yabu-shi||vi|JP|35.383|134.817|7g|0
+Yamatokōriyama-shi||1hn|JP|34.649|135.783|7g|0
+Yamatotakada-shi||1hn|JP|34.515|135.737|7g|0
+Yonago Shi||2aj|JP|35.435|133.359|7g|0
+Yasugi Shi||21z|JP|35.336|133.198|7g|0
+Yamaguchi Shi||2hi|JP|34.178|131.547|7g|0
+Yanai Shi||2hi|JP|33.962|132.131|7g|0
+Yoshinogawa Shi||2a7|JP|34.037|134.284|7g|0
+Yawatahama-shi||my|JP|33.463|132.423|7g|0
+Yamagata||15i|JP|36.168|137.879|7g|0
+Yamanouchi||15i|JP|36.745|138.412|7g|0
+Yasuda||15i|JP|33.438|133.981|7g|0
+Yasuoka||15i|JP|35.377|137.846|7g|0
+Yawata||15i|JP|36.517|138.100|7g|0
+Yusuhara||15i|JP|33.392|132.927|7g|0
+Yame Shi||p6|JP|33.233|130.628|7g|0
+Yanagawa Shi||p6|JP|33.149|130.407|7g|0
+Yukuhashi Shi||p6|JP|33.714|130.971|7g|0
+Yamaga Shi||14k|JP|33.056|130.723|7g|0
+Yatsushiro Shi||14k|JP|32.491|130.750|7g|0
+Yufu-shi||2ke|JP|33.179|131.432|7g|0
+Ysyk-Ata||hi|KG|42.727|75.074|5u|0
+Yangcheon-gu||21a|KR|37.522|126.858|77|0
+Yeongdeungpo-gu||21a|KR|37.526|126.903|77|0
+Yongsan-gu||21a|KR|37.534|126.978|77|0
+Yeongdo-gu||ck|KR|35.078|129.065|77|0
+Yeonsu-gu||wl|KR|37.419|126.665|77|0
+Yuseong-gu||jk|KR|36.367|127.327|77|0
+Yangju-si||su|KR|37.817|127.046|77|0
+Yangpyeong-gun||su|KR|37.489|127.492|77|0
+Yeoju-si||su|KR|37.296|127.637|77|0
+Yeoncheon-gun||su|KR|38.094|127.076|77|0
+Yongin-si||su|KR|37.238|127.178|77|0
+Yanggu-gun||pp|KR|38.102|127.986|77|0
+Yangyang-gun||pp|KR|38.062|128.615|77|0
+Yeongdong-gun||1k4|KR|36.217|127.794|77|0
+Yesan-gun||24a|KR|36.682|126.796|77|0
+Yeongam-gun||24i|KR|34.798|126.627|77|0
+Yeonggwang-gun||24i|KR|35.287|126.436|77|0
+Yecheon-gun||1ka|KR|36.653|128.430|77|0
+Yeongcheon-si||1ka|KR|36.000|129.000|77|0
+Yeongdeok-gun||1ka|KR|36.481|129.311|77|0
+Yeongju-si||1ka|KR|36.875|128.586|77|0
+Yeongyang-gun||1ka|KR|36.696|129.142|77|0
+Yorke Hill||ev|LC|14.017|-60.979|51|0
+Yatinuwara||101|LK|7.286|80.535|5y|0
+Yashikera||150|NG|9.767|3.400|1b|0
+Øyer||1mz|NO|61.265|10.413|97|0
+Øystre Slidre||1mz|NO|61.134|9.079|97|0
+Øygarden||v0|NO|60.590|4.839|97|0
+Yarowilca||vb|PE|-9.803|-76.595|3n|0
+Yeban Norte||12|PH|17.022|121.942|6r|0
+Yegor’yevskiy Rayon||32|RU|51.750|81.000|5s|0
+Yel’tsovskiy Rayon||32|RU|53.250|86.417|5s|0
+Yanaul’skiy Rayon||1um|RU|56.250|54.917|7p|0
+Yakovlevskiy Rayon||8r|RU|50.833|36.417|96|0
+Yadrinskiy Rayon||hh|RU|55.917|46.333|96|0
+Yal’chikskiy Rayon||hh|RU|55.167|47.917|96|0
+Yantikovskiy Rayon||hh|RU|55.500|47.833|96|0
+Yur’yevetskiy Rayon||xc|RU|57.250|42.833|96|0
+Yuzhskiy Rayon||xc|RU|56.583|42.000|96|0
+Yelizovskiy Rayon||zo|RU|53.667|159.000|6f|0
+Yurginskiy Rayon||11e|RU|55.750|84.750|6u|0
+Yaranskiy Rayon||12s|RU|57.167|48.000|96|0
+Yur’yanskiy Rayon||12s|RU|59.000|49.250|8w|0
+Yashaltinskiy Rayon||1uq|RU|46.250|42.500|96|0
+Yukhnovskiy Rayon||zn|RU|54.750|35.250|96|0
+Yemel’yanovskiy Rayon||146|RU|56.417|92.750|6k|0
+Yeniseyskiy Rayon||146|RU|60.000|89.000|6k|0
+Yeletskiy Rayon||17s|RU|52.583|38.500|96|0
+Yurinskiy Rayon||1bt|RU|56.300|46.300|96|0
+Yel’nikovskiy Rayon||1ut|RU|54.583|43.833|96|0
+Yus’vinskiy Rayon||1ph|RU|59.083|55.250|7p|0
+Yakovlevskiy Rayon||1s0|RU|44.417|133.500|7m|0
+Yuzhno-Kurilsky District||1y6|RU|44.592|146.770|7k|0
+Yelabuzhskiy Rayon||1uv|RU|55.833|51.833|9d|0
+Yutazinskiy Rayon||1uv|RU|54.667|53.500|96|0
+Yasnogorskiy Rayon||2bi|RU|54.500|37.750|96|0
+Yelan||2f9|RU|50.946|43.736|9t|0
+Yur’yev-Pol’skiy Rayon||2f4|RU|56.583|39.583|96|0
+Yaroslavskiy Rayon||2hr|RU|57.583|40.000|96|0
+Yan na wa||7b|TH|13.692|100.540|5r|0
+Yenimahalle||3u|TR|39.990|32.696|8s|0
+Yıldırım İlçesi||ci|TR|40.196|29.036|8s|0
+Yağlıdere İlçesi||qk|TR|40.857|38.632|8s|0
+Yenişehir||1dg|TR|36.816|34.576|8s|0
+Yunusemre||1bd|TR|38.621|27.408|8s|0
+Yıldızeli İlçesi||232|TR|39.876|36.607|8s|0
+Yeşilyurt İlçesi||2a6|TR|39.999|36.235|8s|0
+Yahşihan İlçesi||15g|TR|39.860|33.456|8s|0
+Yığılca İlçesi||mc|TR|40.965|31.457|8s|0
+Yunlin||2i3|TW|23.707|120.385|7b|0
+Yur”yivs’kyy Rayon||l8|UA|48.807|35.913|8v|0
+Yasynuvata Raion||lr|UA|48.167|37.833|8v|0
+Yakymivka Raion||2is|UA|46.583|35.000|9w|0
+Yaremchans’ks Mis’krada||xb|UA|48.332|24.574|8v|0
+Yahotyns’kyy Rayon||154|UA|50.257|31.895|8v|0
+Yablunets||1r0|UA|50.800|28.067|8v|0
+Yarun||1r0|UA|50.543|27.466|8v|0
+Yemilchyne||1r0|UA|50.871|27.803|8v|0
+Y||2n|US|62.161|-149.851|1h|0
+Yakutat City and Borough||2n|US|59.667|-139.133|5b|0
+Yukon-Koyukuk Census Area||2n|US|65.700|-152.717|1h|0
+Yell County||4w|US|35.003|-93.411|2f|0
+Yavapai County||4v|US|34.600|-112.554|4h|0
+Yuma County||4v|US|32.769|-113.906|4h|0
+Yolo County||dj|US|38.687|-121.902|3o|0
+Yuba County||dj|US|39.269|-121.351|3o|0
+Yuma County||i2|US|40.003|-102.424|2n|0
+York County||1ah|US|43.429|-70.670|47|0
+Yellow Medicine County||1e2|US|44.716|-95.868|2f|0
+Yalobusha County||1ed|US|34.028|-89.708|2f|0
+Yazoo County||1ed|US|32.780|-90.396|2f|0
+Yellowstone County||1ez|US|45.937|-108.274|2n|0
+Yadkin County||1k2|US|36.161|-80.665|47|0
+Yancey County||1k2|US|35.899|-82.308|47|0
+York County||1i1|US|40.873|-97.597|2f|0
+Yates County||1ik|US|42.633|-77.105|47|0
+Yamhill County||1n4|US|45.233|-123.308|3o|0
+York County||1pc|US|39.920|-76.727|47|0
+Yabucoa||1sd|US|18.051|-65.879|4l|0
+Yabucoa Municipio||1sd|US|18.073|-65.887|4l|0
+Yauco||1sd|US|18.037|-66.850|4l|0
+Yaurel||1sd|US|18.027|-66.057|4l|0
+York County||248|US|34.975|-81.184|47|0
+Yankton County||24b|US|43.009|-97.395|2f|0
+Yoakum County||298|US|33.173|-102.828|2f|0
+Young County||298|US|33.177|-98.688|2f|0
+York County||2ex|US|37.225|-76.520|47|0
+Yakima County||2g7|US|46.457|-120.739|3o|0
+Yabuth||t9|YE|14.718|47.736|5g|0
+Yafa'a||16a|YE|13.862|45.201|5g|0
+Yahr||16a|YE|13.723|45.130|5g|0
