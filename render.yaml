@@ -1,0 +1,35 @@
+# Render Blueprint: free hosting for testing (no credit card).
+# Render → New → Blueprint → pick this repo. It asks for the secrets marked sync: false.
+# Free instances sleep after 15 minutes without traffic and take about a minute to wake.
+# Data lives in Neon (DATABASE_URL), so nothing is lost when the instance sleeps or redeploys.
+services:
+  - type: web
+    name: tarabolo
+    runtime: docker
+    plan: free
+    region: virginia            # next to Neon AWS us-east-1
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass   # deploy a push to main only after GitHub CI passes
+    domains:
+      - tarabolo.com
+      - www.tarabolo.com
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "8787"
+      - key: PUBLIC_URL
+        value: https://tarabolo.com
+      - key: CORS_ORIGINS
+        value: https://tarabolo.com,https://www.tarabolo.com
+      - key: DB_POOL
+        value: "5"
+      # Secrets: entered in the Render dashboard, never stored in git
+      - key: DATABASE_URL        # Neon pooled connection string
+        sync: false
+      - key: DATA_KEY            # 64 hex characters: openssl rand -hex 32  (keep a copy offline)
+        sync: false
+      - key: ANTHROPIC_API_KEY   # optional; readings work offline without it
+        sync: false
