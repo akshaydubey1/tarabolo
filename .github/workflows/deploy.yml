@@ -1,0 +1,84 @@
+name: Deploy
+# Runs after CI passes on main (or by hand from the Actions tab). Skips quietly until the GCP variables exist
+# (run scripts/gcp-bootstrap.sh once in Google Cloud Shell to create them).
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write   # keyless sign-in to Google Cloud
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ vars.GCP_PROJECT != '' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      PROJECT: ${{ vars.GCP_PROJECT }}
+      REGION: ${{ vars.GCP_REGION || 'asia-south1' }}
+      DOMAIN: ${{ vars.DOMAIN || 'tarabolo.com' }}
+      SERVICE: tarabolo
+      SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.DEPLOY_SA }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Build and push the container
+        run: |
+          IMAGE="$REGION-docker.pkg.dev/$PROJECT/tarabolo/$SERVICE:${SHA::12}"
+          gcloud auth configure-docker "$REGION-docker.pkg.dev" --quiet
+          docker build -f apps/api/Dockerfile \
+            --build-arg SITE_URL="https://$DOMAIN" --build-arg IOS_URL="${{ vars.IOS_URL }}" --build-arg ANDROID_URL="${{ vars.ANDROID_URL }}" \
+            -t "$IMAGE" .
+          docker push "$IMAGE"
+          echo "IMAGE=$IMAGE" >> "$GITHUB_ENV"
+
+      - name: Deploy to Cloud Run (scales 0 → MAX_INSTANCES)
+        run: |
+          SECRETS=""
+          for s in DATA_KEY DATABASE_URL ANTHROPIC_API_KEY RAZORPAY_KEY_ID RAZORPAY_KEY_SECRET RAZORPAY_WEBHOOK_SECRET \
+                   STRIPE_SECRET_KEY STRIPE_WEBHOOK_SECRET REVENUECAT_WEBHOOK_AUTH STORE_PRODUCTS; do
+            gcloud secrets describe "$s" >/dev/null 2>&1 && SECRETS="${SECRETS:+$SECRETS,}$s=$s:latest"
+          done
+          case "$SECRETS" in *DATA_KEY*DATABASE_URL*) ;; *) echo "DATA_KEY and DATABASE_URL secrets are required (run scripts/gcp-bootstrap.sh)"; exit 1;; esac
+          gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --service-account "${{ vars.RUN_SA }}" \
+            --allow-unauthenticated --min-instances 0 --max-instances "${{ vars.MAX_INSTANCES || '5' }}" \
+            --concurrency 80 --cpu 1 --memory 512Mi --cpu-boost --port 8787 --timeout 60 --execution-environment gen2 \
+            --set-secrets "$SECRETS" \
+            --set-env-vars "^@^NODE_ENV=production@PUBLIC_URL=https://$DOMAIN@CORS_ORIGINS=https://$DOMAIN,https://www.$DOMAIN@DB_POOL=5" \
+            --labels "app=tarabolo,commit=${SHA::12}" --quiet
+          echo "URL=$(gcloud run services describe "$SERVICE" --region "$REGION" --format 'value(status.url)')" >> "$GITHUB_ENV"
+
+      - name: Check it is healthy
+        run: |
+          for i in 1 2 3 4 5 6; do curl -fsS "$URL/health" && exit 0; sleep 10; done
+          echo "Health check failed"; exit 1
+
+      - name: Publish tarabolo.com routing (Firebase Hosting → Cloud Run)
+        run: |
+          sed -i "s/\"region\": \"[a-z0-9-]*\"/\"region\": \"$REGION\"/; s/\"serviceId\": \"[a-z0-9-]*\"/\"serviceId\": \"$SERVICE\"/" firebase.json
+          npx -y firebase-tools@14 deploy --only hosting --project "$PROJECT" --non-interactive
+
+      - name: Summary
+        run: |
+          {
+            echo "### Deployed ${SHA::12}"
+            echo "- Cloud Run: $URL"
+            echo "- Site: https://$DOMAIN (after the domain is connected in Firebase Hosting)"
+          } >> "$GITHUB_STEP_SUMMARY"
