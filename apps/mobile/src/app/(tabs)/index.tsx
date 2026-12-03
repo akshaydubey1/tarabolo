@@ -10,8 +10,7 @@ import { calendarPlaceFor } from '@/lib/calendarPlace';
 import { scheduleCalendarNotifications } from '@/lib/notify';
 import { GUIDANCE_HEADINGS, buildGuidance } from '@tarabolo/core';
 import {
-  Body, Button, Card, H1, H2, KV, Label, Pill, Row, Screen, ScoreBar, Section, Segmented, Sub,
-} from '@/components/ui';
+  Body, Button, Card, H1, H2, KV, Label, Pill, Row, Screen, ScoreBar, Section, Segmented, Sub, Columns } from '@/components/ui';
 import { LangSwitch } from '@/components/LangSwitch';
 import { RoadmapLetter } from '@/components/RoadmapLetter';
 import { useT } from '@/lib/i18n';
@@ -60,7 +59,7 @@ export default function Today() {
   const heads = GUIDANCE_HEADINGS[lang];
 
   return (
-    <Screen>
+    <Screen width="wide">
       <Row style={{ justifyContent: 'space-between' }}>
         <View style={{ flex: 1 }}>
           <Sub>{now.toLocaleDateString(locale, { weekday: 'long', month: 'long', day: 'numeric' })}</Sub>
@@ -102,6 +101,7 @@ export default function Today() {
         </Sub>
       ) : null}
 
+      <Columns main={<>
       <Card style={{ marginTop: S.lg, backgroundColor: C.cardHi }} accent={C.goldDim}>
         <Label>{t('yourDay', { emoji: reading.moon.emoji, sign: reading.moon.sign })}</Label>
         <H2 style={{ marginBottom: S.sm }}>{reading.headline}</H2>
@@ -133,6 +133,7 @@ export default function Today() {
         <RoadmapLetter chart={chart} mode={mode} name={active.name} region={settings.region}
           onAsk={() => router.push({ pathname: '/ask', params: { q: t('sugFuture') } })} />
       </Section>
+      </>} side={<>
 
       {reading.vedic ? (
         <Section title={t('jyotishToday')}>
@@ -220,6 +221,7 @@ export default function Today() {
           ))}
         </Row>
       </Section>
+      </>} />
       <Sub style={{ marginTop: S.xl, textAlign: 'center', fontSize: 11 }}>
         {t('footer', { a: chart.ayanamsa.toFixed(2), k: settings.ayanamsa, h: settings.houseSystem })}
       </Sub>

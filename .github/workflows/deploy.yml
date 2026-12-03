@@ -53,7 +53,7 @@ jobs:
         run: |
           SECRETS=""
           for s in DATA_KEY DATABASE_URL ANTHROPIC_API_KEY RAZORPAY_KEY_ID RAZORPAY_KEY_SECRET RAZORPAY_WEBHOOK_SECRET \
-                   STRIPE_SECRET_KEY STRIPE_WEBHOOK_SECRET REVENUECAT_WEBHOOK_AUTH STORE_PRODUCTS; do
+                   STRIPE_SECRET_KEY STRIPE_WEBHOOK_SECRET REVENUECAT_WEBHOOK_AUTH STORE_PRODUCTS RESEND_API_KEY; do
             gcloud secrets describe "$s" >/dev/null 2>&1 && SECRETS="${SECRETS:+$SECRETS,}$s=$s:latest"
           done
           case "$SECRETS" in *DATA_KEY*DATABASE_URL*) ;; *) echo "DATA_KEY and DATABASE_URL secrets are required (run scripts/gcp-bootstrap.sh)"; exit 1;; esac
@@ -61,7 +61,7 @@ jobs:
             --allow-unauthenticated --min-instances 0 --max-instances "${{ vars.MAX_INSTANCES || '5' }}" \
             --concurrency 80 --cpu 1 --memory 512Mi --cpu-boost --port 8787 --timeout 60 --execution-environment gen2 \
             --set-secrets "$SECRETS" \
-            --set-env-vars "^@^NODE_ENV=production@PUBLIC_URL=https://$DOMAIN@CORS_ORIGINS=https://$DOMAIN,https://www.$DOMAIN@DB_POOL=5@CANONICAL_HOST=${{ vars.CANONICAL_HOST }}" \
+            --set-env-vars "^@^NODE_ENV=production@PUBLIC_URL=https://$DOMAIN@CORS_ORIGINS=https://$DOMAIN,https://www.$DOMAIN@DB_POOL=5@CANONICAL_HOST=${{ vars.CANONICAL_HOST }}@EMAIL_FROM=${{ vars.EMAIL_FROM || 'Tara Bolo <hello@tarabolo.com>' }}" \
             --labels "app=tarabolo,commit=${SHA::12}" --quiet
           echo "URL=$(gcloud run services describe "$SERVICE" --region "$REGION" --format 'value(status.url)')" >> "$GITHUB_ENV"
 

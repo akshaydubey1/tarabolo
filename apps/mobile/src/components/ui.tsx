@@ -6,17 +6,33 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useT } from '@/lib/i18n';
 import { C, F, MAX_W, R, S } from '@/theme';
+import { useWide } from '@/lib/layout';
 
-export function Screen({ children, scroll = true, padBottom = 110 }: { children: React.ReactNode; scroll?: boolean; padBottom?: number }) {
-  const inner = <View style={styles.inner}>{children}</View>;
+/** A page. On wide screens (laptop/desktop) it gets roomier padding and a wider column; `width="wide"`
+ *  lets dashboard-style pages use two columns (see Columns). Phones are unchanged. */
+export function Screen({ children, scroll = true, padBottom = 110, width = 'normal' }: { children: React.ReactNode; scroll?: boolean; padBottom?: number; width?: 'normal' | 'wide' }) {
+  const wide = useWide();
+  const inner = <View style={[styles.inner, wide && { maxWidth: width === 'wide' ? 1160 : 820, paddingHorizontal: S.xl, paddingTop: S.xl }]}>{children}</View>;
   return (
     <SafeAreaView style={styles.screen} edges={['top']}>
       {scroll ? (
-        <ScrollView contentContainerStyle={{ paddingBottom: padBottom }} keyboardShouldPersistTaps="handled">
+        <ScrollView contentContainerStyle={{ paddingBottom: wide ? Math.min(padBottom, 56) : padBottom }} keyboardShouldPersistTaps="handled">
           {inner}
         </ScrollView>
       ) : inner}
     </SafeAreaView>
+  );
+}
+
+/** Two columns on wide screens (main ~60%, side ~40%); one column, main first, on phones. */
+export function Columns({ main, side }: { main: React.ReactNode; side: React.ReactNode }) {
+  const wide = useWide();
+  if (!wide) return <>{main}{side}</>;
+  return (
+    <View style={{ flexDirection: 'row', gap: S.xl, alignItems: 'flex-start' }}>
+      <View style={{ flex: 3, minWidth: 0 }}>{main}</View>
+      <View style={{ flex: 2, minWidth: 0 }}>{side}</View>
+    </View>
   );
 }
 

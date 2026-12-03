@@ -88,6 +88,8 @@ const uid = () => Math.random().toString(36).slice(2, 10);
 
 /** Sends sign-in codes. Plug in an email provider (e.g. SES, Postmark) and an SMS provider (e.g. MSG91, Twilio). */
 export interface OtpSender {
+  /** Which ways of sending codes work; omitted means both. */
+  channels?: ('email' | 'phone')[];
   send(channel: 'email' | 'phone', to: string, code: string): Promise<void>;
 }
 
@@ -323,11 +325,23 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     if (prev && Date.now() - prev.sentAt < 30_000) return c.json({ error: 'rate_limited', message: 'Please wait 30 seconds before asking for another code.' }, 429);
     const code = String(randomInt(0, 1_000_000)).padStart(6, '0');
     await store.putOtp(ok, { codeHash: codeHash(key, code), exp: Date.now() + 10 * 60_000, tries: 0, sentAt: Date.now() });
-    if (otp) { await otp.send(body.channel, body.to, code); return c.json({ sent: true }); }
+    if (otp && (otp.channels ?? ['email', 'phone']).includes(body.channel)) {
+      try { await otp.send(body.channel, body.channel === 'email' ? body.to.trim().toLowerCase() : body.to, code); }
+      catch (e) {
+        await store.deleteOtp(ok);
+        console.error('sign-in code not sent:', (e as Error).message);
+        return c.json({ error: 'send_failed', message: 'We could not send the code. Please try again in a minute.' }, 502);
+      }
+      return c.json({ sent: true });
+    }
     if (devOtp) { console.log(`[dev] sign-in code for ${key}: ${code}`); return c.json({ sent: true, devCode: code }); }
     await store.deleteOtp(ok);
-    return c.json({ error: 'otp_unavailable', message: 'No email/SMS provider is configured on this server.' }, 503);
+    return body.channel === 'phone'
+      ? c.json({ error: 'channel_unavailable', message: 'Phone sign-in is coming soon. Please use your email.' }, 503)
+      : c.json({ error: 'otp_unavailable', message: 'No email/SMS provider is configured on this server.' }, 503);
   });
+  // Which sign-in methods this server can send codes for (the app hides the others).
+  app.get('/api/auth/channels', (c) => c.json({ channels: otp ? (otp.channels ?? ['email', 'phone']) : devOtp ? ['email', 'phone'] : [] }));
 
   app.post('/api/auth/otp/verify', async (c) => {
     const body = z.object({ channel: z.enum(['email', 'phone']), to: z.string().max(200), code: z.string().regex(/^\d{6}$/) }).parse(await c.req.json());

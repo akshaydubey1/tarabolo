@@ -10,6 +10,7 @@ import { TranslationStore } from './translations';
 import { FieldCipher } from './security';
 import { mountSite } from './site';
 import { isLiveKey, paymentConfigFromEnv } from './payments';
+import { resendSender } from './otp';
 
 const port = Number(process.env.PORT ?? 8787);
 const production = process.env.NODE_ENV === 'production';
@@ -35,7 +36,11 @@ const corsOrigins = process.env.CORS_ORIGINS ? process.env.CORS_ORIGINS.split(',
 const paymentConfig = paymentConfigFromEnv();
 for (const k of [paymentConfig.razorpay?.keyId, paymentConfig.stripe?.secretKey]) if (k && !isLiveKey(k)) console.warn('Payments are in TEST mode (test keys). No real money moves.');
 
-const app = createApp({ store, llm, otp: null, devOtp, translations, catalog, cipher, strictAuth: production, corsOrigins, paymentConfig, allowMockPayments: !production,
+// Sign-in codes by email through Resend when RESEND_API_KEY is set (sender must be on a domain verified in Resend).
+const otp = process.env.RESEND_API_KEY
+  ? resendSender({ apiKey: process.env.RESEND_API_KEY, from: process.env.EMAIL_FROM ?? 'Tara Bolo <hello@tarabolo.com>', siteUrl: process.env.PUBLIC_URL ?? 'https://tarabolo.com' })
+  : null;
+const app = createApp({ store, llm, otp, devOtp, translations, catalog, cipher, strictAuth: production, corsOrigins, paymentConfig, allowMockPayments: !production,
   canonicalHost: process.env.CANONICAL_HOST ?? '' });
 // Website and web app on the same origin (built by `npm run site`)
 if (process.env.SITE_DIR) mountSite(app, process.env.SITE_DIR);
@@ -43,7 +48,7 @@ if (process.env.SITE_DIR) mountSite(app, process.env.SITE_DIR);
 setInterval(() => { app.translator.tick().catch(() => {}); }, 20_000).unref();
 
 const server = serve({ fetch: app.fetch, port }, (info) => {
-  console.log(`Tara Bolo on http://localhost:${info.port} | data: ${process.env.DATABASE_URL ? 'Postgres' : 'file'} | AI: ${llm ? 'Claude' : 'offline readings'} | payments: ${[paymentConfig.razorpay && 'Razorpay', paymentConfig.stripe && 'Stripe', paymentConfig.revenuecatWebhookAuth && 'RevenueCat'].filter(Boolean).join(', ') || 'off'}`);
+  console.log(`Tara Bolo on http://localhost:${info.port} | data: ${process.env.DATABASE_URL ? 'Postgres' : 'file'} | AI: ${llm ? 'Claude' : 'offline readings'} | sign-in email: ${otp ? 'Resend' : devOtp ? 'dev codes' : 'off'} | payments: ${[paymentConfig.razorpay && 'Razorpay', paymentConfig.stripe && 'Stripe', paymentConfig.revenuecatWebhookAuth && 'RevenueCat'].filter(Boolean).join(', ') || 'off'}`);
 });
 // Cloud Run / containers send SIGTERM before stopping an instance: finish requests, close the pool.
 for (const sig of ['SIGTERM', 'SIGINT'] as const) process.on(sig, () => { server.close(() => { store.close().finally(() => process.exit(0)); }); setTimeout(() => process.exit(0), 9000).unref(); });

@@ -54,6 +54,14 @@ export default function SignIn() {
   const [busy, setBusy] = useState(false);
   const [wait, setWait] = useState(0);
   const [tried, setTried] = useState(false);
+  // Sign-in methods the server can send codes for (phone stays hidden until an SMS service is connected).
+  const [channels, setChannels] = useState<Channel[]>(['email', 'phone']);
+  useEffect(() => {
+    if (!settings.apiUrl) return;
+    remote(settings).get('/api/auth/channels').then((r: { channels?: Channel[] }) => {
+      if (r.channels?.length) { setChannels(r.channels); if (!r.channels.includes(channel)) setChannel(r.channels[0]); }
+    }).catch(() => {});
+  }, [settings.apiUrl]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => { if (wait <= 0) return; const h = setTimeout(() => setWait((w) => w - 1), 1000); return () => clearTimeout(h); }, [wait]);
 
@@ -140,11 +148,15 @@ export default function SignIn() {
       ) : step === 'form' ? (
         <View style={{ marginTop: S.lg }}>
           <H2 style={{ marginBottom: S.md }}>{t('signInTitle')}</H2>
-          <Button title={` ${t('withGoogle')}`} kind="ghost" onPress={() => setErr(t('oauthNeedsServer'))} />
-          <Button title={` ${t('withApple')}`} kind="ghost" onPress={() => setErr(t('oauthNeedsServer'))} style={{ marginTop: S.sm }} />
-          <Sub style={{ textAlign: 'center', marginVertical: S.md }}>— {t('orUse')} —</Sub>
-          <Segmented value={channel} onChange={(c) => { setChannel(c); setContact(''); }} options={[{ value: 'email', label: t('email') }, { value: 'phone', label: t('phone') }]} />
-          <View style={{ height: S.md }} />
+          {!RELEASE ? (<>
+            <Button title={` ${t('withGoogle')}`} kind="ghost" onPress={() => setErr(t('oauthNeedsServer'))} />
+            <Button title={` ${t('withApple')}`} kind="ghost" onPress={() => setErr(t('oauthNeedsServer'))} style={{ marginTop: S.sm }} />
+            <Sub style={{ textAlign: 'center', marginVertical: S.md }}>— {t('orUse')} —</Sub>
+          </>) : null}
+          {channels.length > 1 ? (<>
+            <Segmented value={channel} onChange={(c) => { setChannel(c); setContact(''); }} options={channels.map((c) => ({ value: c, label: t(c) }))} />
+            <View style={{ height: S.md }} />
+          </>) : null}
           <Field label={channel === 'email' ? t('email') : t('phone')} value={contact} onChangeText={setContact}
             placeholder={channel === 'email' ? t('emailPh') : t('phonePh')} autoCapitalize="none" autoComplete={channel === 'email' ? 'email' : 'tel'}
             keyboardType={channel === 'email' ? 'email-address' : 'phone-pad'}
