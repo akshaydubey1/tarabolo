@@ -139,7 +139,14 @@ export class PgStore implements DataStore {
 }
 
 /** Adapter for the `pg` driver (production). */
+/** Keep full certificate checking: 'require'/'prefer'/'verify-ca' become 'verify-full' explicitly, so a future
+ *  pg release that loosens those modes cannot weaken the connection. */
+export function strictTls(url: string) {
+  return url.replace(/([?&]sslmode=)(require|prefer|verify-ca)\b/, '$1verify-full');
+}
+
 export async function pgSql(connectionString: string, max = Number(process.env.DB_POOL ?? 5)): Promise<Sql> {
+  connectionString = strictTls(connectionString);
   const { default: pg } = await import('pg');
   const pool = new pg.Pool({ connectionString, max, idleTimeoutMillis: 30_000, connectionTimeoutMillis: 10_000 });
   pool.on('error', () => { /* a dropped idle connection is replaced on next use */ });

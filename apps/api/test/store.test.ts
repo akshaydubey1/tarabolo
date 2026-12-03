@@ -3,7 +3,7 @@ import { afterAll, describe, expect, it } from 'vitest';
 import { PGlite } from '@electric-sql/pglite';
 import { FileStore } from '../src/store';
 import type { DataStore } from '../src/store';
-import { PgStore, pgSql } from '../src/pgstore';
+import { PgStore, pgSql, strictTls } from '../src/pgstore';
 import type { Sql } from '../src/pgstore';
 
 async function freshPg(): Promise<{ store: PgStore; label: string }> {
@@ -102,5 +102,13 @@ describe.each(cases)('%s store', (_name, make) => {
     await s.putSession(sess);
     expect((await s.session('s1'))?.astrologerId).toBe('a1');
     expect(await s.ping()).toBe(true);
+  });
+});
+
+describe('database TLS', () => {
+  it('pins certificate checking to verify-full', () => {
+    expect(strictTls('postgresql://u:p@h.neon.tech/db?sslmode=require')).toBe('postgresql://u:p@h.neon.tech/db?sslmode=verify-full');
+    expect(strictTls('postgresql://u:p@h/db?channel_binding=require&sslmode=require')).toBe('postgresql://u:p@h/db?channel_binding=require&sslmode=verify-full');
+    expect(strictTls('postgresql://tb@127.0.0.1:5432/db')).toBe('postgresql://tb@127.0.0.1:5432/db');
   });
 });
