@@ -1,5 +1,8 @@
 # Taking Tara Bolo to more countries
 
+**Launch scope today: India and the United States.** Both run from one deployment and one database;
+other countries are listed as `planned` and open one at a time with the checklist below.
+
 Every country is one entry in `packages/core/src/markets.ts`: languages, currency, where its data lives,
 payments, sign-in, privacy law, minimum age, default reading style, default calendars and launch notes.
 Tests fail if an entry names a language, calendar or price list that doesn't exist.

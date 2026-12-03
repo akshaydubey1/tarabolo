@@ -78,9 +78,10 @@ export const MARKETS: Market[] = [
 ];
 
 const BY_CODE = new Map(MARKETS.map((m) => [m.code, m]));
-/** Anyone outside a listed country gets this: English, USD prices, US-hosted data, email sign-in. */
+/** Launch scope: India and the United States. Everyone else is 'planned' (waitlist) until their checklist is done.
+ *  Anyone outside a listed country gets this: English, USD prices, US-hosted data, email sign-in. */
 export const GLOBAL_MARKET: Market = {
-  code: 'XX', name: 'Rest of world', status: 'beta', languages: ['en', 'hi', 'hinglish'], priceRegion: 'GLOBAL', currency: 'USD', dataRegion: 'us',
+  code: 'XX', name: 'Rest of world', status: 'planned', languages: ['en', 'hi', 'hinglish'], priceRegion: 'GLOBAL', currency: 'USD', dataRegion: 'us',
   webPayments: 'stripe', signIn: ['email'], privacyLaw: 'GDPR-level baseline', minAge: 16, marketingOptIn: true, defaultMode: 'both', calendars: ['gregorian'],
   notes: ['EU/EEA residents: GDPR applies even before an EU launch; store EU users in the eu data region'],
 };

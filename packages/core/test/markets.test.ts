@@ -24,6 +24,9 @@ describe('markets', () => {
     expect(canSignUp(marketFor('IN'))).toBe(true);
     expect(canSignUp(marketFor('CN'), true)).toBe(false);
     expect(canSignUp(marketFor('KE'))).toBe(false);
+    expect(canSignUp(marketFor('US'))).toBe(true);
+    expect(canSignUp(marketFor('BR'))).toBe(false);
+    expect(MARKETS.filter((m) => canSignUp(m)).map((m) => m.code).sort()).toEqual(['IN', 'US']);
   });
   it('quick switcher keeps three built-in languages', () => {
     expect(quickLanguages(marketFor('IN'))).toEqual(['en', 'hi', 'hinglish']);
