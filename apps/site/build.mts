@@ -125,7 +125,39 @@ footer a:hover{color:var(--gold)}
 .doc h1{font-size:48px;margin:20px 0 12px}
 .doc h2{font-size:26px;margin:38px 0 10px}
 .doc .summary{border-left:3px solid var(--gold);padding:12px 18px;background:rgba(216,178,106,.07);margin:22px 0}
+/* sticky header */
+.top-wrap{position:sticky;top:0;z-index:30;background:rgba(4,18,54,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(216,178,106,.14)}
+.top-wrap .top{padding:14px 0}
+/* night sky behind the hero */
+.hero-band{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 75% 10%,#0b2256 0%,rgba(4,18,54,0) 60%),radial-gradient(80% 60% at 0% 100%,#0a1c4a 0%,rgba(4,18,54,0) 70%)}
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars i{position:absolute;border-radius:50%;background:var(--pale)}
+.hero-band .wrap{position:relative}
+.sky{position:relative;isolation:isolate}
+.sky::before{content:'';position:absolute;z-index:-1;inset:6% 2% 14% 18%;background:radial-gradient(closest-side,rgba(216,178,106,.22),rgba(216,178,106,0));filter:blur(8px)}
+/* how it works */
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.steps li{position:relative;padding:26px 24px 24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(216,178,106,.07),rgba(216,178,106,0))}
+.steps .n{font-family:Tiro,serif;font-size:44px;line-height:1;color:var(--gold);display:block;margin-bottom:14px}
+.steps h3{font-size:24px;margin-bottom:8px}
+.steps p{margin:0;color:#d6d0c2}
+/* features: gentle hover */
+.feature{padding:18px;margin:-18px;border-radius:16px;border:1px solid transparent;transition:background .2s,border-color .2s}
+.feature:hover{background:rgba(216,178,106,.05);border-color:var(--line)}
+/* desktop showcase */
+.browser{margin:36px 0 44px;border-radius:14px;overflow:hidden;border:1px solid #2a3566;box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px rgba(216,178,106,.08)}
+.browser .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#121a3d;border-bottom:1px solid #2a3566}
+.browser .bar span{width:11px;height:11px;border-radius:50%;background:#2f3a6b}
+.browser .bar em{margin-left:14px;font-style:normal;font-size:13px;color:var(--muted);background:#0b1230;padding:3px 14px;border-radius:999px}
+.browser img{display:block;width:100%;height:auto}
+.sub-h{font-family:Tiro,serif;font-size:26px;color:var(--pale);margin:0 0 6px}
+/* closing call to action */
+.cta-band{padding:88px 0;text-align:center;background:radial-gradient(60% 120% at 50% 0%,rgba(216,178,106,.16),rgba(4,18,54,0) 70%);border-top:1px solid var(--line)}
+.cta-band h2{margin:0 auto 14px}
+.cta-band p{color:#d6d0c2;margin:0 auto 30px;max-width:32em}
+.cta-band .cta{justify-content:center}
 @media (max-width:860px){
+  .steps{grid-template-columns:1fr}
   .hero{grid-template-columns:1fr;gap:40px;padding-top:24px}
   .sky svg,#sky-caption{margin:0 auto;text-align:left}
   .features,.two{grid-template-columns:1fr;gap:34px}
@@ -133,6 +165,8 @@ footer a:hover{color:var(--gold)}
   section{padding:64px 0}
 }
 @media (prefers-reduced-motion:no-preference){
+  .stars i{animation:twinkle var(--d,5s) ease-in-out infinite;animation-delay:var(--w,0s)}
+  @keyframes twinkle{0%,100%{opacity:var(--o,.6)}50%{opacity:.12}}
   .sky svg{animation:rise 1.6s ease-out both}
   @keyframes rise{from{opacity:0;transform:rotate(-4deg) scale(.97)}to{opacity:1;transform:none}}
 }
@@ -161,12 +195,20 @@ const head = (title: string, desc: string, path: string) => `<!doctype html>
 <script>try{var l=localStorage.getItem('tb-lang');if(l==='hi'||(!l&&/^hi\\b/.test(navigator.language)))document.documentElement.lang='hi'}catch(e){}</script>
 </head><body>`;
 
-const header = `<div class="wrap"><header class="top">
+const header = `<div class="top-wrap"><div class="wrap"><header class="top">
 <a class="brand" href="/"><img src="/assets/emblem.png" alt="" width="40" height="40">Tara Bolo</a>
 <nav><a class="hide-sm" href="/#features">${t('Features', 'सुविधाएँ')}</a><a class="hide-sm" href="/#faq">${t('Questions', 'सवाल')}</a>
 <a href="/app/">${t('Open the app', 'ऐप खोलें')}</a>
 <button class="lang" type="button" id="lang-toggle" aria-label="Switch language / भाषा बदलें">${t('हिंदी', 'English')}</button></nav>
-</header></div>`;
+</header></div></div>`;
+
+// A fixed starfield (same every build): small soft dots with staggered twinkle.
+let seed = 7;
+const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+const stars = Array.from({ length: 90 }, () => {
+  const size = rnd() < 0.85 ? 1.5 : 2.5;
+  return `<i style="left:${(rnd() * 100).toFixed(2)}%;top:${(rnd() * 100).toFixed(2)}%;width:${size}px;height:${size}px;opacity:${(0.25 + rnd() * 0.6).toFixed(2)};--o:${(0.3 + rnd() * 0.6).toFixed(2)};--d:${(3 + rnd() * 5).toFixed(1)}s;--w:${(rnd() * 6).toFixed(1)}s"></i>`;
+}).join('');
 
 const footer = `<footer><div class="wrap"><div class="row">
 <div><a class="brand" href="/"><img src="/assets/emblem.png" alt="" width="32" height="32">Tara Bolo</a>
@@ -199,7 +241,7 @@ const faq: [[string, string], [string, string]][] = [
   [['How accurate are the calculations?', 'गणना कितनी सटीक है?'],
     ['Planet positions come from a professional astronomy library, and festival dates follow the traditional time of day for each tithi. If you know your birth time to the minute, your Lagna and houses will be exact.', 'ग्रहों की स्थिति पेशेवर खगोल गणना से आती है, और त्योहार हर तिथि के पारंपरिक समय से तय होते हैं। अगर आपको जन्म का समय मिनट तक पता है, तो लग्न और भाव सटीक होंगे।']],
   [['Who answers my questions?', 'मेरे सवालों के जवाब कौन देता है?'],
-    ['An AI astrologer that reads your actual chart and forecast. It starts with key points in simple words, then explains, and it never promises outcomes.', 'एक AI ज्योतिषी (Claude), जो आपकी असली कुंडली और आने वाले समय को पढ़ता है। पहले आसान शब्दों में मुख्य बातें, फिर विस्तार, और कभी परिणाम का वादा नहीं।']],
+    ['An AI astrologer that reads your actual chart and forecast. It starts with key points in simple words, then explains, and it never promises outcomes.', 'एक AI ज्योतिषी, जो आपकी असली कुंडली और आने वाले समय को पढ़ता है। पहले आसान शब्दों में मुख्य बातें, फिर विस्तार, और कभी परिणाम का वादा नहीं।']],
   [['Is my birth data safe?', 'क्या मेरा जन्म विवरण सुरक्षित है?'],
     ['Your details are encrypted when stored, never sold, and you can download or delete everything from Settings at any time.', 'आपकी जानकारी एन्क्रिप्ट करके रखी जाती है, कभी बेची नहीं जाती, और आप सेटिंग्स से कभी भी सब कुछ डाउनलोड या हटा सकते हैं।']],
   [['Does it cost anything?', 'क्या इसके पैसे लगते हैं?'],
@@ -209,6 +251,7 @@ const faq: [[string, string], [string, string]][] = [
 const landing = `${head('Tara Bolo · Sitaron Ki Suno, Apni Raah Chuno', 'Vedic and Western astrology in one calm app: your Kundli, a roadmap written for you, AI answers from your real chart, matchmaking, Vastu, Panchang and world calendars, in 27 languages.', '/')}
 ${header}
 <main>
+<div class="hero-band"><div class="stars" aria-hidden="true">${stars}</div>
 <div class="wrap"><div class="hero">
   <div>
     <h1>सितारों की सुनो,<br>अपनी राह चुनो<span class="roman">Sitaron ki suno, apni raah chuno</span></h1>
@@ -218,7 +261,16 @@ ${header}
     <p class="note">${t('Free to start. Works in your browser on any phone or computer.', 'मुफ़्त शुरुआत। किसी भी फ़ोन या कंप्यूटर के ब्राउज़र में चलता है।')}</p>
   </div>
   <div class="sky" aria-live="polite"><div id="sky"></div><p id="sky-caption"></p></div>
-</div></div>
+</div></div></div>
+
+<section id="how"><div class="wrap">
+  <h2>${t('Your reading in three steps', 'तीन कदमों में आपका राशिफल')}</h2>
+  <ol class="steps">
+    <li><span class="n">1</span><h3>${t('Share your birth details', 'जन्म विवरण दें')}</h3><p>${t('Date, time and place of birth. Not sure of the exact time? You still get a useful reading.', 'जन्म की तारीख, समय और जगह। सही समय नहीं पता? फिर भी काम का राशिफल मिलेगा।')}</p></li>
+    <li><span class="n">2</span><h3>${t('See your Kundli and roadmap', 'कुंडली और मार्गदर्शन देखें')}</h3><p>${t('Your chart is calculated instantly, with a personal letter on what lies ahead and what to do now.', 'आपकी कुंडली तुरंत बनती है, साथ में आगे क्या है और अभी क्या करें, इस पर एक निजी पत्र।')}</p></li>
+    <li><span class="n">3</span><h3>${t('Ask anything', 'कुछ भी पूछें')}</h3><p>${t('Career, marriage, money, timing. Calm answers from your own chart, in your language.', 'करियर, शादी, पैसा, सही समय। आपकी अपनी कुंडली से, आपकी भाषा में, शांत जवाब।')}</p></li>
+  </ol>
+</div></section>
 
 <section id="features"><div class="wrap">
   <h2>${t('Everything a good jyotishi would tell you, and the tools to act on it', 'एक अच्छा ज्योतिषी जो कुछ बताता, और उस पर चलने के साधन भी')}</h2>
@@ -236,8 +288,11 @@ ${header}
 </div></section>
 
 <section aria-label="Screens"><div class="wrap">
-  <h2>${t('See it on a phone', 'फ़ोन पर देखें')}</h2>
+  <h2>${t('On your computer and your phone', 'कंप्यूटर और फ़ोन, दोनों पर')}</h2>
   <p class="intro">${t('Sample profile shown. Your own screens use your birth details.', 'नमूना प्रोफ़ाइल दिखाई गई है। आपकी स्क्रीन आपके जन्म विवरण से बनेगी।')}</p>
+  <figure class="browser"><div class="bar" aria-hidden="true"><span></span><span></span><span></span><em>tarabolo.com/app</em></div>
+    <img src="/assets/screens/desktop.jpg" alt="${esc('Tara Bolo on a computer: today\'s reading, Jyotish and Panchang side by side')}" loading="lazy" width="1440" height="900"></figure>
+  <p class="sub-h">${t('And in your pocket', 'और आपकी जेब में')}</p>
   <div class="shots" tabindex="0">
     ${shot('today', ['Today: your reading and the Moon', 'आज: आपका राशिफल और चंद्रमा'])}
     ${shot('letter', ['Your roadmap, as a letter', 'पत्र के रूप में आपका मार्गदर्शन'])}
@@ -271,7 +326,11 @@ ${header}
   <div style="max-width:46em;margin-top:24px">
     ${faq.map(([q, a]) => `<details><summary>${t(...q)}</summary><p>${t(...a)}</p></details>`).join('\n')}
   </div>
-  <div class="cta" style="margin-top:44px"><a class="btn primary" href="/app/">${t('Open the web app', 'वेब ऐप खोलें')}</a></div>
+</div></section>
+<section class="cta-band"><div class="wrap">
+  <h2>${t('Your stars are already speaking', 'आपके सितारे बोल रहे हैं')}</h2>
+  <p>${t('Make your Kundli in a minute. Free to start, private by design.', 'एक मिनट में कुंडली बनाएँ। मुफ़्त शुरुआत, पूरी निजता के साथ।')}</p>
+  <div class="cta"><a class="btn primary" href="/app/">${t('Make my Kundli', 'मेरी कुंडली बनाएँ')}</a></div>
 </div></section>
 </main>
 <script type="module" src="/assets/sky.js"></script>
