@@ -22,7 +22,7 @@ describe('Vastu API', () => {
     const bad = await app.request('/api/vastu/analyze', J({ plan: { cols: 3, rows: 3, top: 'N', cells: ['empty'] } }));
     expect(bad.status).toBe(400);
   });
-  it('reads a floor plan image through Claude and sanitizes the JSON', async () => {
+  it('reads a floor plan image through the AI model and sanitizes the JSON', async () => {
     const create = vi.fn().mockResolvedValue({ content: [{ type: 'text', text: 'Here: {"rooms":[{"type":"toilet","zone":"NE"},{"type":"ufo","zone":"N"}],"cuts":[],"extensions":[],"confidence":"medium","notes":"ok"}' }] });
     const app = createApp({ store: new Store(null), llm: { messages: { create } } as LlmClient });
     const r = await app.request('/api/vastu/read-plan', J({ imageBase64: 'A'.repeat(200), mediaType: 'image/png', top: 'E' }));

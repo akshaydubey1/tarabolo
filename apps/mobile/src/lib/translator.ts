@@ -1,10 +1,9 @@
 // Translator for the AI-translated languages. Lookup order: reviewed pack (bundled) → server pack → device cache;
-// anything missing is queued, translated in batches (server first, else Claude through the host page) and cached.
+// anything missing is queued, translated in batches by the server and cached.
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useSyncExternalStore } from 'react';
-import { extraLang, parseTranslation, placeholdersMatch, translationPrompt } from '@tarabolo/core';
+import { extraLang } from '@tarabolo/core';
 import REVIEWED from '@/i18n/reviewed';
-import { hostSample } from './ai';
 import { remote } from './remote';
 import type { Settings } from './types';
 
@@ -93,15 +92,7 @@ async function translateRemote(code: string, texts: string[]): Promise<Pack | nu
   if (settingsRef.apiUrl) {
     try { const r = await remote(settingsRef).post('/api/i18n/translate', { lang: code, texts }); return r.translations ?? {}; } catch { /* fall through */ }
   }
-  const lang = extraLang(code);
-  const sample = await hostSample();
-  if (!sample || !lang) return null;
-  const res = await sample(translationPrompt(lang, texts), { cache: true });
-  const out = parseTranslation(res?.text ?? '', texts.length);
-  if (!out) return {};
-  const entries: Pack = {};
-  texts.forEach((src, i) => { if (out[i]?.trim() && placeholdersMatch(src, out[i])) entries[src] = out[i]; });
-  return entries;
+  return null;
 }
 
 async function flush() {

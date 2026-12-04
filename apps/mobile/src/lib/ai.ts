@@ -1,31 +1,13 @@
 // AI astrologer client. Order of preference:
-// 1. Your Tara Bolo API (Claude via server key) when Settings.apiUrl is set.
-// 2. Claude through the host page, when the web build runs as a published Claude artifact.
-// 3. Offline reading computed from the chart (always available).
-import { Platform } from 'react-native';
-import { floorPlanPrompt, sanitizeVastuInput } from '@tarabolo/engine';
+// 1. Your Tara Bolo API (AI model via server key) when Settings.apiUrl is set.
+// 2. Offline reading computed from the chart (always available).
 import type { AstroMode, Dir8, NatalChart, VastuInput } from '@tarabolo/engine';
-import { AboutForPrompt, ChatMessage, buildSystemPrompt, extraLang, fallbackAnswer } from '@tarabolo/core';
+import { AboutForPrompt, ChatMessage, extraLang, fallbackAnswer } from '@tarabolo/core';
 import { remote } from './remote';
 import type { Settings } from './types';
 
-export type AiSource = 'server' | 'claude' | 'offline';
+export type AiSource = 'server' | 'offline';
 
-type SampleFn = (((input: ChatMessage[] | string, opts?: Record<string, unknown>) => Promise<{ text: string }>) & { limits?: () => Promise<{ images?: boolean }> }) | null;
-let samplePromise: Promise<SampleFn> | null = null;
-
-export function hostSample(): Promise<SampleFn> {
-  if (Platform.OS !== 'web') return Promise.resolve(null);
-  const host = (globalThis as unknown as { claude?: { use?: (n: string) => Promise<unknown> } }).claude;
-  if (!host?.use) return Promise.resolve(null);
-  if (!samplePromise) {
-    samplePromise = Promise.race([
-      host.use('sample').then((s) => (s as SampleFn) ?? null).catch(() => null),
-      new Promise<SampleFn>((r) => setTimeout(() => r(null), 10000)),
-    ]);
-  }
-  return samplePromise;
-}
 
 export async function askAstrologer(args: {
   messages: ChatMessage[];
@@ -53,23 +35,6 @@ export async function askAstrologer(args: {
     }
   }
 
-  const sample = await hostSample();
-  if (sample) {
-    try {
-      const system = buildSystemPrompt(chart, mode, name, new Date(), replyIn ? 'en' : settings.language, vastu, replyIn, about);
-      const input: ChatMessage[] = convo.slice(-16).map((m, i) =>
-        i === 0 ? { role: 'user', content: `${system}\n\n---\nUser's message:\n${m.content}` } : m,
-      );
-      const res = await sample(input, {
-        cache: false,
-        onText: ({ text }: { text: string }) => args.onText?.(text),
-      });
-      if (res?.text?.trim()) return { reply: res.text.trim(), source: 'claude' };
-    } catch {
-      // not granted / rate limited → offline
-    }
-  }
-
   return { reply: fallbackAnswer(lastUser, chart, mode, new Date(), replyIn ? 'en' : settings.language, vastu), source: 'offline' };
 }
 
@@ -81,17 +46,6 @@ export async function readFloorPlan(img: { base64: string; mediaType: string; bl
       const r = await remote(settings).post('/api/vastu/read-plan', { imageBase64: img.base64, mediaType: img.mediaType, top, lang: settings.language });
       return { input: r.input, confidence: r.confidence, notes: r.notes, source: 'server' };
     } catch { /* fall through */ }
-  }
-  const sample = await hostSample();
-  if (sample && img.blob) {
-    const lim = await sample.limits?.().catch(() => null);
-    if (lim?.images) {
-      const res = await sample(floorPlanPrompt(top), { images: [img.blob], cache: false, modelTier: 'complex' });
-      const m = res?.text?.match(/\{[\s\S]*\}/);
-      let parsed: Record<string, unknown> = {};
-      try { parsed = m ? JSON.parse(m[0]) : {}; } catch { /* ignore */ }
-      return { input: sanitizeVastuInput(parsed), confidence: String(parsed.confidence ?? 'low'), notes: typeof parsed.notes === 'string' ? parsed.notes : '', source: 'claude' };
-    }
   }
   throw new Error('unavailable');
 }

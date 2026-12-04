@@ -1,4 +1,4 @@
-// Local test server: the real API with a stand-in model (no Anthropic key needed).
+// Local test server: the real API with a stand-in model (no AI key needed).
 import { serve } from '@hono/node-server';
 import { readFileSync } from 'node:fs';
 import { createApp } from './src/app';

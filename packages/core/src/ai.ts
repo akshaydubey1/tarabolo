@@ -151,7 +151,7 @@ const JOIN_AND: L3 = { en: ' and ', hi: ' और ', hinglish: ' aur ' };
 
 /**
  * Offline answer built only from the chart. Used when no API key is configured, the network is down,
- * or the published web demo runs without Claude.
+ * or the published web demo runs without an AI model.
  */
 export function fallbackAnswer(question: string, chart: NatalChart, mode: AstroMode, today: Date = new Date(), lang: Lang = 'en', vastu?: VastuInput | null): string {
   const topic = topicOf(question);

@@ -37,7 +37,7 @@ Rules:
 - Keep placeholders such as {name}, {n}, {d} exactly as they are.
 - Keep numbers, dates, emoji, symbols (✦ ✓ • › ↑), currency signs and Markdown (**bold**, "- " bullets, "1." lists) unchanged.
 - Astrology terms: use the usual native terms of ${lang.name}-speaking astrology readers; for Indian languages use the traditional Jyotish words (Lagna, Rashi, Nakshatra, Dasha, Tithi…) in that script.
-- Keep brand names (Tara Bolo, Claude, Google, Apple) and the tagline "Sitaron Ki Suno, Apni Raah Chuno" unchanged.
+- Keep brand names (Tara Bolo, Google, Apple) and the tagline "Sitaron Ki Suno, Apni Raah Chuno" unchanged.
 - When a string reads like a personal letter or advice from an astrologer, write it as a respected local astrologer in ${lang.region} would write to a client: the usual greeting, respectful forms of address, blessings and idioms of that culture, natural and warm, never word-for-word or machine-like.
 - Do not add explanations.
 Return ONLY a JSON array of ${texts.length} strings, in the same order.

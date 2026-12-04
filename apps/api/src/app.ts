@@ -40,7 +40,7 @@ function placeShard(letter: string): ParsedShard {
 }
 const REGION_COUNTRY: Record<string, string | undefined> = { IN: 'IN', US: 'US', UK: 'GB' };
 
-/** Minimal surface of the Anthropic client we use, so tests can inject a fake. */
+/** Minimal surface of the AI client we use, so tests can inject a fake. */
 export interface LlmClient {
   messages: {
     create(args: {

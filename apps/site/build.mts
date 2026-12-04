@@ -199,7 +199,7 @@ const faq: [[string, string], [string, string]][] = [
   [['How accurate are the calculations?', 'गणना कितनी सटीक है?'],
     ['Planet positions come from a professional astronomy library, and festival dates follow the traditional time of day for each tithi. If you know your birth time to the minute, your Lagna and houses will be exact.', 'ग्रहों की स्थिति पेशेवर खगोल गणना से आती है, और त्योहार हर तिथि के पारंपरिक समय से तय होते हैं। अगर आपको जन्म का समय मिनट तक पता है, तो लग्न और भाव सटीक होंगे।']],
   [['Who answers my questions?', 'मेरे सवालों के जवाब कौन देता है?'],
-    ['An AI astrologer (Claude) that reads your actual chart and forecast. It starts with key points in simple words, then explains, and it never promises outcomes.', 'एक AI ज्योतिषी (Claude), जो आपकी असली कुंडली और आने वाले समय को पढ़ता है। पहले आसान शब्दों में मुख्य बातें, फिर विस्तार, और कभी परिणाम का वादा नहीं।']],
+    ['An AI astrologer that reads your actual chart and forecast. It starts with key points in simple words, then explains, and it never promises outcomes.', 'एक AI ज्योतिषी (Claude), जो आपकी असली कुंडली और आने वाले समय को पढ़ता है। पहले आसान शब्दों में मुख्य बातें, फिर विस्तार, और कभी परिणाम का वादा नहीं।']],
   [['Is my birth data safe?', 'क्या मेरा जन्म विवरण सुरक्षित है?'],
     ['Your details are encrypted when stored, never sold, and you can download or delete everything from Settings at any time.', 'आपकी जानकारी एन्क्रिप्ट करके रखी जाती है, कभी बेची नहीं जाती, और आप सेटिंग्स से कभी भी सब कुछ डाउनलोड या हटा सकते हैं।']],
   [['Does it cost anything?', 'क्या इसके पैसे लगते हैं?'],

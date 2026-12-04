@@ -21,7 +21,7 @@ describe('API', () => {
     expect(res.status).toBe(400);
   });
 
-  it('AI chat uses Claude when configured, enforces the free quota, then uses credits', async () => {
+  it('AI chat uses the AI model when configured, enforces the free quota, then uses credits', async () => {
     const create = vi.fn().mockResolvedValue({ content: [{ type: 'text', text: 'Your Saturn says patience.' }] });
     const llm: LlmClient = { messages: { create } };
     const app = createApp({ store: new Store(null), llm });

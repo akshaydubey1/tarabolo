@@ -13,7 +13,7 @@ tarabolo/
 │   └── core/     @tarabolo/core   — monetization config, marketplace billing, AI prompt + offline answers
 ├── apps/
 │   ├── mobile/   Expo Router app → iOS, Android, Web (same code)
-│   └── api/      Hono + Node API → Claude, wallet, purchases, consultations
+│   └── api/      Hono + Node API → AI model, wallet, purchases, consultations
 └── package.json  npm workspaces
 ```
 
@@ -43,7 +43,7 @@ In the app, go to **Settings → Server** and enter your API URL. AI answers, pu
 | **Today** | Transit-based daily reading, scores, Moon phase | Chandra transit from Rashi, Tara Bala, running dasha, Sade Sati, Panchang |
 | **Chart** | Natal wheel (SVG), planets, houses (Placidus / Whole / Equal / Porphyry), aspects, element balance | North and South Indian Kundli, grahas with nakshatra, Vimshottari Mahadasha + Antardasha, Manglik, Navamsa (D9) |
 | **Match** | Synastry score with love / communication / stability / passion | Ashtakoota Guna Milan (36), doshas, Manglik compatibility |
-| **Ask AI** | Claude reading the user's computed chart, in the chosen tradition, with safety rules and an offline fallback | same |
+| **Ask AI** | An AI model reading the user's computed chart, in the chosen tradition, with safety rules and an offline fallback | same |
 | **Experts** | Astrologer marketplace, prepaid wallet, per-minute billed chat, first 5 min free, member discount, commission split | same |
 
 Also included: Panchang (tithi, nakshatra, yoga, karana with end times, sunrise and sunset, Rahu Kaal, Yamaganda, Gulika, Abhijit), a moon calendar, family profiles, a glossary, a premium paywall, a report store, purchase history, region pricing (USD / INR / GBP) and data erase.
@@ -70,11 +70,11 @@ The Ask AI tab answers from the full calculation, not generic text. Every questi
 - Jupiter, Saturn and Rahu gochar windows by house from your Moon (Vedic) and by house (Western)
 - Sade Sati status and dates, upcoming eclipses, Mercury retrogrades
 
-"Future / what to do now / how to proceed" questions get a structured answer: **What lies ahead**, **What to do now**, **How to proceed** (numbered steps tied to the dated windows). Claude is told to cite only dates from the forecast. With no AI available, `buildGuidance()` (`packages/core/src/guidance.ts`) produces the same three sections offline. Chats are saved per profile; the Today screen shows a roadmap card that links into the chat. Server endpoint: `POST /api/guidance`.
+"Future / what to do now / how to proceed" questions get a structured answer: **What lies ahead**, **What to do now**, **How to proceed** (numbered steps tied to the dated windows). The AI is told to cite only dates from the forecast. With no AI available, `buildGuidance()` (`packages/core/src/guidance.ts`) produces the same three sections offline. Chats are saved per profile; the Today screen shows a roadmap card that links into the chat. Server endpoint: `POST /api/guidance`.
 
 ## Vastu
 
-`/vastu` (card on Today). Describe the home three ways: **type** room directions on a 3×3 compass, **draw** the plan on a 12×12 grid (set which direction is at the top; mark missing corners as "Not part of house"), or **upload** a floor-plan image, which Claude reads into rooms (server: `POST /api/vastu/read-plan` with `ANTHROPIC_API_KEY`; web artifact: the `sample` capability with images), or which you trace on the grid. `analyzeVastu()` (`packages/engine/src/vastu.ts`) scores 18 room types across 8 directions + Brahmasthan, plus cuts and extensions, and returns doshas (major/medium/minor) with no-demolition remedies in English, Hindi and Hinglish. Ask AI answers home questions from the same analysis.
+`/vastu` (card on Today). Describe the home three ways: **type** room directions on a 3×3 compass, **draw** the plan on a 12×12 grid (set which direction is at the top; mark missing corners as "Not part of house"), or **upload** a floor-plan image, which the AI reads into rooms (server: `POST /api/vastu/read-plan` with `ANTHROPIC_API_KEY`; web artifact: the `sample` capability with images), or which you trace on the grid. `analyzeVastu()` (`packages/engine/src/vastu.ts`) scores 18 room types across 8 directions + Brahmasthan, plus cuts and extensions, and returns doshas (major/medium/minor) with no-demolition remedies in English, Hindi and Hinglish. Ask AI answers home questions from the same analysis.
 
 ## Kundli PDF
 
@@ -96,7 +96,7 @@ Required to tick: 18+, Terms, Privacy + consent for birth data, astrology/Vastu 
 
 English, Hindi and Hinglish are hand-written and switch with one tap (EN · हिं · Hing pill on Today and Ask AI). Settings → *More languages* adds 24 more: Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada, Odia, Malayalam, Punjabi, Sanskrit, Spanish, Thai, Mandarin (Simplified), Cantonese (Traditional), Swahili, Filipino, Cebuano, Ilocano, isiZulu, isiXhosa, Afrikaans, Sepedi, Setswana, Sesotho (`packages/core/src/languages.ts`).
 
-Text is looked up in this order: reviewed pack (bundled `apps/mobile/src/i18n/reviewed/`, or `apps/api/i18n-reviewed/<code>.json` on the server) → the server's stored pack (`data/i18n/<code>.json`) → the device cache → live AI (server `/api/i18n/translate`, or Claude through the artifact host). Every result is cached on the device. On the server, a background worker translates the app's English catalog (`npm run i18n:catalog` → `packages/core/src/ui-catalog.json`) whenever the server has been idle for a minute, so packs fill up without anyone waiting. Status: `GET /api/i18n/status`. AI chat replies directly in the chosen language. Translations keep `{placeholders}` (checked), brand names and the tagline. AI text should be reviewed by native speakers before launch; dropping a reviewed JSON in place overrides it.
+Text is looked up in this order: reviewed pack (bundled `apps/mobile/src/i18n/reviewed/`, or `apps/api/i18n-reviewed/<code>.json` on the server) → the server's stored pack (`data/i18n/<code>.json`) → the device cache → live AI (server `/api/i18n/translate`, or the artifact host's AI). Every result is cached on the device. On the server, a background worker translates the app's English catalog (`npm run i18n:catalog` → `packages/core/src/ui-catalog.json`) whenever the server has been idle for a minute, so packs fill up without anyone waiting. Status: `GET /api/i18n/status`. AI chat replies directly in the chosen language. Translations keep `{placeholders}` (checked), brand names and the tagline. AI text should be reviewed by native speakers before launch; dropping a reviewed JSON in place overrides it.
 
 ## Roadmap letter, AI voice and matchmaking
 
@@ -132,8 +132,8 @@ Payments are simulated in this build. Swap `mockPayments` in `apps/api/src/app.t
 
 The app tries three routes in order:
 
-1. Your API (`/api/ai/chat`), which calls Claude with the server key. It enforces the free quota and credits.
-2. Claude through the host page, when the web build runs as a published Claude artifact.
+1. Your API (`/api/ai/chat`), which calls the AI model with the server key. It enforces the free quota and credits.
+2. The host page's AI, when the web build runs inside an artifact preview.
 3. An offline reading generated from the chart (career, love, money, family, timing, today, personality).
 
 The system prompt (`packages/core/src/ai.ts`) includes the full computed chart. It forbids predictions of death, illness or disaster, redirects medical, legal and financial questions, and bans fear-based remedy selling.

@@ -71,7 +71,7 @@ export type ModelToggles = MonetizationConfig['models'];
 export interface ChatEntry {
   role: 'user' | 'assistant';
   content: string;
-  source?: 'server' | 'claude' | 'offline';
+  source?: 'server' | 'offline';
   at: number;
 }
 

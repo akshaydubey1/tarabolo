@@ -1,5 +1,4 @@
-// Web: browsers only show notifications while the page is open, and not inside embedded views
-// (such as a Claude artifact). Show today's digest once a day when allowed; otherwise the in-app card is used.
+// Web: browsers only show notifications while the page is open, and not inside embedded views. Show today's digest once a day when allowed; otherwise the in-app card is used.
 import { CalendarId, CalendarPlace, Lang, calendarDigest } from '@tarabolo/engine';
 
 export type NotifyStatus = 'scheduled' | 'denied' | 'unsupported' | 'off';

@@ -76,7 +76,7 @@ export default function Ask() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [params.q, activeChart]);
 
-  const SOURCE: Record<AiSource, string> = { server: t('srcServer'), claude: t('srcClaude'), offline: t('srcOffline') };
+  const SOURCE: Record<AiSource, string> = { server: t('srcServer'), offline: t('srcOffline') };
   const guidanceChips = [t('sugFuture'), t('sugNow'), t('sugProceed')];
   const topicChips = [t('sug1'), t('sug2'), t('sug3'), t('sug4'), t('sug5')];
   const chip = (s: string, strong = false) => (
@@ -111,7 +111,7 @@ export default function Ask() {
             {messages.map((m, i) => (
               <View key={i} style={{ alignSelf: m.role === 'user' ? 'flex-end' : 'flex-start', maxWidth: '90%', marginBottom: S.md }}>
                 <View style={{ backgroundColor: m.role === 'user' ? C.violet : C.card, borderRadius: R.lg, padding: S.md, borderWidth: m.role === 'user' ? 0 : 1, borderColor: C.line }}>
-                  {m.role === 'user' ? <Text style={{ color: C.text, fontSize: 15, lineHeight: 22 }} selectable>{m.content}</Text> : <RichText text={m.source === 'claude' || m.source === 'server' ? m.content : tx(m.content)} />}
+                  {m.role === 'user' ? <Text style={{ color: C.text, fontSize: 15, lineHeight: 22 }} selectable>{m.content}</Text> : <RichText text={m.source === 'server' ? m.content : tx(m.content)} />}
                 </View>
                 {m.source ? <Sub style={{ fontSize: 10, marginTop: 2, marginLeft: 4 }}>{SOURCE[m.source]}</Sub> : null}
               </View>

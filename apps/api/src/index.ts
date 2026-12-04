@@ -48,7 +48,7 @@ if (process.env.SITE_DIR) mountSite(app, process.env.SITE_DIR);
 setInterval(() => { app.translator.tick().catch(() => {}); }, 20_000).unref();
 
 const server = serve({ fetch: app.fetch, port }, (info) => {
-  console.log(`Tara Bolo on http://localhost:${info.port} | data: ${process.env.DATABASE_URL ? 'Postgres' : 'file'} | AI: ${llm ? 'Claude' : 'offline readings'} | sign-in email: ${otp ? 'Resend' : devOtp ? 'dev codes' : 'off'} | payments: ${[paymentConfig.razorpay && 'Razorpay', paymentConfig.stripe && 'Stripe', paymentConfig.revenuecatWebhookAuth && 'RevenueCat'].filter(Boolean).join(', ') || 'off'}`);
+  console.log(`Tara Bolo on http://localhost:${info.port} | data: ${process.env.DATABASE_URL ? 'Postgres' : 'file'} | AI: ${llm ? 'on' : 'offline readings'} | sign-in email: ${otp ? 'Resend' : devOtp ? 'dev codes' : 'off'} | payments: ${[paymentConfig.razorpay && 'Razorpay', paymentConfig.stripe && 'Stripe', paymentConfig.revenuecatWebhookAuth && 'RevenueCat'].filter(Boolean).join(', ') || 'off'}`);
 });
 // Cloud Run / containers send SIGTERM before stopping an instance: finish requests, close the pool.
 for (const sig of ['SIGTERM', 'SIGINT'] as const) process.on(sig, () => { server.close(() => { store.close().finally(() => process.exit(0)); }); setTimeout(() => process.exit(0), 9000).unref(); });

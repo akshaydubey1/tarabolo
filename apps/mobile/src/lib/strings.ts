@@ -208,8 +208,7 @@ export const S = {
   askPh: ['Ask about career, love, timing…', 'करियर, प्रेम, समय के बारे में पूछें…', 'Career, pyaar, timing ke baare mein poocho…'],
   quotaUsed: ["You've used today's {n} free questions. Go Premium{packs} ›", 'आज के {n} मुफ़्त प्रश्न पूरे हो गए। प्रीमियम लें{packs} ›', 'Aaj ke {n} free sawaal ho gaye. Premium lo{packs} ›'],
   orPack: [' or get a question pack', ' या प्रश्न पैक लें', ' ya question pack lo'],
-  srcServer: ['Claude · your server', 'Claude · आपका सर्वर', 'Claude · aapka server'],
-  srcClaude: ['Claude', 'Claude', 'Claude'],
+  srcServer: ['Tara Bolo AI', 'तारा बोलो AI', 'Tara Bolo AI'],
   srcOffline: ['Offline reading from your chart', 'आपकी कुंडली से ऑफ़लाइन उत्तर', 'Aapki kundli se offline jawab'],
   somethingWrong: ['Something went wrong. Please try again.', 'कुछ गड़बड़ हुई। फिर से कोशिश करें।', 'Kuch gadbad hui. Dobara try karo.'],
 
@@ -291,7 +290,7 @@ export const S = {
   business: ['Business · monetization models', 'बिज़नेस · कमाई के मॉडल', 'Business · monetization models'],
   businessHint: ['Operator switchboard. Each model can be turned on or off without code changes. Hide this panel in store builds.', 'संचालक के लिए। हर मॉडल को बिना कोड बदले चालू/बंद करें। स्टोर संस्करण में यह छिपाएँ।', 'Operator ke liye. Har model bina code badle on/off karo. Store build mein yeh chhupao.'],
   server: ['Server (optional)', 'सर्वर (वैकल्पिक)', 'Server (optional)'],
-  serverHint: ['Leave empty to run fully on-device. Set to your Tara Bolo API to use Claude with your key, server-side wallet and purchases.', 'खाली छोड़ें तो सब कुछ फ़ोन पर चलेगा। अपना Tara Bolo API डालें तो Claude, वॉलेट और खरीद सर्वर से चलेंगे।', 'Khaali chhodo toh sab device par chalega. Apna Tara Bolo API daalo toh Claude, wallet aur purchases server se chalenge.'],
+  serverHint: ['Leave empty to run fully on-device. Set to your Tara Bolo API to use the AI with your key, server-side wallet and purchases.', 'खाली छोड़ें तो सब कुछ फ़ोन पर चलेगा। अपना Tara Bolo API डालें तो AI, वॉलेट और खरीद सर्वर से चलेंगे।', 'Khaali chhodo toh sab device par chalega. Apna Tara Bolo API daalo toh AI, wallet aur purchases server se chalenge.'],
   saveServer: ['Save server', 'सर्वर सहेजें', 'Server save karo'],
   current: ['Current: {v}', 'वर्तमान: {v}', 'Current: {v}'],
   onDevice: ['on-device', 'फ़ोन पर', 'device par'],
