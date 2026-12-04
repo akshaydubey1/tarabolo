@@ -9,10 +9,12 @@ import type { Profile } from '@/lib/types';
 import { Body, Button, Card, H1, Label, Screen, Segmented, Sub } from '@/components/ui';
 import { Logo } from '@/components/Logo';
 import { useT } from '@/lib/i18n';
+import { useWide } from '@/lib/layout';
 import { useApp } from '@/lib/state';
 import { C, S } from '@/theme';
 
 export default function Onboarding() {
+  const wide = useWide();
   const { saveProfile, setActive, updateSettings, settings, auth, consent, profiles } = useApp();
   const { t, lang } = useT();
   const [step, setStep] = useState<0 | 1 | 2 | 3>(settings.languageChosen ? 1 : 0);
@@ -31,9 +33,9 @@ export default function Onboarding() {
   if (profiles.length > 0 && step < 3 && !newProfile) return <Redirect href="/" />;
 
   return (
-    <Screen padBottom={40}>
+    <Screen padBottom={40} width="auth">
       <View style={{ alignItems: 'center', marginTop: S.xl, marginBottom: S.xl }}>
-        <Logo />
+        {wide ? null : <Logo />}
         {lang === 'hi' ? <Text style={{ textAlign: 'center', marginTop: 8, color: C.gold, fontSize: 17, fontWeight: '700' }}>{t('tagline')}</Text> : null}
         <Sub style={{ textAlign: 'center', marginTop: 4 }}>{t('taglineSub')}</Sub>
       </View>

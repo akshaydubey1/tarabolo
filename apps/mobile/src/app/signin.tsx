@@ -8,6 +8,7 @@ import { CONSENTS, ConsentId, LEGAL_VERSION, LegalDocId, consentComplete, consen
 import { Body, Button, Card, Field, H2, Label, Row, Screen, Segmented, Sub } from '@/components/ui';
 import { Logo } from '@/components/Logo';
 import { useT } from '@/lib/i18n';
+import { useWide } from '@/lib/layout';
 import { RELEASE } from '@/lib/release';
 import { remote } from '@/lib/remote';
 import { uid, useApp } from '@/lib/state';
@@ -23,7 +24,7 @@ function Check({ on, onPress, label, tag, docs }: { on: boolean; onPress: () => 
     <View style={{ flexDirection: 'row', gap: S.md, paddingVertical: 10, borderBottomWidth: 1, borderColor: C.line, alignItems: 'flex-start' }}>
       <Pressable onPress={onPress} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={label} hitSlop={10}
         style={{ width: 24, height: 24, marginTop: 1, borderRadius: 6, borderWidth: 2, borderColor: on ? C.gold : C.faint, backgroundColor: on ? C.gold : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
-        {on ? <Text style={{ color: '#1A1530', fontWeight: '900', fontSize: 14 }}>✓</Text> : null}
+        {on ? <Text style={{ color: C.onGold, fontWeight: '900', fontSize: 14 }}>✓</Text> : null}
       </Pressable>
       <View style={{ flex: 1 }}>
         <Text onPress={onPress} style={{ color: C.text, fontSize: 14, lineHeight: 21 }}>{label}</Text>
@@ -54,6 +55,7 @@ export default function SignIn() {
   const [busy, setBusy] = useState(false);
   const [wait, setWait] = useState(0);
   const [tried, setTried] = useState(false);
+  const wide = useWide();
   // Sign-in methods the server can send codes for (phone stays hidden until an SMS service is connected).
   const [channels, setChannels] = useState<Channel[]>(['email', 'phone']);
   useEffect(() => {
@@ -132,9 +134,9 @@ export default function SignIn() {
   );
 
   return (
-    <Screen padBottom={50}>
-      <View style={{ alignItems: 'center', marginTop: S.xl, marginBottom: S.lg }}>
-        <Logo />
+    <Screen padBottom={50} width="auth">
+      <View style={{ alignItems: 'center', marginTop: wide ? 0 : S.xl, marginBottom: S.lg }}>
+        {wide ? null : <Logo />}
         {lang === 'hi' ? <Text style={{ color: C.gold, fontWeight: '700', marginTop: 6 }}>{t('tagline')}</Text> : null}
       </View>
       <Segmented value={settings.language} onChange={(language) => updateSettings({ language, languageChosen: true })} options={LANGS.map((l) => ({ value: l.value, label: l.native }))} />

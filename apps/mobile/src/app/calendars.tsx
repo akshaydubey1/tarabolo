@@ -40,7 +40,7 @@ export default function Calendars() {
       <Pressable key={c.id} onPress={() => toggle(c.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={c.name[0]}
         style={{ flexDirection: 'row', alignItems: 'center', gap: S.md, paddingVertical: 9, borderBottomWidth: 1, borderColor: C.line }}>
         <View style={{ width: 22, height: 22, borderRadius: 6, borderWidth: 2, borderColor: on ? C.gold : C.faint, backgroundColor: on ? C.gold : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
-          {on ? <Text style={{ color: '#1A1530', fontWeight: '900', fontSize: 13 }}>✓</Text> : null}
+          {on ? <Text style={{ color: C.onGold, fontWeight: '900', fontSize: 13 }}>✓</Text> : null}
         </View>
         <View style={{ flex: 1 }}>
           <Text style={{ color: C.text, fontSize: 15 }}>{c.name[lang === 'hi' ? 1 : 0]}</Text>

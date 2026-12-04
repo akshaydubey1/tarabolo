@@ -73,7 +73,7 @@ export function VastuGrid({ plan, onChange, brush, image, lang }: {
             <View key={i} pointerEvents="none" style={{
               position: 'absolute', left: x * cs, top: y * cs, width: cs, height: cs,
               backgroundColor: cellColor(c), opacity: c === 'empty' ? 1 : 0.85,
-              borderRightWidth: 0.5, borderBottomWidth: 0.5, borderColor: 'rgba(255,255,255,0.08)',
+              borderRightWidth: 0.5, borderBottomWidth: 0.5, borderColor: C.line,
               alignItems: 'center', justifyContent: 'center',
             }}>
               {c !== 'empty' && c !== 'outside' && cs > 18 ? <Text style={{ fontSize: Math.min(11, cs / 2.4), color: '#1A1530', fontWeight: '700' }}>{ROOM_ABBR[c]}</Text> : null}
@@ -129,7 +129,7 @@ export function ZonePad({ value, onPick, contents, verdictColor, lang }: {
           <Pressable key={z} disabled={!onPick} onPress={() => onPick?.(z)} accessibilityRole={onPick ? 'button' : undefined} accessibilityLabel={z}
             style={{ width: '33.333%', minHeight: contents ? 86 : 54, padding: 6, alignItems: 'center', justifyContent: 'center',
               borderWidth: 0.5, borderColor: C.line, backgroundColor: on ? C.goldDim : col ? `${col}22` : z === 'C' ? '#1C1B44' : C.card }}>
-            <Text style={{ color: on ? '#1A1530' : col ?? C.gold, fontWeight: '800', fontSize: 15 }}>{label(z)}</Text>
+            <Text style={{ color: on ? C.onGold : col ?? C.gold, fontWeight: '800', fontSize: 15 }}>{label(z)}</Text>
             {contents?.[z]?.map((n, i) => <Text key={i} numberOfLines={1} style={{ color: C.text, fontSize: 11, textAlign: 'center' }}>{n}</Text>)}
           </Pressable>
         );

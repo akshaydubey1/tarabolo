@@ -149,7 +149,7 @@ export default function Ask() {
             />
             <Pressable onPress={() => send(input)} accessibilityLabel="Send" disabled={busy}
               style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: busy ? C.line : C.gold, alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#1A1530', fontSize: 20, fontWeight: '800' }}>↑</Text>
+              <Text style={{ color: C.onGold, fontSize: 20, fontWeight: '800' }}>↑</Text>
             </Pressable>
           </Row>
         </View>

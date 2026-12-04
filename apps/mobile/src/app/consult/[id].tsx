@@ -89,7 +89,7 @@ export default function Consult() {
                   style={{ flex: 1, backgroundColor: C.bg2, color: C.text, borderRadius: R.pill, paddingHorizontal: 18, paddingVertical: 12, borderWidth: 1, borderColor: C.line }} />
                 <Pressable disabled={lowBalance} onPress={() => { if (text.trim()) { sendConsultMessage(text.trim()); setText(''); } }}
                   style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: lowBalance ? C.line : C.gold, alignItems: 'center', justifyContent: 'center' }}>
-                  <Text style={{ fontSize: 20, fontWeight: '800', color: '#1A1530' }}>↑</Text>
+                  <Text style={{ fontSize: 20, fontWeight: '800', color: C.onGold }}>↑</Text>
                 </Pressable>
               </Row>
               <Button title={t('endSession')} kind="danger" onPress={finish} style={{ marginHorizontal: S.lg, marginBottom: S.md }} />

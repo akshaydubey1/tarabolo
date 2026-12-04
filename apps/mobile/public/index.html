@@ -19,8 +19,15 @@
         document.head.appendChild(st);
       })();
     </script>
+    <script>
+      // Match the page background to the visitor's time of day before the app loads (no flash).
+      (function () { var h = new Date().getHours(); var p = h >= 5 && h < 17 ? 'day' : h >= 17 && h < 20 ? 'evening' : 'night';
+        document.documentElement.style.background = { day: '#FFF3CF', evening: '#DCEAF8', night: '#0B0A1F' }[p]; })();
+    </script>
     <style id="expo-reset">
-      html, body { height: 100%; background: #0B0A1F; }
+      html { background: #0B0A1F; }
+      body { height: 100%; background: inherit; }
+      html { height: 100%; }
       body { overflow: hidden; }
       #root { display: flex; height: 100%; flex: 1; }
     </style>

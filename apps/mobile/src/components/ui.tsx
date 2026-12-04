@@ -1,17 +1,29 @@
 import React from 'react';
 import {
-  ActivityIndicator, Pressable, ScrollView, StyleProp, StyleSheet, Text, TextInput, TextInputProps, TextStyle,
+  ActivityIndicator, Image, Pressable, ScrollView, StyleProp, StyleSheet, Text, TextInput, TextInputProps, TextStyle,
   View, ViewStyle,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useT } from '@/lib/i18n';
 import { C, F, MAX_W, R, S } from '@/theme';
 import { useWide } from '@/lib/layout';
+import { EMBLEM_GOLD_URI } from '@/lib/brandData';
 
 /** A page. On wide screens (laptop/desktop) it gets roomier padding and a wider column; `width="wide"`
  *  lets dashboard-style pages use two columns (see Columns). Phones are unchanged. */
-export function Screen({ children, scroll = true, padBottom = 110, width = 'normal' }: { children: React.ReactNode; scroll?: boolean; padBottom?: number; width?: 'normal' | 'wide' }) {
+export function Screen({ children, scroll = true, padBottom = 110, width = 'normal' }: { children: React.ReactNode; scroll?: boolean; padBottom?: number; width?: 'normal' | 'wide' | 'auth' }) {
   const wide = useWide();
+  if (wide && width === 'auth') {
+    // Sign-in and first-time setup on a computer: brand panel on the left, the form on the right.
+    return (
+      <SafeAreaView style={[styles.screen, { flexDirection: 'row' }]} edges={['top']}>
+        <AuthPanel />
+        <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingVertical: 56, paddingHorizontal: S.xl }} keyboardShouldPersistTaps="handled">
+          <View style={{ width: '100%', maxWidth: 460, alignSelf: 'center' }}>{children}</View>
+        </ScrollView>
+      </SafeAreaView>
+    );
+  }
   const inner = <View style={[styles.inner, wide && { maxWidth: width === 'wide' ? 1160 : 820, paddingHorizontal: S.xl, paddingTop: S.xl }]}>{children}</View>;
   return (
     <SafeAreaView style={styles.screen} edges={['top']}>
@@ -21,6 +33,29 @@ export function Screen({ children, scroll = true, padBottom = 110, width = 'norm
         </ScrollView>
       ) : inner}
     </SafeAreaView>
+  );
+}
+
+/** The left half of the desktop sign-in page: emblem, tagline and what the app does. */
+function AuthPanel() {
+  const { t } = useT();
+  const points = [t('authPoint1'), t('authPoint2'), t('authPoint3')];
+  return (
+    <View style={styles.authPanel}>
+      <View style={{ maxWidth: 440 }}>
+        <Image source={{ uri: EMBLEM_GOLD_URI }} style={{ width: 84, height: 84, marginBottom: S.xl }} resizeMode="contain" />
+        <Text style={styles.authTitle}>सितारों की सुनो,{'\n'}अपनी राह चुनो</Text>
+        <Text style={styles.authRoman}>Sitaron ki suno, apni raah chuno</Text>
+        <View style={{ marginTop: S.xxl, gap: S.md }}>
+          {points.map((p) => (
+            <View key={p} style={{ flexDirection: 'row', gap: S.md, alignItems: 'flex-start' }}>
+              <Text style={{ color: C.gold, fontSize: 16, lineHeight: 24 }}>✦</Text>
+              <Text style={{ color: C.text, fontSize: 16, lineHeight: 24, flex: 1 }}>{p}</Text>
+            </View>
+          ))}
+        </View>
+      </View>
+    </View>
   );
 }
 
@@ -61,7 +96,7 @@ export function Button({
   title, onPress, kind = 'primary', disabled, loading, style, small, testID,
 }: { testID?: string; title: string; onPress?: () => void; kind?: 'primary' | 'ghost' | 'gold' | 'danger'; disabled?: boolean; loading?: boolean; style?: StyleProp<ViewStyle>; small?: boolean }) {
   const bg = kind === 'primary' ? C.violet : kind === 'gold' ? C.gold : kind === 'danger' ? C.red : 'transparent';
-  const fg = kind === 'gold' ? '#1A1530' : kind === 'ghost' ? C.text : '#fff';
+  const fg = kind === 'gold' ? C.onGold : kind === 'ghost' ? C.text : '#fff';
   title = useTx()(title);
   return (
     <Pressable
@@ -87,7 +122,7 @@ export function Segmented<T extends string>({ value, options, onChange }: { valu
         const on = o.value === value;
         return (
           <Pressable key={o.value} onPress={() => onChange(o.value)} style={[styles.segItem, on && styles.segOn]} accessibilityRole="tab" accessibilityState={{ selected: on }}>
-            <Text style={[styles.segText, on && { color: '#1A1530' }]}>{tx(o.label)}</Text>
+            <Text style={[styles.segText, on && { color: C.onGold }]}>{tx(o.label)}</Text>
           </Pressable>
         );
       })}
@@ -161,6 +196,9 @@ export function Divider() {
 }
 
 const styles = StyleSheet.create({
+  authPanel: { flex: 1, maxWidth: 620, backgroundColor: C.bg2, borderRightWidth: 1, borderRightColor: C.line, justifyContent: 'center', paddingHorizontal: 56, paddingVertical: 48 },
+  authTitle: { color: C.text, fontFamily: F.serif, fontSize: 44, lineHeight: 56 },
+  authRoman: { color: C.gold, fontFamily: F.serif, fontStyle: 'italic', fontSize: 20, marginTop: S.md },
   screen: { flex: 1, backgroundColor: C.bg },
   inner: { width: '100%', maxWidth: MAX_W, alignSelf: 'center', paddingHorizontal: S.lg, paddingTop: S.md },
   h1: { color: C.text, fontSize: 30, fontFamily: F.serif, fontWeight: '600', letterSpacing: 0.2 },
