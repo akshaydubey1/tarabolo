@@ -41,7 +41,8 @@ const otp = process.env.RESEND_API_KEY
   ? resendSender({ apiKey: process.env.RESEND_API_KEY, from: process.env.EMAIL_FROM ?? 'Tara Bolo <hello@tarabolo.com>', siteUrl: process.env.PUBLIC_URL ?? 'https://tarabolo.com' })
   : null;
 const app = createApp({ store, llm, otp, devOtp, translations, catalog, cipher, strictAuth: production, corsOrigins, paymentConfig, allowMockPayments: !production,
-  canonicalHost: process.env.CANONICAL_HOST ?? '' });
+  canonicalHost: process.env.CANONICAL_HOST ?? '',
+  superUsers: (process.env.SUPER_USERS ?? '').split(','), superUserCode: process.env.SUPER_USER_CODE ?? '' });
 // Website and web app on the same origin (built by `npm run site`)
 if (process.env.SITE_DIR) mountSite(app, process.env.SITE_DIR);
 // When the server has been idle for a minute, translate the next chunk of app text and store it.

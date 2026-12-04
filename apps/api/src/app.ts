@@ -119,12 +119,16 @@ export interface AppDeps {
   /** The one public address (e.g. tarabolo.com). When set, page visits on the platform's default
    *  addresses (*.web.app, *.firebaseapp.com, *.run.app, *.onrender.com) are redirected here. */
   canonicalHost?: string;
+  /** Owner/review accounts: these emails sign in with `superUserCode` (6 digits, kept in a secret manager)
+   *  instead of an emailed code, and always have Premium. */
+  superUsers?: string[];
+  superUserCode?: string;
   config?: MonetizationConfig;
 }
 
 export function createApp({ store, llm = null, payments = mockPayments, config = DEFAULT_MONETIZATION, otp = null, devOtp = false,
   translations = new TranslationStore(null), catalog = [], cipher = new FieldCipher(null), strictAuth = false, corsOrigins = '*',
-  limiter = new RateLimiter(), allowMockPayments = !strictAuth, paymentConfig = {}, http = fetch as unknown as Http, canonicalHost = '' }: AppDeps) {
+  limiter = new RateLimiter(), allowMockPayments = !strictAuth, paymentConfig = {}, http = fetch as unknown as Http, canonicalHost = '', superUsers = [], superUserCode = '' }: AppDeps) {
   const app = new Hono();
   // One public address: send visitors on default platform hosts to the real domain. Only page loads (GET/HEAD)
   // are moved; API calls, webhooks and health checks keep working on every address.
@@ -179,6 +183,9 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
   // Sign-in codes live in the shared store (any server can verify a code another sent); only hashes are kept.
   const otpKey = (key: string) => cipher.lookup(`otp|${key}`);
   const codeHash = (key: string, code: string) => sha256(`${key}|${code}`);
+  const supers = new Set(superUsers.map((e) => e.trim().toLowerCase()).filter(Boolean));
+  const superCodeOk = /^\d{6}$/.test(superUserCode);
+  const isSuper = (channel: 'email' | 'phone', to: string) => superCodeOk && channel === 'email' && supers.has(to.trim().toLowerCase());
   const identityKey = (channel: 'email' | 'phone', to: string) => `${channel}:${channel === 'email' ? to.trim().toLowerCase() : to.replace(/[^\d+]/g, '')}`;
   const audit = (c: { req: { header(n: string): string | undefined } }, userId: string, type: string, detail?: string) => store.audit({ at: new Date().toISOString(), userId, type, ip: ipOf(c), detail });
   const regionOf = (c: { req: { header(n: string): string | undefined } }): Region => {
@@ -325,6 +332,11 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     if (prev && Date.now() - prev.sentAt < 30_000) return c.json({ error: 'rate_limited', message: 'Please wait 30 seconds before asking for another code.' }, 429);
     const code = String(randomInt(0, 1_000_000)).padStart(6, '0');
     await store.putOtp(ok, { codeHash: codeHash(key, code), exp: Date.now() + 10 * 60_000, tries: 0, sentAt: Date.now() });
+    if (isSuper(body.channel, body.to)) {
+      // Owner/review account: no email is sent; the code is the stored secret one.
+      await store.putOtp(ok, { codeHash: codeHash(key, superUserCode), exp: Date.now() + 10 * 60_000, tries: 0, sentAt: Date.now() });
+      return c.json({ sent: true });
+    }
     if (otp && (otp.channels ?? ['email', 'phone']).includes(body.channel)) {
       try { await otp.send(body.channel, body.channel === 'email' ? body.to.trim().toLowerCase() : body.to, code); }
       catch (e) {
@@ -341,7 +353,7 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
       : c.json({ error: 'otp_unavailable', message: 'No email/SMS provider is configured on this server.' }, 503);
   });
   // Which sign-in methods this server can send codes for (the app hides the others).
-  app.get('/api/auth/channels', (c) => c.json({ channels: otp ? (otp.channels ?? ['email', 'phone']) : devOtp ? ['email', 'phone'] : [] }));
+  app.get('/api/auth/channels', (c) => c.json({ channels: otp ? (otp.channels ?? ['email', 'phone']) : devOtp ? ['email', 'phone'] : supers.size && superCodeOk ? ['email'] : [] }));
 
   app.post('/api/auth/otp/verify', async (c) => {
     const body = z.object({ channel: z.enum(['email', 'phone']), to: z.string().max(200), code: z.string().regex(/^\d{6}$/) }).parse(await c.req.json());
@@ -351,6 +363,7 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     if (!rec || rec.exp < Date.now() || rec.tries >= 5) return c.json({ error: 'code_expired', message: 'The code has expired. Ask for a new one.' }, 400);
     const want = Buffer.from(rec.codeHash), got = Buffer.from(codeHash(key, body.code));
     if (want.length !== got.length || !timingSafeEqual(want, got)) {
+      if (isSuper(body.channel, body.to)) await audit(c, 'super', 'signin_super_failed', body.channel);
       const tries = await store.bumpOtp(okey);
       if (tries >= 5) await store.deleteOtp(okey);
       return c.json({ error: 'code_wrong', message: 'That code is not right.', triesLeft: Math.max(0, 5 - tries) }, 400);
@@ -358,8 +371,12 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     await store.deleteOtp(okey);
     const lookupKey = cipher.lookup(key);
     const userId = (await store.userIdForIdentity(lookupKey)) ?? await store.linkIdentity(lookupKey, `u_${randomBytes(8).toString('hex')}`);
-    await store.updateUser(userId, (u) => { if (body.channel === 'email') u.email = cipher.enc(body.to.trim().toLowerCase()); else u.phone = cipher.enc(body.to); });
-    await audit(c, userId, 'signin', body.channel);
+    const superUser = isSuper(body.channel, body.to);
+    await store.updateUser(userId, (u) => {
+      if (body.channel === 'email') u.email = cipher.enc(body.to.trim().toLowerCase()); else u.phone = cipher.enc(body.to);
+      if (superUser) { const far = new Date(); far.setFullYear(far.getFullYear() + 50); u.premiumUntil = far.toISOString(); }
+    });
+    await audit(c, userId, superUser ? 'signin_super' : 'signin', body.channel);
     const token = randomBytes(32).toString('hex');
     await store.issueToken(token, userId);
     const u = await store.user(userId);
