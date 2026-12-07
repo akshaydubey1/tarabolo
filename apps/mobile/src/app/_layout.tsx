@@ -2,6 +2,7 @@ import { DarkTheme, DefaultTheme, Stack, ThemeProvider, usePathname } from 'expo
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import React, { useEffect } from 'react';
+import { applyTextSize } from '@/lib/textSize';
 import { View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { SideNav } from '@/components/SideNav';
@@ -22,6 +23,7 @@ function Root() {
   const fontsReady = useAppFonts();
   const ready = stateReady && fontsReady;
   useEffect(() => { if (ready) SplashScreen.hideAsync().catch(() => {}); }, [ready]);
+  useEffect(() => { applyTextSize(); }, []);
   if (!ready) return null;
   // Laptops/desktops: one sidebar beside every signed-in page (not sign-in or first-time setup).
   const withNav = wide && !!auth && profiles.length > 0 && !/^\/(signin|onboarding)\b/.test(path);

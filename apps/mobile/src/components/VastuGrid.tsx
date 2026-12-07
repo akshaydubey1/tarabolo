@@ -77,12 +77,12 @@ export function VastuGrid({ plan, onChange, brush, image, lang }: {
               alignItems: 'center', justifyContent: 'center',
             }}>
               {c !== 'empty' && c !== 'outside' && cs > 18 ? <Text style={{ fontSize: Math.min(11, cs / 2.4), color: '#1A1530', fontWeight: '700' }}>{ROOM_ABBR[c]}</Text> : null}
-              {c === 'outside' ? <Text style={{ fontSize: 10, color: '#F07167' }}>✕</Text> : null}
+              {c === 'outside' ? <Text style={{ fontSize: 14, color: '#F07167' }}>✕</Text> : null}
             </View>
           );
         })}
       </View>
-      <Text style={{ color: C.faint, fontSize: 11, marginTop: 4 }}>{`↑ ${plan.top}`}</Text>
+      <Text style={{ color: C.faint, fontSize: 14, marginTop: 4 }}>{`↑ ${plan.top}`}</Text>
     </View>
   );
 }
@@ -105,7 +105,7 @@ export function BrushPalette({ value, onChange, types, lang, eraser, outside }: 
             style={{ flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 10, paddingVertical: 7, borderRadius: R.pill,
               borderWidth: 1.5, borderColor: on ? C.gold : C.line, backgroundColor: on ? C.cardHi : C.card }}>
             <View style={{ width: 12, height: 12, borderRadius: 3, backgroundColor: it.color }} />
-            <Text style={{ color: C.text, fontSize: 13 }}>{it.label}</Text>
+            <Text style={{ color: C.text, fontSize: 15 }}>{it.label}</Text>
           </Pressable>
         );
       })}
@@ -130,7 +130,7 @@ export function ZonePad({ value, onPick, contents, verdictColor, lang }: {
             style={{ width: '33.333%', minHeight: contents ? 86 : 54, padding: 6, alignItems: 'center', justifyContent: 'center',
               borderWidth: 0.5, borderColor: C.line, backgroundColor: on ? C.goldDim : col ? `${col}22` : z === 'C' ? '#1C1B44' : C.card }}>
             <Text style={{ color: on ? C.onGold : col ?? C.gold, fontWeight: '800', fontSize: 15 }}>{label(z)}</Text>
-            {contents?.[z]?.map((n, i) => <Text key={i} numberOfLines={1} style={{ color: C.text, fontSize: 11, textAlign: 'center' }}>{n}</Text>)}
+            {contents?.[z]?.map((n, i) => <Text key={i} numberOfLines={1} style={{ color: C.text, fontSize: 14, textAlign: 'center' }}>{n}</Text>)}
           </Pressable>
         );
       })}

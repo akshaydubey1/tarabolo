@@ -40,11 +40,11 @@ export default function Calendars() {
       <Pressable key={c.id} onPress={() => toggle(c.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={c.name[0]}
         style={{ flexDirection: 'row', alignItems: 'center', gap: S.md, paddingVertical: 9, borderBottomWidth: 1, borderColor: C.line }}>
         <View style={{ width: 22, height: 22, borderRadius: 6, borderWidth: 2, borderColor: on ? C.gold : C.faint, backgroundColor: on ? C.gold : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
-          {on ? <Text style={{ color: C.onGold, fontWeight: '900', fontSize: 13 }}>✓</Text> : null}
+          {on ? <Text style={{ color: C.onGold, fontWeight: '900', fontSize: 15 }}>✓</Text> : null}
         </View>
         <View style={{ flex: 1 }}>
           <Text style={{ color: C.text, fontSize: 15 }}>{c.name[lang === 'hi' ? 1 : 0]}</Text>
-          <Sub style={{ fontSize: 12 }}>{c.region[lang === 'hi' ? 1 : 0]}</Sub>
+          <Sub style={{ fontSize: 15 }}>{c.region[lang === 'hi' ? 1 : 0]}</Sub>
         </View>
       </Pressable>
     );
@@ -59,7 +59,7 @@ export default function Calendars() {
         {today.length === 0 ? <Card><Sub>{t('chooseCalendars')}</Sub></Card> : null}
         {today.map((c) => (
           <Card key={c.id} accent={c.festivals.length ? C.gold : undefined}>
-            <Sub style={{ fontSize: 12 }}>{c.name}</Sub>
+            <Sub style={{ fontSize: 15 }}>{c.name}</Sub>
             <Text testID={`cal-${c.id}`} style={{ color: C.text, fontSize: 17, fontWeight: '700', marginTop: 2 }}>{c.date}</Text>
             {c.detail ? <Sub>{c.detail}</Sub> : null}
             {c.festivals.map((f) => <Text key={f} style={{ color: C.gold, marginTop: 4, fontWeight: '600' }}>✦ {f}</Text>)}

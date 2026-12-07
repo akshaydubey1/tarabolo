@@ -34,7 +34,7 @@ export function RoadmapLetter({ chart, mode, name, region, onAsk }: { chart: Nat
           <Text style={[body, { marginBottom: S.lg }]}>{p(letter.closing)}</Text>
           <Text style={body}>{p(letter.blessing)}</Text>
           <Text style={{ color: INK, fontSize: handOk ? 22 : 17, marginTop: 2, ...handBold }}>{letter.signature} ✦</Text>
-          <Text style={{ color: '#8A7FA8', fontSize: 11, marginTop: S.sm }}>{p(letter.note)}</Text>
+          <Text style={{ color: '#8A7FA8', fontSize: 14, marginTop: S.sm }}>{p(letter.note)}</Text>
         </>
       ) : null}
       <View style={{ flexDirection: 'row', gap: S.sm, marginTop: S.sm, flexWrap: 'wrap' }}>

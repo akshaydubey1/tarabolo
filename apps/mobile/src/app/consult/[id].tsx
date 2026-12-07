@@ -52,7 +52,7 @@ export default function Consult() {
             </Row>
             <View style={{ alignItems: 'flex-end' }}>
               <Text style={{ color: C.gold, fontWeight: '800', fontSize: 18 }}>{mmss}</Text>
-              <Sub style={{ fontSize: 11 }}>{live.freeMinutesUsed > 0 && live.charged === 0 ? t('freeMinutes') : money(live.charged)}</Sub>
+              <Sub style={{ fontSize: 14 }}>{live.freeMinutesUsed > 0 && live.charged === 0 ? t('freeMinutes') : money(live.charged)}</Sub>
             </View>
           </Row>
 
@@ -67,7 +67,7 @@ export default function Consult() {
                 {bill.discount > 0 ? <KV k={t('memberDiscount')} v={`−${money(bill.discount)}`} vColor={C.green} /> : null}
                 <KV k={t('charged')} v={money(bill.charged)} vColor={C.gold} />
                 <KV k={t('walletBalance')} v={money(account.wallet)} />
-                <Sub style={{ marginTop: S.sm, fontSize: 11 }}>{t('split', { a: money(bill.astrologerEarning), name: astro.name, p: money(bill.platformEarning) })}</Sub>
+                <Sub style={{ marginTop: S.sm, fontSize: 14 }}>{t('split', { a: money(bill.astrologerEarning), name: astro.name, p: money(bill.platformEarning) })}</Sub>
               </Card>
               <Button title={t('done')} kind="gold" onPress={() => router.replace('/experts')} />
             </View>
@@ -80,7 +80,7 @@ export default function Consult() {
                     <Text style={{ color: C.text, fontSize: 15, lineHeight: 22 }}>{m.text === '__greeting__' ? t('astroGreeting', { name: astro.name }) : m.text}</Text>
                   </View>
                 ))}
-                <Sub style={{ textAlign: 'center', fontSize: 11 }}>{t('simulated')}</Sub>
+                <Sub style={{ textAlign: 'center', fontSize: 14 }}>{t('simulated')}</Sub>
               </ScrollView>
               {lowBalance ? <Text style={{ color: C.red, textAlign: 'center', marginBottom: 6 }}>{t('balanceUsed')}</Text> : null}
               <Row style={{ padding: S.md, gap: S.sm }}>

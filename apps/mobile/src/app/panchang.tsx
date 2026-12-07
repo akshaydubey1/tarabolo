@@ -64,21 +64,21 @@ export default function PanchangScreen() {
       <Section title={t('moonCalendarOf', { m: local.toLocaleDateString(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }) })}>
         <Card>
           <Row style={{ gap: 0 }}>
-            {t('weekdaysShort').split(',').map((d, i) => <Text key={i} style={{ flex: 1, textAlign: 'center', color: C.faint, fontSize: 12 }}>{d}</Text>)}
+            {t('weekdaysShort').split(',').map((d, i) => <Text key={i} style={{ flex: 1, textAlign: 'center', color: C.faint, fontSize: 15 }}>{d}</Text>)}
           </Row>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 6 }}>
             {Array.from({ length: firstWeekday }).map((_, i) => <View key={`e${i}`} style={{ width: `${100 / 7}%` }} />)}
             {cal.map((d) => (
               <View key={d.day} style={{ width: `${100 / 7}%`, alignItems: 'center', paddingVertical: 6, borderRadius: 8, backgroundColor: d.day === local.getUTCDate() ? C.cardHi : 'transparent' }}>
                 <Text style={{ fontSize: 18 }}>{d.emoji}</Text>
-                <Text style={{ color: C.sub, fontSize: 11 }}>{d.day}</Text>
+                <Text style={{ color: C.sub, fontSize: 14 }}>{d.day}</Text>
               </View>
             ))}
           </View>
           <Sub style={{ marginTop: S.sm }}>{p.moon.emoji} {t('lit', { p: (p.moon.illumination * 100).toFixed(0) })}</Sub>
         </Card>
       </Section>
-      <Sub style={{ fontSize: 11 }}>{t('timesLocal', { place: loc.name, tz: loc.timeZone })}</Sub>
+      <Sub style={{ fontSize: 14 }}>{t('timesLocal', { place: loc.name, tz: loc.timeZone })}</Sub>
     </Screen>
   );
 }

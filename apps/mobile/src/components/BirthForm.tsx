@@ -4,6 +4,7 @@ import type { Profile } from '@/lib/types';
 import { useT } from '@/lib/i18n';
 import { uid, useApp } from '@/lib/state';
 import { PickedPlace, PlaceSearch } from './PlaceSearch';
+import { clearBirthDraft, readBirthDraft } from '@/lib/draft';
 import { C, S } from '@/theme';
 import { Button, Field, Label, Row, Segmented, Sub } from './ui';
 
@@ -19,11 +20,12 @@ export function BirthForm({
   onSubmit: (p: Profile) => void;
   showRelation?: boolean;
 }) {
-  const [name, setName] = useState(initial?.name ?? '');
+  const [draft] = useState(() => (initial || relation !== 'me' ? null : readBirthDraft()));
+  const [name, setName] = useState(initial?.name ?? draft?.name ?? '');
   const [rel, setRel] = useState<Profile['relation']>(initial?.relation ?? relation);
-  const [date, setDate] = useState(initial?.birth.date ?? '');
-  const [time, setTime] = useState(initial?.birth.time ?? '');
-  const [timeKnown, setTimeKnown] = useState(initial?.birth.timeKnown !== false);
+  const [date, setDate] = useState(initial?.birth.date ?? draft?.date ?? '');
+  const [time, setTime] = useState(initial?.birth.time ?? draft?.time ?? '');
+  const [timeKnown, setTimeKnown] = useState(initial ? initial.birth.timeKnown !== false : !draft?.timeUnknown);
   const { settings } = useApp();
   const { t } = useT();
   const [place, setPlace] = useState<PickedPlace | null>(
@@ -46,6 +48,7 @@ export function BirthForm({
   const submit = () => {
     setTouched(true);
     if (!valid || !place) return;
+    clearBirthDraft();
     onSubmit({
       id: initial?.id ?? uid(),
       name: name.trim(),
@@ -80,7 +83,7 @@ export function BirthForm({
       ) : (
         <Sub style={{ marginBottom: S.md }}>{t('noTimeNote')}</Sub>
       )}
-      <PlaceSearch value={place} onPick={setPlace} region={settings.region} error={touched ? placeErr : ''} />
+      <PlaceSearch value={place} onPick={setPlace} initialQuery={draft?.place} region={settings.region} error={touched ? placeErr : ''} />
       <Button title={submitLabel} onPress={submit} kind="gold" />
     </View>
   );

@@ -16,3 +16,4 @@ export * from './reading-text';
 export * from './forecast';
 export * from './vastu';
 export * from './calendars';
+export * from './rashifal';

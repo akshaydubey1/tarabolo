@@ -88,12 +88,12 @@ export default function Today() {
           <View key={b.k} style={{ flex: 1, backgroundColor: C.card, borderRadius: 16, padding: S.md, borderWidth: 1, borderColor: C.line, alignItems: 'center' }}>
             <Text style={{ fontSize: 20, color: C.gold }}>{b.g}</Text>
             <Text style={{ color: C.text, fontWeight: '700', marginTop: 4, textAlign: 'center' }} numberOfLines={2}>{b.v}</Text>
-            <Sub style={{ fontSize: 11 }}>{b.k}</Sub>
+            <Sub style={{ fontSize: 14 }}>{b.k}</Sub>
           </View>
         ))}
       </Row>
       {mode === 'both' ? (
-        <Sub style={{ marginTop: 6, textAlign: 'center', fontSize: 12 }}>
+        <Sub style={{ marginTop: 6, textAlign: 'center', fontSize: 15 }}>
           {t('vedicLine', {
             rashi: vs(chart.vedic.rashi), nak: nakshatraName(chart.vedic.nakshatra.index, lang),
             lagna: chart.vedic.lagnaSign !== null ? ` · ${vs(chart.vedic.lagnaSign)} ${t('lagna')}` : '',
@@ -108,11 +108,11 @@ export default function Today() {
         <Body>{reading.summary}</Body>
         <Row style={{ marginTop: S.md, gap: S.md, flexWrap: 'wrap', alignItems: 'flex-start' }}>
           <View style={{ flex: 1, minWidth: 140 }}>
-            <Text style={{ color: C.green, fontWeight: '700', fontSize: 12 }}>{t('doLabel')}</Text>
+            <Text style={{ color: C.green, fontWeight: '700', fontSize: 15 }}>{t('doLabel')}</Text>
             <Body>{reading.doThis}</Body>
           </View>
           <View style={{ flex: 1, minWidth: 140 }}>
-            <Text style={{ color: C.red, fontWeight: '700', fontSize: 12 }}>{t('avoidLabel')}</Text>
+            <Text style={{ color: C.red, fontWeight: '700', fontSize: 15 }}>{t('avoidLabel')}</Text>
             <Body>{reading.avoidThis}</Body>
           </View>
         </Row>
@@ -222,7 +222,7 @@ export default function Today() {
         </Row>
       </Section>
       </>} />
-      <Sub style={{ marginTop: S.xl, textAlign: 'center', fontSize: 11 }}>
+      <Sub style={{ marginTop: S.xl, textAlign: 'center', fontSize: 14 }}>
         {t('footer', { a: chart.ayanamsa.toFixed(2), k: settings.ayanamsa, h: settings.houseSystem })}
       </Sub>
     </Screen>

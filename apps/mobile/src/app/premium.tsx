@@ -109,7 +109,7 @@ export default function Premium() {
           ))}
         </Card>
       </Section>
-      <Sub style={{ textAlign: 'center', fontSize: 11 }}>{t('paymentsNote')}</Sub>
+      <Sub style={{ textAlign: 'center', fontSize: 14 }}>{t('paymentsNote')}</Sub>
     </Screen>
   );
 }

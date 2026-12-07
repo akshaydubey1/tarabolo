@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import React, { useState } from 'react';
-import { Pressable, Switch, Text, View } from 'react-native';
+import { Platform, Pressable, Switch, Text, View } from 'react-native';
+import { getTextSize, setTextSize, TextSize } from '@/lib/textSize';
 import { TopBar } from '@/components/TopBar';
 import { Body, Button, Card, Field, Label, Row, Screen, Section, Segmented, Sub } from '@/components/ui';
 import { LANGS, Lang } from '@tarabolo/engine';
@@ -25,6 +26,7 @@ const MODEL_INFO: { key: keyof ModelToggles; title: string; text: string }[] = [
 ];
 
 export default function SettingsScreen() {
+  const [size, setSize] = useState<TextSize>(getTextSize);
   const { settings, updateSettings, config, setModels, auth, consent, signOut, deleteAccount, exportMyData, syncState, setConsent } = useApp();
   const [dataMsg, setDataMsg] = useState('');
   const { t, extra } = useT();
@@ -59,7 +61,7 @@ export default function SettingsScreen() {
                   onPress={() => { updateSettings({ extraLang: l.code, language: 'en', languageChosen: true }); void loadLanguage(l.code); }}
                   style={{ paddingHorizontal: 11, paddingVertical: 7, borderRadius: 999, borderWidth: 1.5, borderColor: on ? C.gold : C.line, backgroundColor: on ? C.cardHi : C.card }}>
                   <Text style={{ color: on ? C.gold : C.text, fontSize: 14 }}>{l.native}</Text>
-                  <Text style={{ color: C.faint, fontSize: 10 }}>{l.name}</Text>
+                  <Text style={{ color: C.faint, fontSize: 14 }}>{l.name}</Text>
                 </Pressable>
               );
             })}
@@ -80,6 +82,15 @@ export default function SettingsScreen() {
         <Button title={`📅 ${t('calendarsTitle')}`} kind="ghost" onPress={() => router.push('/calendars')} />
         <Button title={`🏠 ${t('vastuTitle')}`} kind="ghost" onPress={() => router.push('/vastu')} style={{ marginTop: S.sm }} />
       </Section>
+
+      {Platform.OS === 'web' ? (
+        <Section title={t('textSize')}>
+          <Card>
+            <Segmented value={size} onChange={(v) => { setSize(v); setTextSize(v); }}
+              options={[{ value: '1', label: `A · ${t('textSizeNormal')}` }, { value: '2', label: `A+ · ${t('textSizeLarge')}` }, { value: '3', label: `A++ · ${t('textSizeLargest')}` }]} />
+          </Card>
+        </Section>
+      ) : null}
 
       <Section title={t('astrology')}>
         <Card>
@@ -154,7 +165,7 @@ export default function SettingsScreen() {
             onPress={async () => { if (!confirmDel) { setConfirmDel(true); return; } await deleteAccount(); router.replace('/signin'); }} />
         </Card>
       </Section>
-      <Sub style={{ textAlign: 'center', marginTop: S.xl, fontSize: 11 }}>{t('version')}</Sub>
+      <Sub style={{ textAlign: 'center', marginTop: S.xl, fontSize: 14 }}>{t('version')}</Sub>
     </Screen>
   );
 }

@@ -15,7 +15,7 @@ function Chips<T extends string>({ value, options, onChange, multi }: { value: T
           <Pressable key={o.v} accessibilityRole={multi ? 'checkbox' : 'radio'} accessibilityState={multi ? { checked: on } : { selected: on }}
             onPress={() => onChange(multi ? (on ? value.filter((x) => x !== o.v) : [...value, o.v]) : on ? [] : [o.v])}
             style={{ paddingHorizontal: 12, paddingVertical: 7, borderRadius: R.pill, borderWidth: 1.5, borderColor: on ? C.gold : C.line, backgroundColor: on ? C.cardHi : C.card }}>
-            <Text style={{ color: on ? C.gold : C.text, fontSize: 13 }}>{o.label}</Text>
+            <Text style={{ color: on ? C.gold : C.text, fontSize: 15 }}>{o.label}</Text>
           </Pressable>
         );
       })}

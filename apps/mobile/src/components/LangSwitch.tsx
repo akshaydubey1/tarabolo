@@ -22,13 +22,13 @@ export function LangSwitch() {
           <Pressable key={o.v} onPress={() => updateSettings({ language: o.v, languageChosen: true, extraLang: null })} accessibilityRole="radio" accessibilityState={{ checked: on }}
             accessibilityLabel={o.a11y} hitSlop={4}
             style={{ paddingHorizontal: 9, paddingVertical: 6, borderRadius: R.pill, backgroundColor: on ? C.gold : 'transparent' }}>
-            <Text style={{ color: on ? C.onGold : C.sub, fontWeight: '800', fontSize: 12 }}>{o.label}</Text>
+            <Text style={{ color: on ? C.onGold : C.sub, fontWeight: '800', fontSize: 15 }}>{o.label}</Text>
           </Pressable>
         );
       })}
       <Pressable onPress={() => router.push('/settings')} accessibilityRole="button" accessibilityLabel={extra ? extra.name : 'More languages'} hitSlop={4}
         style={{ paddingHorizontal: 9, paddingVertical: 6, borderRadius: R.pill, backgroundColor: extra ? C.gold : 'transparent' }}>
-        <Text style={{ color: extra ? C.onGold : C.sub, fontWeight: '800', fontSize: 12 }}>{extra ? extra.native : '+'}</Text>
+        <Text style={{ color: extra ? C.onGold : C.sub, fontWeight: '800', fontSize: 15 }}>{extra ? extra.native : '+'}</Text>
       </Pressable>
     </View>
   );

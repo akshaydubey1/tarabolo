@@ -102,7 +102,7 @@ export default function Ask() {
               </Pressable>
               {messages.length > 1 ? (
                 <Pressable onPress={() => persist([greeting()])} accessibilityRole="button">
-                  <Text style={{ color: C.violet, fontWeight: '600', fontSize: 13 }}>＋ {t('newChat')}</Text>
+                  <Text style={{ color: C.violet, fontWeight: '600', fontSize: 15 }}>＋ {t('newChat')}</Text>
                 </Pressable>
               ) : null}
             </View>
@@ -113,7 +113,7 @@ export default function Ask() {
                 <View style={{ backgroundColor: m.role === 'user' ? C.violet : C.card, borderRadius: R.lg, padding: S.md, borderWidth: m.role === 'user' ? 0 : 1, borderColor: C.line }}>
                   {m.role === 'user' ? <Text style={{ color: C.text, fontSize: 15, lineHeight: 22 }} selectable>{m.content}</Text> : <RichText text={m.source === 'server' ? m.content : tx(m.content)} />}
                 </View>
-                {m.source ? <Sub style={{ fontSize: 10, marginTop: 2, marginLeft: 4 }}>{SOURCE[m.source]}</Sub> : null}
+                {m.source ? <Sub style={{ fontSize: 14, marginTop: 2, marginLeft: 4 }}>{SOURCE[m.source]}</Sub> : null}
               </View>
             ))}
             {busy ? (

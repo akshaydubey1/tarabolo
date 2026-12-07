@@ -91,7 +91,7 @@ export default function Onboarding() {
       <View style={{ marginTop: S.xl }}>
         <Segmented value={settings.region} onChange={(region) => updateSettings({ region })}
           options={[{ value: 'US', label: 'US $' }, { value: 'IN', label: 'India ₹' }, { value: 'UK', label: 'UK £' }]} />
-        <Sub style={{ textAlign: 'center', marginTop: 6, fontSize: 11 }}>{t('regionNote')}</Sub>
+        <Sub style={{ textAlign: 'center', marginTop: 6, fontSize: 14 }}>{t('regionNote')}</Sub>
       </View>
     </Screen>
   );

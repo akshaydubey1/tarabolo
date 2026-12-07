@@ -81,7 +81,7 @@ function ExpertsInner() {
         {SKILLS.map((s) => (
           <Pressable key={s} onPress={() => setSkill(s)}
             style={{ paddingVertical: 6, paddingHorizontal: 12, borderRadius: 999, borderWidth: 1, borderColor: skill === s ? C.gold : C.line, backgroundColor: skill === s ? C.cardHi : 'transparent' }}>
-            <Text style={{ color: skill === s ? C.gold : C.sub, fontWeight: '600', fontSize: 13 }}>{s === 'All' ? t('all') : s === 'Vedic' ? t('vedic') : s === 'Western' ? t('western') : s}</Text>
+            <Text style={{ color: skill === s ? C.gold : C.sub, fontWeight: '600', fontSize: 15 }}>{s === 'All' ? t('all') : s === 'Vedic' ? t('vedic') : s === 'Western' ? t('western') : s}</Text>
           </Pressable>
         ))}
       </Row>
@@ -110,14 +110,14 @@ function ExpertsInner() {
                     </Text>
                     <Button small title={a.online ? t('chat') : t('offline')} disabled={!a.online} loading={busy === a.id} onPress={() => begin(a.id)} />
                   </Row>
-                  <Sub style={{ fontSize: 11, marginTop: 2 }}>{t('consultations', { n: a.reviews.toLocaleString(locale) })}</Sub>
+                  <Sub style={{ fontSize: 14, marginTop: 2 }}>{t('consultations', { n: a.reviews.toLocaleString(locale) })}</Sub>
                 </View>
               </Row>
             </Card>
           );
         })}
       </Section>
-      <Sub style={{ textAlign: 'center', fontSize: 11 }}>
+      <Sub style={{ textAlign: 'center', fontSize: 14 }}>
         {t('marketNote', { fee: config.marketplace.platformCommissionPct, min: config.marketplace.refundIfDroppedWithinSec / 60 })}
       </Sub>
     </Screen>

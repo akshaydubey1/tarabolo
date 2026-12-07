@@ -47,18 +47,18 @@ function draw() {
   centers.forEach(([x, y], i) => {
     const sign = (lagna + i) % 12;
     const small = i % 3 !== 0;
-    svg.append(el('text', { x, y: y - (small ? 16 : 30), class: 'sky-num', 'text-anchor': 'middle' }, String(sign + 1)));
+    svg.append(el('text', { x, y: y - (small ? 22 : 40), class: 'sky-num', 'text-anchor': 'middle' }, String(sign + 1)));
     const ps = bySign.get(sign) ?? [];
     const cols = ps.length > (small ? 2 : 1) ? 2 : 1;
     const rows = Math.ceil(ps.length / cols);
-    const lh = small ? 15 : 19;
+    const lh = small ? 21 : 25;
     ps.forEach((p, j) => {
-      const px = x + (cols === 2 ? ((j % 2) - 0.5) * (small ? 26 : 32) : 0);
-      const py = y + (Math.floor(j / cols) - (rows - 1) / 2) * lh + 5 + (small ? 4 : 0);
+      const px = x + (cols === 2 ? ((j % 2) - 0.5) * (small ? 32 : 40) : 0);
+      const py = y + (Math.floor(j / cols) - (rows - 1) / 2) * lh + 7 + (small ? 6 : 0);
       svg.append(el('text', { x: px, y: py, class: p === 'Mo' || p === 'चं' ? 'sky-moon' : 'sky-pl', 'text-anchor': 'middle' }, p));
     });
   });
-  svg.append(el('text', { x: S / 2, y: S / 4 - 48, class: 'sky-asc', 'text-anchor': 'middle' }, hi ? 'लग्न' : 'Lagna'));
+  svg.append(el('text', { x: S / 2, y: S / 4 + 50, class: 'sky-asc', 'text-anchor': 'middle' }, hi ? 'लग्न' : 'Lagna'));
   host.replaceChildren(svg);
   const lang = hi ? 'hi' : 'en';
   const pc = computePanchang(new Date(), PLACE.latitude, PLACE.longitude, 330);

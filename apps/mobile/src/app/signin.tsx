@@ -29,10 +29,10 @@ function Check({ on, onPress, label, tag, docs }: { on: boolean; onPress: () => 
       <View style={{ flex: 1 }}>
         <Text onPress={onPress} style={{ color: C.text, fontSize: 14, lineHeight: 21 }}>{label}</Text>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 6, alignItems: 'center' }}>
-          <Text style={{ color: C.faint, fontSize: 11 }}>{tag}</Text>
+          <Text style={{ color: C.faint, fontSize: 14 }}>{tag}</Text>
           {docs?.map((d) => (
             <Text key={d.id} onPress={() => router.push({ pathname: '/legal', params: { doc: d.id } })} accessibilityRole="link"
-              style={{ color: C.gold, fontSize: 12, fontWeight: '700' }}>{d.title} ›</Text>
+              style={{ color: C.gold, fontSize: 15, fontWeight: '700' }}>{d.title} ›</Text>
           ))}
         </View>
       </View>

@@ -76,5 +76,5 @@ const styles = StyleSheet.create({
   inner: { flexDirection: 'row', width: '100%', maxWidth: MAX_W, alignSelf: 'center' },
   tab: { flex: 1, alignItems: 'center', gap: 2, paddingVertical: 2 },
   icon: { fontSize: 20, color: C.faint },
-  label: { fontSize: 11, color: C.faint, fontWeight: '600' },
+  label: { fontSize: 14, color: C.faint, fontWeight: '600' },
 });

@@ -109,7 +109,7 @@ export function Button({
         { backgroundColor: bg, borderColor: kind === 'ghost' ? C.line : bg, opacity: disabled ? 0.45 : pressed ? 0.85 : 1 },
         style,
       ]}>
-      {loading ? <ActivityIndicator color={fg} /> : <Text style={[styles.btnText, small && { fontSize: 13 }, { color: fg }]}>{title}</Text>}
+      {loading ? <ActivityIndicator color={fg} /> : <Text style={[styles.btnText, small && { fontSize: 15 }, { color: fg }]}>{title}</Text>}
     </Pressable>
   );
 }
@@ -174,7 +174,7 @@ export function Field(props: TextInputProps & { label: string; hint?: string; er
     <View style={{ marginBottom: S.md }}>
       <Label>{label}</Label>
       <TextInput placeholderTextColor={C.faint} style={[styles.input, error ? { borderColor: C.red } : null, style]} {...rest} />
-      {error ? <Text style={[styles.sub, { color: C.red, marginTop: 4 }]}>{error}</Text> : hint ? <Text style={[styles.sub, { marginTop: 4, fontSize: 12 }]}>{hint}</Text> : null}
+      {error ? <Text style={[styles.sub, { color: C.red, marginTop: 4 }]}>{error}</Text> : hint ? <Text style={[styles.sub, { marginTop: 4, fontSize: 15 }]}>{hint}</Text> : null}
     </View>
   );
 }
@@ -204,9 +204,9 @@ const styles = StyleSheet.create({
   h1: { color: C.text, fontSize: 30, fontFamily: F.serif, fontWeight: '600', letterSpacing: 0.2 },
   h2: { color: C.text, fontSize: 22, fontFamily: F.serif, fontWeight: '600' },
   h3: { color: C.text, fontSize: 17, fontWeight: '700', fontFamily: F.sans },
-  body: { color: C.text, fontSize: 15, lineHeight: 22, fontFamily: F.sans },
-  sub: { color: C.sub, fontSize: 13, lineHeight: 19, fontFamily: F.sans },
-  label: { color: C.gold, fontSize: 11, letterSpacing: 1.4, textTransform: 'uppercase', fontWeight: '700', marginBottom: 6, fontFamily: F.sans },
+  body: { color: C.text, fontSize: 17, lineHeight: 26, fontFamily: F.sans },
+  sub: { color: C.sub, fontSize: 15, lineHeight: 22, fontFamily: F.sans },
+  label: { color: C.gold, fontSize: 15, fontWeight: '700', marginBottom: 6, fontFamily: F.sans },
   card: { backgroundColor: C.card, borderRadius: R.lg, padding: S.lg, borderWidth: 1, borderColor: C.line, marginBottom: S.md },
   btn: { borderRadius: R.pill, paddingVertical: 13, paddingHorizontal: 20, alignItems: 'center', justifyContent: 'center', borderWidth: 1 },
   btnSmall: { paddingVertical: 8, paddingHorizontal: 14 },
@@ -214,9 +214,9 @@ const styles = StyleSheet.create({
   seg: { flexDirection: 'row', backgroundColor: C.bg2, borderRadius: R.pill, padding: 4, borderWidth: 1, borderColor: C.line },
   segItem: { flex: 1, paddingVertical: 8, borderRadius: R.pill, alignItems: 'center' },
   segOn: { backgroundColor: C.gold },
-  segText: { color: C.sub, fontWeight: '700', fontSize: 13, fontFamily: F.sans },
+  segText: { color: C.sub, fontWeight: '700', fontSize: 15, fontFamily: F.sans },
   pill: { borderWidth: 1, borderRadius: R.pill, paddingHorizontal: 10, paddingVertical: 3, alignSelf: 'flex-start' },
-  pillText: { fontSize: 11, fontWeight: '700', letterSpacing: 0.5 },
+  pillText: { fontSize: 14, fontWeight: '700', letterSpacing: 0.5 },
   kv: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 7, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: C.line, gap: S.md },
   kvK: { color: C.sub, fontSize: 14, flexShrink: 0 },
   kvV: { color: C.text, fontSize: 14, fontWeight: '600', textAlign: 'right', flexShrink: 1 },

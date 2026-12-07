@@ -27,7 +27,7 @@ function Chip({ label, on, onPress, color }: { label: string; on: boolean; onPre
       style={{ paddingHorizontal: 11, paddingVertical: 7, borderRadius: R.pill, borderWidth: 1.5, borderColor: on ? C.gold : C.line,
         backgroundColor: on ? C.cardHi : C.card, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
       {color ? <View style={{ width: 10, height: 10, borderRadius: 3, backgroundColor: color }} /> : null}
-      <Text style={{ color: on ? C.gold : C.text, fontSize: 13, fontWeight: on ? '700' : '400' }}>{label}</Text>
+      <Text style={{ color: on ? C.gold : C.text, fontSize: 15, fontWeight: on ? '700' : '400' }}>{label}</Text>
     </Pressable>
   );
 }
@@ -130,8 +130,8 @@ export default function Vastu() {
                       style={{ flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 10, paddingVertical: 7, borderRadius: R.pill,
                         borderWidth: 1.5, borderColor: VERDICT_COLOR[v], backgroundColor: C.card }}>
                       <View style={{ width: 10, height: 10, borderRadius: 3, backgroundColor: ROOM_COLOR[r.type] }} />
-                      <Text style={{ color: C.text, fontSize: 13 }}>{roomName(r.type, lang)} · {zn(r.zone).split(' (')[0]}</Text>
-                      <Text style={{ color: C.faint, fontSize: 13 }}>✕</Text>
+                      <Text style={{ color: C.text, fontSize: 15 }}>{roomName(r.type, lang)} · {zn(r.zone).split(' (')[0]}</Text>
+                      <Text style={{ color: C.faint, fontSize: 15 }}>✕</Text>
                     </Pressable>
                   );
                 })}

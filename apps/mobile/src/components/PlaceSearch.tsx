@@ -15,8 +15,9 @@ export interface PickedPlace {
 }
 
 export function PlaceSearch({
-  label, value, onPick, region, error, placeholder,
+  label, value, onPick, region, error, placeholder, initialQuery,
 }: {
+  initialQuery?: string;
   label?: string;
   value: PickedPlace | null;
   onPick: (p: PickedPlace | null) => void;
@@ -25,7 +26,7 @@ export function PlaceSearch({
   placeholder?: string;
 }) {
   const { t, locale } = useT();
-  const [query, setQuery] = useState(value?.label ?? '');
+  const [query, setQuery] = useState(value?.label ?? initialQuery ?? '');
   const [manual, setManual] = useState(false);
   const [mName, setMName] = useState('');
   const [mLat, setMLat] = useState('');
@@ -57,7 +58,7 @@ export function PlaceSearch({
               onPress={() => { onPick({ label: p.label, latitude: p.latitude, longitude: p.longitude, timeZone: p.timeZone }); setQuery(p.label); setManual(false); }}
               style={({ pressed }) => ({ padding: 12, borderBottomWidth: 1, borderBottomColor: C.line, backgroundColor: pressed ? C.cardHi : 'transparent' })}>
               <Text style={{ color: C.text, fontSize: 15, fontWeight: '600' }}>{p.name}</Text>
-              <Text style={{ color: C.sub, fontSize: 12, marginTop: 2 }}>
+              <Text style={{ color: C.sub, fontSize: 15, marginTop: 2 }}>
                 {[p.state && p.state !== p.name ? p.state : '', p.country].filter(Boolean).join(', ')}
                 {p.population >= 1000 ? ` · ${t('pop')} ${p.population >= 1e6 ? `${(p.population / 1e6).toFixed(1)}M` : `${Math.round(p.population / 1000)}k`}` : ''}
               </Text>
