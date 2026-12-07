@@ -147,6 +147,7 @@ html[data-time=day] .hero h1{color:#24124f}
 .check input{width:1.4rem;height:1.4rem;accent-color:var(--btn)}
 .form-error{color:var(--warn);font-weight:600;margin:.4rem 0 .8rem;padding:.6rem .8rem;border:2px solid var(--warn);border-radius:10px}
 .form-error::before{content:'⚠ '}
+.form-error[hidden]{display:none}
 .privacy-note{color:var(--muted);font-size:.95rem;margin:.9rem 0 0}
 
 /* services */
