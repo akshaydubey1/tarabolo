@@ -17,8 +17,9 @@ import type { VastuHome } from '@/lib/types';
 import { effectiveVastu, newHome } from '@/lib/vastu';
 import { C, R, S } from '@/theme';
 
-const VERDICT_COLOR: Record<Verdict, string> = { ideal: C.green, ok: C.teal, neutral: C.faint, avoid: '#F2A65A', severe: C.red };
-const SEV_COLOR = { high: C.red, medium: '#F2A65A', low: C.faint } as const;
+const VERDICT_COLOR: Record<Verdict, string> = { ideal: C.green, ok: C.teal, neutral: C.faint, avoid: C.amber, severe: C.red };
+const VERDICT_MARK: Record<Verdict, string> = { ideal: '✓', ok: '✓', neutral: '•', avoid: '⚠', severe: '✕' };
+const SEV_COLOR = { high: C.red, medium: C.amber, low: C.faint } as const;
 type Method = 'type' | 'draw' | 'upload';
 
 function Chip({ label, on, onPress, color }: { label: string; on: boolean; onPress: () => void; color?: string }) {
@@ -130,6 +131,7 @@ export default function Vastu() {
                       style={{ flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 10, paddingVertical: 7, borderRadius: R.pill,
                         borderWidth: 1.5, borderColor: VERDICT_COLOR[v], backgroundColor: C.card }}>
                       <View style={{ width: 10, height: 10, borderRadius: 3, backgroundColor: ROOM_COLOR[r.type] }} />
+                      <Text style={{ color: VERDICT_COLOR[v], fontSize: 15, fontWeight: '800' }}>{VERDICT_MARK[v]}</Text>
                       <Text style={{ color: C.text, fontSize: 15 }}>{roomName(r.type, lang)} · {zn(r.zone).split(' (')[0]}</Text>
                       <Text style={{ color: C.faint, fontSize: 15 }}>✕</Text>
                     </Pressable>
@@ -146,7 +148,8 @@ export default function Vastu() {
                     <>
                       <Label>{t('whereRoom')}</Label>
                       <ZonePad lang={lang} onPick={addRoom}
-                        verdictColor={Object.fromEntries((['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW', 'C'] as VZone[]).map((z) => [z, VERDICT_COLOR[verdictFor(adding, z)]]))} />
+                        verdictColor={Object.fromEntries((['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW', 'C'] as VZone[]).map((z) => [z, VERDICT_COLOR[verdictFor(adding, z)]]))}
+                        verdictMark={Object.fromEntries((['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW', 'C'] as VZone[]).map((z) => [z, VERDICT_MARK[verdictFor(adding, z)]]))} />
                     </>
                   ) : null}
                   <Button title={t('cancel')} kind="ghost" small onPress={() => { setShowAdder(false); setAdding(null); }} style={{ marginTop: S.sm }} />
@@ -210,13 +213,13 @@ export default function Vastu() {
       ) : (
         <>
           <Section title={t('vastuScore')}>
-            <Card accent={report.score >= 70 ? C.green : report.score >= 50 ? '#F2A65A' : C.red}>
+            <Card accent={report.score >= 70 ? C.green : report.score >= 50 ? C.amber : C.red}>
               <Row style={{ alignItems: 'center' }} gap={S.lg}>
                 <Text testID="vastu-score" style={{ color: C.gold, fontSize: 44, fontWeight: '800' }}>{report.score}</Text>
                 <View style={{ flex: 1 }}>
                   <H2>{report.gradeLabel}</H2>
                   <View style={{ height: 8, borderRadius: 4, backgroundColor: C.line, marginTop: 8 }}>
-                    <View style={{ width: `${report.score}%`, height: 8, borderRadius: 4, backgroundColor: report.score >= 70 ? C.green : report.score >= 50 ? '#F2A65A' : C.red }} />
+                    <View style={{ width: `${report.score}%`, height: 8, borderRadius: 4, backgroundColor: report.score >= 70 ? C.green : report.score >= 50 ? C.amber : C.red }} />
                   </View>
                 </View>
               </Row>
@@ -226,7 +229,8 @@ export default function Vastu() {
           <Section title={t('homeByDirection')}>
             <ZonePad lang={lang}
               contents={Object.fromEntries(Object.entries(report.zones).map(([z, v]) => [z, v.rooms.map((r) => roomName(r, lang))]))}
-              verdictColor={Object.fromEntries(Object.entries(report.zones).filter(([, v]) => v.worst).map(([z, v]) => [z, VERDICT_COLOR[v.worst!]]))} />
+              verdictColor={Object.fromEntries(Object.entries(report.zones).filter(([, v]) => v.worst).map(([z, v]) => [z, VERDICT_COLOR[v.worst!]]))}
+              verdictMark={Object.fromEntries(Object.entries(report.zones).filter(([, v]) => v.worst).map(([z, v]) => [z, VERDICT_MARK[v.worst!]]))} />
           </Section>
 
           <Section title={t('doshasRemedies')}>

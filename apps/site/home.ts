@@ -63,8 +63,8 @@ function renderReading() {
     <p class="text">${esc(r.text)}</p>
     <ul class="areas">${row(t('Love', 'प्रेम'), 'love')}${row(t('Career', 'करियर'), 'career')}${row(t('Health', 'स्वास्थ्य'), 'health')}${row(t('Money', 'धन'), 'money')}</ul>
     <div class="doavoid">
-      <p><span class="lab">${t('Do', 'करें')}</span> ${esc(r.doThis)}</p>
-      <p><span class="lab">${t('Avoid', 'बचें')}</span> ${esc(r.avoidThis)}</p>
+      <p><span class="lab">✓ ${t('Do', 'करें')}</span> ${esc(r.doThis)}</p>
+      <p><span class="lab">✕ ${t('Avoid', 'बचें')}</span> ${esc(r.avoidThis)}</p>
     </div>
     <p class="lucky">${t('Lucky colour', 'शुभ रंग')}: <strong>${esc(r.luckyColor)}</strong> · ${t('Lucky number', 'शुभ अंक')}: <strong>${r.luckyNumber}</strong></p>
     <p class="more">${t('This is for everyone born under your Moon sign. For a reading from your own birth chart,', 'यह आपकी चंद्र राशि वाले सभी लोगों के लिए है। अपनी जन्म कुंडली से राशिफल के लिए')} <a href="#kundli">${t('make your free Kundli', 'अपनी मुफ़्त कुंडली बनाएँ')}</a>${t('.', '।')}</p>`;

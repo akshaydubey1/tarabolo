@@ -143,6 +143,13 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     await next();
   });
   app.use('*', secureHeaders({ strictTransportSecurity: 'max-age=63072000; includeSubDomains; preload', xFrameOptions: 'DENY', referrerPolicy: 'no-referrer' }));
+  // Features this site never needs are switched off for every page (no camera, microphone, payment
+  // handlers or tracking APIs). Geolocation stays off too: places are searched by name.
+  app.use('*', async (c, next) => {
+    await next();
+    c.header('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), browsing-topics=()');
+    if (c.req.path.startsWith('/api/')) c.header('Cache-Control', c.res.headers.get('Cache-Control') ?? 'no-store');
+  });
   app.use('*', cors({ origin: corsOrigins === '*' ? '*' : corsOrigins, allowHeaders: ['content-type', 'authorization', 'x-user-id', 'x-region'], allowMethods: ['GET', 'POST', 'PUT', 'DELETE'], maxAge: 600 }));
   // Request size limits: floor-plan images and synced data may be large; everything else is small.
   app.use('/api/vastu/read-plan', bodyLimit({ maxSize: 8 * 1024 * 1024, onError: (c) => c.json({ error: 'too_large' }, 413) }));
@@ -152,7 +159,19 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     if (p !== '/api/vastu/read-plan' && p !== '/api/sync' && Number(c.req.header('content-length') ?? 0) > 256 * 1024) return c.json({ error: 'too_large' }, 413);
     await next();
   });
-  const ipOf = (c: { req: { header(n: string): string | undefined } }) => c.req.header('x-forwarded-for')?.split(',')[0].trim() || c.req.header('x-real-ip') || 'local';
+  // Client address for rate limits. The first X-Forwarded-For entry is whatever the caller sent, so it is
+  // never used. Firebase Hosting sets x-fah-client-ip; the last X-Forwarded-For hop is the address that
+  // actually connected to Google's front end and cannot be faked. Both are limited (see below).
+  const IP_RE = /^[0-9a-f:.]{3,45}$/i;
+  const lastHop = (c: { req: { header(n: string): string | undefined } }) => {
+    const hops = (c.req.header('x-forwarded-for') ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+    const h = hops[hops.length - 1] ?? '';
+    return IP_RE.test(h) ? h : 'local';
+  };
+  const ipOf = (c: { req: { header(n: string): string | undefined } }) => {
+    const fah = (c.req.header('x-fah-client-ip') ?? '').trim();
+    return IP_RE.test(fah) ? fah : lastHop(c);
+  };
   // Rate limits per IP: sign-in codes, AI, translation and general traffic. Mirror them at your edge (CDN/API gateway).
   const LIMITS: [string, number, number][] = [
     ['/api/auth/otp/start', 5, 10 * 60_000],
@@ -165,7 +184,8 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
   app.use('/api/*', async (c, next) => {
     const ip = ipOf(c);
     const rule = LIMITS.find(([prefix]) => c.req.path.startsWith(prefix))!;
-    const wait = limiter.check(`${rule[0]}|${ip}`, rule[1], rule[2]);
+    // Per visitor, and a looser cap per connecting address so a forged visitor address cannot bypass limits.
+    const wait = limiter.check(`${rule[0]}|${ip}`, rule[1], rule[2]) || limiter.check(`${rule[0]}|hop|${lastHop(c)}`, rule[1] * 20, rule[2]);
     if (wait) { c.header('Retry-After', String(wait)); return c.json({ error: 'rate_limited', message: `Too many requests. Try again in ${wait} s.` }, 429); }
     await next();
   });
@@ -324,10 +344,23 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     z.object({ channel: z.literal('email'), to: z.string().trim().email().max(200) }),
     z.object({ channel: z.literal('phone'), to: z.string().trim().regex(/^\+[1-9]\d{7,14}$/, 'Use international format, e.g. +919812345678') }),
   ]);
+  // Counters kept in the shared store (all server copies see them): codes sent per address, wrong codes per address.
+  const DAY_MS = 24 * 60 * 60_000;
+  const MAX_FAILS_PER_DAY = 10;
+  const LOCKED_MSG = 'Too many wrong codes. For your safety, sign-in for this address is paused for 24 hours.';
+  const countOf = async (k: string) => { const r = await store.getOtp(k); return r && r.exp > Date.now() ? r.tries : 0; };
+  const countHit = async (k: string, windowMs: number) => {
+    const r = await store.getOtp(k);
+    if (!r || r.exp <= Date.now()) { await store.putOtp(k, { codeHash: '', exp: Date.now() + windowMs, tries: 1, sentAt: Date.now() }); return 1; }
+    return store.bumpOtp(k);
+  };
   app.post('/api/auth/otp/start', async (c) => {
     const body = contactSchema.parse(await c.req.json());
     const key = identityKey(body.channel, body.to);
     const ok = otpKey(key);
+    if ((await countOf(`${ok}|fail`)) >= MAX_FAILS_PER_DAY) return c.json({ error: 'locked', message: LOCKED_MSG }, 429);
+    if ((await countOf(`${ok}|sendh`)) >= 5 || (await countOf(`${ok}|sendd`)) >= 10)
+      return c.json({ error: 'rate_limited', message: 'Too many codes were requested for this address. Please try again in an hour.' }, 429);
     const prev = await store.getOtp(ok);
     if (prev && Date.now() - prev.sentAt < 30_000) return c.json({ error: 'rate_limited', message: 'Please wait 30 seconds before asking for another code.' }, 429);
     const code = String(randomInt(0, 1_000_000)).padStart(6, '0');
@@ -335,6 +368,7 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     if (isSuper(body.channel, body.to)) {
       // Owner/review account: no email is sent; the code is the stored secret one.
       await store.putOtp(ok, { codeHash: codeHash(key, superUserCode), exp: Date.now() + 10 * 60_000, tries: 0, sentAt: Date.now() });
+      await countHit(`${ok}|sendh`, 60 * 60_000); await countHit(`${ok}|sendd`, DAY_MS);
       return c.json({ sent: true });
     }
     if (otp && (otp.channels ?? ['email', 'phone']).includes(body.channel)) {
@@ -344,9 +378,11 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
         console.error('sign-in code not sent:', (e as Error).message);
         return c.json({ error: 'send_failed', message: 'We could not send the code. Please try again in a minute.' }, 502);
       }
+      await countHit(`${ok}|sendh`, 60 * 60_000); await countHit(`${ok}|sendd`, DAY_MS);
       return c.json({ sent: true });
     }
-    if (devOtp) { console.log(`[dev] sign-in code for ${key}: ${code}`); return c.json({ sent: true, devCode: code }); }
+    if (devOtp) { console.log(`[dev] sign-in code for ${key}: ${code}`); await countHit(`${ok}|sendh`, 60 * 60_000); await countHit(`${ok}|sendd`, DAY_MS);
+      return c.json({ sent: true, devCode: code }); }
     await store.deleteOtp(ok);
     return body.channel === 'phone'
       ? c.json({ error: 'channel_unavailable', message: 'Phone sign-in is coming soon. Please use your email.' }, 503)
@@ -359,11 +395,13 @@ export function createApp({ store, llm = null, payments = mockPayments, config =
     const body = z.object({ channel: z.enum(['email', 'phone']), to: z.string().max(200), code: z.string().regex(/^\d{6}$/) }).parse(await c.req.json());
     const key = identityKey(body.channel, body.to);
     const okey = otpKey(key);
+    if ((await countOf(`${okey}|fail`)) >= MAX_FAILS_PER_DAY) return c.json({ error: 'locked', message: LOCKED_MSG }, 429);
     const rec = await store.getOtp(okey);
     if (!rec || rec.exp < Date.now() || rec.tries >= 5) return c.json({ error: 'code_expired', message: 'The code has expired. Ask for a new one.' }, 400);
     const want = Buffer.from(rec.codeHash), got = Buffer.from(codeHash(key, body.code));
     if (want.length !== got.length || !timingSafeEqual(want, got)) {
       if (isSuper(body.channel, body.to)) await audit(c, 'super', 'signin_super_failed', body.channel);
+      await countHit(`${okey}|fail`, DAY_MS);
       const tries = await store.bumpOtp(okey);
       if (tries >= 5) await store.deleteOtp(okey);
       return c.json({ error: 'code_wrong', message: 'That code is not right.', triesLeft: Math.max(0, 5 - tries) }, 400);

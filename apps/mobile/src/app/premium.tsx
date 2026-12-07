@@ -23,7 +23,7 @@ export default function Premium() {
   return (
     <Screen padBottom={60}>
       <TopBar title={t('premiumStore')} />
-      {done ? <Card accent={C.green}><Body style={{ color: C.green }}>{done}</Body></Card> : null}
+      {done ? <Card accent={C.green}><Body style={{ color: C.green }}>✓ {done}</Body></Card> : null}
       {!PURCHASES_ENABLED ? <Card accent={C.gold}><Body>{t('purchasesSoon')}</Body></Card> : null}
 
       {config.models.subscription ? (

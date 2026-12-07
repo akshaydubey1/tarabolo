@@ -4,7 +4,7 @@ import { router } from 'expo-router';
 import React, { useEffect, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { LANGS } from '@tarabolo/engine';
-import { CONSENTS, ConsentId, LEGAL_VERSION, LegalDocId, consentComplete, consentText, legalTitle } from '@tarabolo/core';
+import { CONSENTS, ConsentId, LEGAL_VERSION, LegalDocId, consentComplete, consentShort, consentText, legalTitle } from '@tarabolo/core';
 import { Body, Button, Card, Field, H2, Label, Row, Screen, Segmented, Sub } from '@/components/ui';
 import { Logo } from '@/components/Logo';
 import { useT } from '@/lib/i18n';
@@ -19,15 +19,23 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const normPhone = (p: string) => p.replace(/[\s()-]/g, '');
 const PHONE_RE = /^\+[1-9]\d{7,14}$/;
 
-function Check({ on, onPress, label, tag, docs }: { on: boolean; onPress: () => void; label: string; tag: string; docs?: { id: LegalDocId; title: string }[] }) {
+function Check({ on, onPress, label, tag, docs, details, moreLabel, lessLabel }: { on: boolean; onPress: () => void; label: string; tag: string; docs?: { id: LegalDocId; title: string }[]; details?: string; moreLabel?: string; lessLabel?: string }) {
+  const [open, setOpen] = useState(false);
   return (
     <View style={{ flexDirection: 'row', gap: S.md, paddingVertical: 10, borderBottomWidth: 1, borderColor: C.line, alignItems: 'flex-start' }}>
       <Pressable onPress={onPress} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={label} hitSlop={10}
-        style={{ width: 24, height: 24, marginTop: 1, borderRadius: 6, borderWidth: 2, borderColor: on ? C.gold : C.faint, backgroundColor: on ? C.gold : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
+        style={{ width: 28, height: 28, marginTop: 0, borderRadius: 6, borderWidth: 2, borderColor: on ? C.gold : C.faint, backgroundColor: on ? C.fill : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
         {on ? <Text style={{ color: C.onGold, fontWeight: '900', fontSize: 14 }}>✓</Text> : null}
       </Pressable>
       <View style={{ flex: 1 }}>
-        <Text onPress={onPress} style={{ color: C.text, fontSize: 14, lineHeight: 21 }}>{label}</Text>
+        <Text onPress={onPress} style={{ color: C.text, fontSize: 16, lineHeight: 24 }}>{label}</Text>
+        {details ? (
+          <>
+            <Text onPress={() => setOpen(!open)} accessibilityRole="button" accessibilityState={{ expanded: open }}
+              style={{ color: C.gold, fontSize: 15, fontWeight: '700', marginTop: 8, textDecorationLine: 'underline' }}>{open ? lessLabel : moreLabel}</Text>
+            {open ? <Text style={{ color: C.sub, fontSize: 15, lineHeight: 23, marginTop: 6 }}>{details}</Text> : null}
+          </>
+        ) : null}
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 6, alignItems: 'center' }}>
           <Text style={{ color: C.faint, fontSize: 14 }}>{tag}</Text>
           {docs?.map((d) => (
@@ -126,10 +134,10 @@ export default function SignIn() {
     <Card>
       <Label>{t('agreeTitle')}</Label>
       {CONSENTS.map((c) => (
-        <Check key={c.id} on={!!items[c.id]} onPress={() => toggle(c.id)} label={consentText(c, lang)} tag={c.required ? t('required') : t('optional')}
+        <Check key={c.id} on={!!items[c.id]} onPress={() => toggle(c.id)} label={consentShort(c, lang)} details={c.short ? consentText(c, lang) : undefined} moreLabel={t('whatThisMeans')} lessLabel={t('hideDetails')} tag={c.required ? t('required') : t('optional')}
           docs={c.docs?.map((d) => ({ id: d, title: legalTitle(d, lang) }))} />
       ))}
-      {tried && !allRequired ? <Text style={{ color: C.rose, marginTop: S.sm }}>{t('tickRequired')}</Text> : null}
+      {tried && !allRequired ? <Text style={{ color: C.rose, marginTop: S.sm }}>⚠ {t('tickRequired')}</Text> : null}
     </Card>
   );
 
@@ -165,7 +173,7 @@ export default function SignIn() {
             error={tried && !contactOk ? (channel === 'email' ? t('badEmail') : t('badPhone')) : ''} />
           {consents}
           <Button testID="send-code" title={t('sendCode')} kind="gold" loading={busy} onPress={sendCode} style={{ marginTop: S.md }} />
-          {err ? <Body style={{ color: C.rose, marginTop: S.md }}>{err}</Body> : null}
+          {err ? <Body style={{ color: C.rose, marginTop: S.md }}>⚠ {err}</Body> : null}
         </View>
       ) : (
         <View style={{ marginTop: S.lg }}>
@@ -178,7 +186,7 @@ export default function SignIn() {
           <Field label="OTP" value={code} onChangeText={(v) => setCode(v.replace(/\D/g, '').slice(0, 6))} placeholder="••••••" keyboardType="number-pad"
             autoComplete="one-time-code" maxLength={6} onSubmitEditing={verify} />
           <Button testID="verify-code" title={t('verify')} kind="gold" loading={busy} disabled={code.length !== 6} onPress={verify} />
-          {err ? <Body style={{ color: C.rose, marginTop: S.md }}>{err}</Body> : null}
+          {err ? <Body style={{ color: C.rose, marginTop: S.md }}>⚠ {err}</Body> : null}
           <Row style={{ justifyContent: 'space-between', marginTop: S.md }}>
             <Button small kind="ghost" title={wait > 0 ? t('resendIn', { s: wait }) : t('resend')} disabled={wait > 0} onPress={sendCode} />
             <Button small kind="ghost" title={t('changeContact')} onPress={() => { setStep('form'); setErr(''); }} />

@@ -18,11 +18,14 @@ const L = (t: Tr, lang: Lang) => t[lang === 'en' ? 0 : lang === 'hi' ? 1 : 2];
 export type ConsentId = 'agreement' | 'marketing';
 export type LegalDocId = 'terms' | 'privacy' | 'refunds' | 'disclaimer';
 
-export interface ConsentItem { id: ConsentId; required: boolean; text: Tr; docs?: LegalDocId[] }
+export interface ConsentItem { id: ConsentId; required: boolean; text: Tr; docs?: LegalDocId[]; /** Plain one-line version shown next to the box; `text` stays one tap away. */ short?: Tr }
 /** Two boxes only: one required agreement that covers everything the service needs, and one optional marketing opt-in
  *  (privacy law requires marketing consent to be separate and freely given). */
 export const CONSENTS: ConsentItem[] = [
-  { id: 'agreement', required: true, docs: ['terms', 'privacy', 'refunds', 'disclaimer'], text: [
+  { id: 'agreement', required: true, docs: ['terms', 'privacy', 'refunds', 'disclaimer'], short: [
+    'I am 18 or older. I agree to the Terms and Privacy Policy, and let Tara Bolo keep my birth details safely to make my readings.',
+    'मेरी आयु 18 वर्ष या अधिक है। मैं शर्तों और गोपनीयता नीति से सहमत हूँ, और तारा बोलो को मेरा राशिफल बनाने के लिए मेरा जन्म विवरण सुरक्षित रखने देता/देती हूँ।',
+    'Meri age 18 ya zyada hai. Main Terms aur Privacy Policy se agree karta/karti hoon, aur Tara Bolo ko readings ke liye mere birth details safe rakhne deta/deti hoon.'], text: [
     'I am 18 or older and agree to the Terms of Service, Privacy Policy, Refund Policy and Disclaimer. I consent to Tara Bolo securely storing and processing my details (including birth date, time and place, and those of people I add with their permission) to provide charts, readings, AI answers, reports and backup across devices. I understand readings are guidance only, not medical, legal or financial advice; AI answers can contain mistakes; and payments, subscriptions and refunds follow the stated terms.',
     'मेरी आयु 18 वर्ष या अधिक है और मैं सेवा की शर्तों, गोपनीयता नीति, रिफ़ंड नीति और अस्वीकरण से सहमत हूँ। मैं तारा बोलो को कुंडली, राशिफल, AI उत्तर, रिपोर्ट और सभी डिवाइस पर बैकअप देने के लिए मेरे विवरण (जन्म तिथि, समय और स्थान सहित, और जिन लोगों को मैं उनकी अनुमति से जोड़ूँ उनके भी) सुरक्षित रूप से रखने और उपयोग करने की सहमति देता/देती हूँ। मैं समझता/समझती हूँ कि राशिफल केवल मार्गदर्शन हैं, चिकित्सा, कानूनी या वित्तीय सलाह नहीं; AI उत्तरों में गलती हो सकती है; और भुगतान, सदस्यता व रिफ़ंड बताई गई शर्तों के अनुसार होंगे।',
     'Meri age 18 saal ya zyada hai aur main Terms of Service, Privacy Policy, Refund Policy aur Disclaimer se agree karta/karti hoon. Main Tara Bolo ko charts, readings, AI jawab, reports aur saare devices par backup dene ke liye mere details (janam date, time aur jagah, aur jin logon ko main unki permission se add karun unke bhi) surakshit tarike se rakhne aur use karne ki consent deta/deti hoon. Main samajhta/samajhti hoon ki readings sirf guidance hain, medical, legal ya financial advice nahi; AI jawab mein galti ho sakti hai; aur payment, subscription aur refund bataye gaye terms ke hisaab se honge.'] },
@@ -32,6 +35,7 @@ export const CONSENTS: ConsentItem[] = [
     'Optional: mujhe offers aur naye features ki updates bhejo. Ise Settings mein kabhi bhi band kar sakte ho.'] },
 ];
 export const consentText = (c: ConsentItem, lang: Lang) => L(c.text, lang);
+export const consentShort = (c: ConsentItem, lang: Lang) => L(c.short ?? c.text, lang);
 export const REQUIRED_CONSENTS = CONSENTS.filter((c) => c.required).map((c) => c.id);
 
 export interface ConsentRecord { version: string; acceptedAt: string; items: Partial<Record<ConsentId, boolean>> }

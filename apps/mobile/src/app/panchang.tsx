@@ -55,10 +55,10 @@ export default function PanchangScreen() {
       </Card>
       <Card>
         <Label>{t('timings')}</Label>
-        <KV k={t('abhijit')} v={p.abhijit ? `${tm(p.abhijit.start)}–${tm(p.abhijit.end)}` : '—'} vColor={C.green} />
-        <KV k={t('rahuKaal')} v={p.rahuKaal ? `${tm(p.rahuKaal.start)}–${tm(p.rahuKaal.end)}` : '—'} vColor={C.rose} />
-        <KV k={t('yamaganda')} v={p.yamaganda ? `${tm(p.yamaganda.start)}–${tm(p.yamaganda.end)}` : '—'} vColor={C.rose} />
-        <KV k={t('gulika')} v={p.gulika ? `${tm(p.gulika.start)}–${tm(p.gulika.end)}` : '—'} vColor={C.rose} />
+        <KV k={t('abhijit')} v={p.abhijit ? `✓ ${tm(p.abhijit.start)}–${tm(p.abhijit.end)} · ${t('goodTime')}` : '—'} vColor={C.green} />
+        <KV k={t('rahuKaal')} v={p.rahuKaal ? `⚠ ${tm(p.rahuKaal.start)}–${tm(p.rahuKaal.end)} · ${t('avoidTime')}` : '—'} vColor={C.rose} />
+        <KV k={t('yamaganda')} v={p.yamaganda ? `⚠ ${tm(p.yamaganda.start)}–${tm(p.yamaganda.end)}` : '—'} vColor={C.rose} />
+        <KV k={t('gulika')} v={p.gulika ? `⚠ ${tm(p.gulika.start)}–${tm(p.gulika.end)}` : '—'} vColor={C.rose} />
       </Card>
 
       <Section title={t('moonCalendarOf', { m: local.toLocaleDateString(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }) })}>

@@ -148,7 +148,7 @@ export default function Ask() {
               style={{ flex: 1, backgroundColor: C.bg2, color: C.text, borderRadius: R.pill, paddingHorizontal: 18, paddingVertical: 12, borderWidth: 1, borderColor: C.line, fontSize: 15 }}
             />
             <Pressable onPress={() => send(input)} accessibilityLabel="Send" disabled={busy}
-              style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: busy ? C.line : C.gold, alignItems: 'center', justifyContent: 'center' }}>
+              style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: busy ? C.line : C.fill, alignItems: 'center', justifyContent: 'center' }}>
               <Text style={{ color: C.onGold, fontSize: 20, fontWeight: '800' }}>↑</Text>
             </Pressable>
           </Row>

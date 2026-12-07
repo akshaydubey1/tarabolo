@@ -77,7 +77,7 @@ export function VastuGrid({ plan, onChange, brush, image, lang }: {
               alignItems: 'center', justifyContent: 'center',
             }}>
               {c !== 'empty' && c !== 'outside' && cs > 18 ? <Text style={{ fontSize: Math.min(11, cs / 2.4), color: '#1A1530', fontWeight: '700' }}>{ROOM_ABBR[c]}</Text> : null}
-              {c === 'outside' ? <Text style={{ fontSize: 14, color: '#F07167' }}>✕</Text> : null}
+              {c === 'outside' ? <Text style={{ fontSize: 14, color: C.red }}>✕</Text> : null}
             </View>
           );
         })}
@@ -114,9 +114,9 @@ export function BrushPalette({ value, onChange, types, lang, eraser, outside }: 
 }
 
 /** 3×3 compass (north up). Used to pick a zone and to show which rooms sit where. */
-export function ZonePad({ value, onPick, contents, verdictColor, lang }: {
+export function ZonePad({ value, onPick, contents, verdictColor, verdictMark, lang }: {
   value?: VZone | null; onPick?: (z: VZone) => void; contents?: Partial<Record<VZone, string[]>>;
-  verdictColor?: Partial<Record<VZone, string>>; lang: Lang;
+  verdictColor?: Partial<Record<VZone, string>>; verdictMark?: Partial<Record<VZone, string>>; lang: Lang;
 }) {
   const order: VZone[] = ['NW', 'N', 'NE', 'W', 'C', 'E', 'SW', 'S', 'SE'];
   const label = (z: VZone) => ZONE_SHORT[z][lang === 'hi' ? 1 : 0];
@@ -129,7 +129,7 @@ export function ZonePad({ value, onPick, contents, verdictColor, lang }: {
           <Pressable key={z} disabled={!onPick} onPress={() => onPick?.(z)} accessibilityRole={onPick ? 'button' : undefined} accessibilityLabel={z}
             style={{ width: '33.333%', minHeight: contents ? 86 : 54, padding: 6, alignItems: 'center', justifyContent: 'center',
               borderWidth: 0.5, borderColor: C.line, backgroundColor: on ? C.goldDim : col ? `${col}22` : z === 'C' ? '#1C1B44' : C.card }}>
-            <Text style={{ color: on ? C.onGold : col ?? C.gold, fontWeight: '800', fontSize: 15 }}>{label(z)}</Text>
+            <Text style={{ color: on ? C.onGold : col ?? C.gold, fontWeight: '800', fontSize: 15 }}>{verdictMark?.[z] ? `${verdictMark[z]} ` : ''}{label(z)}</Text>
             {contents?.[z]?.map((n, i) => <Text key={i} numberOfLines={1} style={{ color: C.text, fontSize: 14, textAlign: 'center' }}>{n}</Text>)}
           </Pressable>
         );

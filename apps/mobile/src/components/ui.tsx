@@ -95,7 +95,7 @@ export function Card({ children, style, onPress, accent }: { children: React.Rea
 export function Button({
   title, onPress, kind = 'primary', disabled, loading, style, small, testID,
 }: { testID?: string; title: string; onPress?: () => void; kind?: 'primary' | 'ghost' | 'gold' | 'danger'; disabled?: boolean; loading?: boolean; style?: StyleProp<ViewStyle>; small?: boolean }) {
-  const bg = kind === 'primary' ? C.violet : kind === 'gold' ? C.gold : kind === 'danger' ? C.red : 'transparent';
+  const bg = kind === 'primary' ? C.violet : kind === 'gold' ? C.fill : kind === 'danger' ? C.red : 'transparent';
   const fg = kind === 'gold' ? C.onGold : kind === 'ghost' ? C.text : '#fff';
   title = useTx()(title);
   return (
@@ -174,7 +174,7 @@ export function Field(props: TextInputProps & { label: string; hint?: string; er
     <View style={{ marginBottom: S.md }}>
       <Label>{label}</Label>
       <TextInput placeholderTextColor={C.faint} style={[styles.input, error ? { borderColor: C.red } : null, style]} {...rest} />
-      {error ? <Text style={[styles.sub, { color: C.red, marginTop: 4 }]}>{error}</Text> : hint ? <Text style={[styles.sub, { marginTop: 4, fontSize: 15 }]}>{hint}</Text> : null}
+      {error ? <Text style={[styles.sub, { color: C.red, marginTop: 4, fontWeight: '600' }]}>⚠ {error}</Text> : hint ? <Text style={[styles.sub, { marginTop: 4, fontSize: 15 }]}>{hint}</Text> : null}
     </View>
   );
 }
@@ -213,7 +213,7 @@ const styles = StyleSheet.create({
   btnText: { fontWeight: '700', fontSize: 15, fontFamily: F.sans },
   seg: { flexDirection: 'row', backgroundColor: C.bg2, borderRadius: R.pill, padding: 4, borderWidth: 1, borderColor: C.line },
   segItem: { flex: 1, paddingVertical: 8, borderRadius: R.pill, alignItems: 'center' },
-  segOn: { backgroundColor: C.gold },
+  segOn: { backgroundColor: C.fill },
   segText: { color: C.sub, fontWeight: '700', fontSize: 15, fontFamily: F.sans },
   pill: { borderWidth: 1, borderRadius: R.pill, paddingHorizontal: 10, paddingVertical: 3, alignSelf: 'flex-start' },
   pillText: { fontSize: 14, fontWeight: '700', letterSpacing: 0.5 },

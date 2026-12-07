@@ -20,7 +20,7 @@ export default function ProfileEdit() {
       <TopBar title={existing ? t('editPerson', { name: existing.name }) : t('addPersonTitle')} />
       {error ? (
         <Card accent={C.red}>
-          <Body style={{ color: C.red }}>{error}</Body>
+          <Body style={{ color: C.red }}>⚠ {error}</Body>
           <Button small kind="gold" title={t('seePremium')} onPress={() => router.push('/premium')} style={{ marginTop: 8, alignSelf: 'flex-start' }} />
         </Card>
       ) : null}

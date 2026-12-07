@@ -74,7 +74,7 @@ function ExpertsInner() {
             );
           })}
         </Row>
-        {toast ? <Sub style={{ color: C.green, marginTop: S.sm }}>{toast}</Sub> : null}
+        {toast ? <Sub style={{ color: C.green, marginTop: S.sm }}>✓ {toast}</Sub> : null}
       </Card>
 
       <Row style={{ flexWrap: 'wrap', gap: S.sm, marginTop: S.sm }}>
@@ -85,7 +85,7 @@ function ExpertsInner() {
           </Pressable>
         ))}
       </Row>
-      {error ? <Card accent={C.red} style={{ marginTop: S.md }}><Body style={{ color: C.red }}>{error}</Body></Card> : null}
+      {error ? <Card accent={C.red} style={{ marginTop: S.md }}><Body style={{ color: C.red }}>⚠ {error}</Body></Card> : null}
 
       <Section title={t('onlineNow', { n: list.filter((a) => a.online).length })}>
         {list.map((a) => {

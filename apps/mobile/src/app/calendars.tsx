@@ -39,7 +39,7 @@ export default function Calendars() {
     return (
       <Pressable key={c.id} onPress={() => toggle(c.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={c.name[0]}
         style={{ flexDirection: 'row', alignItems: 'center', gap: S.md, paddingVertical: 9, borderBottomWidth: 1, borderColor: C.line }}>
-        <View style={{ width: 22, height: 22, borderRadius: 6, borderWidth: 2, borderColor: on ? C.gold : C.faint, backgroundColor: on ? C.gold : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
+        <View style={{ width: 22, height: 22, borderRadius: 6, borderWidth: 2, borderColor: on ? C.gold : C.faint, backgroundColor: on ? C.fill : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
           {on ? <Text style={{ color: C.onGold, fontWeight: '900', fontSize: 15 }}>✓</Text> : null}
         </View>
         <View style={{ flex: 1 }}>
@@ -86,8 +86,8 @@ export default function Calendars() {
           </Row>
           <Field label={t('notifyAt')} value={time} onChangeText={setTime} placeholder="07:00" maxLength={5}
             onBlur={() => /^\d{2}:\d{2}$/.test(time) && settings.calNotify && applyNotify(true, time)} />
-          {status === 'scheduled' ? <Body style={{ color: C.green }}>{t('notifyScheduled', { t: time })}</Body> : null}
-          {status === 'denied' ? <Body style={{ color: C.rose }}>{t('notifyDenied')}</Body> : null}
+          {status === 'scheduled' ? <Body style={{ color: C.green }}>✓ {t('notifyScheduled', { t: time })}</Body> : null}
+          {status === 'denied' ? <Body style={{ color: C.rose }}>⚠ {t('notifyDenied')}</Body> : null}
           {status === 'unsupported' ? <Body style={{ color: C.sub }}>{t('notifyUnsupported')}</Body> : null}
         </Card>
       </Section>

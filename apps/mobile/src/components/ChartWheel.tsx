@@ -71,7 +71,7 @@ export function ChartWheel({ chart, size = 340, unknownLabel = 'Birth time unkno
           const A = toXY(pa.longitude, rInner - 24);
           const B = toXY(pb.longitude, rInner - 24);
           const col = asp.nature === 'easy' ? C.teal : C.rose;
-          return <Line key={`a${i}`} x1={A.x} y1={A.y} x2={B.x} y2={B.y} stroke={col} strokeWidth={0.9} opacity={0.65} />;
+          return <Line key={`a${i}`} x1={A.x} y1={A.y} x2={B.x} y2={B.y} stroke={col} strokeWidth={asp.nature === 'easy' ? 1 : 1.2} strokeDasharray={asp.nature === 'easy' ? undefined : '4 3'} opacity={0.75} />;
         })}
 
       {placed.map((p) => {

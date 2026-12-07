@@ -44,7 +44,8 @@ export class RateLimiter {
     const arr = (this.hits.get(key) ?? []).filter((x) => t - x < windowMs);
     if (arr.length >= limit) { this.hits.set(key, arr); return Math.ceil((windowMs - (t - arr[0])) / 1000); }
     arr.push(t); this.hits.set(key, arr);
-    if (this.hits.size > 50_000) this.hits.clear();
+    // Bounded memory: drop the oldest keys, never everything (clearing all would reset every limit).
+    while (this.hits.size > 50_000) this.hits.delete(this.hits.keys().next().value as string);
     return 0;
   }
 }

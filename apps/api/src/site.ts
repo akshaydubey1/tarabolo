@@ -2,6 +2,7 @@
 //   /            landing page      /privacy etc.  legal pages (folder/index.html)
 //   /app/*       the web app; unknown paths fall back to /app/index.html so deep links and reloads work
 import type { Hono } from 'hono';
+import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 
@@ -17,7 +18,28 @@ async function fileAt(path: string): Promise<string | null> {
   return null;
 }
 
-export function mountSite(app: Hono, dir: string) {
+/**
+ * Content-Security-Policy for one page: only our own scripts run, plus the exact inline scripts the
+ * build put in this page (allowed by their SHA-256). Anything injected by an attacker is refused.
+ */
+const cspCache = new Map<string, string>();
+export function cspFor(file: string, html: string, upgrade = true): string {
+  const hit = cspCache.get(file);
+  if (hit) return hit;
+  const hashes = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)]
+    .map((m) => m[1]).filter((s) => s.trim())
+    .map((s) => `'sha256-${createHash('sha256').update(s, 'utf8').digest('base64')}'`);
+  const csp = [
+    "default-src 'self'", `script-src 'self' ${[...new Set(hashes)].join(' ')}`.trim(), "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: blob:", "font-src 'self' data:", "connect-src 'self' data: blob:", "worker-src 'self' blob:",
+    "media-src 'self' blob:", "object-src 'none'", "frame-src 'none'", "frame-ancestors 'none'", "base-uri 'self'",
+    "form-action 'self'", "manifest-src 'self'", ...(upgrade ? ['upgrade-insecure-requests'] : []),
+  ].join('; ');
+  cspCache.set(file, csp);
+  return csp;
+}
+
+export function mountSite(app: Hono, dir: string, opts: { upgradeInsecure?: boolean } = {}) {
   const root = resolve(dir);
   app.get('*', async (c) => {
     const urlPath = decodeURIComponent(new URL(c.req.url).pathname);
@@ -36,6 +58,7 @@ export function mountSite(app: Hono, dir: string) {
       'content-type': TYPES[ext] ?? 'application/octet-stream',
       'cache-control': ext === '.html' ? 'no-cache' : immutable ? 'public, max-age=31536000, immutable' : 'public, max-age=3600',
       ...(ext === '.html' && urlPath.startsWith('/app') ? { 'x-robots-tag': 'noindex' } : {}),
+      ...(ext === '.html' ? { 'content-security-policy': cspFor(file, body.toString('utf8'), opts.upgradeInsecure ?? true) } : {}),
     });
   });
 }

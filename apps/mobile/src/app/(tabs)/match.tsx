@@ -87,8 +87,8 @@ export default function Match() {
 
           <Section title={t('kootaByKoota')}>
             {report.kootas.map((k) => (
-              <Card key={k.name} accent={k.level === 'care' ? '#F2A65A' : k.level === 'strong' ? C.green : undefined}>
-                <ScoreBar label={`${k.label} · ${k.meaning}`} value={k.score} max={k.max} color={k.level === 'strong' ? C.green : k.level === 'care' ? '#F2A65A' : C.gold} />
+              <Card key={k.name} accent={k.level === 'care' ? C.amber : k.level === 'strong' ? C.green : undefined}>
+                <ScoreBar label={`${k.level === 'strong' ? '✓ ' : k.level === 'care' ? '⚠ ' : ''}${k.label} · ${k.meaning}`} value={k.score} max={k.max} color={k.level === 'strong' ? C.green : k.level === 'care' ? C.amber : C.gold} />
                 <Body style={{ marginTop: 4 }}>{k.text}</Body>
                 {k.help.map((h, i) => <Body key={i} style={{ marginTop: 4, color: C.teal }}>→ {h}</Body>)}
               </Card>
@@ -112,7 +112,7 @@ export default function Match() {
               <Card>
                 <Label>{t('strongestLinks')}</Label>
                 {result.syn.aspects.slice(0, 6).map((a, i) => (
-                  <KV key={i} k={`${active.name.split(' ')[0]}: ${planetName(a.a, lang)} ${a.glyph} ${partner.name.split(' ')[0]}: ${planetName(a.b, lang)}`} v={`${a.type} ${a.orb.toFixed(1)}°`}
+                  <KV key={i} k={`${active.name.split(' ')[0]}: ${planetName(a.a, lang)} ${a.glyph} ${partner.name.split(' ')[0]}: ${planetName(a.b, lang)}`} v={`${a.nature === 'easy' ? '✓' : a.nature === 'hard' ? '⚠' : '•'} ${a.type} ${a.orb.toFixed(1)}° · ${t(a.nature === 'easy' ? 'aspectEasy' : a.nature === 'hard' ? 'aspectHard' : 'aspectMixed')}`}
                     vColor={a.nature === 'easy' ? C.teal : a.nature === 'hard' ? C.rose : C.gold} />
                 ))}
               </Card>

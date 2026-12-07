@@ -89,7 +89,7 @@ export default function ChartScreen() {
           <Section title={t('majorAspects')}>
             <Card>
               {chart.western.aspects.slice(0, 12).map((a, i) => (
-                <KV key={i} k={`${PLANET_GLYPH[a.a]} ${a.glyph} ${PLANET_GLYPH[a.b]}  ${pn(a.a)}–${pn(a.b)}`} v={`${a.type} ${a.orb.toFixed(1)}°`}
+                <KV key={i} k={`${PLANET_GLYPH[a.a]} ${a.glyph} ${PLANET_GLYPH[a.b]}  ${pn(a.a)}–${pn(a.b)}`} v={`${a.nature === 'easy' ? '✓' : a.nature === 'hard' ? '⚠' : '•'} ${a.type} ${a.orb.toFixed(1)}° · ${t(a.nature === 'easy' ? 'aspectEasy' : a.nature === 'hard' ? 'aspectHard' : 'aspectMixed')}`}
                   vColor={a.nature === 'easy' ? C.teal : a.nature === 'hard' ? C.rose : C.gold} />
               ))}
             </Card>

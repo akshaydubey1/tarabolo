@@ -82,13 +82,13 @@ export default function Consult() {
                 ))}
                 <Sub style={{ textAlign: 'center', fontSize: 14 }}>{t('simulated')}</Sub>
               </ScrollView>
-              {lowBalance ? <Text style={{ color: C.red, textAlign: 'center', marginBottom: 6 }}>{t('balanceUsed')}</Text> : null}
+              {lowBalance ? <Text style={{ color: C.red, textAlign: 'center', marginBottom: 6 }}>⚠ {t('balanceUsed')}</Text> : null}
               <Row style={{ padding: S.md, gap: S.sm }}>
                 <TextInput value={text} onChangeText={setText} placeholder={t('typeQuestion')} placeholderTextColor={C.faint}
                   onSubmitEditing={() => { if (text.trim() && !lowBalance) { sendConsultMessage(text.trim()); setText(''); } }}
                   style={{ flex: 1, backgroundColor: C.bg2, color: C.text, borderRadius: R.pill, paddingHorizontal: 18, paddingVertical: 12, borderWidth: 1, borderColor: C.line }} />
                 <Pressable disabled={lowBalance} onPress={() => { if (text.trim()) { sendConsultMessage(text.trim()); setText(''); } }}
-                  style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: lowBalance ? C.line : C.gold, alignItems: 'center', justifyContent: 'center' }}>
+                  style={{ width: 46, height: 46, borderRadius: 23, backgroundColor: lowBalance ? C.line : C.fill, alignItems: 'center', justifyContent: 'center' }}>
                   <Text style={{ fontSize: 20, fontWeight: '800', color: C.onGold }}>↑</Text>
                 </Pressable>
               </Row>

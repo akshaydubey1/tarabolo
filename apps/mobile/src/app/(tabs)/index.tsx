@@ -138,8 +138,8 @@ export default function Today() {
       {reading.vedic ? (
         <Section title={t('jyotishToday')}>
           <Card>
-            <KV k={t('taraBala')} v={`${reading.vedic.taraBala} · ${reading.vedic.taraGood ? t('favourable') : t('goGently')}`} vColor={reading.vedic.taraGood ? C.green : C.rose} />
-            <KV k={t('chandraFromRashi')} v={`${t('houseN', { n: reading.vedic.chandraHouse })} · ${reading.vedic.chandraGood ? t('supportive') : t('mixed')}`} vColor={reading.vedic.chandraGood ? C.green : C.rose} />
+            <KV k={t('taraBala')} v={`${reading.vedic.taraGood ? '✓' : '⚠'} ${reading.vedic.taraBala} · ${reading.vedic.taraGood ? t('favourable') : t('goGently')}`} vColor={reading.vedic.taraGood ? C.green : C.rose} />
+            <KV k={t('chandraFromRashi')} v={`${reading.vedic.chandraGood ? '✓' : '•'} ${t('houseN', { n: reading.vedic.chandraHouse })} · ${reading.vedic.chandraGood ? t('supportive') : t('mixed')}`} vColor={reading.vedic.chandraGood ? C.green : C.rose} />
             <KV k={t('runningDasha')} v={reading.vedic.dasha} />
             {reading.vedic.sadeSati ? <KV k={t('saturn')} v={reading.vedic.sadeSati} vColor={C.gold} /> : null}
           </Card>
@@ -153,7 +153,7 @@ export default function Today() {
             <KV k={t('tithi')} v={`${pakshaName(panchang.tithi.paksha, lang)} · ${tithiName(panchang.tithi.index, lang)}`} />
             <KV k={t('nakshatra')} v={`${nakshatraName(panchang.nakshatra.index - 1, lang)} (${panchang.nakshatra.pada})`} />
             <KV k={t('sunriseSunset')} v={`${tm(panchang.sunrise)} · ${tm(panchang.sunset)}`} />
-            <KV k={t('rahuKaal')} v={panchang.rahuKaal ? `${tm(panchang.rahuKaal.start)}–${tm(panchang.rahuKaal.end)}` : '—'} vColor={C.rose} />
+            <KV k={t('rahuKaal')} v={panchang.rahuKaal ? `⚠ ${tm(panchang.rahuKaal.start)}–${tm(panchang.rahuKaal.end)} · ${t('avoidTime')}` : '—'} vColor={C.rose} />
           </Card>
         </Section>
       ) : null}
@@ -191,7 +191,7 @@ export default function Today() {
           <Card>
             {reading.transits.map((tr, i) => (
               <Row key={i} style={{ alignItems: 'flex-start', paddingVertical: 6 }}>
-                <Text style={{ color: tr.nature === 'easy' ? C.teal : tr.nature === 'hard' ? C.rose : C.gold, fontSize: 16 }}>●</Text>
+                <Text style={{ color: tr.nature === 'easy' ? C.teal : tr.nature === 'hard' ? C.rose : C.gold, fontSize: 17, fontWeight: '800', width: 20 }} accessibilityLabel={t(tr.nature === 'easy' ? 'aspectEasy' : tr.nature === 'hard' ? 'aspectHard' : 'aspectMixed')}>{tr.nature === 'easy' ? '✓' : tr.nature === 'hard' ? '⚠' : '•'}</Text>
                 <Body style={{ flex: 1 }}>{tr.text}</Body>
               </Row>
             ))}
