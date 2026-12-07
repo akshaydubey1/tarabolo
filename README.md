@@ -2,6 +2,8 @@
 
 *Sitaron Ki Suno, Apni Raah Chuno* (सितारों की सुनो, अपनी राह चुनो)
 
+**New here? Read [HANDBOOK.md](HANDBOOK.md) first:** everything about the project in one place.
+
 **Releasing:** see [RELEASE.md](RELEASE.md) (step by step), [SECURITY.md](SECURITY.md) (what is built in and the launch checklist) and [STORE_LISTING.md](STORE_LISTING.md) (store texts, privacy labels, review notes). Every PDF that leaves the app carries the Tara Bolo logo in the header, a watermark and a branded footer (`finishReport` in `apps/mobile/src/lib/report.ts`).
 
 One astrology app for **Vedic (Jyotish)** and **Western** astrology. Users switch between the two, or view both, with one toggle. The business switches between six revenue models with one config file. A single Expo codebase ships to **iOS, Android and the web**.

@@ -6,6 +6,7 @@ What is built in, how to run it safely in production, and what to do before laun
 
 **Sign-in and sessions**
 - One-time codes: 6 digits, expire in 10 minutes, 5 wrong tries lock the code, compared in constant time, 30 s resend gap.
+- Per address (shared across all server copies): at most 5 codes an hour and 10 a day; after 10 wrong codes in a day the address is paused for 24 hours. This also protects the fixed owner code from guessing.
 - Session tokens: 256-bit random, only a SHA-256 hash is stored, expire after 30 days, revoked on sign-out and account deletion.
 - On iOS/Android the token lives in the Keychain / Android Keystore (`expo-secure-store`, this-device-only). On the web it stays in the site's own storage.
 - Production mode (`NODE_ENV=production`): only Bearer-token requests reach account data; the demo `x-user-id` header is ignored.
@@ -18,6 +19,9 @@ What is built in, how to run it safely in production, and what to do before laun
 
 **API hardening**
 - Security headers: HSTS (2 years, preload), `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy: no-referrer`, and the other `hono/secure-headers` defaults.
+- Content-Security-Policy on every page: scripts only from the site itself plus that page's exact inline scripts (SHA-256), no plugins, no framing, forms post only to the site.
+- Permissions-Policy switches off camera, microphone, location, payment handlers, USB, serial and ad-topic APIs. API responses are not cached.
+- Rate limits key on an address callers cannot fake (`x-fah-client-ip` from Firebase Hosting, else the last `X-Forwarded-For` hop), with a second looser limit on the connecting address. The limiter's memory is bounded by dropping the oldest keys, never by clearing all limits.
 - CORS: allowlist from `CORS_ORIGINS` (production default: none).
 - Request size limits: 256 KB normally, 2 MB for sync, 8 MB for floor-plan images.
 - Rate limits per IP: sign-in codes 5 per 10 min; code checks 15 per 10 min; AI 30 per 10 min; floor-plan reading 10 per 10 min; translation 60 per min; everything else 240 per min.
